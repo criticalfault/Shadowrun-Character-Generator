@@ -151,15 +151,14 @@ describe('stress effects from the bioware data', () => {
       'Toxin Extractor[1]', 'Toxin Extractor[4]', 'Tracheal Filter[1]', 'Tracheal Filter[4]',
       'Cerebral Booster[1]', 'Cerebral Booster[2]', 'Damage Comp.[1]', 'Damage Comp.[9]',
       'Mnemonic Enhanc.[1]', 'Mnemonic Enhanc.[3]', 'Pain Editor', 'Reflex Rec. (base skill)', 'Reflex Rec. (spec skill)',
-      'Sleep Regulator', 'Thermosense Organ', 'Trauma Damper',
+      'Sleep Regulator', 'Thermosense Organ', 'Trauma Damper', 'Synaptic Accel.[1]', 'Synaptic Accel.[2]',
     ];
     withEffects.forEach((name) => {
       expect(Object.keys(dataStressEffects(name) ?? {})).toEqual(['Light', 'Moderate', 'Serious', 'Deadly']);
     });
     expect(dataStressEffects("Cat's Eyes").Serious).toMatch(/\+4 Perception modifier/);
     expect(dataStressEffects('Enhanced Articulation').Deadly).toMatch(/Biotech \(6\) Test/);
-    // Deadly still to come (the scan was cut off)
-    expect(Object.keys(dataStressEffects('Synaptic Accel.[2]'))).toEqual(['Light', 'Moderate', 'Serious']);
+    expect(dataStressEffects('Synaptic Accel.[1]').Deadly).toMatch(/treated as if it rolled a 1/);
     expect(dataStressEffects('Tail. Revol.Pherom.1 Love')).toBeNull();
     expect(dataStressEffects('Not An Implant')).toBeNull();
   });
