@@ -197,10 +197,15 @@ export const stressTestDice = (item) => {
   return 2;
 };
 
-// Effects that apply at this level (cumulative), from the item's StressEffects data
+export const COSMETIC_STRESS_NOTE =
+  'Gamemasters are encouraged to create unusual side effects when cosmetic bioware becomes stressed.';
+
+// Effects that apply at this level (cumulative), from the item's StressEffects data.
+// Cosmetic bioware has no set effects per level, only the gamemaster note.
 export const stressEffectsFor = (item, level) => {
-  const effects = item?.StressEffects ?? dataStressEffects(item?.Name) ?? {};
   if (!level) return [];
+  const effects = item?.StressEffects ?? dataStressEffects(item?.Name) ?? {};
+  if (Object.keys(effects).length === 0 && isCosmetic(item)) return [{ level, text: COSMETIC_STRESS_NOTE }];
   return STRESS_LEVELS.slice(0, levelRank(level) + 1)
     .filter((l) => effects[l])
     .map((l) => ({ level: l, text: effects[l] }));

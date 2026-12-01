@@ -27,9 +27,15 @@ describe('sheet BiowareTable stress', () => {
   });
 
   test('without effect data, points to the book page', () => {
-    render(<BiowareTable bioware={[{ ...screenItem, StressPoints: 1 }]} character={{}} />);
-    expect(screen.getByText('Light Stress: see item description (mm.067)')).toBeTruthy();
-    expect(screen.queryByLabelText('Add Stress to Nephritic Screen')).toBeNull();
+    const unknown = { Name: 'Made-up Gland', BioIndex: '0.3', Type: 's', BookPage: 'mm.099', StressPoints: 1 };
+    render(<BiowareTable bioware={[unknown]} character={{}} />);
+    expect(screen.getByText('Light Stress: see item description (mm.099)')).toBeTruthy();
+    expect(screen.queryByLabelText('Add Stress to Made-up Gland')).toBeNull();
+  });
+
+  test('existing implants pick up stress effects from the data', () => {
+    render(<BiowareTable bioware={[{ ...screenItem, StressPoints: 3 }]} character={{}} />);
+    expect(screen.getByText(/^Moderate Stress: The filter is overloaded/)).toBeTruthy();
   });
 
   test('a failed Stress Test is Deadly', () => {

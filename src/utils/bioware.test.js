@@ -147,12 +147,20 @@ describe('stress effects from the bioware data', () => {
       'Nephritic Screen', 'Nictitating Membranes', 'Orthoskin[1]', 'Orthoskin[3]',
       'Pathogenic Def.[1]', 'Pathogenic Def.[10]', 'Platelet Factories', 'Suprathyroid Gland',
       'Symbiotes[1](90%)', 'Symbiotes[3](50%)', 'Synthacardium[1]', 'Synthacardium[2]',
+      'Tailored Pherom.[1](NotCult.)  1', 'Tailored Pherom.[2](NotCult.)  1', 'Cult. Tailored Pherom.[1]', 'Cult. Tailored Pherom.[2]',
+      'Toxin Extractor[1]', 'Toxin Extractor[4]', 'Tracheal Filter[1]', 'Tracheal Filter[4]',
+      'Cerebral Booster[1]', 'Cerebral Booster[2]', 'Damage Comp.[1]', 'Damage Comp.[9]',
+      'Mnemonic Enhanc.[1]', 'Mnemonic Enhanc.[3]', 'Pain Editor', 'Reflex Rec. (base skill)', 'Reflex Rec. (spec skill)',
+      'Sleep Regulator', 'Thermosense Organ', 'Trauma Damper',
     ];
     withEffects.forEach((name) => {
       expect(Object.keys(dataStressEffects(name) ?? {})).toEqual(['Light', 'Moderate', 'Serious', 'Deadly']);
     });
     expect(dataStressEffects("Cat's Eyes").Serious).toMatch(/\+4 Perception modifier/);
     expect(dataStressEffects('Enhanced Articulation').Deadly).toMatch(/Biotech \(6\) Test/);
+    // Deadly still to come (the scan was cut off)
+    expect(Object.keys(dataStressEffects('Synaptic Accel.[2]'))).toEqual(['Light', 'Moderate', 'Serious']);
+    expect(dataStressEffects('Tail. Revol.Pherom.1 Love')).toBeNull();
     expect(dataStressEffects('Not An Implant')).toBeNull();
   });
 
@@ -161,5 +169,24 @@ describe('stress effects from the bioware data', () => {
     const effects = stressEffectsFor(saved, 'Moderate');
     expect(effects.map((e) => e.level)).toEqual(['Light', 'Moderate']);
     expect(effects[1].text).toMatch(/-1 die on all Athletics Tests/);
+  });
+});
+
+describe('cosmetic bioware stress', () => {
+  // eslint-disable-next-line global-require
+  const { stressEffectsFor, COSMETIC_STRESS_NOTE } = require('./bioware');
+  // eslint-disable-next-line global-require
+  const data = require('../data/SR3/Bioware.json');
+
+  test('shows the gamemaster note instead of level effects', () => {
+    const cosmetic = data.COSMETIC[0];
+    expect(stressEffectsFor({ ...cosmetic, Category: 'COSMETIC' }, 'Serious')).toEqual([{ level: 'Serious', text: COSMETIC_STRESS_NOTE }]);
+    // items saved before categories were recorded are recognised by name
+    expect(stressEffectsFor({ Name: cosmetic.Name }, 'Light')).toEqual([{ level: 'Light', text: COSMETIC_STRESS_NOTE }]);
+    expect(stressEffectsFor({ Name: cosmetic.Name }, null)).toEqual([]);
+  });
+
+  test('non-cosmetic implants without data get no note', () => {
+    expect(stressEffectsFor({ Name: 'Made-up Gland', Category: 'STANDARD' }, 'Light')).toEqual([]);
   });
 });
