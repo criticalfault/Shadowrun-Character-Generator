@@ -29,3 +29,12 @@ export const magicFromEssence = (essence, maxMagic = 6) =>
 // Otaku and mundanes have no Magic attribute to adjust.
 export const isAwakened = (magicalChoice) =>
   !!magicalChoice && !['none', 'otaku'].includes(String(magicalChoice).trim().toLowerCase());
+
+// Bioware and the Awakened: an Awakened character's
+// Magic Rating is treated as Magic minus Bio Index, rounded down. Magic itself isn't lost;
+// this "effective Magic" is used for power points, Drain, power levels and other Magic checks.
+export const calcBioIndex = (bioware = []) =>
+  Number((bioware ?? []).reduce((sum, bio) => sum + (parseFloat(bio?.BioIndex) || 0), 0).toFixed(2));
+
+export const effectiveMagic = (magic, bioIndex = 0) =>
+  Math.max(0, Math.floor(Number(((parseFloat(magic) || 0) - (parseFloat(bioIndex) || 0)).toFixed(2))));

@@ -5,6 +5,7 @@ import "./SheetDisplay.css";
 
 import AttributesBlock from './Sheet/AttributesBlock';
 import { getEdgeAttributeBonuses } from '../utils/edgeAttributes';
+import { calcBioIndex } from '../utils/essence';
 import RunnerInfo from './Sheet/RunnerInfo';
 import DicePools from './Sheet/DicePools';
 import SkillsBlock from './Sheet/SkillsBlock';
@@ -102,6 +103,7 @@ function SheetDisplay(props) {
             cyberBonuses={char.cyberAttributeBonuses}
             magicBonuses={char.magicalAttributeBonuses}
             edgeBonuses={getEdgeAttributeBonuses(char)}
+            bioIndex={calcBioIndex(char.bioware)}
             Cyberware={char.cyberware}
           />
           <DicePools

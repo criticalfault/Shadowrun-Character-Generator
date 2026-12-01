@@ -54,3 +54,48 @@ describe('Attributes tab shows current Essence and Magic', () => {
     expect(cells('Magic')[1]).toBe('4');
   });
 });
+
+describe('bioware impediment', () => {
+  // eslint-disable-next-line global-require
+  const { calcBioIndex, effectiveMagic } = require('./essence');
+  // eslint-disable-next-line global-require
+  const React = require('react');
+  const { render } = require('@testing-library/react');
+  const AttributesPanel = require('../components/AttributesPanel').default;
+  const AttributesBlock = require('../components/Sheet/AttributesBlock').default;
+  const zeros = { Body: 0, Quickness: 0, Strength: 0, Charisma: 0, Willpower: 0, Intelligence: 0, Reaction: 0, Initative: 0 };
+
+  test('Bio Index sums bioware', () => {
+    expect(calcBioIndex([])).toBe(0);
+    expect(calcBioIndex([{ BioIndex: '0.8' }, { BioIndex: 0.5 }])).toBe(1.3);
+  });
+
+  test('effective Magic is Magic minus Bio Index, rounded down, never below 0', () => {
+    expect(effectiveMagic(6, 0)).toBe(6);
+    expect(effectiveMagic(6, 1.3)).toBe(4);
+    expect(effectiveMagic(6, 1)).toBe(5);
+    expect(effectiveMagic(5, 0.2)).toBe(4);
+    expect(effectiveMagic(2, 3.5)).toBe(0);
+  });
+
+  test('Attributes tab keeps Magic but shows the bioware-reduced total', () => {
+    const character = {
+      attributes: { Body: 3, Quickness: 3, Strength: 3, Charisma: 3, Willpower: 3, Intelligence: 3, Essence: 6, Initative: 1, Magic: 6 },
+      race: 'Human', raceBonuses: zeros, cyberAttributeBonuses: zeros, magicalAttributeBonuses: zeros,
+      cyberware: [], bioware: [{ BioIndex: 1.3 }], step: 'chargen', maxAttributePoints: 30, log: [],
+    };
+    const { container } = render(React.createElement(AttributesPanel, {
+      currentCharacter: character, ChangeAttributes: jest.fn(), Edition: 'SR3', Log: [], onChangeLog: jest.fn(), onSpendKarma: jest.fn(),
+    }));
+    const row = [...container.querySelectorAll('tbody tr')].find((tr) => tr.cells[0].textContent === 'Magic');
+    expect(row.cells[1].textContent).toBe('6');
+    expect(row.cells[row.cells.length - 1].textContent).toBe('4Bioware: Bio Index 1.3');
+  });
+
+  test('sheet Attributes block shows effective Magic as the total', () => {
+    const attributes = { Body: 3, Quickness: 3, Strength: 3, Charisma: 3, Intelligence: 3, Willpower: 3, Magic: 6 };
+    const { container } = render(React.createElement(AttributesBlock, { attributes, bioIndex: 1.3 }));
+    const row = [...container.querySelectorAll('tbody tr')].find((tr) => tr.cells[0].textContent === 'Magic');
+    expect([...row.cells].map((c) => c.textContent)).toEqual(['Magic', '6', '4']);
+  });
+});

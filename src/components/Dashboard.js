@@ -32,7 +32,7 @@ import "./SheetDisplay.css";
 import DiceRollerTray from "./DiceRollerTray";
 import SignInPopup from "./SignInPopup";
 import { Grid } from "@mui/material";
-import { calcEssence, magicFromEssence, isAwakened } from "../utils/essence";
+import { calcEssence, magicFromEssence, isAwakened, calcBioIndex, effectiveMagic } from "../utils/essence";
 import { trackEditionChanged, trackTabChanged, trackCharacterFinalized, trackCustomVehicleSaved, trackCustomWeaponSaved, trackCustomDeckSaved } from '../analytics';
 // import TableAttribute from "./CustomTable";
 function CustomTabPanel(props) {
@@ -934,10 +934,11 @@ export default function BasicTabs() {
             step={Character.step}
             purchasedPowerPoints={Character.purchasedPowerPoints ?? 0}
             onChangePurchasedPowerPoints={handleChangePurchasedPowerPoints}
-            magicRating={
+            magicRating={effectiveMagic(
               (parseInt(Character.attributes?.Magic) || 0) +
-              (parseInt(Character.magicalAttributeBonuses?.Magic) || 0)
-            }
+              (parseInt(Character.magicalAttributeBonuses?.Magic) || 0),
+              calcBioIndex(Character.bioware)
+            )}
             onSpendKarma={(karma) => {
               let karmaSpentToSave = (Character.karmaSpent += karma);
               setCharacter({ ...Character, karmaSpent: karmaSpentToSave });
@@ -1048,10 +1049,11 @@ export default function BasicTabs() {
             raceBonuses={Character.raceBonuses}
             edges={Character.edges ?? []}
             magicalChoice={Character.magicalChoice}
-            magicRating={
+            magicRating={effectiveMagic(
               (parseInt(Character.attributes?.Magic) || 0) +
-              (parseInt(Character.magicalAttributeBonuses?.Magic) || 0)
-            }
+              (parseInt(Character.magicalAttributeBonuses?.Magic) || 0),
+              calcBioIndex(Character.bioware)
+            )}
             allowedBooks={Character.allowedBooks}
             Edition={Edition}
             karmaAvailable={Character.karma}

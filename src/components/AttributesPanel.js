@@ -3,7 +3,7 @@ import './AttributesPanel.css';
 import Button from '@mui/material/Button';
 import Modal from '@mui/material/Modal';
 import Box from '@mui/material/Box';
-import { calcEssence } from '../utils/essence';
+import { calcEssence, calcBioIndex, effectiveMagic } from '../utils/essence';
 import { getEdgeAttributeBonuses, exceptionalAttributeBonus } from '../utils/edgeAttributes';
 
 export default function AttributesPanel(props) {
@@ -1145,6 +1145,9 @@ export default function AttributesPanel(props) {
     // Current Essence after cyberware, and the character's Magic attribute
     const Essence = calcEssence(props.currentCharacter.cyberware);
     const Magic = parseInt(props.currentCharacter.attributes?.Magic) || 0;
+    // Bioware lowers the Magic Rating used in play (not Magic itself)
+    const bioIndex = calcBioIndex(props.currentCharacter.bioware);
+    const EffectiveMagic = effectiveMagic(Magic, bioIndex);
 
     const displayChargenPointsLeft = () => {
 
@@ -1352,7 +1355,12 @@ export default function AttributesPanel(props) {
                         <td>N/A</td>
                         <td>N/A</td>
                         <td>N/A</td>
-                        <td>{Magic}</td>
+                        <td>
+                            {EffectiveMagic}
+                            {EffectiveMagic !== Magic && (
+                                <div style={{ fontSize: '0.75em', color: '#a00' }}>Bioware: Bio Index {bioIndex}</div>
+                            )}
+                        </td>
                     </tr>
                     <tr>
                         <td>Reaction:</td>

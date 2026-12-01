@@ -2,12 +2,13 @@
 import { Grid } from '@mui/material';
 import SRSection from './SRSection';
 import { useDice } from '../../dice/DiceContext';
+import { effectiveMagic } from '../../utils/essence';
 
 const rollableTr = { cursor: 'pointer', transition: 'background 0.15s' };
 const onEnter = (e) => { e.currentTarget.style.background = 'rgba(25,118,210,0.08)'; };
 const onLeave = (e) => { e.currentTarget.style.background = ''; };
 
-const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magicBonuses = {}, edgeBonuses = {}, Cyberware = [] }) => {
+const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magicBonuses = {}, edgeBonuses = {}, bioIndex = 0, Cyberware = [] }) => {
   const dice = useDice();
   const CalcEssenceSpent = () => {
     let EssenceSpent = 0;
@@ -53,7 +54,9 @@ const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magi
               const cyber = parseInt(cyberBonuses[attr] ?? 0);
               const magic = parseInt(magicBonuses[attr] ?? 0);
               const edge  = parseInt(edgeBonuses[attr]  ?? 0);
-              const total = base + race + cyber + magic + edge;
+              const sum   = base + race + cyber + magic + edge;
+              // Bioware impedes Magic: Magic Rating in play is Magic - Bio Index, rounded down
+              const total = attr === 'Magic' ? effectiveMagic(sum, bioIndex) : sum;
               return (
                 <tr key={attr} style={rollableTr}
                   onMouseEnter={onEnter} onMouseLeave={onLeave}
