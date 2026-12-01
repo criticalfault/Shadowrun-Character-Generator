@@ -60,7 +60,6 @@ function SR3SkillsPanel({
     INT: "Intelligence",
     CHA: "Charisma",
     RCT: "Reaction",
-    REA: "Reaction", // skill data uses REA
   };
 
   //Active Skills
