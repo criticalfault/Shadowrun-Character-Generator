@@ -39,6 +39,7 @@ const VehicleCard = ({ vehicle, index, onChange }) => {
   const newSig      = applied.sigDelta !== 0 ? baseSig + applied.sigDelta : null;
   const newAutonav  = applied.autonavRating !== baseAutonav ? applied.autonavRating : null;
   const newPilot    = applied.pilotRating !== basePilot ? applied.pilotRating : null;
+  const newSensor   = applied.sensorRating != null && applied.sensorRating !== (parseFloat(baseSensor) || 0) ? applied.sensorRating : null;
   const newHandling = applied.handlingDelta !== 0 ? baseHandling + applied.handlingDelta : null;
 
   return (
@@ -57,7 +58,7 @@ const VehicleCard = ({ vehicle, index, onChange }) => {
         <StatCell label="Speed/Accel" value={vehicle['Speed/Accel']} />
         <StatCell label="Body/Armor" value={<>{baseBody}/<ModdedValue base={baseArmor} modified={newArmor} /></>} />
         <StatCell label="Sig/Autonav" value={<><ModdedValue base={baseSig} modified={newSig} lowerIsBetter />/<ModdedValue base={baseAutonav} modified={newAutonav} /></>} />
-        <StatCell label="Pilot/Sensor" value={<><ModdedValue base={basePilot} modified={newPilot} />/{baseSensor}</>} />
+        <StatCell label="Pilot/Sensor" value={<><ModdedValue base={basePilot} modified={newPilot} />/{newSensor != null ? <ModdedValue base={parseFloat(baseSensor) || 0} modified={newSensor} /> : baseSensor}</>} />
         <StatCell label="Cargo/Load" value={vehicle['Cargo/Load']} />
         <StatCell label="Seating" value={vehicle.Seating} />
         {applied.ecmRating != null && <StatCell label="ECM" value={<span style={{ color: '#2e7d32', fontWeight: 'bold' }}>{applied.ecmRating}</span>} />}
