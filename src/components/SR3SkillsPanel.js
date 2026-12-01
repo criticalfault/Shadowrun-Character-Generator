@@ -33,6 +33,9 @@ function SR3SkillsPanel({
     "Otaku (MATRIX) skills",
     "Martial Arts(MA)",
   ];
+  const CUSTOM_KNOWLEDGE = "__custom__";
+  // "Street (ST)" -> "ST"
+  const categoryPrefix = (cat) => (String(cat).match(/\(([A-Z]+)\)\s*$/) || [])[1] ?? "";
   const KnowledgeSkills = [
     "6th World (SW)",
     "Academic Skills (AC)",
@@ -98,6 +101,10 @@ function SR3SkillsPanel({
     )
   );
   const [newKnowledgeSkill, setKnowledgeNewSkill] = useState("ST:Arms Dealers");
+  // Custom knowledge skills: pick "Custom skill…" in the category's list and type a name.
+  // Saved as "<prefix>:<name>" (e.g. "ST:Seattle Bars") like the built-in skills, with custom: true.
+  const [customKnowledgeName, setCustomKnowledgeName] = useState("");
+  const [knowledgeError, setKnowledgeError] = useState("");
 
   //Language Skills
   const [selectedLanguageSpecialization, setLanguageSelectedSpecialization] = useState("");
@@ -197,6 +204,8 @@ function SR3SkillsPanel({
     setKnowledgeSelectedCategory(cat);
     setKnowledgeNewSkill(skillsData[cat][0].name);
     setKnowledgeSelectedSpecialization("");
+    setCustomKnowledgeName("");
+    setKnowledgeError("");
   };
 
   //Handle Skill Change events
@@ -214,6 +223,7 @@ function SR3SkillsPanel({
   const handleKnowledgeSkillChange = (event) => {
     setKnowledgeNewSkill(event.target.value);
     setKnowledgeSelectedSpecialization(""); // Reset selected specialization when a new skill is selected
+    setKnowledgeError("");
   };
 
   const handleSpecializationChange = (event) => {
@@ -333,7 +343,21 @@ function SR3SkillsPanel({
   };
 
   const handleKnowledgeAddSkill = () => {
+    const isCustom = newKnowledgeSkill === CUSTOM_KNOWLEDGE;
+    const customName = customKnowledgeName.trim();
+    if (isCustom && !customName) {
+      setKnowledgeError("Type a name for the custom skill.");
+      return;
+    }
+    const skillName = isCustom
+      ? `${categoryPrefix(selectedKnowledgeCategory)}:${customName}`
+      : newKnowledgeSkill;
+    if (isCustom && characterSkills.some((sk) => sk.type === "Knowledge" && sk.name.toLowerCase() === skillName.toLowerCase())) {
+      setKnowledgeError(`${skillName} is already on the character.`);
+      return;
+    }
     if (newKnowledgeSkill) {
+      setKnowledgeError("");
       let costDiff =
         skillKnowledgeRating - currentCharacter.attributes["Intelligence"];
       let cost = skillKnowledgeRating;
@@ -341,18 +365,20 @@ function SR3SkillsPanel({
         cost += costDiff;
       }
       const skillToAdd = {
-        name: newKnowledgeSkill,
+        name: skillName,
         cost: cost,
         rating: skillKnowledgeRating,
         attribute: "INT",
         specialization: selectedKnowledgeSpecialization,
         type: "Knowledge",
+        ...(isCustom ? { custom: true } : {}),
       };
       setKnowledgeSelectedSkills((prevSkills) => [...prevSkills, skillToAdd]);
       setKnowledgeSkillPointsSpent(
         (prevSkills) => prevSkills + skillKnowledgeRating
       );
-      setKnowledgeNewSkill("");
+      setKnowledgeNewSkill(isCustom ? CUSTOM_KNOWLEDGE : "");
+      setCustomKnowledgeName("");
       setKnowledgeSkillRating(1);
       // Update the characterSkills array with the new skill
       const updatedSkills = [...characterSkills, skillToAdd];
@@ -413,7 +439,18 @@ function SR3SkillsPanel({
             setKnowledgeSelectedSpecialization(
               skillToEdit.specialization ?? "None"
             );
-            setKnowledgeNewSkill(skillToEdit.name);
+            {
+              const [prefix, ...rest] = String(skillToEdit.name).split(":");
+              const category = KnowledgeSkills.find((cat) => categoryPrefix(cat) === prefix);
+              const known = category && skillsData[category]?.some((sk) => sk.name === skillToEdit.name);
+              if (category) setKnowledgeSelectedCategory(category);
+              if (skillToEdit.custom || (category && !known)) {
+                setKnowledgeNewSkill(CUSTOM_KNOWLEDGE);
+                setCustomKnowledgeName(rest.join(":"));
+              } else {
+                setKnowledgeNewSkill(skillToEdit.name);
+              }
+            }
             setKnowledgeSkillRating(skillToEdit.rating);
             editedSkills.splice(index, 1);
             setKnowledgeSelectedSkills(editedSkills);
@@ -651,6 +688,7 @@ function SR3SkillsPanel({
                   value={newKnowledgeSkill}
                   onChange={handleKnowledgeSkillChange}
                 >
+                  <option value={CUSTOM_KNOWLEDGE}>— Custom skill… —</option>
                   {skillsData[selectedKnowledgeCategory].map((skill) => (
                     <option key={skill.name} value={skill.name}>
                       {skill.name}
@@ -658,6 +696,16 @@ function SR3SkillsPanel({
                   ))}
                 </NativeSelect>
               </FormControl>
+            )}
+            {newKnowledgeSkill === CUSTOM_KNOWLEDGE && (
+              <TextField
+                style={{ width: "300px", marginLeft: "20px" }}
+                label={`Custom skill name (saved as ${categoryPrefix(selectedKnowledgeCategory)}:…)`}
+                placeholder="e.g. Seattle Bars"
+                value={customKnowledgeName}
+                onChange={(e) => { setCustomKnowledgeName(e.target.value); setKnowledgeError(""); }}
+                inputProps={{ "aria-label": "Custom knowledge skill name" }}
+              />
             )}
             <>
               <TextField
@@ -701,6 +749,9 @@ function SR3SkillsPanel({
             >
               Add Skill
             </Button>
+            {knowledgeError && (
+              <div style={{ color: "#a00", marginTop: "8px" }}>{knowledgeError}</div>
+            )}
 
             <h3>Language Skills</h3>
 
