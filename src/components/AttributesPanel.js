@@ -3,6 +3,7 @@ import './AttributesPanel.css';
 import Button from '@mui/material/Button';
 import Modal from '@mui/material/Modal';
 import Box from '@mui/material/Box';
+import { calcEssence } from '../utils/essence';
 import { getEdgeAttributeBonuses, exceptionalAttributeBonus } from '../utils/edgeAttributes';
 
 export default function AttributesPanel(props) {
@@ -1141,8 +1142,9 @@ export default function AttributesPanel(props) {
 
     const edgeBonuses = getEdgeAttributeBonuses(props.currentCharacter);
 
-    const [Essence] = React.useState(6);
-    const [Magic] = React.useState(0);
+    // Current Essence after cyberware, and the character's Magic attribute
+    const Essence = calcEssence(props.currentCharacter.cyberware);
+    const Magic = parseInt(props.currentCharacter.attributes?.Magic) || 0;
 
     const displayChargenPointsLeft = () => {
 
