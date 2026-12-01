@@ -132,3 +132,32 @@ describe('bioware stress', () => {
     expect(stressEffectsFor({}, 'Serious')).toEqual([]);
   });
 });
+
+describe('stress effects from the bioware data', () => {
+  // eslint-disable-next-line global-require
+  const { stressEffectsFor, dataStressEffects } = require('./bioware');
+
+  test('implants with stress effects in the data', () => {
+    const withEffects = [
+      'Adrenal Pump [1](trig)', 'Adrenal Pump [2](trig)', "Cat's Eyes",
+      'Chemical Gland NarcoJet', 'Chemical Gland GammaScopo', 'Chemical Gland template',
+      'Digestive Expansion', 'Enhanced Articulation',
+      'Extended Volume[1]', 'Extended Volume[3]', 'Metabolic Arrestor',
+      'Muscle Augmentation[1]', 'Muscle Augmentation[4]', 'Muscle Toner[1]', 'Muscle Toner[4]',
+      'Nephritic Screen', 'Nictitating Membranes', 'Orthoskin[1]', 'Orthoskin[3]',
+    ];
+    withEffects.forEach((name) => {
+      expect(Object.keys(dataStressEffects(name) ?? {})).toEqual(['Light', 'Moderate', 'Serious', 'Deadly']);
+    });
+    expect(dataStressEffects("Cat's Eyes").Serious).toMatch(/\+4 Perception modifier/);
+    expect(dataStressEffects('Enhanced Articulation').Deadly).toMatch(/Biotech \(6\) Test/);
+    expect(dataStressEffects('Not An Implant')).toBeNull();
+  });
+
+  test('an item saved without effects picks them up from the data', () => {
+    const saved = { Name: 'Adrenal Pump [1](trig)', BioIndex: '1.25', Type: 's' };
+    const effects = stressEffectsFor(saved, 'Moderate');
+    expect(effects.map((e) => e.level)).toEqual(['Light', 'Moderate']);
+    expect(effects[1].text).toMatch(/-1 die on all Athletics Tests/);
+  });
+});

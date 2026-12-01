@@ -163,15 +163,31 @@ export const effectiveStressLevel = (item, systemOverstress = false) => {
   return level;
 };
 
+let biowareData = null;
+const loadBiowareData = () => {
+  // eslint-disable-next-line global-require
+  if (!biowareData) biowareData = require('../data/SR3/Bioware.json');
+  return biowareData;
+};
+
 let cosmeticNames = null;
 const isCosmetic = (item) => {
   if (item?.Category) return item.Category === 'COSMETIC';
-  if (!cosmeticNames) {
-    // eslint-disable-next-line global-require
-    const data = require('../data/SR3/Bioware.json');
-    cosmeticNames = new Set((data.COSMETIC ?? []).map((x) => x.Name));
-  }
+  if (!cosmeticNames) cosmeticNames = new Set((loadBiowareData().COSMETIC ?? []).map((x) => x.Name));
   return cosmeticNames.has(item?.Name);
+};
+
+// Stress effects from the bioware data, by item name. Characters keep a copy of each item
+// from when it was added, so effects added to the data later are found this way.
+let effectsByName = null;
+export const dataStressEffects = (name) => {
+  if (!effectsByName) {
+    effectsByName = {};
+    Object.values(loadBiowareData()).forEach((list) => (list ?? []).forEach((x) => {
+      if (x?.StressEffects && !effectsByName[x.Name]) effectsByName[x.Name] = x.StressEffects;
+    }));
+  }
+  return effectsByName[name] ?? null;
 };
 
 // Stress Dice Table: cosmetic 1, basic 2, cultured 4
@@ -183,7 +199,7 @@ export const stressTestDice = (item) => {
 
 // Effects that apply at this level (cumulative), from the item's StressEffects data
 export const stressEffectsFor = (item, level) => {
-  const effects = item?.StressEffects ?? {};
+  const effects = item?.StressEffects ?? dataStressEffects(item?.Name) ?? {};
   if (!level) return [];
   return STRESS_LEVELS.slice(0, levelRank(level) + 1)
     .filter((l) => effects[l])
