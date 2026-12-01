@@ -1,0 +1,134 @@
+import { baseImplantName, countCyberlimbs, getBiowareDrawbacks, getBiowareWarnings } from './bioware';
+
+const bio = (Name, BioIndex = 0.5) => ({ Name, BioIndex: String(BioIndex) });
+const cyber = (Name, Type = 'BODYWARE', EssCost = 0) => ({ Name, Type, EssCost });
+const texts = (character) => getBiowareWarnings(character).map((w) => w.text);
+
+describe('baseImplantName / countCyberlimbs', () => {
+  test('strips ratings and options', () => {
+    expect(baseImplantName('Damage Comp.[3]')).toBe('damage comp');
+    expect(baseImplantName('Adrenal Pump [1](trig)')).toBe('adrenal pump');
+    expect(baseImplantName("Cat's Eyes")).toBe("cat's eyes");
+  });
+  test('counts limbs, pairs as two, ignoring mods and coverings', () => {
+    expect(countCyberlimbs([
+      cyber('Pair Obv. Cyb Arms', 'CYBERLIMBS'),
+      cyber('Obv. CyberLeg', 'CYBERLIMBS'),
+      cyber('CyberArm Covering Plastic', 'CYBERLIMBS'),
+      cyber('Quickness [2] (Pair)', 'CYBERLIMBS'),
+    ])).toBe(3);
+  });
+});
+
+describe('bioware drawbacks', () => {
+  test('book example: Bio Index 5.4, Essence Index 4 -> overflow -2', () => {
+    // Essence 1 (5 Essence of cyberware) -> Essence Index 4
+    const d = getBiowareDrawbacks({ bioware: [bio('A', 5.4)], cyberware: [cyber('X', 'BODYWARE', 5)] });
+    expect(d.bioIndex).toBe(5.4);
+    expect(d.essenceIndex).toBe(4);
+    expect(d.excessive).toBe(true);
+    expect(d.overflowReduction).toBe(2);
+    expect(d.resistanceDiceLost).toBe(1);
+    expect(d.healingDiceLost).toBe(1);
+    expect(d.systemOverstress).toBe(true);
+  });
+  test('every implant: Lesser Immunity and Longer Healing round up', () => {
+    const d = getBiowareDrawbacks({ bioware: [bio('A', 2.5)] });
+    expect(d.essenceIndex).toBe(9);
+    expect(d.diseasePowerBonus).toBe(2);
+    expect(d.healingTnModifier).toBe(2);
+    expect(d.excessive).toBe(false);
+    expect(d.overflowReduction).toBe(0);
+    expect(d.systemOverstress).toBe(false);
+  });
+  test('equal Bio and Essence Index is excessive but not overstressed', () => {
+    const d = getBiowareDrawbacks({ bioware: [bio('A', 4)], cyberware: [cyber('X', 'BODYWARE', 5)] });
+    expect(d.excessive).toBe(true);
+    expect(d.overflowReduction).toBe(0);
+    expect(d.systemOverstress).toBe(false);
+  });
+  test('flags Bio Index above 9', () => {
+    expect(getBiowareDrawbacks({ bioware: [bio('A', 5), bio('B', 4.5)] }).overMax).toBe(true);
+    expect(getBiowareDrawbacks({ bioware: [bio('A', 5), bio('B', 4)] }).overMax).toBe(false);
+  });
+  test('no bioware, no drawbacks', () => {
+    const d = getBiowareDrawbacks({});
+    expect(d.diseasePowerBonus).toBe(0);
+    expect(d.excessive).toBe(false);
+  });
+});
+
+describe('bioware compatibility warnings', () => {
+  test('duplicate implants, except reflex recorders', () => {
+    expect(texts({ bioware: [bio('Damage Comp.[2]'), bio('Damage Comp.[4]')] })[0]).toMatch(/Damage Comp\. is installed 2 times/);
+    expect(texts({ bioware: [bio('Reflex Rec. (base skill)'), bio('Reflex Rec. (spec skill)')] })).toEqual([]);
+  });
+  test("Cat's Eyes and Nictitating Membranes vs eye cyberware", () => {
+    const t = texts({ bioware: [bio("Cat's Eyes"), bio('Nictitating Membranes')], cyberware: [cyber('Eyes, Flare Comp', 'EYES')] });
+    expect(t).toContain("Cat's Eyes is not compatible with cybereyes or retinal modifications.");
+    expect(t).toContain('Nictitating Membranes is not compatible with cybereyes or flare compensation.');
+  });
+  test('bioware vs bodyware', () => {
+    const t = texts({
+      bioware: [bio('Synaptic Accel.[1]'), bio('Tracheal Filter[2]'), bio('Muscle Toner[1]'), bio('Orthoskin[1]')],
+      cyberware: [cyber('Wired Reflexes [1]'), cyber('Filter: Air [3]'), cyber('Muscle Replac. [1]'), cyber('Dermal Plating [1]')],
+    });
+    expect(t).toEqual(expect.arrayContaining([
+      'Synaptic Accel.[1] is not compatible with wired reflexes or move-by-wire.',
+      'Tracheal Filter[2] is not compatible with an air filtration system or cybergill.',
+      'Muscle Toner[1] is not compatible with muscle replacement.',
+      'Orthoskin[1] is not compatible with dermal plating or dermal sheathing.',
+    ]));
+  });
+  test('enhanced articulation and cyberlimbs', () => {
+    expect(texts({ bioware: [bio('Enhanced Articulation')], cyberware: [cyber('Pair Syn Cyb Arms', 'CYBERLIMBS'), cyber('Obv. CyberLeg', 'CYBERLIMBS')] })[0])
+      .toMatch(/all bonuses are lost with more than two cyberlimbs \(3 found\)/);
+    expect(texts({ bioware: [bio('Enhanced Articulation')], cyberware: [cyber('Obv. CyberArm', 'CYBERLIMBS'), cyber('Quickness [1] (Pair)', 'CYBERLIMBS')] })[0])
+      .toMatch(/Reaction gain is lost/);
+  });
+  test('adept powers', () => {
+    const t = texts({
+      bioware: [bio('Pain Editor'), bio('Synaptic Accel.[1]')],
+      powers: [{ Name: 'Pain Resistance*' }, { Name: 'Imp. Reflexes Level 1' }],
+    });
+    expect(t).toContain('The Pain Resistance power is not compatible with Pain Editor.');
+    expect(t).toContain('Synaptic Accel.[1] and Imp. Reflexes Level 1: only the highest Reaction/Initiative bonus applies.');
+  });
+  test('no conflicts, no warnings', () => {
+    expect(getBiowareWarnings({ bioware: [bio('Damage Comp.[1]')], cyberware: [cyber('Eyes, Low-Light', 'EYES')] })).toEqual([]);
+  });
+});
+
+describe('bioware stress', () => {
+  // eslint-disable-next-line global-require
+  const { stressLevelForPoints, effectiveStressLevel, stressTestDice, stressEffectsFor } = require('./bioware');
+
+  test('Stress Level Table', () => {
+    expect([0, 1, 2, 3, 5, 6, 9, 10, 14].map(stressLevelForPoints))
+      .toEqual([null, 'Light', 'Light', 'Moderate', 'Moderate', 'Serious', 'Serious', 'Deadly', 'Deadly']);
+  });
+
+  test('failed test is Deadly; System Overstress is at least Light', () => {
+    expect(effectiveStressLevel({ StressPoints: 1, StressFailed: true })).toBe('Deadly');
+    expect(effectiveStressLevel({ StressPoints: 0 }, true)).toBe('Light');
+    expect(effectiveStressLevel({ StressPoints: 4 }, true)).toBe('Moderate');
+    expect(effectiveStressLevel({})).toBeNull();
+  });
+
+  test('Stress Dice Table by grade', () => {
+    expect(stressTestDice({ Name: 'Damage Comp.[1]', Type: 's' })).toBe(2);
+    expect(stressTestDice({ Name: 'Cat\'s Eyes', Type: 's', Grade: 'cultured' })).toBe(4);
+    expect(stressTestDice({ Name: 'Cerebral Booster', Type: 'c' })).toBe(4);
+    expect(stressTestDice({ Name: 'Anything', Type: 'x', Category: 'COSMETIC' })).toBe(1);
+  });
+
+  test('effects are cumulative up to the current level', () => {
+    const item = { StressEffects: { Light: 'filters out nutrients', Moderate: 'Power reduction no longer applies', Deadly: 'fails' } };
+    expect(stressEffectsFor(item, 'Moderate')).toEqual([
+      { level: 'Light', text: 'filters out nutrients' },
+      { level: 'Moderate', text: 'Power reduction no longer applies' },
+    ]);
+    expect(stressEffectsFor(item, null)).toEqual([]);
+    expect(stressEffectsFor({}, 'Serious')).toEqual([]);
+  });
+});
