@@ -14,7 +14,7 @@ const allSpellsData   = import.meta.glob('../data/*/Spells.json',       { eager:
 
 const ATTR_ACRONYM = {
   QCK: 'Quickness', STR: 'Strength', BOD: 'Body',
-  WIL: 'Willpower', INT: 'Intelligence', CHA: 'Charisma', RCT: 'Reaction',
+  WIL: 'Willpower', INT: 'Intelligence', CHA: 'Charisma', RCT: 'Reaction', REA: 'Reaction',
 };
 
 // SR3 Skill Improvement Cost Table (multiplier × new rating, round up)
