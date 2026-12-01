@@ -148,8 +148,8 @@ function SheetDisplay(props) {
       {hasMagic && (
         <>
           <PhysicalAdeptPowers powers={char.powers} />
-          <SpellsTable spells={char.spells} />
-          <FociTable foci={char.foci} />
+          <SpellsTable spells={char.spells} foci={char.foci} />
+          <FociTable foci={char.foci} spells={char.spells} onChangeFoci={props.onChangeFoci} />
           <AllyTable ally={char.ally} />
         </>
       )}
