@@ -13,6 +13,7 @@ import Divider from "@mui/material/Divider";
 import Alert from "@mui/material/Alert";
 
 import EdgesFlawsData from "../data/SR3/EdgesAndFlaws.json";
+import { EDGE_ATTRIBUTES } from "../utils/edgeAttributes";
 
 const MAX_EDGES = 5;
 const MAX_FLAWS = 5;
@@ -111,7 +112,24 @@ function ItemPicker({ type, selectedItems, onAdd, cgmethod }) {
         </FormControl>
       )}
 
-      {currentDef?.userInput && (
+      {currentDef?.userInput === "attribute" && (
+        <FormControl size="small" sx={{ minWidth: 160 }}>
+          <InputLabel shrink>Attribute</InputLabel>
+          <Select
+            value={userInput}
+            label="Attribute"
+            displayEmpty
+            onChange={(e) => setUserInput(e.target.value)}
+          >
+            <MenuItem value="">— choose —</MenuItem>
+            {EDGE_ATTRIBUTES.map((attr) => (
+              <MenuItem key={attr} value={attr}>{attr}</MenuItem>
+            ))}
+          </Select>
+        </FormControl>
+      )}
+
+      {currentDef?.userInput && currentDef.userInput !== "attribute" && (
         <TextField
           size="small"
           label={currentDef.userInput}
@@ -128,6 +146,7 @@ function ItemPicker({ type, selectedItems, onAdd, cgmethod }) {
         disabled={
           !selectedId ||
           (currentDef?.costOptions && chosenCost === null) ||
+          (currentDef?.userInput === "attribute" && !userInput) ||
           atMax
         }
       >

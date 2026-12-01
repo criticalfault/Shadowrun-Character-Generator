@@ -7,7 +7,7 @@ const rollableTr = { cursor: 'pointer', transition: 'background 0.15s' };
 const onEnter = (e) => { e.currentTarget.style.background = 'rgba(25,118,210,0.08)'; };
 const onLeave = (e) => { e.currentTarget.style.background = ''; };
 
-const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magicBonuses = {}, Cyberware = [] }) => {
+const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magicBonuses = {}, edgeBonuses = {}, Cyberware = [] }) => {
   const dice = useDice();
   const CalcEssenceSpent = () => {
     let EssenceSpent = 0;
@@ -52,7 +52,8 @@ const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magi
               const race  = parseInt(raceBonuses[attr]  ?? 0);
               const cyber = parseInt(cyberBonuses[attr] ?? 0);
               const magic = parseInt(magicBonuses[attr] ?? 0);
-              const total = base + race + cyber + magic;
+              const edge  = parseInt(edgeBonuses[attr]  ?? 0);
+              const total = base + race + cyber + magic + edge;
               return (
                 <tr key={attr} style={rollableTr}
                   onMouseEnter={onEnter} onMouseLeave={onLeave}

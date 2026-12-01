@@ -3,6 +3,7 @@ import './AttributesPanel.css';
 import Button from '@mui/material/Button';
 import Modal from '@mui/material/Modal';
 import Box from '@mui/material/Box';
+import { getEdgeAttributeBonuses, exceptionalAttributeBonus } from '../utils/edgeAttributes';
 
 export default function AttributesPanel(props) {
 
@@ -1097,8 +1098,10 @@ export default function AttributesPanel(props) {
         let attribute = event.target.name;
         let value = event.target.value;
         let AttributeSum = (parseInt(Body)+parseInt(Quickness)+parseInt(Strength)+parseInt(Charisma)+parseInt(Intelligence)+parseInt(Willpower));
-        if(value > AttributeMax.current){
-            value = AttributeMax.current;
+        // Exceptional Attribute raises this attribute's cap by 1
+        const attributeCap = AttributeMax.current + exceptionalAttributeBonus(props.currentCharacter, attribute);
+        if(value > attributeCap){
+            value = attributeCap;
         }
         //No attribute can be negative
         if(value < 0){
@@ -1135,6 +1138,8 @@ export default function AttributesPanel(props) {
        }
        props.ChangeAttributes(attribute,value);
     }
+
+    const edgeBonuses = getEdgeAttributeBonuses(props.currentCharacter);
 
     const [Essence] = React.useState(6);
     const [Magic] = React.useState(0);
@@ -1222,7 +1227,10 @@ export default function AttributesPanel(props) {
     }
 
     const calcIncreaseAttributeTarget = () => {
-        let attributeCost = KarmaCosts[props.Edition]['racialLimits'][props.currentCharacter.race][increaseAttributeTarget];
+        const baseLimits = KarmaCosts[props.Edition]['racialLimits'][props.currentCharacter.race][increaseAttributeTarget];
+        // Exceptional Attribute raises the Racial Modified Limit and maximum by 1
+        const exceptional = exceptionalAttributeBonus(props.currentCharacter, increaseAttributeTarget);
+        let attributeCost = { limit: baseLimits['limit'] + exceptional, max: baseLimits['max'] + exceptional };
         if(props.currentCharacter.attributes[increaseAttributeTarget] >= attributeCost['limit'] && props.currentCharacter.attributes[increaseAttributeTarget] <= attributeCost['max']){
             return (props.currentCharacter.attributes[increaseAttributeTarget]+1) * KarmaCosts[props.Edition].costs.overLimit;
         }else if(props.currentCharacter.attributes[increaseAttributeTarget] < attributeCost['limit'] ){
@@ -1259,6 +1267,7 @@ export default function AttributesPanel(props) {
                         <th>Racial Modifier</th>
                         <th>Cybered Bonus</th>
                         <th>Magical Bonus</th>
+                        <th>Edge Bonus</th>
                         <th>Total</th>
                     </tr>
                 </thead>
@@ -1270,7 +1279,8 @@ export default function AttributesPanel(props) {
                         <td>{props.currentCharacter.raceBonuses['Body']}</td>
                         <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Body'])}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Body'])}</td>
-                        <td>{parseInt(Body)+parseInt(props.currentCharacter.raceBonuses['Body'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Body'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Body'])}</td>
+                        <td>{edgeBonuses['Body'] ?? 0}</td>
+                        <td>{parseInt(Body)+parseInt(props.currentCharacter.raceBonuses['Body'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Body'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Body'])+(edgeBonuses['Body'] ?? 0)}</td>
                     </tr>
                     <tr>
                         <td>Quickness</td>
@@ -1279,7 +1289,8 @@ export default function AttributesPanel(props) {
                         <td>{props.currentCharacter.raceBonuses['Quickness']}</td>
                         <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Quickness'])}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Quickness'])}</td>
-                        <td>{parseInt(Quickness)+parseInt(props.currentCharacter.raceBonuses['Quickness'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Quickness'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Quickness'])}</td>
+                        <td>{edgeBonuses['Quickness'] ?? 0}</td>
+                        <td>{parseInt(Quickness)+parseInt(props.currentCharacter.raceBonuses['Quickness'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Quickness'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Quickness'])+(edgeBonuses['Quickness'] ?? 0)}</td>
                     </tr>
                     <tr>
                         <td>Strength</td>
@@ -1288,7 +1299,8 @@ export default function AttributesPanel(props) {
                         <td>{props.currentCharacter.raceBonuses['Strength']}</td>
                         <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Strength'])}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Strength'])}</td>
-                        <td>{parseInt(Strength)+parseInt(props.currentCharacter.raceBonuses['Strength'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Strength'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Strength'])}</td>
+                        <td>{edgeBonuses['Strength'] ?? 0}</td>
+                        <td>{parseInt(Strength)+parseInt(props.currentCharacter.raceBonuses['Strength'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Strength'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Strength'])+(edgeBonuses['Strength'] ?? 0)}</td>
                     </tr>
                     <tr>
                         <td>Charisma</td>
@@ -1297,7 +1309,8 @@ export default function AttributesPanel(props) {
                         <td>{props.currentCharacter.raceBonuses['Charisma']}</td>
                         <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Charisma'])}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Charisma'])}</td>
-                        <td>{parseInt(Charisma)+parseInt(props.currentCharacter.raceBonuses['Charisma'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Charisma'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Charisma'])}</td>
+                        <td>{edgeBonuses['Charisma'] ?? 0}</td>
+                        <td>{parseInt(Charisma)+parseInt(props.currentCharacter.raceBonuses['Charisma'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Charisma'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Charisma'])+(edgeBonuses['Charisma'] ?? 0)}</td>
                     </tr>
                     <tr>
                         <td>Intelligence</td>
@@ -1306,7 +1319,8 @@ export default function AttributesPanel(props) {
                         <td>{props.currentCharacter.raceBonuses['Intelligence']}</td>
                         <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Intelligence'])}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Intelligence'])}</td>
-                        <td>{parseInt(Intelligence)+parseInt(props.currentCharacter.raceBonuses['Intelligence'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Intelligence'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Intelligence'])}</td>
+                        <td>{edgeBonuses['Intelligence'] ?? 0}</td>
+                        <td>{parseInt(Intelligence)+parseInt(props.currentCharacter.raceBonuses['Intelligence'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Intelligence'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Intelligence'])+(edgeBonuses['Intelligence'] ?? 0)}</td>
                     </tr>
                     <tr>
                         <td>Willpower</td>
@@ -1315,12 +1329,14 @@ export default function AttributesPanel(props) {
                         <td>{props.currentCharacter.raceBonuses['Willpower']}</td>
                         <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Willpower'])}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Willpower'])}</td>
-                        <td>{parseInt(Willpower)+parseInt(props.currentCharacter.raceBonuses['Willpower'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Willpower'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Willpower'])}</td>
+                        <td>{edgeBonuses['Willpower'] ?? 0}</td>
+                        <td>{parseInt(Willpower)+parseInt(props.currentCharacter.raceBonuses['Willpower'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Willpower'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Willpower'])+(edgeBonuses['Willpower'] ?? 0)}</td>
                     </tr>
                     <tr>
                         <td>Essence</td>
                         <td>{Essence}</td>
                         {displayImproveAttribute('empty',false)}
+                        <td>N/A</td>
                         <td>N/A</td>
                         <td>N/A</td>
                         <td>N/A</td>
@@ -1333,6 +1349,7 @@ export default function AttributesPanel(props) {
                         <td>N/A</td>
                         <td>N/A</td>
                         <td>N/A</td>
+                        <td>N/A</td>
                         <td>{Magic}</td>
                     </tr>
                     <tr>
@@ -1342,6 +1359,7 @@ export default function AttributesPanel(props) {
                         <td>{props.currentCharacter.raceBonuses['Reaction']}</td>
                         <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Reaction'])}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Reaction'])}</td>
+                        <td></td>
                         <td>{Math.floor(
                                         (parseInt(Quickness)+
                                         parseInt(props.currentCharacter.raceBonuses['Quickness'])+
@@ -1350,7 +1368,9 @@ export default function AttributesPanel(props) {
                                         parseInt(Intelligence)+
                                         parseInt(props.currentCharacter.raceBonuses['Intelligence'])+
                                         parseInt(props.currentCharacter.cyberAttributeBonuses['Intelligence'])+
-                                        parseInt(props.currentCharacter.magicalAttributeBonuses['Intelligence']))
+                                        parseInt(props.currentCharacter.magicalAttributeBonuses['Intelligence'])+
+                                        (edgeBonuses['Quickness'] ?? 0)+
+                                        (edgeBonuses['Intelligence'] ?? 0))
                                     /2)+
                                         parseInt(props.currentCharacter.cyberAttributeBonuses['Reaction'])+
                                         parseInt(props.currentCharacter.magicalAttributeBonuses['Reaction'])}</td>
@@ -1362,6 +1382,7 @@ export default function AttributesPanel(props) {
                         <td>{props.currentCharacter.raceBonuses['Initative']}</td>
                         <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Initative'])}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Initative'])}</td>
+                        <td></td>
                         <td>{parseInt(Initative)+parseInt(props.currentCharacter.cyberAttributeBonuses['Initative'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Initative'])}d6</td>
                     </tr>
                 </tbody>
