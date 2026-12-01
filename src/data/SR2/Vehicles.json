@@ -1,6 +1,7 @@
 [
     {
         "name": "Harley-Davidson Scorpion",
+        "Category": "Motorcycles",
         "Handling": "4/5",
         "Speed/Accel": "120/6",
         "Body/Armor": "2/1",
@@ -15,6 +16,7 @@
     },
     {
         "name": "Yamaha Rapier",
+        "Category": "Motorcycles",
         "Handling": "3/6",
         "Speed/Accel": "195/10",
         "Body/Armor": "2/0",
@@ -29,6 +31,7 @@
     },
     {
         "name": "Dodge Scoot",
+        "Category": "Motorcycles",
         "Handling": "3/4",
         "Speed/Accel": "60/3",
         "Body/Armor": "2/0",
@@ -44,6 +47,7 @@
     },
     {
         "name": "Sendako Marlin",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "30/3",
         "Body/Armor": "3/0",
@@ -58,6 +62,7 @@
     },
     {
         "name": "Samuvani-Criscraft Otter",
+        "Category": "Boats",
         "Handling": "4",
         "Speed/Accel": "45/6",
         "Body/Armor": "5/0",
@@ -72,6 +77,7 @@
     },
     {
         "name": "Ford-Canada Bison",
+        "Category": "Off-Road & Utility",
         "Handling": "4/3",
         "Speed/Accel": "135/6",
         "Body/Armor": "4/4",
@@ -87,6 +93,7 @@
     },
     {
         "name": "Rover Ascot",
+        "Category": "Cars & Sedans",
         "Handling": "3/2",
         "Speed/Accel": "90/9",
         "Body/Armor": "3/6",
@@ -102,6 +109,7 @@
     },
     {
         "name": "Chrysler-Nissan Patrol-1",
+        "Category": "Cars & Sedans",
         "Handling": "4/8",
         "Speed/Accel": "180/12",
         "Body/Armor": "3/2",
@@ -117,6 +125,7 @@
     },
     {
         "name": "Chrysler-Nissan Cirrus",
+        "Category": "Cars & Sedans",
         "Handling": "3/8",
         "Speed/Accel": "105/8",
         "Body/Armor": "3/0",
@@ -132,6 +141,7 @@
     },
     {
         "name": "EMC Eurocar (M)",
+        "Category": "Cars & Sedans",
         "Handling": "4/8",
         "Speed/Accel": "100/6",
         "Body/Armor": "3/0",
@@ -146,6 +156,7 @@
     },
     {
         "name": "EMC Eurocar (G)",
+        "Category": "Cars & Sedans",
         "Handling": "4/8",
         "Speed/Accel": "110/8",
         "Body/Armor": "3/0",
@@ -160,6 +171,7 @@
     },
     {
         "name": "EMC Eurocar Hatchback (G)",
+        "Category": "Cars & Sedans",
         "Handling": "4/8",
         "Speed/Accel": "110/8",
         "Body/Armor": "3/0",
@@ -174,6 +186,7 @@
     },
     {
         "name": "Ford Americar",
+        "Category": "Cars & Sedans",
         "Handling": "4/8",
         "Speed/Accel": "105/8",
         "Body/Armor": "3/0",
@@ -188,6 +201,7 @@
     },
     {
         "name": "Pontiac Stratocruiser",
+        "Category": "Cars & Sedans",
         "Handling": "3/8",
         "Speed/Accel": "150/10",
         "Body/Armor": "3/0",
@@ -203,6 +217,7 @@
     },
     {
         "name": "Audi Avus",
+        "Category": "Sports Cars",
         "Handling": "3/8",
         "Speed/Accel": "250/15",
         "Body/Armor": "3/0",
@@ -218,6 +233,7 @@
     },
     {
         "name": "Aztechnology Atalante",
+        "Category": "Sports Cars",
         "Handling": "4/8",
         "Speed/Accel": "200/12",
         "Body/Armor": "3/0",
@@ -233,6 +249,7 @@
     },
     {
         "name": "Crystler-Nissan Camaro",
+        "Category": "Sports Cars",
         "Handling": "4/8",
         "Speed/Accel": "110/9",
         "Body/Armor": "3/0",
@@ -247,6 +264,7 @@
     },
     {
         "name": "Crystler-Nissan Camaro Turbo",
+        "Category": "Sports Cars",
         "Handling": "4/8",
         "Speed/Accel": "160/10",
         "Body/Armor": "3/0",
@@ -261,6 +279,7 @@
     },
     {
         "name": "EMG Slipstream",
+        "Category": "Sports Cars",
         "Handling": "3/8",
         "Speed/Accel": "225/10",
         "Body/Armor": "3/0",
@@ -276,6 +295,7 @@
     },
     {
         "name": "Eurocar Westwind 2000",
+        "Category": "Sports Cars",
         "Handling": "3/8",
         "Speed/Accel": "210/10",
         "Body/Armor": "3/0",
@@ -291,6 +311,7 @@
     },
     {
         "name": "Eurocar Westwind 2000 Turbo",
+        "Category": "Sports Cars",
         "Handling": "3/8",
         "Speed/Accel": "240/14",
         "Body/Armor": "3/0",
@@ -306,6 +327,7 @@
     },
     {
         "name": "Isdera Warp",
+        "Category": "Sports Cars",
         "Handling": "4/7",
         "Speed/Accel": "240/18",
         "Body/Armor": "3/6",
@@ -321,6 +343,7 @@
     },
     {
         "name": "Aztechnology Salsa (E)",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "4/8",
         "Speed/Accel": "75/5",
         "Body/Armor": "3/0",
@@ -336,6 +359,7 @@
     },
     {
         "name": "Chrysler-Nissan Jackrabbit(E)",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "3/8",
         "Speed/Accel": "80/5",
         "Body/Armor": "3/0",
@@ -351,6 +375,7 @@
     },
     {
         "name": "Chrysler-Nissan Jackrabbit(M)",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "3/8",
         "Speed/Accel": "90/6",
         "Body/Armor": "3/0",
@@ -366,6 +391,7 @@
     },
     {
         "name": "Daimler Benz Swatch C",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "2/7",
         "Speed/Accel": "100/5",
         "Body/Armor": "3/0",
@@ -381,6 +407,7 @@
     },
     {
         "name": "Ford-Min Pao Commuter",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "4/8",
         "Speed/Accel": "70/4",
         "Body/Armor": "2/0",
@@ -396,6 +423,7 @@
     },
     {
         "name": "Ford-Min Pao Spider",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "4/8",
         "Speed/Accel": "150/10",
         "Body/Armor": "3/0",
@@ -411,6 +439,7 @@
     },
     {
         "name": "Mitsubishi Citycab",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "3/10",
         "Speed/Accel": "90/5",
         "Body/Armor": "2/3",
@@ -426,6 +455,7 @@
     },
     {
         "name": "Renault-Fiat Mulipla",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "4/8",
         "Speed/Accel": "90/6",
         "Body/Armor": "3/0",
@@ -440,6 +470,7 @@
     },
     {
         "name": "Volkswagen Beetle III",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "3/6",
         "Speed/Accel": "90/5",
         "Body/Armor": "3/0",
@@ -455,6 +486,7 @@
     },
     {
         "name": "Volkswagen Mayfly",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "3/6",
         "Speed/Accel": "75/3",
         "Body/Armor": "3/0",
@@ -470,6 +502,7 @@
     },
     {
         "name": "GMC Tow Truck",
+        "Category": "Trucks & Buses",
         "Handling": "5/12",
         "Speed/Accel": "60/3",
         "Body/Armor": "6/0",
@@ -485,6 +518,7 @@
     },
     {
         "name": "Ares Citymaster",
+        "Category": "Trucks & Buses",
         "Handling": "5/11",
         "Speed/Accel": "120/3",
         "Body/Armor": "5/10",
@@ -500,6 +534,7 @@
     },
     {
         "name": "Ares Roadmaster",
+        "Category": "Trucks & Buses",
         "Handling": "4/10",
         "Speed/Accel": "90/3",
         "Body/Armor": "5/0",
@@ -514,6 +549,7 @@
     },
     {
         "name": "Rover Journeyman",
+        "Category": "Vans & Pickups",
         "Handling": "3/8",
         "Speed/Accel": "125/7",
         "Body/Armor": "3/0",
@@ -529,6 +565,7 @@
     },
     {
         "name": "BMW 9018s",
+        "Category": "Sports Cars",
         "Handling": "3/8",
         "Speed/Accel": "190/14",
         "Body/Armor": "4/2",
@@ -543,6 +580,7 @@
     },
     {
         "name": "Audi A9 GTX Scirocco",
+        "Category": "Sports Cars",
         "Handling": "3/3",
         "Speed/Accel": "140/15",
         "Body/Armor": "3/3",
@@ -558,6 +596,7 @@
     },
     {
         "name": "Cessna C750(Cargo)",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "5",
         "Speed/Accel": "135(340)/22",
         "Body/Armor": "6/0",
@@ -572,6 +611,7 @@
     },
     {
         "name": "Cessna C750(Passenger)",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "5",
         "Speed/Accel": "135(340)/22",
         "Body/Armor": "6/0",
@@ -586,6 +626,7 @@
     },
     {
         "name": "Renraku Tendai LAV",
+        "Category": "Military Aircraft & LAVs",
         "Handling": "4",
         "Speed/Accel": "700/30",
         "Body/Armor": "7/15",
@@ -601,6 +642,7 @@
     },
     {
         "name": "Chrysler-Nissan G12A(cargo)",
+        "Category": "Hovercraft",
         "Handling": "4",
         "Speed/Accel": "120/5",
         "Body/Armor": "4/0",
@@ -615,6 +657,7 @@
     },
     {
         "name": "Chrysler-Nissan G14",
+        "Category": "Hovercraft",
         "Handling": "4",
         "Speed/Accel": "120/5",
         "Body/Armor": "4/12",
@@ -629,6 +672,7 @@
     },
     {
         "name": "GMC Beachcraft Patroller",
+        "Category": "Hovercraft",
         "Handling": "4",
         "Speed/Accel": "165/9",
         "Body/Armor": "4/6",
@@ -644,6 +688,7 @@
     },
     {
         "name": "Ilyushin-Greifswald Argus",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "3",
         "Speed/Accel": "275/20",
         "Body/Armor": "2/6",
@@ -659,6 +704,7 @@
     },
     {
         "name": "Northrup Mosquito PRC-51F",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "2",
         "Speed/Accel": "120/18",
         "Body/Armor": "2/3",
@@ -674,6 +720,7 @@
     },
     {
         "name": "Northrup Wasp PRC-42B",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "3",
         "Speed/Accel": "130/15",
         "Body/Armor": "3/0",
@@ -689,6 +736,7 @@
     },
     {
         "name": "Ares Dragon",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "260/10",
         "Body/Armor": "7/0",
@@ -703,6 +751,7 @@
     },
     {
         "name": "Doc Wagon Osprey II",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "380/10",
         "Body/Armor": "5/3",
@@ -718,6 +767,7 @@
     },
     {
         "name": "E-D Dorocilo(base)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "350/15",
         "Body/Armor": "5/0",
@@ -733,6 +783,7 @@
     },
     {
         "name": "E-D Dorocilo(cargo)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "350/15",
         "Body/Armor": "5/0",
@@ -748,6 +799,7 @@
     },
     {
         "name": "E-D Dorocilo(commuter)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "350/15",
         "Body/Armor": "5/0",
@@ -763,6 +815,7 @@
     },
     {
         "name": "E-D Dorocilo(Luxury)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "350/15",
         "Body/Armor": "5/0",
@@ -778,6 +831,7 @@
     },
     {
         "name": "E-D Dorocilo(Troop Carrier)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "350/15",
         "Body/Armor": "5/9",
@@ -793,6 +847,7 @@
     },
     {
         "name": "E-D Dorocilo(Drone Carrier)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "350/15",
         "Body/Armor": "5/9",
@@ -808,6 +863,7 @@
     },
     {
         "name": "Fuchi Tsumukari",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "6",
         "Speed/Accel": "400/20",
         "Body/Armor": "6/12",
@@ -823,6 +879,7 @@
     },
     {
         "name": "Hughes WK-2",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "190/14",
         "Body/Armor": "4/0",
@@ -837,6 +894,7 @@
     },
     {
         "name": "GMC Banshee",
+        "Category": "Military Aircraft & LAVs",
         "Handling": "6",
         "Speed/Accel": "250(1000)/50",
         "Body/Armor": "6/18",
@@ -852,6 +910,7 @@
     },
     {
         "name": "Moonlight Aerospace Gossamer",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "5",
         "Speed/Accel": "*/*",
         "Body/Armor": "1/0",
@@ -867,6 +926,7 @@
     },
     {
         "name": "Renraku Scorpion",
+        "Category": "Other",
         "Handling": "4",
         "Speed/Accel": "180/18",
         "Body/Armor": "3/9",
@@ -882,6 +942,7 @@
     },
     {
         "name": "Suzuki Aurora",
+        "Category": "Motorcycles",
         "Handling": "2",
         "Speed/Accel": "70/210",
         "Body/Armor": "1/0",
@@ -896,6 +957,7 @@
     },
     {
         "name": "Honda Viking",
+        "Category": "Motorcycles",
         "Handling": "3",
         "Speed/Accel": "50/160",
         "Body/Armor": "4/1",
@@ -910,6 +972,7 @@
     },
     {
         "name": "Northrup Yellowjacket PRC-44b",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "65/100",
         "Body/Armor": "2/0",
@@ -925,6 +988,7 @@
     },
     {
         "name": "Agusta-Cierva Plutocrat (Standard)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "290/17",
         "Body/Armor": "4/2",
@@ -938,6 +1002,7 @@
     },
     {
         "name": "Agusta-Cierva Plutocrat (Armed)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "290/17",
         "Body/Armor": "4/2",
@@ -951,6 +1016,7 @@
     },
     {
         "name": "Airship Industries Skyswimmer",
+        "Category": "Airships",
         "Handling": "3",
         "Speed/Accel": "100/2",
         "Body/Armor": "8/1",
@@ -964,6 +1030,7 @@
     },
     {
         "name": "Ares Mobmaster",
+        "Category": "Trucks & Buses",
         "Handling": "6/12",
         "Speed/Accel": "120/3",
         "Body/Armor": "5/14",
@@ -977,6 +1044,7 @@
     },
     {
         "name": "Ares TR-55C Cargoliner",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "320/12",
         "Body/Armor": "6/3",
@@ -990,6 +1058,7 @@
     },
     {
         "name": "Ares TR-55E President's Edition Executive",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "350/12",
         "Body/Armor": "6/0",
@@ -1003,6 +1072,7 @@
     },
     {
         "name": "Ares TR-55T Traveller",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "350/12",
         "Body/Armor": "6/0",
@@ -1016,6 +1086,7 @@
     },
     {
         "name": "Artemis Industries Nightglider",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "3",
         "Speed/Accel": "60/4",
         "Body/Armor": "2/0",
@@ -1029,6 +1100,7 @@
     },
     {
         "name": "Aztech Nightrunner (Methane)",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "75/8",
         "Body/Armor": "3/0",
@@ -1042,6 +1114,7 @@
     },
     {
         "name": "Aztech Nightrunner (Electric)",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "45/5",
         "Body/Armor": "3/0",
@@ -1055,6 +1128,7 @@
     },
     {
         "name": "Aztechnology Aguilar-EX",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "350(75)/27",
         "Body/Armor": "5/5",
@@ -1068,6 +1142,7 @@
     },
     {
         "name": "Aztechnology Halcon Ground-Attack Aircraft",
+        "Category": "Military Aircraft & LAVs",
         "Handling": "4",
         "Speed/Accel": "1800/80",
         "Body/Armor": "7/12",
@@ -1081,6 +1156,7 @@
     },
     {
         "name": "Aztechnology Lobo Medium Scout LAV",
+        "Category": "Military Aircraft & LAVs",
         "Handling": "3",
         "Speed/Accel": "850/35",
         "Body/Armor": "6/21",
@@ -1094,6 +1170,7 @@
     },
     {
         "name": "Aztechnology Tiburon Patrol Boat",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "90/5",
         "Body/Armor": "5/4",
@@ -1107,6 +1184,7 @@
     },
     {
         "name": "Aztechnology Tiburon Patrol Boat (Interdiction)",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "90/5",
         "Body/Armor": "5/4",
@@ -1120,6 +1198,7 @@
     },
     {
         "name": "BAC-Dassault-MBB EFA Variants",
+        "Category": "Military Aircraft & LAVs",
         "Handling": "3",
         "Speed/Accel": "2000/150",
         "Body/Armor": "7/6",
@@ -1133,6 +1212,7 @@
     },
     {
         "name": "Blohm & Voss River Commander",
+        "Category": "Boats",
         "Handling": "4",
         "Speed/Accel": "75/4",
         "Body/Armor": "5/9",
@@ -1146,6 +1226,7 @@
     },
     {
         "name": "BMW Blitzen 2050",
+        "Category": "Motorcycles",
         "Handling": "3/4",
         "Speed/Accel": "220/14",
         "Body/Armor": "2/2",
@@ -1159,6 +1240,7 @@
     },
     {
         "name": "CASA J-239 Raven",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "3",
         "Speed/Accel": "400/30",
         "Body/Armor": "6/0",
@@ -1172,6 +1254,7 @@
     },
     {
         "name": "Colorado Craft Cigarette Hydrofoil",
+        "Category": "Boats",
         "Handling": "4(5)",
         "Speed/Accel": "75(105)/10(15)",
         "Body/Armor": "3/0",
@@ -1185,6 +1268,7 @@
     },
     {
         "name": "Conestoga Trailblazer",
+        "Category": "Trucks & Buses",
         "Handling": "4/8",
         "Speed/Accel": "90/2",
         "Body/Armor": "5/0",
@@ -1198,6 +1282,7 @@
     },
     {
         "name": "DocWagon Citymaster Variant",
+        "Category": "Trucks & Buses",
         "Handling": "5/11",
         "Speed/Accel": "120/3",
         "Body/Armor": "5/10",
@@ -1211,6 +1296,7 @@
     },
     {
         "name": "DocWagon CRT Ambulance",
+        "Category": "Vans & Pickups",
         "Handling": "4/10",
         "Speed/Accel": "75/6",
         "Body/Armor": "5/0",
@@ -1224,6 +1310,7 @@
     },
     {
         "name": "DocWagon CRT Air Unit",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "320/10",
         "Body/Armor": "6/0",
@@ -1237,6 +1324,7 @@
     },
     {
         "name": "DocWagon Osprey II",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "380/12",
         "Body/Armor": "6/3",
@@ -1250,6 +1338,7 @@
     },
     {
         "name": "DocWagon SRT Ambulance",
+        "Category": "Vans & Pickups",
         "Handling": "4/10",
         "Speed/Accel": "80/8",
         "Body/Armor": "4/0",
@@ -1263,6 +1352,7 @@
     },
     {
         "name": "DocWagon SRT Helicopter",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "250/18",
         "Body/Armor": "4/0",
@@ -1276,6 +1366,7 @@
     },
     {
         "name": "DocWagon WK-2 Stallion Variant",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "190/14",
         "Body/Armor": "4/6",
@@ -1289,6 +1380,7 @@
     },
     {
         "name": "Embraer-Dassault Mistral",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "4",
         "Speed/Accel": "300/21",
         "Body/Armor": "6/0",
@@ -1302,6 +1394,7 @@
     },
     {
         "name": "Entertainment Systems Papoose",
+        "Category": "Motorcycles",
         "Handling": "3/6",
         "Speed/Accel": "90/3",
         "Body/Armor": "2/0",
@@ -1315,6 +1408,7 @@
     },
     {
         "name": "Federated Boeing Commuter",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "5",
         "Speed/Accel": "320/10",
         "Body/Armor": "6/0",
@@ -1328,6 +1422,7 @@
     },
     {
         "name": "Federated Boeing Eagle",
+        "Category": "Military Aircraft & LAVs",
         "Handling": "3",
         "Speed/Accel": "1800/75",
         "Body/Armor": "7/10",
@@ -1341,6 +1436,7 @@
     },
     {
         "name": "Ferrari Appaloosa Light Scout",
+        "Category": "Military Ground Vehicles",
         "Handling": "2/3",
         "Speed/Accel": "125/12",
         "Body/Armor": "7/9",
@@ -1354,6 +1450,7 @@
     },
     {
         "name": "Fiat-Fokker Cloud Nine",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "4",
         "Speed/Accel": "200/21",
         "Body/Armor": "4/0",
@@ -1367,6 +1464,7 @@
     },
     {
         "name": "Gaz-Niki White Eagle",
+        "Category": "Motorcycles",
         "Handling": "3/3",
         "Speed/Accel": "140/4",
         "Body/Armor": "2/0",
@@ -1380,6 +1478,7 @@
     },
     {
         "name": "Gaz-Willys Nomad",
+        "Category": "Off-Road & Utility",
         "Handling": "3/3",
         "Speed/Accel": "100/9",
         "Body/Armor": "4/0",
@@ -1393,6 +1492,7 @@
     },
     {
         "name": "General Products COP",
+        "Category": "Cars & Sedans",
         "Handling": "4/8",
         "Speed/Accel": "90/5",
         "Body/Armor": "3/1",
@@ -1406,6 +1506,7 @@
     },
     {
         "name": "GM-Nissan Spotter",
+        "Category": "Other",
         "Handling": "3",
         "Speed/Accel": "200/15",
         "Body/Armor": "2/0",
@@ -1419,6 +1520,7 @@
     },
     {
         "name": "GMC 4201",
+        "Category": "Trucks & Buses",
         "Handling": "3/7",
         "Speed/Accel": "85/3",
         "Body/Armor": "6/2",
@@ -1432,6 +1534,7 @@
     },
     {
         "name": "GMC Beachcraft Vacationer",
+        "Category": "Hovercraft",
         "Handling": "4",
         "Speed/Accel": "105/7",
         "Body/Armor": "4/0",
@@ -1445,6 +1548,7 @@
     },
     {
         "name": "GMC Bulldog Step-Van",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "85/4",
         "Body/Armor": "4/2",
@@ -1458,6 +1562,7 @@
     },
     {
         "name": "GMC Bulldog Step-Van (Ballistic Cloth Variant)",
+        "Category": "Vans & Pickups",
         "Handling": "4/6",
         "Speed/Accel": "85/4",
         "Body/Armor": "4/5",
@@ -1471,6 +1576,7 @@
     },
     {
         "name": "GMC Harpy Scout LAV",
+        "Category": "Military Aircraft & LAVs",
         "Handling": "3",
         "Speed/Accel": "850/45",
         "Body/Armor": "6/15",
@@ -1484,6 +1590,7 @@
     },
     {
         "name": "GMC MPUV",
+        "Category": "Off-Road & Utility",
         "Handling": "4/3",
         "Speed/Accel": "120/8",
         "Body/Armor": "4/6",
@@ -1497,6 +1604,7 @@
     },
     {
         "name": "GMC Riverine",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "90/5",
         "Body/Armor": "5/6",
@@ -1510,6 +1618,7 @@
     },
     {
         "name": "GMC Riverine (Police Model)",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "90/5",
         "Body/Armor": "5/6",
@@ -1523,6 +1632,7 @@
     },
     {
         "name": "GMC Riverine (Security Model)",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "90/5",
         "Body/Armor": "5/6",
@@ -1536,6 +1646,7 @@
     },
     {
         "name": "GMC-Nissan Hovertruck",
+        "Category": "Hovercraft",
         "Handling": "5",
         "Speed/Accel": "120/5",
         "Body/Armor": "5/0",
@@ -1549,6 +1660,7 @@
     },
     {
         "name": "Goodyear Commuter-47",
+        "Category": "Airships",
         "Handling": "3",
         "Speed/Accel": "250/15",
         "Body/Armor": "8/1",
@@ -1562,6 +1674,7 @@
     },
     {
         "name": "Harland & Wolff Classique",
+        "Category": "Boats",
         "Handling": "5",
         "Speed/Accel": "45/4",
         "Body/Armor": "7/0",
@@ -1575,6 +1688,7 @@
     },
     {
         "name": "Harley Electroglide-1000",
+        "Category": "Motorcycles",
         "Handling": "3/4",
         "Speed/Accel": "228/14",
         "Body/Armor": "2/2",
@@ -1588,6 +1702,7 @@
     },
     {
         "name": "Hawker-Ridley HS-895 Skytruck",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "5",
         "Speed/Accel": "320/22",
         "Body/Armor": "9/0",
@@ -1601,6 +1716,7 @@
     },
     {
         "name": "Honda-GM 3220 ZX",
+        "Category": "Sports Cars",
         "Handling": "4/8",
         "Speed/Accel": "105/10",
         "Body/Armor": "3/0",
@@ -1614,6 +1730,7 @@
     },
     {
         "name": "Honda-GM 3220 ZX Turbo",
+        "Category": "Sports Cars",
         "Handling": "4/8",
         "Speed/Accel": "160/12",
         "Body/Armor": "3/0",
@@ -1627,6 +1744,7 @@
     },
     {
         "name": "Hughes Aerospace Airstar 2050",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "200/16",
         "Body/Armor": "7/6",
@@ -1640,6 +1758,7 @@
     },
     {
         "name": "Hyundai Offroader",
+        "Category": "Motorcycles",
         "Handling": "4/2",
         "Speed/Accel": "140/4",
         "Body/Armor": "2/0",
@@ -1653,6 +1772,7 @@
     },
     {
         "name": "Landrover Model 2046 (Short Wheelbase)",
+        "Category": "Off-Road & Utility",
         "Handling": "3/3",
         "Speed/Accel": "100/6",
         "Body/Armor": "4/0",
@@ -1666,6 +1786,7 @@
     },
     {
         "name": "Landrover Model 2046 (Long Wheelbase)",
+        "Category": "Off-Road & Utility",
         "Handling": "3/5",
         "Speed/Accel": "100/6",
         "Body/Armor": "4/0",
@@ -1679,6 +1800,7 @@
     },
     {
         "name": "LAV-98 \"Devil Rat\" APC",
+        "Category": "Military Ground Vehicles",
         "Handling": "5/3",
         "Speed/Accel": "25/75",
         "Body/Armor": "3/12",
@@ -1692,6 +1814,7 @@
     },
     {
         "name": "LAV-103 Striker Light Tank",
+        "Category": "Military Ground Vehicles",
         "Handling": "5/4",
         "Speed/Accel": "75/5",
         "Body/Armor": "7/15",
@@ -1705,6 +1828,7 @@
     },
     {
         "name": "Lear-Cessna Platinum I",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "4",
         "Speed/Accel": "330/24",
         "Body/Armor": "6/0",
@@ -1718,6 +1842,7 @@
     },
     {
         "name": "Lear-Cessna Platinum II",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "4",
         "Speed/Accel": "800/40",
         "Body/Armor": "6/0",
@@ -1731,6 +1856,7 @@
     },
     {
         "name": "Leyland-Rover Transport Electric (Open Tray)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "75/4",
         "Body/Armor": "4/0",
@@ -1744,6 +1870,7 @@
     },
     {
         "name": "Leyland-Rover Transport Electric (Enclosed Box)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "75/4",
         "Body/Armor": "4/0",
@@ -1757,6 +1884,7 @@
     },
     {
         "name": "Leyland-Rover Transport Electric (Minibus)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "75/4",
         "Body/Armor": "4/0",
@@ -1770,6 +1898,7 @@
     },
     {
         "name": "Leyland-Rover Transport Gasoline (Open Tray)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "105/8",
         "Body/Armor": "4/0",
@@ -1783,6 +1912,7 @@
     },
     {
         "name": "Leyland-Rover Transport Gasoline (Enclosed Box)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "75/4",
         "Body/Armor": "4/0",
@@ -1796,6 +1926,7 @@
     },
     {
         "name": "Leyland-Rover Transport Gasoline (Minibus)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "75/4",
         "Body/Armor": "4/0",
@@ -1809,6 +1940,7 @@
     },
     {
         "name": "Leyland-Zil Tsarina (Electric)",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "4/8",
         "Speed/Accel": "75/4",
         "Body/Armor": "3/0",
@@ -1822,6 +1954,7 @@
     },
     {
         "name": "Leyland-Zil Tsarina (Methane)",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "4/8",
         "Speed/Accel": "90/6",
         "Body/Armor": "3/0",
@@ -1835,6 +1968,7 @@
     },
     {
         "name": "Lockheed C-260 Transport",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "7",
         "Speed/Accel": "350/22",
         "Body/Armor": "9/12",
@@ -1848,6 +1982,7 @@
     },
     {
         "name": "Lone Star Black Mariah USPTV",
+        "Category": "Vans & Pickups",
         "Handling": "4/5",
         "Speed/Accel": "100/4",
         "Body/Armor": "4/9",
@@ -1861,6 +1996,7 @@
     },
     {
         "name": "Lone Star Modified Ford Americar",
+        "Category": "Cars & Sedans",
         "Handling": "4/8",
         "Speed/Accel": "105/8",
         "Body/Armor": "3/3",
@@ -1874,6 +2010,7 @@
     },
     {
         "name": "Lone Star Modified Honda 3220ZX Turbo",
+        "Category": "Sports Cars",
         "Handling": "4/8",
         "Speed/Accel": "190/12",
         "Body/Armor": "3/1",
@@ -1887,6 +2024,7 @@
     },
     {
         "name": "Lone Star SWAT Hovertruck",
+        "Category": "Hovercraft",
         "Handling": "4",
         "Speed/Accel": "120/8",
         "Body/Armor": "4/6",
@@ -1900,6 +2038,7 @@
     },
     {
         "name": "Luftschiffbau Zeppelin LZ-2049",
+        "Category": "Airships",
         "Handling": "3",
         "Speed/Accel": "200/10",
         "Body/Armor": "8/4",
@@ -1913,6 +2052,7 @@
     },
     {
         "name": "Luftschiffbau Zeppelin LZ-2051-C",
+        "Category": "Airships",
         "Handling": "3",
         "Speed/Accel": "140/8",
         "Body/Armor": "8/1",
@@ -1926,6 +2066,7 @@
     },
     {
         "name": "Marine Technologies Dolphin II",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "45/4",
         "Body/Armor": "7/0",
@@ -1939,6 +2080,7 @@
     },
     {
         "name": "Mitsubishi Nightsky",
+        "Category": "Limousines",
         "Handling": "4/8",
         "Speed/Accel": "120/8",
         "Body/Armor": "4/2",
@@ -1952,6 +2094,7 @@
     },
     {
         "name": "Mitsubishi Runabout",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "4/8",
         "Speed/Accel": "75/5",
         "Body/Armor": "3/0",
@@ -1965,6 +2108,7 @@
     },
     {
         "name": "Moonlight Aerospace Avenger",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "4",
         "Speed/Accel": "200/21",
         "Body/Armor": "2/7",
@@ -1978,6 +2122,7 @@
     },
     {
         "name": "Mostrans KVP-14T (Standard)",
+        "Category": "Hovercraft",
         "Handling": "4",
         "Speed/Accel": "180/9",
         "Body/Armor": "4/0",
@@ -1991,6 +2136,7 @@
     },
     {
         "name": "Mostrans KVP-14T (Passenger)",
+        "Category": "Hovercraft",
         "Handling": "4",
         "Speed/Accel": "120/5",
         "Body/Armor": "4/0",
@@ -2004,6 +2150,7 @@
     },
     {
         "name": "Nissan-Holden Brumby",
+        "Category": "Off-Road & Utility",
         "Handling": "4/3",
         "Speed/Accel": "100/7",
         "Body/Armor": "4/0",
@@ -2017,6 +2164,7 @@
     },
     {
         "name": "Nordkapp-Conestoga Bergen (Tractor)",
+        "Category": "Trucks & Buses",
         "Handling": "3/6",
         "Speed/Accel": "90/2",
         "Body/Armor": "8/6",
@@ -2030,6 +2178,7 @@
     },
     {
         "name": "Nordkapp-Conestoga Bergen (Trailer)",
+        "Category": "Trucks & Buses",
         "Handling": "3/6",
         "Speed/Accel": "90/2",
         "Body/Armor": "7/3",
@@ -2043,6 +2192,7 @@
     },
     {
         "name": "Northrup Wasp (PRC-42B)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "3",
         "Speed/Accel": "130/15",
         "Body/Armor": "2/0",
@@ -2056,6 +2206,7 @@
     },
     {
         "name": "Northrup Wasp (PRC-42F)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "3",
         "Speed/Accel": "130/15",
         "Body/Armor": "2/2",
@@ -2069,6 +2220,7 @@
     },
     {
         "name": "Northrup Yellowjacket (PRC-44B)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "130/15",
         "Body/Armor": "2/0",
@@ -2082,6 +2234,7 @@
     },
     {
         "name": "Northrup Yellowjacket (PRC-44F)",
+        "Category": "Rotorcraft & VTOL",
         "Handling": "4",
         "Speed/Accel": "130/15",
         "Body/Armor": "2/2",
@@ -2095,6 +2248,7 @@
     },
     {
         "name": "Pratt & Whitney Sundowner Aerial Sprayer",
+        "Category": "Fixed-Wing Aircraft",
         "Handling": "4",
         "Speed/Accel": "40/15",
         "Body/Armor": "2/0",
@@ -2108,6 +2262,7 @@
     },
     {
         "name": "Renault-Fiat Eurovan (Open Tray)",
+        "Category": "Vans & Pickups",
         "Handling": "4/10",
         "Speed/Accel": "105/6",
         "Body/Armor": "4/0",
@@ -2121,6 +2276,7 @@
     },
     {
         "name": "Renault-Fiat Eurovan (Enclosed Cargo)",
+        "Category": "Vans & Pickups",
         "Handling": "4/10",
         "Speed/Accel": "105/6",
         "Body/Armor": "4/0",
@@ -2134,6 +2290,7 @@
     },
     {
         "name": "Renault-Fiat Eurovan (Camper)",
+        "Category": "Vans & Pickups",
         "Handling": "4/10",
         "Speed/Accel": "105/6",
         "Body/Armor": "4/0",
@@ -2147,6 +2304,7 @@
     },
     {
         "name": "Rolls-Royce Phaeton",
+        "Category": "Limousines",
         "Handling": "4/4",
         "Speed/Accel": "140/8",
         "Body/Armor": "4/4",
@@ -2160,6 +2318,7 @@
     },
     {
         "name": "Rolls-Royce Prairie Cat",
+        "Category": "Off-Road & Utility",
         "Handling": "3/2",
         "Speed/Accel": "120/4",
         "Body/Armor": "4/3",
@@ -2173,6 +2332,7 @@
     },
     {
         "name": "Saab Dynamit 778 Ti",
+        "Category": "Sports Cars",
         "Handling": "4/8",
         "Speed/Accel": "250/15",
         "Body/Armor": "3/1",
@@ -2186,6 +2346,7 @@
     },
     {
         "name": "Samuvani Criscraft Otter",
+        "Category": "Boats",
         "Handling": "4",
         "Speed/Accel": "45/6",
         "Body/Armor": "5/0",
@@ -2199,6 +2360,7 @@
     },
     {
         "name": "Sendanko Marlin",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "30/3",
         "Body/Armor": "3/0",
@@ -2212,6 +2374,7 @@
     },
     {
         "name": "Sikorsky-Bell Microskimmer",
+        "Category": "Hovercraft",
         "Handling": "5",
         "Speed/Accel": "90/5",
         "Body/Armor": "1/0",
@@ -2225,6 +2388,7 @@
     },
     {
         "name": "Sikorsky-Bell Microskimmer II",
+        "Category": "Hovercraft",
         "Handling": "3",
         "Speed/Accel": "90/6",
         "Body/Armor": "1/0",
@@ -2238,6 +2402,7 @@
     },
     {
         "name": "Sikorsky-Bell Red Ranger",
+        "Category": "Hovercraft",
         "Handling": "4/6",
         "Speed/Accel": "270/18",
         "Body/Armor": "3/2",
@@ -2251,6 +2416,7 @@
     },
     {
         "name": "Surfstar Marine Seacop",
+        "Category": "Boats",
         "Handling": "3",
         "Speed/Accel": "90/7",
         "Body/Armor": "3/0",
@@ -2264,6 +2430,7 @@
     },
     {
         "name": "Suzuki Watersport (Electric)",
+        "Category": "Boats",
         "Handling": "2",
         "Speed/Accel": "30/4",
         "Body/Armor": "2/0",
@@ -2277,6 +2444,7 @@
     },
     {
         "name": "Suzuki Watersport (Gas)",
+        "Category": "Boats",
         "Handling": "2",
         "Speed/Accel": "45/7",
         "Body/Armor": "2/0",
@@ -2290,6 +2458,7 @@
     },
     {
         "name": "Toyota Elite",
+        "Category": "Cars & Sedans",
         "Handling": "4/8",
         "Speed/Accel": "120/12",
         "Body/Armor": "3/0",
@@ -2303,6 +2472,7 @@
     },
     {
         "name": "Toyotacorp Gopher",
+        "Category": "Off-Road & Utility",
         "Handling": "4/4",
         "Speed/Accel": "105/6",
         "Body/Armor": "4/0",
@@ -2316,6 +2486,7 @@
     },
     {
         "name": "Thundercloud Pinto",
+        "Category": "Motorcycles",
         "Handling": "4/2",
         "Speed/Accel": "85/4",
         "Body/Armor": "2/0",
@@ -2329,6 +2500,7 @@
     },
     {
         "name": "Volkswagen Elektro",
+        "Category": "Subcompacts & Economy Cars",
         "Handling": "4/8",
         "Speed/Accel": "75/4",
         "Body/Armor": "3/0",
@@ -2342,6 +2514,7 @@
     },
     {
         "name": "Volkswagen Superkombi III (Flatbed)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "105/7",
         "Body/Armor": "4/1",
@@ -2355,6 +2528,7 @@
     },
     {
         "name": "Volkswagen Superkombi III (Pickup)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "105/7",
         "Body/Armor": "4/1",
@@ -2368,6 +2542,7 @@
     },
     {
         "name": "Volkswagen Superkombi III (Enclosed Van)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "105/7",
         "Body/Armor": "4/1",
@@ -2381,6 +2556,7 @@
     },
     {
         "name": "Volkswagen Superkombi III (Commuter)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "105/7",
         "Body/Armor": "4/1",
@@ -2394,6 +2570,7 @@
     },
     {
         "name": "Volkswagen Superkombi III (RV)",
+        "Category": "Vans & Pickups",
         "Handling": "4/8",
         "Speed/Accel": "105/7",
         "Body/Armor": "4/1",
@@ -2407,6 +2584,7 @@
     },
     {
         "name": "Zemlya-Poltava Swordsman (Standard)",
+        "Category": "Boats",
         "Handling": "4",
         "Speed/Accel": "75/5",
         "Body/Armor": "5/0",
@@ -2420,6 +2598,7 @@
     },
     {
         "name": "Zemlya-Poltava Swordsman (Outboard)",
+        "Category": "Boats",
         "Handling": "4",
         "Speed/Accel": "90/6",
         "Body/Armor": "5/0",
@@ -2433,6 +2612,7 @@
     },
     {
         "name": "Zemlya-Poltava Swordsman (Electric)",
+        "Category": "Boats",
         "Handling": "4",
         "Speed/Accel": "30/3",
         "Body/Armor": "5/0",
