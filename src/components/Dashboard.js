@@ -1030,6 +1030,7 @@ export default function BasicTabs() {
             onChangeKarmaPoolBurned={(burned) => setCharacter({ ...Character, karmaPoolBurned: burned })}
             characterAttributes={Character.attributes}
             raceBonuses={Character.raceBonuses}
+            edges={Character.edges ?? []}
             magicalChoice={Character.magicalChoice}
             magicRating={
               (parseInt(Character.attributes?.Magic) || 0) +

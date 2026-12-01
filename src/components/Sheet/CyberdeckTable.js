@@ -1,4 +1,5 @@
 ﻿import React, { useState } from "react";
+import { getEdgeAttributeBonuses } from "../../utils/edgeAttributes";
 import {
   Grid,
   Table,
@@ -22,12 +23,14 @@ const CyberdeckTable = (props) => {
   const cyber = character.cyberAttributeBonuses || {};
   const race = character.raceBonuses || {};
   const magic = character.magicalAttributeBonuses || {};
+  const edge = getEdgeAttributeBonuses(character);
 
   const getAttr = (name) =>
     parseInt(character.attributes?.[name] ?? 0) +
     parseInt(race[name] ?? 0) +
     parseInt(cyber[name] ?? 0) +
-    parseInt(magic[name] ?? 0);
+    parseInt(magic[name] ?? 0) +
+    parseInt(edge[name] ?? 0);
 
   const INT = getAttr('Intelligence');
 

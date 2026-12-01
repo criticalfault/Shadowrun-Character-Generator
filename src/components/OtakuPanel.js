@@ -8,6 +8,7 @@ import Box from "@mui/material/Box";
 import FormControl from "@mui/material/FormControl";
 import InputLabel from "@mui/material/InputLabel";
 import SearchableSelect from "./SearchableSelect";
+import { getEdgeAttributeBonuses } from "../utils/edgeAttributes";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
@@ -127,10 +128,12 @@ export default function OtakuPanel(props) {
   // Sum base + race + cyber bonus for a single attribute
   const raceBonuses = props.currentCharacter.raceBonuses ?? {};
   const cyberAttributeBonuses = props.currentCharacter.cyberAttributeBonuses ?? {};
+  const edgeBonuses = getEdgeAttributeBonuses(props.currentCharacter);
   const attr = (name) =>
     parseInt(props.currentCharacter.attributes[name] ?? 0) +
     parseInt(raceBonuses[name] ?? 0) +
-    parseInt(cyberAttributeBonuses[name] ?? 0);
+    parseInt(cyberAttributeBonuses[name] ?? 0) +
+    parseInt(edgeBonuses[name] ?? 0);
 
   const WIL = attr('Willpower');
   const INT = attr('Intelligence');

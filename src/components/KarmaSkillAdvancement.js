@@ -6,6 +6,7 @@ import {
 } from '@mui/material';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import SearchableSelect from './SearchableSelect';
+import { edgeAttributeBonus, exceptionalAttributeBonus } from '../utils/edgeAttributes';
 
 // Pre-import skill and spell lists for both editions
 const allSkillsData   = import.meta.glob('../data/*/Skills.json',       { eager: true });
@@ -76,6 +77,7 @@ export default function KarmaSkillAdvancement({
   onChangeKarmaPoolBurned,
   characterAttributes,
   raceBonuses,
+  edges,
   cyberAttributeBonuses,
   magicalAttributeBonuses,
   magicalChoice,
@@ -130,7 +132,8 @@ export default function KarmaSkillAdvancement({
     if (!acronym || !characterAttributes) return null;
     const name = ATTR_ACRONYM[acronym] ?? acronym;
     return (parseInt(characterAttributes[name]) || 0) +
-           (parseInt(raceBonuses?.[name]) || 0);
+           (parseInt(raceBonuses?.[name]) || 0) +
+           edgeAttributeBonus({ edges }, name);
   };
 
   const existingSkillNames = new Set(skills.map((s) => s.name));
@@ -181,7 +184,7 @@ export default function KarmaSkillAdvancement({
   const openAttrConfirm = (attr) => {
     const current = parseInt(characterAttributes?.[attr]) || 0;
     const cost = attrKarmaCost(current);
-    const racialMax = 6 + (parseInt(raceBonuses?.[attr]) || 0);
+    const racialMax = 6 + (parseInt(raceBonuses?.[attr]) || 0) + exceptionalAttributeBonus({ edges }, attr);
     const cyberBonus = parseInt(cyberAttributeBonuses?.[attr]) || 0;
     const magicBonus = parseInt(magicalAttributeBonuses?.[attr]) || 0;
     setAttrConfirm({ attr, current, cost, racialMax, cyberBonus, magicBonus });
@@ -309,12 +312,12 @@ export default function KarmaSkillAdvancement({
       <Divider sx={{ my: 2 }} />
       <Typography variant="h6" sx={{ mb: 1 }}>Raise Attributes</Typography>
       <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
-        Cost: ceil(new rating × 1.5) karma. Racial max = 6 + racial bonus. Cyberware bonuses are not counted toward the base rating.
+        Cost: ceil(new rating × 1.5) karma. Racial max = 6 + racial bonus (+1 with Exceptional Attribute). Cyberware bonuses are not counted toward the base rating.
       </Typography>
       <List dense disablePadding>
         {RAISEABLE_ATTRS.map((attr) => {
           const base = parseInt(characterAttributes?.[attr]) || 0;
-          const racialMax = 6 + (parseInt(raceBonuses?.[attr]) || 0);
+          const racialMax = 6 + (parseInt(raceBonuses?.[attr]) || 0) + exceptionalAttributeBonus({ edges }, attr);
           const cost = attrKarmaCost(base);
           const atCap = base >= racialMax;
           return (

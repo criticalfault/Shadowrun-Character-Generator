@@ -12,6 +12,7 @@ import Box from "@mui/material/Box";
 import { Container, Grid } from "@mui/material";
 import skillsData from "../data/SR3/ActiveSkills.json";
 import LanguageSkillsData from "../data/SR3/LanguageSkills.json";
+import { edgeAttributeBonus } from "../utils/edgeAttributes";
 function SR3SkillsPanel({
   currentCharacter,
   characterSkills,
@@ -136,7 +137,8 @@ function SR3SkillsPanel({
       const recalculated = prev.map(skill => {
         const attrName = AcronymToAttribute[skill.attribute] ?? skill.attribute;
         const attrVal = (parseInt(currentCharacter.attributes?.[attrName]) || 0)
-                      + (parseInt(currentCharacter.raceBonuses?.[attrName]) || 0);
+                      + (parseInt(currentCharacter.raceBonuses?.[attrName]) || 0)
+                      + edgeAttributeBonus(currentCharacter, attrName);
         const rating = parseInt(skill.rating);
         const costDiff = rating - attrVal;
         const cost = costDiff > 0 ? rating + costDiff : rating;
@@ -144,7 +146,7 @@ function SR3SkillsPanel({
       });
       return recalculated.some((s, i) => s !== prev[i]) ? recalculated : prev;
     });
-  }, [currentCharacter.attributes, currentCharacter.raceBonuses]);
+  }, [currentCharacter.attributes, currentCharacter.raceBonuses, currentCharacter.edges]);
 
   useEffect(() => {
     //Actually remove the skills when they are deleted.
@@ -302,7 +304,8 @@ function SR3SkillsPanel({
         ) +
           parseInt(
             currentCharacter.raceBonuses[AcronymToAttribute[newSkillAttribute]]
-          ));
+          ) +
+          edgeAttributeBonus(currentCharacter, AcronymToAttribute[newSkillAttribute]));
       let cost = skillRating;
       if (costDiff > 0) {
         cost += costDiff;

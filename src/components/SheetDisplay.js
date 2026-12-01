@@ -4,6 +4,7 @@ import PrintIcon from "@mui/icons-material/Print";
 import "./SheetDisplay.css";
 
 import AttributesBlock from './Sheet/AttributesBlock';
+import { getEdgeAttributeBonuses } from '../utils/edgeAttributes';
 import RunnerInfo from './Sheet/RunnerInfo';
 import DicePools from './Sheet/DicePools';
 import SkillsBlock from './Sheet/SkillsBlock';
@@ -100,6 +101,7 @@ function SheetDisplay(props) {
             raceBonuses={char.raceBonuses}
             cyberBonuses={char.cyberAttributeBonuses}
             magicBonuses={char.magicalAttributeBonuses}
+            edgeBonuses={getEdgeAttributeBonuses(char)}
             Cyberware={char.cyberware}
           />
           <DicePools

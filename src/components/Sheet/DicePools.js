@@ -1,17 +1,21 @@
 ﻿import React from 'react';
 import { Grid } from '@mui/material';
 import SRSection from './SRSection';
+import { getEdgeAttributeBonuses } from '../../utils/edgeAttributes';
+
 
 const DicePools = ({ character, edition, magicalChoice }) => {
   const cyber = character.cyberAttributeBonuses || {};
   const race  = character.raceBonuses || {};
   const magic = character.magicalAttributeBonuses || {};
+  const edge  = getEdgeAttributeBonuses(character);
 
   const getAttr = (name) =>
     parseInt(character.attributes[name]) +
     parseInt(race[name]  ?? 0) +
     parseInt(cyber[name] ?? 0) +
-    parseInt(magic[name] ?? 0);
+    parseInt(magic[name] ?? 0) +
+    parseInt(edge[name]  ?? 0);
 
   const pools = [];
 

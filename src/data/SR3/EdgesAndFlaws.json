@@ -6,7 +6,8 @@
       "category": "Attributes",
       "cost": 2,
       "description": "Gain 1 bonus Attribute Point to any Mental or Physical attribute. Only one attribute per character may be raised this way, and only one bonus point per attribute.",
-      "restrictions": null
+      "restrictions": null,
+      "userInput": "attribute"
     },
     {
       "id": "exceptional-attribute",
