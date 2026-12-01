@@ -1,11 +1,11 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import FociTable from '../components/Sheet/FociTable';
 import {
   isSpellHolder,
   holderForceLimit,
   sustainedSpells,
-  spellBlockReason,
+  heldForce,
   fociHoldingSpells,
 } from './sustainingFoci';
 
@@ -29,17 +29,23 @@ describe('sustainingFoci helpers', () => {
     expect(sustainedSpells([armor, manabolt, heal, invis]).map((s) => s.Name)).toEqual(['Armor', 'Invisibility']);
   });
 
-  test('sustaining focus Force caps the spell Force; spell locks have no cap', () => {
+  test('a spell known above the focus Force is cast down to it; spell locks have no cap', () => {
     expect(holderForceLimit(sustaining3)).toBe(3);
     expect(holderForceLimit(spellLock)).toBeNull();
-    expect(spellBlockReason(sustaining3, armor)).toMatch(/Force 4 > focus Force 3/);
-    expect(spellBlockReason(sustaining3, { ...armor, Rating: 3 })).toBeNull();
-    expect(spellBlockReason(spellLock, invis)).toBeNull();
+    expect(heldForce(sustaining3, armor)).toBe(3);                 // known F4, held at F3
+    expect(heldForce(sustaining3, { ...armor, Rating: 2 })).toBe(2);
+    expect(heldForce(spellLock, invis)).toBe(6);
   });
 
-  test('maps spells to the foci holding them', () => {
-    const foci = [{ ...sustaining3, SustainedSpell: 'Armor' }, { ...spellLock, SustainedSpell: 'Armor' }, powerFocus];
-    expect(fociHoldingSpells(foci)).toEqual({ Armor: ['Sustaining Spell Focus lvl 3', 'Spell Lock'] });
+  test('maps spells to the foci holding them, with the held Force', () => {
+    const foci = [
+      { ...sustaining3, SustainedSpell: 'Armor', SustainedForce: 3 },
+      { ...spellLock, SustainedSpell: 'Armor', SustainedForce: 4 },
+      powerFocus,
+    ];
+    expect(fociHoldingSpells(foci)).toEqual({
+      Armor: [{ name: 'Sustaining Spell Focus lvl 3', force: 3 }, { name: 'Spell Lock', force: 4 }],
+    });
   });
 });
 
@@ -48,14 +54,25 @@ describe('FociTable sustaining column', () => {
     const { rerender } = render(<FociTable foci={[powerFocus]} spells={[armor]} onChangeFoci={() => {}} />);
     expect(screen.queryByText('Sustaining')).toBeNull();
 
-    rerender(<FociTable foci={[powerFocus, { ...spellLock, SustainedSpell: 'Invisibility' }]} spells={[invis]} onChangeFoci={() => {}} />);
+    rerender(<FociTable foci={[powerFocus, { ...spellLock, SustainedSpell: 'Invisibility', SustainedForce: 6 }]} spells={[invis]} onChangeFoci={() => {}} />);
     expect(screen.getByText('Sustaining')).toBeTruthy();
-    expect(screen.getByText('Invisibility')).toBeTruthy();
+    expect(screen.getByText('Invisibility (F6)')).toBeTruthy();
   });
 
-  test('read-only sheets (no onChangeFoci) show plain text', () => {
-    render(<FociTable foci={[{ ...sustaining3, SustainedSpell: 'Armor' }]} spells={[armor]} />);
-    expect(screen.getByText('Armor')).toBeTruthy();
+  test('read-only sheets (no onChangeFoci) show plain text with the held Force', () => {
+    render(<FociTable foci={[{ ...sustaining3, SustainedSpell: 'Armor', SustainedForce: 3 }]} spells={[armor]} />);
+    expect(screen.getByText('Armor (F3)')).toBeTruthy();
     expect(screen.queryByRole('combobox')).toBeNull();
+  });
+
+  test('choosing a spell known above the focus Force stores it cast down', () => {
+    const onChangeFoci = jest.fn();
+    const { getByRole, getByText } = render(
+      <FociTable foci={[sustaining3]} spells={[armor]} onChangeFoci={onChangeFoci} />
+    );
+    fireEvent.mouseDown(getByRole('combobox'));
+    expect(getByText('F4 · cast at F3')).toBeTruthy();
+    fireEvent.click(getByText('Armor'));
+    expect(onChangeFoci).toHaveBeenCalledWith([{ ...sustaining3, SustainedSpell: 'Armor', SustainedForce: 3 }]);
   });
 });

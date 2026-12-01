@@ -35,7 +35,9 @@ const SpellsTable = ({ spells, foci }) => {
                     {spell.Exclusive ? ' [E]' : ''}
                     {heldIn[spell.Name] && (
                       <span style={{ marginLeft: 6, fontSize: '0.8em', color: '#2e7d32' }}>
-                        (in {heldIn[spell.Name].join(', ')})
+                        (in {heldIn[spell.Name]
+                          .map((h) => (h.force != null && String(h.force) !== String(spell.Rating) ? `${h.name} at F${h.force}` : h.name))
+                          .join(', ')})
                       </span>
                     )}
                   </TableCell>

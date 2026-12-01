@@ -5,7 +5,7 @@ import { tablePaperSx } from './sheetTheme';
 import {
   isSpellHolder,
   sustainedSpells,
-  spellBlockReason,
+  heldForce,
 } from '../../utils/sustainingFoci';
 
 const selectSx = {
@@ -26,9 +26,18 @@ const FociTable = ({ foci, spells, onChangeFoci }) => {
   const choices = sustainedSpells(spells);
 
   const setSpell = (index, spellName) => {
-    const next = foci.map((f, i) => (i === index ? { ...f, SustainedSpell: spellName || '' } : f));
+    const next = foci.map((f, i) => {
+      if (i !== index) return f;
+      if (!spellName) return { ...f, SustainedSpell: '', SustainedForce: null };
+      const spell = choices.find((s) => s.Name === spellName);
+      // Keep the stored Force when re-selecting a spell that's no longer known.
+      const force = spell ? heldForce(f, spell) : f.SustainedForce ?? null;
+      return { ...f, SustainedSpell: spellName, SustainedForce: force };
+    });
     onChangeFoci?.(next);
   };
+
+  const forceLabel = (focus) => (focus.SustainedForce != null ? ` (F${focus.SustainedForce})` : '');
 
   const renderHolderCell = (focus, index) => {
     const current = focus.SustainedSpell ?? '';
@@ -36,7 +45,7 @@ const FociTable = ({ foci, spells, onChangeFoci }) => {
     const bound = focus.Bound === 'Yes';
 
     if (!onChangeFoci) {
-      return current || <span style={{ color: '#999' }}>Empty</span>;
+      return current ? `${current}${forceLabel(focus)}` : <span style={{ color: '#999' }}>Empty</span>;
     }
 
     return (
@@ -48,7 +57,7 @@ const FociTable = ({ foci, spells, onChangeFoci }) => {
           value={current}
           onChange={(e) => setSpell(index, e.target.value)}
           renderValue={(v) => (v
-            ? `${v}${known ? '' : ' (not known)'}`
+            ? `${v}${forceLabel(focus)}${known ? '' : ' (not known)'}`
             : <span style={{ color: '#999' }}>{bound ? 'Empty' : 'Bind focus first'}</span>)}
           sx={selectSx}
         >
@@ -58,12 +67,13 @@ const FociTable = ({ foci, spells, onChangeFoci }) => {
             <MenuItem disabled sx={{ fontSize: '0.85rem' }}>No sustained spells known</MenuItem>
           )}
           {choices.map((spell, i) => {
-            const reason = spellBlockReason(focus, spell);
+            const force = heldForce(focus, spell);
+            const castDown = force != null && String(force) !== String(spell.Rating);
             return (
-              <MenuItem key={spell.Name + i} value={spell.Name} disabled={!!reason} sx={{ fontSize: '0.85rem' }}>
+              <MenuItem key={spell.Name + i} value={spell.Name} sx={{ fontSize: '0.85rem' }}>
                 {spell.Name}
                 <span style={{ marginLeft: 8, fontSize: '0.8em', color: '#777' }}>
-                  F{spell.Rating}{reason ? ` · ${reason}` : ''}
+                  F{spell.Rating}{castDown ? ` · cast at F${force}` : ''}
                 </span>
               </MenuItem>
             );

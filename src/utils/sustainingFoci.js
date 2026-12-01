@@ -1,7 +1,9 @@
 // Helpers for foci that hold a sustained spell during play:
-//   SR3 — Sustaining Spell Focus (holds one sustained spell of Force <= focus Force)
+//   SR3 — Sustaining Spell Focus (holds one sustained spell of Force <= focus Force;
+//         a spell known at a higher Force is simply cast at the focus's Force)
 //   SR2 — Spell Lock
-// The chosen spell is stored on the focus as `SustainedSpell` (the spell's Name).
+// The chosen spell is stored on the focus as `SustainedSpell` (the spell's Name) and the
+// Force it is held at as `SustainedForce`.
 
 export const isSpellHolder = (focus) =>
   /^sustaining spell focus/i.test(focus?.Name ?? '') || /^spell lock/i.test(focus?.Name ?? '');
@@ -17,20 +19,21 @@ export const isSustainedSpell = (spell) => String(spell?.Duration ?? '').trim().
 
 export const sustainedSpells = (spells) => (spells ?? []).filter(isSustainedSpell);
 
-// Why a spell can't go in this focus, or null if it can.
-export const spellBlockReason = (focus, spell) => {
+// Force the spell is held at: its known Force, cast down to the focus's Force if higher.
+// Returns null when the spell's Force isn't a number.
+export const heldForce = (focus, spell) => {
+  const known = parseInt(spell?.Rating, 10);
+  if (Number.isNaN(known)) return null;
   const limit = holderForceLimit(focus);
-  const force = parseInt(spell?.Rating, 10);
-  if (limit != null && !Number.isNaN(force) && force > limit) return `Force ${force} > focus Force ${limit}`;
-  return null;
+  return limit != null && known > limit ? limit : known;
 };
 
-// Map of spell Name -> names of the foci currently holding it.
+// Map of spell Name -> [{ name, force }] for the foci currently holding it.
 export const fociHoldingSpells = (foci) => {
   const map = {};
   (foci ?? []).forEach((f) => {
     if (isSpellHolder(f) && f.SustainedSpell) {
-      (map[f.SustainedSpell] ??= []).push(f.Name);
+      (map[f.SustainedSpell] ??= []).push({ name: f.Name, force: f.SustainedForce ?? null });
     }
   });
   return map;
