@@ -1,6 +1,7 @@
 // Bioware rules from Man & Machine: Cyberware (pp. 77-79).
 // Everything here is derived from the character's bioware, cyberware and adept powers.
 import { calcEssence, calcBioIndex } from './essence';
+import BiowareData from '../data/SR3/Bioware.json';
 
 export const MAX_BIO_INDEX = 9;
 
@@ -163,12 +164,8 @@ export const effectiveStressLevel = (item, systemOverstress = false) => {
   return level;
 };
 
-let biowareData = null;
-const loadBiowareData = () => {
-  // eslint-disable-next-line global-require
-  if (!biowareData) biowareData = require('../data/SR3/Bioware.json');
-  return biowareData;
-};
+// Imported, not loaded at runtime: the browser build has no CommonJS loader.
+const loadBiowareData = () => BiowareData;
 
 let cosmeticNames = null;
 const isCosmetic = (item) => {
