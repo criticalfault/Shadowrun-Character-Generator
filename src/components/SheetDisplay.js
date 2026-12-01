@@ -146,7 +146,7 @@ function SheetDisplay(props) {
       )}
 
       {hasBioware && (
-        <BiowareTable bioware={char.bioware} />
+        <BiowareTable bioware={char.bioware} character={char} onChangeBioware={props.onChangeBioware} />
       )}
 
       {hasMagic && (

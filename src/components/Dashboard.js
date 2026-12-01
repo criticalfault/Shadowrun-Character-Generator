@@ -951,6 +951,7 @@ export default function BasicTabs() {
             CashOnHand={Character.chargenCash}
             Cyberware={Character.cyberware}
             Bioware={Character.bioware}
+            Powers={Character.powers}
             Edition={Edition}
             Essence={Character.attributes.Essence}
             onChangeCash={(cash) => setCharacter({ ...Character, cash: cash })}
@@ -1096,6 +1097,7 @@ export default function BasicTabs() {
             onChangeVehicles={(vehicles) => setCharacter({ ...Character, vehicles })}
             onChangeDrones={(drones) => setCharacter({ ...Character, drones })}
             onChangeChipSlots={(chipSlots) => setCharacter({ ...Character, chipSlots })}
+            onChangeBioware={(bioware) => setCharacter({ ...Character, bioware })}
             onChangeFoci={(foci) => setCharacter({ ...Character, foci })}
           />
         </CustomTabPanel>

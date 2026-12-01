@@ -9,6 +9,9 @@ const wrongEdition = (bookCode, edition) => {
   return b?.edition && b.edition !== edition;
 };
 import SearchableSelect from './SearchableSelect';
+import BiowareEffects from './BiowareEffects';
+import { MAX_BIO_INDEX } from '../utils/bioware';
+import { calcBioIndex } from '../utils/essence';
 import InputLabel from '@mui/material/InputLabel';
 import Select from '@mui/material/Select';
 import Button from '@mui/material/Button';
@@ -251,14 +254,23 @@ const handleCyberOrBioChange = (event) => {
     return val.toFixed(2);
   };
 
+  const [BiowareError, setBiowareError] = useState('');
+
   const handleAddBioware = () => {
       if (NewBioware) {
-        const bioToAdd = {...NewBioware};
+        const bioToAdd = {...NewBioware, Category: BiowareSelectedCategory};
         if (biowareCulturedEligible && NewBiowareGrade === 'cultured') {
           bioToAdd.Cost = (parseFloat(NewBioware.Cost) * 4).toFixed(0);
           bioToAdd.BioIndex = (parseFloat(NewBioware.BioIndex) * 0.75).toFixed(2);
           bioToAdd.Grade = 'cultured';
         }
+        // Maximum Bioware (Man & Machine p. 77): a Bio Index over 9 is fatal
+        const newBioIndex = calcBioIndex([...SelectedBioware, bioToAdd]);
+        if (newBioIndex > MAX_BIO_INDEX) {
+          setBiowareError(`Can't add ${bioToAdd.Name}: Bio Index would be ${newBioIndex}, over the maximum of ${MAX_BIO_INDEX} (the character would die).`);
+          return;
+        }
+        setBiowareError('');
         setSelectedBioware(prevBioware => [...prevBioware, bioToAdd]);
         setNewBioware(null);
         setNewBiowareIndex(-1);
@@ -273,14 +285,6 @@ const handleCyberOrBioChange = (event) => {
       setSelectedBioware(editedBioware);
       props.onChangeBioware([...editedBioware]);
   };
-
-  const CheckIfSystemIsStressed = () =>{
-    if(parseFloat(props.Essence-EssencePointsSpent+3).toFixed(2) < BodyIndexPointsSpent){
-      return (<Box sx={{ width: '100%' }}>
-        System is over Stressed!<br></br>
-      </Box>)
-    }
-  }
 
   const CyberwareGrades   = { 'used':     {'EssenceReduction': 1, 'CostMod':.5, 'AvailabilityMod':1, 'AvailabilityTimeMod':1},
                               'standard': {'EssenceReduction': 1, 'CostMod':1, 'AvailabilityMod':1, 'AvailabilityTimeMod':1},
@@ -425,9 +429,8 @@ const handleCyberOrBioChange = (event) => {
     <hr></hr>
     <h3>Bioware</h3>
     <Box sx={{ width: '100%' }}>Body Index / Essence Index: {BodyIndexPointsSpent}/{parseFloat(props.Essence-EssencePointsSpent+3).toFixed(2)}</Box>
-    {
-      CheckIfSystemIsStressed()
-    }
+    <BiowareEffects showIndex={false} character={{ bioware: SelectedBioware, cyberware: props.Cyberware, powers: props.Powers }} />
+    {BiowareError && <Box sx={{ color: '#a00', fontWeight: 700 }}>{BiowareError}</Box>}
     <br></br>
     <FormControl style={{'width':'200px'}}>
     <InputLabel  id="skill-label" shrink>Bioware Categories</InputLabel>
