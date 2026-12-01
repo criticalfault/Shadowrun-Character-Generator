@@ -60,6 +60,7 @@ export function applyVehicleMods(vehicle, vehicleMods = [], edition = "SR3") {
   let armorDelta = 0;
   let sigDelta = 0;
   let pilotRating = pilotSensor.a; // "-" stays as-is unless set
+  let sensorRating = pilotSensor.b;
   let autonavRating = sigAutonav.b;
   let ecmRating = null;
   let eccmRating = null;
@@ -112,6 +113,11 @@ export function applyVehicleMods(vehicle, vehicleMods = [], edition = "SR3") {
       if (!isNaN(fixed)) pilotRating = fixed;
     }
 
+    // Sensor rating override
+    if (sm.sensor === "set to rating" && applied.rating != null) {
+      sensorRating = applied.rating;
+    }
+
     // Autonav rating override
     if (sm.autonav === "set to rating" && applied.rating != null) {
       autonavRating = applied.rating;
@@ -129,6 +135,7 @@ export function applyVehicleMods(vehicle, vehicleMods = [], edition = "SR3") {
     armorDelta,
     sigDelta,
     pilotRating,
+    sensorRating,
     autonavRating,
     ecmRating,
     eccmRating,
@@ -233,6 +240,7 @@ export default function VehicleModsModal({ open, vehicle, vehicleIndex, onClose,
   const baseSig = parseSplit(vehicle["Sig/Autonav"]).a;
   const baseAutonav = parseSplit(vehicle["Sig/Autonav"]).b;
   const basePilot = parseSplit(vehicle["Pilot/Sensor"]).a;
+  const baseSensor = parseSplit(vehicle["Pilot/Sensor"]).b;
 
   const modifiedHandling = baseHandling + stats.handlingDelta;
   const modifiedArmor = baseArmor + stats.armorDelta;
@@ -313,6 +321,12 @@ export default function VehicleModsModal({ open, vehicle, vehicleIndex, onClose,
             <Typography variant="caption" color="text.secondary">Pilot</Typography>
             <Typography variant="body1" fontWeight="bold">
               <StatDelta base={basePilot} modified={stats.pilotRating} />
+            </Typography>
+          </Box>
+          <Box>
+            <Typography variant="caption" color="text.secondary">Sensor</Typography>
+            <Typography variant="body1" fontWeight="bold">
+              <StatDelta base={baseSensor} modified={stats.sensorRating} />
             </Typography>
           </Box>
           <Box>

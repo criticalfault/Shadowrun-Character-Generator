@@ -179,6 +179,7 @@ export default function VehiclesPanel(props) {
     const modSig      = stats ? sa.a + stats.sigDelta : sa.a;
     const modAutonav  = stats ? stats.autonavRating : sa.b;
     const modPilot    = stats ? stats.pilotRating : ps.a;
+    const modSensor   = stats ? stats.sensorRating : ps.b;
 
     return (
       <>
@@ -203,7 +204,7 @@ export default function VehiclesPanel(props) {
         </Grid>
         <Grid size={{ xs: 12, md:2 }}>
           <Item><strong>Pilot/Sensor</strong><br />
-            <StatDelta base={ps.a} modified={modPilot} />{ps.b !== null ? `/${ps.b}` : ''}
+            <StatDelta base={ps.a} modified={modPilot} />{ps.b !== null ? <>/<StatDelta base={ps.b} modified={modSensor} /></> : ''}
           </Item>
         </Grid>
         <Grid size={{ xs: 12, md:2 }}>
