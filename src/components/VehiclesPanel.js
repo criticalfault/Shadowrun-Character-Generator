@@ -25,8 +25,33 @@ const allVehicles = import.meta.glob('../data/*/Vehicles.json', { eager: true })
 const allDrones = import.meta.glob('../data/*/Drones.json', { eager: true });
 import VehicleModsModal, { applyVehicleMods, parseSplit, StatDelta } from './VehicleModsModal';
 
+const VEHICLE_CATEGORY_ORDER = [
+  'Motorcycles', 'Subcompacts & Economy Cars', 'Cars & Sedans', 'Sports Cars', 'Limousines',
+  'Off-Road & Utility', 'Vans & Pickups', 'Trucks & Buses', 'Military Ground Vehicles',
+  'Hovercraft', 'Boats', 'Ships', 'Submarines',
+  'Rotorcraft & VTOL', 'Fixed-Wing Aircraft', 'Military Aircraft & LAVs', 'Airships',
+  'Semiballistic & Suborbital', 'Other',
+];
+const vehicleCategory = (v) => v.Category || 'Other';
+const categoryRank = (v) => {
+  const i = VEHICLE_CATEGORY_ORDER.indexOf(vehicleCategory(v));
+  return i === -1 ? VEHICLE_CATEGORY_ORDER.length : i;
+};
+const sortedCache = new WeakMap();
+function sortVehiclesByCategory(list) {
+  if (!list) return list;
+  if (!sortedCache.has(list)) {
+    sortedCache.set(list, list
+      .map((v, i) => ({ v, i }))
+      .sort((a, b) => categoryRank(a.v) - categoryRank(b.v) || a.i - b.i)
+      .map(({ v }) => v));
+  }
+  return sortedCache.get(list);
+}
+
 export default function VehiclesPanel(props) {
-  const VehicleData = allVehicles[`../data/${props.Edition}/Vehicles.json`]?.default;
+  // Sort vehicles into catalog groups (motorcycles, vans, boats...) keeping book order within each group.
+  const VehicleData = sortVehiclesByCategory(allVehicles[`../data/${props.Edition}/Vehicles.json`]?.default);
   const DronesData = allDrones[`../data/${props.Edition}/Drones.json`]?.default;
 
   const CalcTotalNuyenSpent = () => {
@@ -318,14 +343,15 @@ export default function VehiclesPanel(props) {
       onChange={handleVehicleChange}
       label="Vehicles"
       getLabel={(v) => v.name}
-      renderItem={(vehicle, i) => {
+      getGroup={vehicleCategory}
+      renderItem={(vehicle, i, filteredIdx) => {
         const bookCode = vehicle['Book.Page'].split('.')[0];
         if (wrongEdition(bookCode, props.Edition)) return null;
         return (
           <FilteredMenuItem
             allowed={props.BooksFilter.includes(bookCode)}
             bookCode={bookCode}
-            key={i} value={i}
+            key={i} value={filteredIdx}
           >
             {vehicle.name}
           </FilteredMenuItem>

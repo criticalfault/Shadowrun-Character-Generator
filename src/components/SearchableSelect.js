@@ -5,6 +5,7 @@ import InputLabel from '@mui/material/InputLabel';
 import Select from '@mui/material/Select';
 import MenuItem from '@mui/material/MenuItem';
 import Box from '@mui/material/Box';
+import ListSubheader from '@mui/material/ListSubheader';
 
 /**
  * A Select with a live text filter above it.
@@ -17,6 +18,8 @@ import Box from '@mui/material/Box';
  *   getLabel     - fn(item) => string used for filtering (defaults to item.Name ?? item.name)
  *   renderItem   - fn(item, originalIndex) => MenuItem element
  *   style        - passed to FormControl (e.g. { minWidth: 650 })
+ *   getGroup     - optional fn(item) => group name; items must be pre-sorted by group.
+ *                  A sticky header is shown above the first visible item of each group.
  */
 export default function SearchableSelect({
   items,
@@ -26,6 +29,7 @@ export default function SearchableSelect({
   getLabel,
   renderItem,
   style,
+  getGroup,
 }) {
   const [filter, setFilter] = useState('');
 
@@ -54,6 +58,22 @@ export default function SearchableSelect({
   // Find the filtered position of the current value so Select highlights correctly.
   const filteredIndex = filteredItems.findIndex((f) => f.originalIndex === value);
 
+  // Render menu items, inserting a group header before the first visible item of each group.
+  const menuChildren = [];
+  let lastGroup;
+  filteredItems.forEach(({ item, originalIndex }, filteredIdx) => {
+    const el = resolvedRenderItem(item, originalIndex, filteredIdx);
+    if (!el) return;
+    if (getGroup) {
+      const group = getGroup(item);
+      if (group !== lastGroup) {
+        menuChildren.push(<ListSubheader key={`group-${group}`}>{group}</ListSubheader>);
+        lastGroup = group;
+      }
+    }
+    menuChildren.push(el);
+  });
+
   return (
     <>
       <TextField
@@ -73,9 +93,7 @@ export default function SearchableSelect({
           value={filteredIndex >= 0 ? filteredIndex : ''}
           onChange={handleSelectChange}
         >
-          {filteredItems.map(({ item, originalIndex }, filteredIdx) =>
-            resolvedRenderItem(item, originalIndex, filteredIdx)
-          )}
+          {menuChildren}
         </Select>
       </FormControl>
     </>
