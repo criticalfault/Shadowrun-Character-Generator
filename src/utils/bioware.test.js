@@ -145,6 +145,8 @@ describe('stress effects from the bioware data', () => {
       'Extended Volume[1]', 'Extended Volume[3]', 'Metabolic Arrestor',
       'Muscle Augmentation[1]', 'Muscle Augmentation[4]', 'Muscle Toner[1]', 'Muscle Toner[4]',
       'Nephritic Screen', 'Nictitating Membranes', 'Orthoskin[1]', 'Orthoskin[3]',
+      'Pathogenic Def.[1]', 'Pathogenic Def.[10]', 'Platelet Factories', 'Suprathyroid Gland',
+      'Symbiotes[1](90%)', 'Symbiotes[3](50%)', 'Synthacardium[1]', 'Synthacardium[2]',
     ];
     withEffects.forEach((name) => {
       expect(Object.keys(dataStressEffects(name) ?? {})).toEqual(['Light', 'Moderate', 'Serious', 'Deadly']);
