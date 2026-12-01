@@ -2,11 +2,13 @@
 import { Grid, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Paper } from '@mui/material';
 import SRSection from './SRSection';
 import { tablePaperSx } from './sheetTheme';
+import { fociHoldingSpells } from '../../utils/sustainingFoci';
 
 const SPELL_CATEGORIES = { C: 'Combat', M: 'Manipulation', H: 'Health', D: 'Detection', I: 'Illusion', Z: 'Transformation' };
 
-const SpellsTable = ({ spells }) => {
+const SpellsTable = ({ spells, foci }) => {
   if (!spells || spells.length === 0) return null;
+  const heldIn = fociHoldingSpells(foci);
 
   return (
     <Grid size={12}>
@@ -31,6 +33,13 @@ const SpellsTable = ({ spells }) => {
                     {spell.Name}
                     {spell.Fetish ? ' [F]' : ''}
                     {spell.Exclusive ? ' [E]' : ''}
+                    {heldIn[spell.Name] && (
+                      <span style={{ marginLeft: 6, fontSize: '0.8em', color: '#2e7d32' }}>
+                        (in {heldIn[spell.Name]
+                          .map((h) => (h.force != null && String(h.force) !== String(spell.Rating) ? `${h.name} at F${h.force}` : h.name))
+                          .join(', ')})
+                      </span>
+                    )}
                   </TableCell>
                   <TableCell align="center">{spell.Rating}</TableCell>
                   <TableCell align="center">{spell.Type}</TableCell>
