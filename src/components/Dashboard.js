@@ -1096,6 +1096,7 @@ export default function BasicTabs() {
             onChangeVehicles={(vehicles) => setCharacter({ ...Character, vehicles })}
             onChangeDrones={(drones) => setCharacter({ ...Character, drones })}
             onChangeChipSlots={(chipSlots) => setCharacter({ ...Character, chipSlots })}
+            onChangeFoci={(foci) => setCharacter({ ...Character, foci })}
           />
         </CustomTabPanel>
         <CustomTabPanel value={value} index={13}>
