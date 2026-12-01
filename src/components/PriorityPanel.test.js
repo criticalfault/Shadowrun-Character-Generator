@@ -40,3 +40,28 @@ describe('PriorityPanel Component', () => {
     expect(container).toBeTruthy();
   });
 });
+describe('PriorityPanel keeps choices when the tab re-mounts', () => {
+  const remountProps = (overrides) => ({
+    ...mockProps,
+    ChangeMagic: jest.fn(),
+    ChangeRace: jest.fn(),
+    // Key order is the priority order (A..E), as the app saves it.
+    CharacterPriorities: { Attributes: "A", Magic: "B", Race: "C", Skills: "D", Resources: "E" },
+    ...overrides,
+  });
+  const lastArg = (fn) => fn.mock.calls[fn.mock.calls.length - 1]?.[0];
+
+  test('keeps a non-default magic and race choice allowed by the priority', () => {
+    const props = remountProps({ magicalChoice: "Aspected", Race: "Elf" });
+    render(<PriorityPanel {...props} />);
+    expect(lastArg(props.ChangeMagic)).toBe("Aspected");
+    expect(lastArg(props.ChangeRace)).toBe("Elf");
+  });
+
+  test('falls back to the first option when the saved choice is not allowed', () => {
+    const props = remountProps({ magicalChoice: "Full Magician", Race: "Human" });
+    render(<PriorityPanel {...props} />);
+    expect(lastArg(props.ChangeMagic)).toBe("Physical Adept");
+    expect(lastArg(props.ChangeRace)).toBe("Troll");
+  });
+});

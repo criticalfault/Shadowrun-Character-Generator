@@ -258,21 +258,14 @@ export default function PriorityPanel(props) {
     const newPriorityMagic = newPriority;
     setPriorityMagic(newPriority);
     //Set MM options here
-    if(props.moreMetahumansOption === true){
-      setAvailableMagics(prorityChart[props.Edition]['MMmagic'][newPriorityMagic]);
-      setMagic(prorityChart[props.Edition]['MMmagic'][newPriorityMagic][0]);
-      props.ChangeMagicChoices(
-        prorityChart[props.Edition]['MMmagic'][newPriorityMagic]
-      );
-      props.ChangeMagic(prorityChart[props.Edition]['MMmagic'][newPriorityMagic][0]);
-    }else{
-      setAvailableMagics(prorityChart[props.Edition]['magic'][newPriorityMagic]);
-      setMagic(prorityChart[props.Edition]['magic'][newPriorityMagic][0]);
-      props.ChangeMagicChoices(
-        prorityChart[props.Edition]['magic'][newPriorityMagic]
-      );
-      props.ChangeMagic(prorityChart[props.Edition]['magic'][newPriorityMagic][0]);
-    }
+    const magics = prorityChart[props.Edition][props.moreMetahumansOption === true ? 'MMmagic' : 'magic'][newPriorityMagic];
+    // Keep the current choice (e.g. Aspected, Otaku) if this priority still allows it;
+    // this also runs whenever the tab mounts, so resetting here would lose the user's pick.
+    const magicChoice = magics.includes(Magic) ? Magic : magics[0];
+    setAvailableMagics(magics);
+    setMagic(magicChoice);
+    props.ChangeMagicChoices(magics);
+    props.ChangeMagic(magicChoice);
     if (props.Edition === "SR3") {
       if (newPriority === "A") {
         props.ChangeMaxSpellPoints(25);
@@ -293,22 +286,14 @@ export default function PriorityPanel(props) {
 
   const handleChangePriorityRace = (newPriority) => {
     setPriorityRace(newPriority);
-    let firstRace;
-    if(props.moreMetahumansOption === true){
-      const races = prorityChart[props.Edition]['MMrace'][newPriority];
-      firstRace = races[0];
-      setAvailableRaces(races);
-      setRace(firstRace);
-      props.ChangeRaceChoices(races);
-    }else{
-      const races = prorityChart[props.Edition]['race'][newPriority];
-      firstRace = races[0];
-      setAvailableRaces(races);
-      setRace(firstRace);
-      props.ChangeRaceChoices(races);
-    }
-    props.ChangeRace(firstRace);
-    const bonuses = prorityChart[props.Edition].raceBonuses[firstRace];
+    const races = prorityChart[props.Edition][props.moreMetahumansOption === true ? 'MMrace' : 'race'][newPriority];
+    // Keep the current race if this priority still allows it (see handleChangePriorityMagic).
+    const raceChoice = races.includes(Race) ? Race : races[0];
+    setAvailableRaces(races);
+    setRace(raceChoice);
+    props.ChangeRaceChoices(races);
+    props.ChangeRace(raceChoice);
+    const bonuses = prorityChart[props.Edition].raceBonuses[raceChoice];
     if (bonuses) props.ChangeRaceBonuses(bonuses);
   };
 
