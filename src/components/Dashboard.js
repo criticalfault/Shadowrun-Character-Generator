@@ -32,6 +32,7 @@ import "./SheetDisplay.css";
 import DiceRollerTray from "./DiceRollerTray";
 import SignInPopup from "./SignInPopup";
 import { Grid } from "@mui/material";
+import { calcEssence, magicFromEssence, isAwakened, calcBioIndex, effectiveMagic } from "../utils/essence";
 import { trackEditionChanged, trackTabChanged, trackCharacterFinalized, trackCustomVehicleSaved, trackCustomWeaponSaved, trackCustomDeckSaved } from '../analytics';
 // import TableAttribute from "./CustomTable";
 function CustomTabPanel(props) {
@@ -285,6 +286,21 @@ export default function BasicTabs() {
         plevel: powerLevel,
       }));
   }
+
+  // Before finalization, an awakened character's Magic is their Essence rounded down
+  // (e.g. 5.98 Essence -> Magic 5). Re-checked whenever cyberware, the magic choice
+  // or Magic itself changes (priority changes reset Magic to 6).
+  React.useEffect(() => {
+    if (Character.step === "finalized" || !isAwakened(Character.magicalChoice)) return;
+    if (!(parseInt(Character.attributes?.Magic) > 0) && Character.magical === false) return;
+    const magic = magicFromEssence(calcEssence(Character.cyberware));
+    if (parseInt(Character.attributes?.Magic) !== magic) {
+      setCharacter((prev) => ({
+        ...prev,
+        attributes: { ...prev.attributes, Magic: magic },
+      }));
+    }
+  }, [Character.cyberware, Character.magicalChoice, Character.magical, Character.step, Character.attributes?.Magic]);
 
   React.useEffect(() => {
     let tempCashSpent = 0;
@@ -918,10 +934,11 @@ export default function BasicTabs() {
             step={Character.step}
             purchasedPowerPoints={Character.purchasedPowerPoints ?? 0}
             onChangePurchasedPowerPoints={handleChangePurchasedPowerPoints}
-            magicRating={
+            magicRating={effectiveMagic(
               (parseInt(Character.attributes?.Magic) || 0) +
-              (parseInt(Character.magicalAttributeBonuses?.Magic) || 0)
-            }
+              (parseInt(Character.magicalAttributeBonuses?.Magic) || 0),
+              calcBioIndex(Character.bioware)
+            )}
             onSpendKarma={(karma) => {
               let karmaSpentToSave = (Character.karmaSpent += karma);
               setCharacter({ ...Character, karmaSpent: karmaSpentToSave });
@@ -1032,10 +1049,11 @@ export default function BasicTabs() {
             raceBonuses={Character.raceBonuses}
             edges={Character.edges ?? []}
             magicalChoice={Character.magicalChoice}
-            magicRating={
+            magicRating={effectiveMagic(
               (parseInt(Character.attributes?.Magic) || 0) +
-              (parseInt(Character.magicalAttributeBonuses?.Magic) || 0)
-            }
+              (parseInt(Character.magicalAttributeBonuses?.Magic) || 0),
+              calcBioIndex(Character.bioware)
+            )}
             allowedBooks={Character.allowedBooks}
             Edition={Edition}
             karmaAvailable={Character.karma}

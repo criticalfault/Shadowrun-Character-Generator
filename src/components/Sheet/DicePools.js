@@ -2,6 +2,7 @@
 import { Grid } from '@mui/material';
 import SRSection from './SRSection';
 import { getEdgeAttributeBonuses } from '../../utils/edgeAttributes';
+import { calcBioIndex, effectiveMagic } from '../../utils/essence';
 
 
 const DicePools = ({ character, edition, magicalChoice }) => {
@@ -30,7 +31,7 @@ const DicePools = ({ character, edition, magicalChoice }) => {
     let spellPool = 0;
     if (edition === 'SR3') {
       spellPool = Math.floor(
-        (parseInt(character.attributes.Magic) + getAttr('Intelligence') + getAttr('Willpower')) / 3
+        (effectiveMagic(character.attributes.Magic, calcBioIndex(character.bioware)) + getAttr('Intelligence') + getAttr('Willpower')) / 3
       );
     } else {
       character.skills.forEach((skill) => {
