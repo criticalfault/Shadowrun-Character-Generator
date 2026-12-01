@@ -213,6 +213,14 @@ export default function IdentityPanel(props) {
             </AccordionSummary>
             <AccordionDetails>
                 <ul style={{ marginTop: 0 }}>
+                    <li>SR3 bioware rules (Man &amp; Machine) — Bio Index / Essence Index, the Bio Index 9 maximum, Lesser Immunity, Longer Healing and Excessive Bioware drawbacks, and compatibility warnings (bioware vs cyberware, cyberlimbs, adept powers). The Sheet Display's Bioware section now tracks Stress per implant (Stress Points, Stress Level, Stress Test dice) and lists each implant's stress side effects</li>
+                    <li>Magic now equals Essence rounded down when an Awakened character buys cyberware before finalizing (5.98 Essence = Magic 5). Bioware lowers the Magic Rating used in play by the Bio Index, including adept power points. The Attributes tab now shows the character's actual Essence and Magic</li>
+                    <li>Bonus Attribute Point and Exceptional Attribute edges now affect attributes — Bonus Attribute Point adds +1 (new Edge Bonus column, counted in totals, dice pools and skill costs); Exceptional Attribute raises that attribute's cap to 7 at creation and its racial limits for Karma. Both edges now pick the attribute from a dropdown</li>
+                    <li>Priorities tab no longer resets Magic (e.g. Aspected, Otaku) or Race (e.g. Elf) back to the first option when you leave the tab and come back</li>
+                    <li>Sustaining Spell Foci (SR3) and Spell Locks (SR2) can now hold one of the character's sustained spells on the Sheet Display, and the spell can be swapped during play. Spells known above the focus's Force are cast at the focus's Force</li>
+                    <li>SR3 vehicle skills (Car, Bike, Rotor Aircraft and the other Reaction-linked skills) now link to Reaction correctly — they showed "REA" and were costed as if Reaction were 0</li>
+                    <li>Vehicles dropdown is now grouped by category (Motorcycles, Cars &amp; Sedans, Vans &amp; Pickups, Boats, Rotorcraft &amp; VTOL and more)</li>
+                    <li>Vehicle modifications — Sensors added for SR3 and the Sensor rating now updates on the vehicle and sheet; added Morphing License Plate, Oil-Slick Sprayer and standard/infrared smoke projectors; added Spike Strip, Zapper Strip, Oil Tank Refill, Transponder Library Chip and Vehicle Termination Chip to Vehicle Gear, and fixed Vehicle Gear prices showing in the wrong columns</li>
                     <li>Edition switch now correctly resets book checkboxes to the selected edition's saved state</li>
                     <li>Priority tab race dropdown now saves immediately when dragging priorities and defaults to first available race</li>
                     <li>Knowledge skill category change now correctly resets the selected skill to the first in the new category</li>
