@@ -997,6 +997,7 @@ export default function BasicTabs() {
           <VehiclesPanel
             Vehicles={Character.vehicles}
             Drones={Character.drones}
+            Gear={Character.gear}
             Edition={Edition}
             CashOnHand={Character.chargenCash}
             onChangeCash={(cash) => setCharacter({ ...Character, cash: cash })}

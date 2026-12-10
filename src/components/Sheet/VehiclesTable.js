@@ -3,6 +3,7 @@ import { Grid } from '@mui/material';
 import SRSection from './SRSection';
 import { applyVehicleMods } from '../VehicleModsModal';
 import VehicleConditionMonitor from './VehicleConditionMonitor';
+import MountedWeaponsBlock from './MountedWeaponsBlock';
 
 const StatCell = ({ label, value }) => (
   <div style={{ flex: '1 1 120px', minWidth: 90, padding: '4px 8px', borderRight: '1px solid #ddd', borderBottom: '1px solid #ddd' }}>
@@ -74,6 +75,8 @@ const VehicleCard = ({ vehicle, index, onChange }) => {
           {mods.map(m => m.label).join(', ')}
         </div>
       )}
+
+      <MountedWeaponsBlock vehicle={vehicle} />
 
       {/* Notes */}
       {vehicle.Notes && (
