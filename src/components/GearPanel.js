@@ -165,6 +165,7 @@ export default function GearPanel(props) {
         value={NewGearIndex}
         onChange={handleGearChange}
         label="All Gear"
+        filterText={globalSearch}
         getLabel={(item) => `${item.Name} (${item._category})`}
         renderItem={(item, originalIndex) => {
           const bookCode = item.BookPage?.split('.')[0];

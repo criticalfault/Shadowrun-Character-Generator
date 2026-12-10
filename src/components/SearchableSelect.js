@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+﻿import React, { useState, isValidElement, cloneElement } from 'react';
 import TextField from '@mui/material/TextField';
 import FormControl from '@mui/material/FormControl';
 import InputLabel from '@mui/material/InputLabel';
@@ -20,6 +20,11 @@ import ListSubheader from '@mui/material/ListSubheader';
  *   style        - passed to FormControl (e.g. { minWidth: 650 })
  *   getGroup     - optional fn(item) => group name; items must be pre-sorted by group.
  *                  A sticky header is shown above the first visible item of each group.
+ *   filterText   - optional search text controlled by the parent; when given, the
+ *                  built-in filter box is hidden and this text filters the list.
+ *
+ * Each rendered item's `value` is set to its position in the filtered list, so
+ * renderItem may pass any value — selection always maps back to the right item.
  */
 export default function SearchableSelect({
   items,
@@ -30,8 +35,11 @@ export default function SearchableSelect({
   renderItem,
   style,
   getGroup,
+  filterText,
 }) {
-  const [filter, setFilter] = useState('');
+  const [ownFilter, setFilter] = useState('');
+  const controlled = filterText !== undefined;
+  const filter = controlled ? filterText : ownFilter;
 
   const resolveLabel = getLabel ?? ((item) => item.Name ?? item.name ?? '');
   const defaultRenderItem = (item, originalIndex, filteredIdx) => (
@@ -62,8 +70,10 @@ export default function SearchableSelect({
   const menuChildren = [];
   let lastGroup;
   filteredItems.forEach(({ item, originalIndex }, filteredIdx) => {
-    const el = resolvedRenderItem(item, originalIndex, filteredIdx);
-    if (!el) return;
+    const rendered = resolvedRenderItem(item, originalIndex, filteredIdx);
+    if (!rendered) return;
+    // The Select maps values back through filteredItems, so the value must be the filtered position.
+    const el = isValidElement(rendered) ? cloneElement(rendered, { value: filteredIdx }) : rendered;
     if (getGroup) {
       const group = getGroup(item);
       if (group !== lastGroup) {
@@ -76,14 +86,16 @@ export default function SearchableSelect({
 
   return (
     <>
-      <TextField
-        size="small"
-        style={{ width: style?.minWidth ?? 400, marginBottom: 8, display: 'block' }}
-        label={`Filter ${label}`}
-        value={filter}
-        onChange={handleFilterChange}
-        placeholder="Type to search..."
-      />
+      {!controlled && (
+        <TextField
+          size="small"
+          style={{ width: style?.minWidth ?? 400, marginBottom: 8, display: 'block' }}
+          label={`Filter ${label}`}
+          value={filter}
+          onChange={handleFilterChange}
+          placeholder="Type to search..."
+        />
+      )}
       <Box sx={{ fontSize: '0.8rem', color: '#aaa', marginBottom: '6px' }}>
         {filteredItems.length} / {safeItems.length} item{safeItems.length !== 1 ? 's' : ''}
       </Box>
