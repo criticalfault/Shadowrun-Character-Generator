@@ -19257,6 +19257,121 @@
       }
     ]
   },
+  "Rigger Gear": {
+    "Name": "Rigger Gear",
+    "attributes": [
+      "Concealability",
+      "Rating",
+      "Weight",
+      "Availability",
+      "Cost",
+      "Street Index",
+      "BookPage",
+      ""
+    ],
+    "entries": [
+      {
+        "Name": "Remote Control Deck Rating [1]",
+        "Concealability": "3",
+        "Rating": "1",
+        "Weight": "4",
+        "Availability": "4/72hrs",
+        "Cost": "5000",
+        "Street Index": "2",
+        "BookPage": "sr3.306"
+      },
+      {
+        "Name": "Remote Control Deck Rating [2]",
+        "Concealability": "3",
+        "Rating": "2",
+        "Weight": "4",
+        "Availability": "4/72hrs",
+        "Cost": "10000",
+        "Street Index": "2",
+        "BookPage": "sr3.306"
+      },
+      {
+        "Name": "Remote Control Deck Rating [3]",
+        "Concealability": "3",
+        "Rating": "3",
+        "Weight": "4",
+        "Availability": "4/72hrs",
+        "Cost": "15000",
+        "Street Index": "2",
+        "BookPage": "sr3.306"
+      },
+      {
+        "Name": "Remote Control Deck Rating [4]",
+        "Concealability": "3",
+        "Rating": "4",
+        "Weight": "4",
+        "Availability": "4/72hrs",
+        "Cost": "20000",
+        "Street Index": "2",
+        "BookPage": "sr3.306"
+      },
+      {
+        "Name": "Remote Control Deck Rating [5]",
+        "Concealability": "3",
+        "Rating": "5",
+        "Weight": "4",
+        "Availability": "4/72hrs",
+        "Cost": "25000",
+        "Street Index": "2",
+        "BookPage": "sr3.306"
+      },
+      {
+        "Name": "Remote Control Deck Rating [6]",
+        "Concealability": "3",
+        "Rating": "6",
+        "Weight": "4",
+        "Availability": "4/72hrs",
+        "Cost": "30000",
+        "Street Index": "2",
+        "BookPage": "sr3.306"
+      },
+      {
+        "Name": "Remote Control Deck Rating [7]",
+        "Concealability": "3",
+        "Rating": "7",
+        "Weight": "4",
+        "Availability": "4/72hrs",
+        "Cost": "35000",
+        "Street Index": "2",
+        "BookPage": "sr3.306"
+      },
+      {
+        "Name": "Remote Control Deck Rating [8]",
+        "Concealability": "3",
+        "Rating": "8",
+        "Weight": "4",
+        "Availability": "4/72hrs",
+        "Cost": "40000",
+        "Street Index": "2",
+        "BookPage": "sr3.306"
+      },
+      {
+        "Name": "Remote Control Deck Rating [9]",
+        "Concealability": "3",
+        "Rating": "9",
+        "Weight": "4",
+        "Availability": "4/72hrs",
+        "Cost": "45000",
+        "Street Index": "2",
+        "BookPage": "sr3.306"
+      },
+      {
+        "Name": "Remote Control Deck Rating [10]",
+        "Concealability": "3",
+        "Rating": "10",
+        "Weight": "4",
+        "Availability": "4/72hrs",
+        "Cost": "50000",
+        "Street Index": "2",
+        "BookPage": "sr3.306"
+      }
+    ]
+  },
   "Rockets and Missiles": {
     "Name": "Rockets and Missiles",
     "attributes": [
@@ -47967,106 +48082,6 @@
       ""
     ],
     "entries": [
-      {
-        "Name": "Remote Control Deck Rating [1]",
-        "Concealability": "3",
-        "Rating": "1",
-        "Weight": "4",
-        "Availability": "4/72hrs",
-        "Cost": "5000",
-        "Street Index": "2",
-        "BookPage": "sr3.306"
-      },
-      {
-        "Name": "Remote Control Deck Rating [2]",
-        "Concealability": "3",
-        "Rating": "2",
-        "Weight": "4",
-        "Availability": "4/72hrs",
-        "Cost": "10000",
-        "Street Index": "2",
-        "BookPage": "sr3.306"
-      },
-      {
-        "Name": "Remote Control Deck Rating [3]",
-        "Concealability": "3",
-        "Rating": "3",
-        "Weight": "4",
-        "Availability": "4/72hrs",
-        "Cost": "15000",
-        "Street Index": "2",
-        "BookPage": "sr3.306"
-      },
-      {
-        "Name": "Remote Control Deck Rating [4]",
-        "Concealability": "3",
-        "Rating": "4",
-        "Weight": "4",
-        "Availability": "4/72hrs",
-        "Cost": "20000",
-        "Street Index": "2",
-        "BookPage": "sr3.306"
-      },
-      {
-        "Name": "Remote Control Deck Rating [5]",
-        "Concealability": "3",
-        "Rating": "5",
-        "Weight": "4",
-        "Availability": "4/72hrs",
-        "Cost": "25000",
-        "Street Index": "2",
-        "BookPage": "sr3.306"
-      },
-      {
-        "Name": "Remote Control Deck Rating [6]",
-        "Concealability": "3",
-        "Rating": "6",
-        "Weight": "4",
-        "Availability": "4/72hrs",
-        "Cost": "30000",
-        "Street Index": "2",
-        "BookPage": "sr3.306"
-      },
-      {
-        "Name": "Remote Control Deck Rating [7]",
-        "Concealability": "3",
-        "Rating": "7",
-        "Weight": "4",
-        "Availability": "4/72hrs",
-        "Cost": "35000",
-        "Street Index": "2",
-        "BookPage": "sr3.306"
-      },
-      {
-        "Name": "Remote Control Deck Rating [8]",
-        "Concealability": "3",
-        "Rating": "8",
-        "Weight": "4",
-        "Availability": "4/72hrs",
-        "Cost": "40000",
-        "Street Index": "2",
-        "BookPage": "sr3.306"
-      },
-      {
-        "Name": "Remote Control Deck Rating [9]",
-        "Concealability": "3",
-        "Rating": "9",
-        "Weight": "4",
-        "Availability": "4/72hrs",
-        "Cost": "45000",
-        "Street Index": "2",
-        "BookPage": "sr3.306"
-      },
-      {
-        "Name": "Remote Control Deck Rating [10]",
-        "Concealability": "3",
-        "Rating": "10",
-        "Weight": "4",
-        "Availability": "4/72hrs",
-        "Cost": "50000",
-        "Street Index": "2",
-        "BookPage": "sr3.306"
-      },
       {
         "Name": "Chemical Seal Rating [1]",
         "Concealability": "-",
