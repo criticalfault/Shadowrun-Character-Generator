@@ -24,6 +24,22 @@ import Grid from '@mui/material/Grid';
 const allVehicles = import.meta.glob('../data/*/Vehicles.json', { eager: true });
 const allDrones = import.meta.glob('../data/*/Drones.json', { eager: true });
 import VehicleModsModal, { applyVehicleMods, parseSplit, StatDelta } from './VehicleModsModal';
+import VehicleWeaponMounts from './VehicleWeaponMounts';
+const allGearData = import.meta.glob('../data/*/Gear.json', { eager: true });
+
+// Vehicle weapon names → their Type (MMG, Autocannon…), used to size them for mounts.
+const vehicleWeaponTypeCache = {};
+function vehicleWeaponTypes(edition) {
+  if (!vehicleWeaponTypeCache[edition]) {
+    const gearData = allGearData[`../data/${edition}/Gear.json`]?.default ?? {};
+    const map = {};
+    for (const cat of ['Vehicle Weapons', 'VehicleFire']) {
+      for (const w of gearData[cat]?.entries ?? []) if (w.Name && w.Type) map[w.Name] = w.Type;
+    }
+    vehicleWeaponTypeCache[edition] = map;
+  }
+  return vehicleWeaponTypeCache[edition];
+}
 
 const VEHICLE_CATEGORY_ORDER = [
   'Motorcycles', 'Subcompacts & Economy Cars', 'Cars & Sedans', 'Sports Cars', 'Limousines',
@@ -259,6 +275,33 @@ export default function VehiclesPanel(props) {
     );
   };
 
+  const handleUpdateVehicle = (index, updated) => {
+    const edited = [...props.Vehicles];
+    edited[index] = updated;
+    setSelectedVehicle(edited);
+    props.onChangeVehicle(edited);
+  };
+
+  const handleUpdateDrone = (index, updated) => {
+    const edited = [...props.Drones];
+    edited[index] = updated;
+    setSelectedDrone(edited);
+    props.onChangeDrones(edited);
+  };
+
+  const renderMounts = (v, onChange) => (
+    <Grid size={{ xs: 12, md: 12 }}>
+      <VehicleWeaponMounts
+        vehicle={v}
+        onChange={onChange}
+        gear={props.Gear ?? []}
+        allVehicles={props.Vehicles}
+        allDrones={props.Drones}
+        vehicleWeaponTypes={vehicleWeaponTypes(props.Edition)}
+      />
+    </Grid>
+  );
+
   const renderDronesNew = () => {
     return props.Drones.map((drone, index) => (
       <Card sx={{ minWidth: 275, marginTop: 2 }} key={index}>
@@ -283,6 +326,7 @@ export default function VehiclesPanel(props) {
              </ul>
             </Item>
           </Grid>
+          {renderMounts(drone, (updated) => handleUpdateDrone(index, updated))}
         </Grid>
       </CardContent>
       <CardActions>
@@ -319,6 +363,7 @@ export default function VehiclesPanel(props) {
             </ul>
             </Item>
           </Grid>
+          {renderMounts(vehicle, (updated) => handleUpdateVehicle(index, updated))}
         </Grid>
       </CardContent>
       <CardActions>
