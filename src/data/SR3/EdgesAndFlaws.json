@@ -14,7 +14,7 @@
       "name": "Exceptional Attribute",
       "category": "Attributes",
       "cost": 2,
-      "description": "Increase the Racial Modified Limit for one attribute by 1 (also raises the maximum by 1).",
+      "description": "Increase the Racial Modified Limit for one attribute by 1. The Attribute Maximum is worked out again from the new limit (limit x 1.5, round up): a human with Body limit 7 has Body maximum 11. Once per attribute; not Essence, Reaction or Magic.",
       "restrictions": null,
       "userInput": "attribute"
     },
@@ -247,12 +247,12 @@
       "name": "Connected",
       "category": "Social",
       "costOptions": [
-        { "value": 3, "label": "One contact (limited contraband)" },
-        { "value": 5, "label": "One contact (all contraband)" }
+        { "value": 3, "label": "One-way: the contact always buys OR always sells it at the best price" },
+        { "value": 5, "label": "Two-way: the contact always buys AND sells it at the best price" }
       ],
-      "description": "One contact always buys and sells contraband at the best possible price for the character.",
+      "description": "Choose one contact and one type of merchandise at character creation. Buying price is figured at Street Value and selling price with no Street Index markup.",
       "restrictions": null,
-      "userInput": "contact type"
+      "userInput": "contact and merchandise"
     },
     {
       "id": "extra-contact",
@@ -314,8 +314,8 @@
       "name": "Human-Looking",
       "category": "Social",
       "cost": 1,
-      "description": "An elf or dwarf (or ork if using metavariant rules) who can pass as human; negates racial social penalties.",
-      "restrictions": "Elves, Dwarves, or qualifying Orks only. Metavariants cannot take this Edge."
+      "description": "A metahuman who can pass for human in most circumstances. Human NPCs respond with Neutral attitudes for Social Skill Tests and do not roll on the Racism Table unless close to the character.",
+      "restrictions": "Elves, dwarfs and orks only. Metahuman variants cannot take this Edge."
     },
     {
       "id": "astral-chameleon",
@@ -368,8 +368,8 @@
       "name": "Codeslinger",
       "category": "Matrix",
       "cost": 2,
-      "description": "Gain 1 extra die for one chosen type of system operation. May only be taken once.",
-      "restrictions": "Characters capable of decking only. Cannot be combined with Cracker.",
+      "description": "One extra die for the System Test whenever the character performs one chosen type of system operation (p. 215, SR3). May only be taken once.",
+      "restrictions": "Once only. Cannot be combined with Cracker.",
       "userInput": "system operation"
     },
     {
@@ -378,7 +378,7 @@
       "category": "Matrix",
       "cost": 4,
       "description": "Gain 1 extra die for one chosen type of System Test (Access, Control, etc.). May only be taken once.",
-      "restrictions": "Characters capable of decking only. Not available to Otaku. Cannot be combined with Codeslinger.",
+      "restrictions": "Once only. Not available to otaku. Cannot be combined with Codeslinger.",
       "userInput": "system test type"
     },
     {
@@ -463,10 +463,10 @@
       "category": "Physical",
       "costOptions": [
         { "value": -6, "label": "Standard (−6)" },
-        { "value": -2, "label": "Magically active character (−2)" }
+        { "value": -2, "label": "Magically active, or does not affect rigging/Matrix (−2)" }
       ],
-      "description": "+6 TN on all visually dependent tests. Cannot be corrected by cybereyes.",
-      "restrictions": null
+      "description": "+6 TN on all visual-based tests; cyber-replacement eyes cannot correct it. Magically active characters can use astral perception as sight (+2 TN for purely physical visual tests). Worth −2 for magically active characters, or if it does not affect the character's rigging or Matrix actions.",
+      "restrictions": "Cannot be taken with Color Blind or Night Blindness"
     },
     {
       "id": "borrowed-time",
@@ -482,7 +482,7 @@
       "category": "Physical",
       "cost": -1,
       "description": "+4 TN for any test that requires distinguishing colors.",
-      "restrictions": null
+      "restrictions": "Cannot be taken with Blind"
     },
     {
       "id": "deaf",
@@ -490,9 +490,9 @@
       "category": "Physical",
       "costOptions": [
         { "value": -3, "label": "Standard (−3)" },
-        { "value": -1, "label": "Rigger or Decker (−1)" }
+        { "value": -1, "label": "Does not affect rigging/Matrix (−1)" }
       ],
-      "description": "Cannot hear; +4 TN on any test where hearing is a factor.",
+      "description": "Cannot make Hearing Tests; +4 TN on any test where hearing is a factor (such as Surprise Tests). Cannot be cured with cyberware. Worth −1 if it does not affect the character's rigging or Matrix actions.",
       "restrictions": null
     },
     {
@@ -500,15 +500,14 @@
       "name": "Infirm",
       "category": "Physical",
       "costOptions": [
-        { "value": -1, "label": "−1 Physical Attribute Maximum" },
-        { "value": -2, "label": "−2 Physical Attribute Maximums" },
-        { "value": -3, "label": "−3 Physical Attribute Maximums" },
-        { "value": -4, "label": "−4 Physical Attribute Maximums" },
-        { "value": -5, "label": "−5 Physical Attribute Maximums" }
+        { "value": -1, "label": "−1 to the Attribute Maximum of every Physical Attribute" },
+        { "value": -2, "label": "−2 to the Attribute Maximum of every Physical Attribute" },
+        { "value": -3, "label": "−3 to the Attribute Maximum of every Physical Attribute" },
+        { "value": -4, "label": "−4 to the Attribute Maximum of every Physical Attribute" },
+        { "value": -5, "label": "−5 to the Attribute Maximum of every Physical Attribute" }
       ],
-      "description": "−1 Physical Attribute Maximum per point (affects one attribute per point, chosen at character creation).",
-      "restrictions": null,
-      "userInput": "affected attributes"
+      "description": "For every point, reduce the Attribute Maximum of each of the character's Physical Attributes (Body, Quickness, Strength) by 1. If a maximum falls below the Racial Modified Limit, the new number is both the Attribute Maximum and the Racial Modified Limit.",
+      "restrictions": null
     },
     {
       "id": "low-pain-tolerance",
@@ -527,7 +526,7 @@
         { "value": -1, "label": "Rigger or Decker (−1)" }
       ],
       "description": "+2 TN in darkness conditions, cumulative with standard lighting modifiers.",
-      "restrictions": null
+      "restrictions": "Cannot be taken with Blind"
     },
     {
       "id": "paraplegic",
@@ -569,12 +568,12 @@
       "name": "Amnesia",
       "category": "Mental",
       "costOptions": [
-        { "value": -2, "label": "Mild: partial memory loss" },
-        { "value": -3, "label": "Moderate: significant memory loss" },
-        { "value": -4, "label": "Severe: most memory lost" },
-        { "value": -5, "label": "Total: complete memory loss" }
+        { "value": -2, "label": "−2: cannot recall who he is or his past; keeps skills" },
+        { "value": -3, "label": "−3" },
+        { "value": -4, "label": "−4" },
+        { "value": -5, "label": "−5: no memory at all, skills and abilities included" }
       ],
-      "description": "Lost memories; severity determines how many skills and contacts are retained.",
+      "description": "Some or all memory lost. At −2 the character cannot recall who he is or anything about his past but keeps his skills and abilities; at −5 he has no memory of his past, including the skills and abilities he has learned (the gamemaster keeps the character sheet). The gamemaster sets what −3 and −4 mean.",
       "restrictions": null
     },
     {
@@ -602,7 +601,7 @@
         { "value": -2, "label": "Moderate compulsion" },
         { "value": -3, "label": "Major compulsion (high danger)" }
       ],
-      "description": "Character has a compulsive behavior; value based on how dangerous or disruptive it is.",
+      "description": "A compulsive behavior the character has little or no control over. The book gives the value as Variable, set by how dangerous and troublesome the behavior is: a compulsively organized character is worth no more than −1, a decker who compulsively breaks into high-level corporate hosts −3.",
       "restrictions": null,
       "userInput": "compulsion"
     },
@@ -620,8 +619,8 @@
       "name": "Illiterate",
       "category": "Mental",
       "cost": -3,
-      "description": "Knowledge Skills limited to INT×3; no Academic Skills; +4 TN on computer tests.",
-      "restrictions": null
+      "description": "Cannot read. Only Intelligence x 3 Knowledge Skill points at character creation, no Academic Knowledge Skills, and no free Read/Write for any language. +4 TN on all computer-related tests and Computer Skill no higher than 1. Must always learn skills from an instructor; learning to read costs 5 Karma for the first point of Read/Write.",
+      "restrictions": "Cannot be taken with any Education Edge (College or Technical School Education)"
     },
     {
       "id": "impulsive",
@@ -712,8 +711,8 @@
       "name": "Uneducated",
       "category": "Mental",
       "cost": -2,
-      "description": "Knowledge Skills limited to INT×3; no Academic or Background Knowledge Skills; only one language.",
-      "restrictions": null
+      "description": "Only Intelligence x 3 free Knowledge Skill points at character creation, no Academic or Background Knowledge Skills, and only one language. Must always learn skills from an instructor; the first time a new Academic or Background Knowledge Skill is learned, the cost is doubled.",
+      "restrictions": "Cannot be taken with any Education Edge (College or Technical School Education)"
     },
     {
       "id": "vindictive",
@@ -771,11 +770,11 @@
       "name": "Dependent",
       "category": "Social",
       "costOptions": [
-        { "value": -1, "label": "Minor dependent (child, elderly)" },
-        { "value": -2, "label": "Moderate dependent" },
-        { "value": -3, "label": "Major dependent (disabled)" }
+        { "value": -1, "label": "−1 (gamemaster sets the value)" },
+        { "value": -2, "label": "−2 (gamemaster sets the value)" },
+        { "value": -3, "label": "−3 (gamemaster sets the value)" }
       ],
-      "description": "Character has a loved one who requires ongoing support, attention, or protection.",
+      "description": "A loved one depends on the character for support and aid (children, parents, a spouse, a sibling or an old friend). The book gives the value as Variable: the gamemaster sets it from the dependent's needs and the demands they place on the character.",
       "restrictions": null,
       "userInput": "dependent"
     },
@@ -893,7 +892,7 @@
       "name": "Bad Karma",
       "category": "Miscellaneous",
       "cost": -5,
-      "description": "Must earn double the Karma to increase Karma Pool.",
+      "description": "Must earn double the amount of Karma to increase Karma Pool. (The rule text on p. 29 gives −5; the Flaws Table on p. 31 says −6. The app uses the rule text.)",
       "restrictions": null
     },
     {

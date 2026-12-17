@@ -852,6 +852,8 @@ export default function BasicTabs() {
             ChangeIsGhoulOption={handleChangeIsGhoulOption}
             ChangeIsMetavariantOption={handleChangeIsMetavariantOption}
             ChangePointsRemaining={handlePointsRemaining}
+            edges={Character.edges ?? []}
+            flaws={Character.flaws ?? []}
             Edition={Edition}
           />
         }
@@ -863,6 +865,11 @@ export default function BasicTabs() {
             edges={Character.edges ?? []}
             flaws={Character.flaws ?? []}
             cgmethod={Character.cgmethod}
+            race={Character.race}
+            isMetaVariant={Character.isMetaVariant}
+            metaVariantType={Character.metaVariantType}
+            magicalChoice={Character.magicalChoice}
+            isOtaku={Character.isOtaku}
             onChangeEdges={(edges) => setCharacter({ ...Character, edges })}
             onChangeFlaws={(flaws) => setCharacter({ ...Character, flaws })}
           />

@@ -14,9 +14,8 @@ import Alert from "@mui/material/Alert";
 
 import EdgesFlawsData from "../data/SR3/EdgesAndFlaws.json";
 import { EDGE_ATTRIBUTES } from "../utils/edgeAttributes";
+import { MAX_EDGES, MAX_FLAWS, whyCannotAdd, edgesFlawsProblems } from "../utils/sr3EdgesFlaws";
 
-const MAX_EDGES = 5;
-const MAX_FLAWS = 5;
 const MAX_POINTBUY_BP = 6;
 
 // Returns the point value for an item given its selection (which may include a chosen cost option)
@@ -43,7 +42,7 @@ function CostBadge({ value }) {
   );
 }
 
-function ItemPicker({ type, selectedItems, onAdd, cgmethod }) {
+function ItemPicker({ type, selectedItems, onAdd, cgmethod, ctx }) {
   const pool = type === "edge" ? EdgesFlawsData.edges : EdgesFlawsData.flaws;
   const [selectedId, setSelectedId] = useState("");
   const [chosenCost, setChosenCost] = useState(null);
@@ -67,8 +66,9 @@ function ItemPicker({ type, selectedItems, onAdd, cgmethod }) {
     setUserInput("");
   };
 
-  const atMax =
-    selectedItems.filter((x) => x.type === type).length >= MAX_EDGES;
+  const atMax = selectedItems.length >= (type === "edge" ? MAX_EDGES : MAX_FLAWS);
+  // Book rules: once-only, pairs that exclude each other, race and magic requirements
+  const blockedReason = currentDef ? whyCannotAdd(currentDef, type === "edge", userInput, ctx) : null;
 
   const label = type === "edge" ? "Edge" : "Flaw";
 
@@ -147,17 +147,32 @@ function ItemPicker({ type, selectedItems, onAdd, cgmethod }) {
           !selectedId ||
           (currentDef?.costOptions && chosenCost === null) ||
           (currentDef?.userInput === "attribute" && !userInput) ||
-          atMax
+          atMax ||
+          !!blockedReason
         }
       >
         Add {label}
       </Button>
+      {blockedReason && (
+        <Typography variant="caption" color="error" sx={{ width: "100%" }}>
+          {blockedReason}
+        </Typography>
+      )}
     </Box>
   );
 }
 
 export default function EdgesFlawsPanel(props) {
   const { edges, flaws, cgmethod, onChangeEdges, onChangeFlaws } = props;
+  const ctx = {
+    edges,
+    flaws,
+    race: props.race,
+    isMetaVariant: props.isMetaVariant && !!props.metaVariantType,
+    magicalChoice: props.magicalChoice,
+    isOtaku: props.isOtaku,
+  };
+  const problems = edgesFlawsProblems(ctx);
 
   const edgeCount = edges.length;
   const flawCount = flaws.length;
@@ -265,6 +280,13 @@ export default function EdgesFlawsPanel(props) {
             {balanceMessage}
           </Alert>
         )}
+        {problems.length > 0 && (
+          <Alert severity="warning" sx={{ flex: "1 1 100%" }}>
+            {problems.map((p) => (
+              <div key={p}>{p}</div>
+            ))}
+          </Alert>
+        )}
       </Paper>
 
       {/* Selected Edges */}
@@ -323,6 +345,7 @@ export default function EdgesFlawsPanel(props) {
             selectedItems={edges}
             onAdd={handleAddEdge}
             cgmethod={cgmethod}
+            ctx={ctx}
           />
         </Box>
       )}
@@ -385,6 +408,7 @@ export default function EdgesFlawsPanel(props) {
             selectedItems={flaws}
             onAdd={handleAddFlaw}
             cgmethod={cgmethod}
+            ctx={ctx}
           />
         </Box>
       )}

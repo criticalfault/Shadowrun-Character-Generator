@@ -5,6 +5,7 @@ import Modal from '@mui/material/Modal';
 import Box from '@mui/material/Box';
 import { calcEssence, calcBioIndex, effectiveMagic } from '../utils/essence';
 import { getEdgeAttributeBonuses, exceptionalAttributeBonus } from '../utils/edgeAttributes';
+import { effectiveRaceKey, sr3RacialLimit, sr3AttributeKarmaCost } from '../utils/sr3Chargen';
 
 export default function AttributesPanel(props) {
 
@@ -34,533 +35,12 @@ export default function AttributesPanel(props) {
 
     const KarmaCosts = {
         "SR3":{
+            // SR3 Racial Modified Limits and Attribute Maximums come from utils/sr3Chargen.js
+            // (SR3 p. 245 for the five races, SRComp pp. 37-43 for metavariants).
             "costs":{
                 'underLimit':2,
                 'overLimit':3,
             },
-            "racialLimits":{
-                "Cyclops":{
-                    "Body":{
-                        "limit":11,
-                        "max":14
-                    },
-                    "Quickness":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Strength":{
-                        "limit":12,
-                        "max":15
-                    },
-                    "Charisma":{
-                        "limit":4,
-                        "max":7
-                    },
-                    "Intelligence":{
-                        "limit":4,
-                        "max":7
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                },
-                "Koborokuru":{
-                    "Body":{
-                        "limit":7,
-                        "max":10
-                    },
-                    "Quickness":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Strength":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Charisma":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Intelligence":{
-                        "limit":7,
-                        "max":10
-                    },
-                    "Willpower":{
-                        "limit":7,
-                        "max":10
-                    }
-                },
-                "Fomori":{
-                    "Body":{
-                        "limit":10,
-                        "max":13
-                    },
-                    "Quickness":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Strength":{
-                        "limit":9,
-                        "max":12
-                    },
-                    "Charisma":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Intelligence":{
-                        "limit":4,
-                        "max":7
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                },
-                "Giants":{
-                    "Body":{
-                        "limit":10,
-                        "max":13
-                    },
-                    "Quickness":{
-                        "limit":4,
-                        "max":7
-                    },
-                    "Strength":{
-                        "limit":9,
-                        "max":12
-                    },
-                    "Charisma":{
-                        "limit":2,
-                        "max":5
-                    },
-                    "Intelligence":{
-                        "limit":4,
-                        "max":7
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                },
-                "Menehune":{
-                    "Body":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Quickness":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Strength":{
-                        "limit":7,
-                        "max":10
-                    },
-                    "Charisma":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Intelligence":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Willpower":{
-                        "limit":7,
-                        "max":10
-                    }
-                },
-                "Hobgoblin":{
-                    "Body":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Quickness":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Strength":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Charisma":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Intelligence":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }    
-                },
-                "Giant":{
-                    "Body":{
-                        "limit":10,
-                        "max":13
-                    },
-                    "Quickness":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Strength":{
-                        "limit":11,
-                        "max":14
-                    },
-                    "Charisma":{
-                        "limit":4,
-                        "max":7
-                    },
-                    "Intelligence":{
-                        "limit":4,
-                        "max":7
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                },
-                "Gnome":{
-                    "Body":{
-                        "limit":7,
-                        "max":10
-                    },
-                    "Quickness":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Strength":{
-                        "limit":7,
-                        "max":10
-                    },
-                    "Charisma":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Intelligence":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Willpower":{
-                        "limit":8,
-                        "max":11
-                    }
-                },
-                "Oni":{
-                    "Body":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Quickness":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Strength":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Charisma":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Intelligence":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Willpower":{
-                        "limit":7,
-                        "max":10
-                    }
-                },
-                "Wakyambi":{
-                    "Body":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Quickness":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Strength":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Charisma":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Intelligence":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Willpower":{
-                        "limit":7,
-                        "max":10
-                    }
-                },
-                "Ogre":{
-                    "Body":{
-                        "limit":9,
-                        "max":12
-                    },
-                    "Quickness":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Strength":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Charisma":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Intelligence":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                },
-                "Minotaur":{
-                    "Body":{
-                        "limit":10,
-                        "max":13
-                    },
-                    "Quickness":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Strength":{
-                        "limit":9,
-                        "max":12
-                    },
-                    "Charisma":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Intelligence":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-
-                },
-                "Satyr":{
-                    "Body":{
-                        "limit":9,
-                        "max":12
-                    },
-                    "Quickness":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Strength":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Charisma":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Intelligence":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Willpower":{
-                        "limit":7,
-                        "max":10
-                    }
-                },
-                "Night One":{
-                    "Body":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Quickness":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Strength":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Charisma":{
-                        "limit":8,
-                        "max":11
-                    },
-                    "Intelligence":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                },
-                "Dryad":{
-                    "Body":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Quickness":{
-                        "limit":7,
-                        "max":10
-                    },
-                    "Strength":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Charisma":{
-                        "limit":9,
-                        "max":12
-                    },
-                    "Intelligence":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                },
-                "Elf":{
-                    "Body":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Quickness":{
-                        "limit":7,
-                        "max":11
-                    },
-                    "Strength":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Charisma":{
-                        "limit":8,
-                        "max":12
-                    },
-                    "Intelligence":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                },
-                "Dwarf":{
-                    "Body":{
-                        "limit":7,
-                        "max":11
-                    },
-                    "Quickness":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Strength":{
-                        "limit":8,
-                        "max":12
-                    },
-                    "Charisma":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Intelligence":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Willpower":{
-                        "limit":7,
-                        "max":11
-                    }
-                },
-                "Ork":{
-                    "Body":{
-                        "limit":9,
-                        "max":14
-                    },
-                    "Quickness":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Strength":{
-                        "limit":8,
-                        "max":12
-                    },
-                    "Charisma":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Intelligence":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                },
-                "Troll":{
-                    "Body":{
-                        "limit":11,
-                        "max":17
-                    },
-                    "Quickness":{
-                        "limit":5,
-                        "max":8
-                    },
-                    "Strength":{
-                        "limit":10,
-                        "max":15
-                    },
-                    "Charisma":{
-                        "limit":4,
-                        "max":6
-                    },
-                    "Intelligence":{
-                        "limit":4,
-                        "max":6
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                },
-                "Human":{
-                    "Body":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Quickness":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Strength":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Charisma":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Intelligence":{
-                        "limit":6,
-                        "max":9
-                    },
-                    "Willpower":{
-                        "limit":6,
-                        "max":9
-                    }
-                }
-            }
         },
         "SR2":{
             "costs":{
@@ -1104,16 +584,20 @@ export default function AttributesPanel(props) {
         if(value > attributeCap){
             value = attributeCap;
         }
-        //No attribute can be negative
-        if(value < 0){
-            value = 0;
+        // No Physical or Mental Attribute can be given less than 1 point (SR3 p. 55)
+        value = parseInt(value, 10);
+        if(isNaN(value) || value < 1){
+            value = 1;
         }
 
-        //Need a better check to make sure the attributes max points arent negative.
-        if(parseInt(AttributeSum)-parseInt(props.currentCharacter.maxAttributePoints) >= 0){
-            if(attributesArray[attribute] < value){
+        // Spend no more than the Attribute points the priority (or Building Points) gives
+        const pointsLeft = parseInt(props.currentCharacter.maxAttributePoints) - parseInt(AttributeSum);
+        const current = parseInt(attributesArray[attribute]) || 0;
+        if(value > current && value - current > pointsLeft){
+            value = current + Math.max(0, pointsLeft);
+            if(value === current){
                 return;
-            } 
+            }
         }
         switch (attribute) {
             case 'Body':
@@ -1192,6 +676,10 @@ export default function AttributesPanel(props) {
 
     const increaseAttributeConfirm = () => {
         let karmaCost = calcIncreaseAttributeTarget();
+        if (karmaCost === null) {
+            handleClose();
+            return;
+        }
         let AttributeStart = props.currentCharacter.attributes[increaseAttributeTarget];
         let AttributeFinal = props.currentCharacter.attributes[increaseAttributeTarget] += 1
         props.currentCharacter.attributes[increaseAttributeTarget] = AttributeFinal
@@ -1231,7 +719,22 @@ export default function AttributesPanel(props) {
         handleClose();
     }
 
+    // Racial Modified Limit and Attribute Maximum for an attribute, after Exceptional Attribute.
+    const attributeLimits = (attribute) => {
+        const exceptional = exceptionalAttributeBonus(props.currentCharacter, attribute);
+        if (props.Edition === 'SR3') {
+            // Uses the metavariant's modifiers when one is chosen (SRComp pp. 17, 37-43)
+            return sr3RacialLimit(effectiveRaceKey(props.currentCharacter), attribute, exceptional);
+        }
+        const base = KarmaCosts[props.Edition]['racialLimits'][props.currentCharacter.race][attribute];
+        return { limit: base['limit'] + exceptional, max: base['max'] + exceptional };
+    }
+
     const calcIncreaseAttributeTarget = () => {
+        if (props.Edition === 'SR3') {
+            // SR3 p. 244: 2 x new rating up to the limit, 3 x new rating above it, never past the maximum
+            return sr3AttributeKarmaCost(props.currentCharacter.attributes[increaseAttributeTarget], attributeLimits(increaseAttributeTarget));
+        }
         const baseLimits = KarmaCosts[props.Edition]['racialLimits'][props.currentCharacter.race][increaseAttributeTarget];
         // Exceptional Attribute raises the Racial Modified Limit and maximum by 1
         const exceptional = exceptionalAttributeBonus(props.currentCharacter, increaseAttributeTarget);
@@ -1256,8 +759,14 @@ export default function AttributesPanel(props) {
             >
                 <Box sx={style}>
                     <p>Are you sure you want to increase {increaseAttributeTarget}?</p>
-                    <p>It will cost you {calcIncreaseAttributeTarget()} karma.</p>
-                    <Button variant="contained" color="primary" onClick={increaseAttributeConfirm}>Are you sure?</Button>
+                    {calcIncreaseAttributeTarget() === null ? (
+                        <p>{increaseAttributeTarget} is already at its Attribute Maximum ({attributeLimits(increaseAttributeTarget).max}).</p>
+                    ) : (
+                        <>
+                            <p>It will cost you {calcIncreaseAttributeTarget()} karma.</p>
+                            <Button variant="contained" color="primary" onClick={increaseAttributeConfirm}>Are you sure?</Button>
+                        </>
+                    )}
                     <hr></hr>
                     <Button onClick={handleClose}>Close</Button>
                 </Box>
@@ -1364,7 +873,7 @@ export default function AttributesPanel(props) {
                     </tr>
                     <tr>
                         <td>Reaction:</td>
-                        <td>{Math.floor((parseInt(Quickness)+parseInt(Intelligence))/2)}</td>
+                        <td>{Math.floor((parseInt(Quickness)+parseInt(props.currentCharacter.raceBonuses['Quickness'])+(edgeBonuses['Quickness'] ?? 0)+parseInt(Intelligence)+parseInt(props.currentCharacter.raceBonuses['Intelligence'])+(edgeBonuses['Intelligence'] ?? 0))/2)}</td>
                         {displayImproveAttribute('empty',false)}
                         <td>{props.currentCharacter.raceBonuses['Reaction']}</td>
                         <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Reaction'])}</td>
