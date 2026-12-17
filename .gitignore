@@ -159,4 +159,5 @@ yarn-error.log*
 
 # Scratch scripts
 add_r2_batch*.py
-em
+emAGENTS.md
+AGENTS.md
