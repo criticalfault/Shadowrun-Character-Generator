@@ -1,62 +1,231 @@
+// Firearm modifications — Cannon Companion pp. 80–84 (Firearm Customization).
+// No modification may be installed more than once on a gun. What limits a gun is
+// space (CC p. 80): one item per mount location (barrel, top, under), and the
+// total FCU used cannot exceed the frame's FCU.
+//
+// Fields:
+//   mount      mount locations the item can use; [] = no mount (Mount: None)
+//   fcu        FCU used; fcuR = true means "(r)": FCU is used only when the
+//              item is permanently built in instead of attached to a mount
+//   dp         design points; dpPerRound (Extended Clip) and dpFrameMultiplier
+//              (internal smartguns: × frame base DPV) are special costs
+//   conceal    Concealability change, from the accessory's entry in the
+//              accessory tables (SR3 pp. 281–282; CC pp. 33–35) where listed
+//   classes    frame classes allowed (omit = any); excludeClasses = not allowed
+//
+// Full-Auto and Sawed-Off Shotgun Barrel cannot be included when a gun is
+// designed (CC p. 78), so they are not offered in the Weapon Designer.
+
+export const IMAGING_TYPES = {
+  "Flashlight": { dp: 25, conceal: -1 },
+  "Gun Cam": { dp: 400, conceal: -1 },
+  "Low-light": { dp: 300, conceal: -2 },
+  "Magnification 1": { dp: 100, conceal: -1 },
+  "Magnification 2": { dp: 160, conceal: -1 },
+  "Magnification 3": { dp: 240, conceal: -1 },
+  "Thermographic": { dp: 300, conceal: -2 },
+};
+
+const SMARTGUNS = [
+  "Smartgun System (Internal)", "Smartgun System 2 (Internal)",
+  "Smartgun System (External)", "Smartgun System 2 (External)",
+];
+const RIFLE_SIZED = ["shotgun", "rifle", "mg", "cannon"];
+
 const WeaponModifications = {
-  "Custom Finish": { "Name":"Custom Finish","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"None","Tools":"Kit","Weight":0,"FCU":0,"DP":20,"IncompatibleWith":[] },
-  "Embossing/Engraving": { "Name":"Embossing/Engraving","Skill":"(Weapon) B/R","InstallTime":"14 Hours","InstallTN":4,"Mount":"None","Tools":"Kit","Weight":0,"FCU":0,"DP":20,"IncompatibleWith":[] },
-  "Gas Vent II": { "Name":"Gas Vent II","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"Barrel","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":90,"RC":2,"IncompatibleWith":["Gas Vent III","Gas Vent IV"] },
-  "Gas Vent III": { "Name":"Gas Vent III","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"Barrel","Tools":"Shop","Weight":0.75,"FCU":-0.75,"DP":140,"RC":3,"IncompatibleWith":["Gas Vent II","Gas Vent IV"] },
-  "Gas Vent IV": { "Name":"Gas Vent IV","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"Barrel","Tools":"Shop","Weight":0.75,"FCU":-1,"DP":200,"RC":4,"IncompatibleWith":["Gas Vent II","Gas Vent III"] },
-  "Safe Target System": { "Name":"Safe Target System","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"18 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":1,"FCU":-0.25,"DP":40,"IncompatibleWith":[] },
-  "Smartgun System (Internal)": { "Name":"Smartgun System (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":"frame base DPV","IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Hold-Out Pistol": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":38,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Light Pistol": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":135,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Machine Pistol": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":270,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Heavy Pistol": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":180,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Submachine Gun": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":150,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Shotgun": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":195,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Taser": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":300,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Sport Rifle": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":188,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Assault Rifle": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":338,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Sniper Rifle": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":1200,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Light Machine Gun": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":638,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Medium Machine Gun": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":1050,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Heavy Machine Gun": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":1500,"IncompatibleWith":[] },
-  "Smartgun System 2 (Internal) - Assault Cannon": { "Name":"Smartgun System 2 (Internal)","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"24 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":2100,"IncompatibleWith":[] },
-  "Smartgun System (External)": { "Name":"Smartgun System (External)","Skill":"Electronics B/R","InstallTime":"2 Hours","InstallTN":4,"Mount":"None","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":500,"IncompatibleWith":[] },
-  "Smartgun System 2 (External)": { "Name":"Smartgun System 2 (External)","Skill":"Electronics B/R","InstallTime":"2 Hours","InstallTN":4,"Mount":"None","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":750,"IncompatibleWith":[] },
-  "Voice Activation": { "Name":"Voice Activation","Skill":"Electronics B/R","InstallTime":"2 Hours","InstallTN":4,"Mount":"None","Tools":"Kit","Weight":0,"FCU":-0.25,"DP":250,"IncompatibleWith":[] },
-  "Biometric Safety": { "Name":"Biometric Safety","Skill":"Electronics B/R, (Weapon) B/R","InstallTime":"8 Hours","InstallTN":4,"Mount":"None","Tools":"Kit","Weight":0,"FCU":-0.25,"DP":250,"IncompatibleWith":[] },
-  "Bipod": { "Name":"Bipod","Skill":"(Weapon) B/R","InstallTime":"2 Hours","InstallTN":3,"Mount":"Under","Tools":"Kit","Weight":0.5,"FCU":0,"DP":30,"RC":2,"IncompatibleWith":["Tripod"] },
-  "Extended Clip": { "Name":"Extended Clip","Skill":"(Weapon) B/R","InstallTime":"4 Hours","InstallTN":4,"Mount":"None","Tools":"Kit","Weight":0.25,"FCU":0,"DP":15,"IncompatibleWith":[] },
-  "Foregrip": { "Name":"Foregrip","Skill":"(Weapon) B/R","InstallTime":"4 Hours","InstallTN":3,"Mount":"Under","Tools":"Kit","Weight":0.25,"FCU":0,"DP":15,"RC":1,"IncompatibleWith":[] },
-  "Full Auto": { "Name":"Full Auto","Skill":"(Weapon) B/R","InstallTime":"12 Hours","InstallTN":5,"Mount":"None","Tools":"Shop","Weight":0.5,"FCU":-0.5,"DP":150,"IncompatibleWith":[] },
-  "Laser Sight (Low-power)": { "Name":"Laser Sight (Low-power)","Skill":"Electronics B/R","InstallTime":"2 Hours","InstallTN":3,"Mount":"Barrel,Top,Under","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":100,"IncompatibleWith":["Laser Sight (High-power)","Laser Target Designator"] },
-  "Laser Sight (High-power)": { "Name":"Laser Sight (High-power)","Skill":"Electronics B/R","InstallTime":"4 Hours","InstallTN":4,"Mount":"Barrel,Top,Under","Tools":"Kit","Weight":0.5,"FCU":-0.5,"DP":500,"IncompatibleWith":["Laser Sight (Low-power)","Laser Target Designator"] },
-  "Laser Target Designator": { "Name":"Laser Target Designator","Skill":"Electronics B/R","InstallTime":"4 Hours","InstallTN":4,"Mount":"Barrel,Top,Under","Tools":"Kit","Weight":0.5,"FCU":-0.5,"DP":1500,"IncompatibleWith":["Laser Sight (Low-power)","Laser Sight (High-power)"] },
-  "Personalized Grip": { "Name":"Personalized Grip","Skill":"(Weapon) B/R","InstallTime":"12 Hours","InstallTN":4,"Mount":"None","Tools":"Kit","Weight":0,"FCU":0,"DP":50,"IncompatibleWith":[] },
-  "Range Finder": { "Name":"Range Finder","Skill":"Electronics B/R","InstallTime":"4 Hours","InstallTN":4,"Mount":"Top","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":200,"IncompatibleWith":[] },
-  "Underbarrel Weight": { "Name":"Underbarrel Weight","Skill":"(Weapon) B/R","InstallTime":"1 Hour","InstallTN":3,"Mount":"Under","Tools":"Kit","Weight":0.5,"FCU":0,"DP":10,"RC":1,"IncompatibleWith":[] },
-  "Remove Safety": { "Name":"Remove Safety","Skill":"(Weapon) B/R","InstallTime":"1 Hour","InstallTN":3,"Mount":"None","Tools":"Kit","Weight":0,"FCU":0.25,"DP":-10,"IncompatibleWith":[] },
-  "Remove Trigger": { "Name":"Remove Trigger","Skill":"(Weapon) B/R","InstallTime":"1 Hour","InstallTN":3,"Mount":"None","Tools":"Kit","Weight":0,"FCU":0,"DP":-5,"IncompatibleWith":[] },
-  "Tripod": { "Name":"Tripod","Skill":"(Weapon) B/R","InstallTime":"2 Hours","InstallTN":3,"Mount":"Under","Tools":"Kit","Weight":2,"FCU":0,"DP":50,"RC":4,"IncompatibleWith":["Bipod"] },
-  "Sound Suppressor": { "Name":"Sound Suppressor","Skill":"(Weapon) B/R","InstallTime":"1 Hour","InstallTN":3,"Mount":"Barrel","Tools":"Kit","Weight":0.5,"FCU":-0.5,"DP":500,"Extra":"Reduces sound signature; Concealability -2","IncompatibleWith":["Silencer"] },
-  "Ultrasound Sight": { "Name":"Ultrasound Sight","Skill":"Electronics B/R","InstallTime":"4 Hours","InstallTN":4,"Mount":"Top","Tools":"Kit","Weight":0.5,"FCU":-0.5,"DP":2000,"IncompatibleWith":[] },
-  "Silencer": { "Name":"Silencer","Skill":"(Weapon) B/R","InstallTime":"1 Hour","InstallTN":3,"Mount":"Barrel","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":200,"Extra":"Reduces sound signature; Concealability -1","IncompatibleWith":["Sound Suppressor"] },
-  "Rigid Stocks": { "Name":"Rigid Stocks","Skill":"(Weapon) B/R","InstallTime":"12 Hours","InstallTN":4,"Mount":"None","Tools":"Kit","Weight":0.5,"FCU":0,"DP":25,"RC":1,"IncompatibleWith":["Folding Stock"] },
-  "Folding Stock": { "Name":"Folding Stock","Skill":"(Weapon) B/R","InstallTime":"36 Hours","InstallTN":4,"Mount":"None","Tools":"Kit","Weight":0.5,"FCU":0,"DP":40,"RC":1,"IncompatibleWith":["Rigid Stocks"] },
-  "Shock Pads": { "Name":"Shock Pads","Skill":"(Weapon) B/R","InstallTime":"2 Hours","InstallTN":3,"Mount":"None","Tools":"Kit","Weight":2.5,"FCU":0,"DP":40,"RC":1,"IncompatibleWith":[] },
-  "Hip Pads": { "Name":"Hip Pads","Skill":"(Weapon) B/R","InstallTime":"2 Hours","InstallTN":3,"Mount":"None","Tools":"Kit","Weight":2,"FCU":0,"DP":40,"RC":1,"IncompatibleWith":[] },
-  "Sawed-Off Shotgun Barrel (Kit Installed)": { "Name":"Sawed-Off Shotgun Barrel (Kit Installed)","Skill":"Shotguns B/R","InstallTime":"2 Hours","InstallTN":3,"Mount":"Barrel","Tools":"Kit","Weight":-1,"FCU":0,"DP":8,"Concealability":2,"Extra":"+1 TN on all shots","IncompatibleWith":["Sawed-Off Shotgun Barrel (Shop Installed)","Barrel Extension","Barrel Reduction"] },
-  "Sawed-Off Shotgun Barrel (Shop Installed)": { "Name":"Sawed-Off Shotgun Barrel (Shop Installed)","Skill":"Shotguns B/R","InstallTime":"2 Hours","InstallTN":3,"Mount":"Barrel","Tools":"Shop","Weight":-1,"FCU":0,"DP":8,"Concealability":2,"IncompatibleWith":["Sawed-Off Shotgun Barrel (Kit Installed)","Barrel Extension","Barrel Reduction"] },
-  "Imaging Systems (Flashlight)": { "Name":"Imaging Systems (Flashlight)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Top,Under","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":25,"IncompatibleWith":[] },
-  "Imaging Systems (Gun Cam)": { "Name":"Imaging Systems (Gun Cam)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Top,Under","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":400,"IncompatibleWith":[] },
-  "Imaging Systems (Low-light)": { "Name":"Imaging Systems (Low-light)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Top,Under","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":300,"IncompatibleWith":[] },
-  "Imaging Systems (Magnification 1)": { "Name":"Imaging Systems (Magnification 1)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Top,Under","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":100,"IncompatibleWith":[] },
-  "Imaging Systems (Magnification 2)": { "Name":"Imaging Systems (Magnification 2)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Top,Under","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":160,"IncompatibleWith":[] },
-  "Imaging Systems (Magnification 3)": { "Name":"Imaging Systems (Magnification 3)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Top,Under","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":240,"IncompatibleWith":[] },
-  "Imaging Systems (Thermographic)": { "Name":"Imaging Systems (Thermographic)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Top,Under","Tools":"Kit","Weight":0.25,"FCU":-0.25,"DP":300,"IncompatibleWith":[] },
-  "Underbarrel Weapon (Bayonet)": { "Name":"Underbarrel Weapon (Bayonet)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Under","Tools":"Kit","Weight":0.75,"FCU":-0.25,"DP":10,"IncompatibleWith":["Underbarrel Weapon (Flamethrower)","Underbarrel Weapon (Grenade Launcher)","Underbarrel Weapon (Gapple Gun)"] },
-  "Underbarrel Weapon (Gapple Gun)": { "Name":"Underbarrel Weapon (Gapple Gun)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Under","Tools":"Kit","Weight":2,"FCU":-0.25,"DP":100,"IncompatibleWith":["Underbarrel Weapon (Flamethrower)","Underbarrel Weapon (Grenade Launcher)","Underbarrel Weapon (Bayonet)"] },
-  "Underbarrel Weapon (Grenade Launcher)": { "Name":"Underbarrel Weapon (Grenade Launcher)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Under","Tools":"Kit","Weight":2,"FCU":-0.25,"DP":360,"IncompatibleWith":["Underbarrel Weapon (Flamethrower)","Underbarrel Weapon (Gapple Gun)","Underbarrel Weapon (Bayonet)"] },
-  "Underbarrel Weapon (Flamethrower)": { "Name":"Underbarrel Weapon (Flamethrower)","Skill":"(Weapon) B/R","InstallTime":"24 Hours","InstallTN":4,"Mount":"Under","Tools":"Kit","Weight":0,"FCU":-0.25,"DP":240,"IncompatibleWith":["Underbarrel Weapon (Grenade Launcher)","Underbarrel Weapon (Gapple Gun)","Underbarrel Weapon (Bayonet)"] }
+  // ── Cosmetic (CC p. 80) ──
+  "Custom Finish": {
+    category: "Cosmetic", skill: "(Weapon) B/R", tn: 4, hours: 24, mount: [],
+    tools: "Kit (Shop for gold/silver/nickel/chrome frame)", weight: 0, fcu: 0, dp: 20,
+    incompatibleOptions: ["Ceramic Components"], page: "CC p. 80",
+  },
+  "Embossing/Engraving": {
+    category: "Cosmetic", skill: "(Weapon) B/R", tn: 4, hours: 12, mount: [],
+    tools: "Kit", weight: 0, fcu: 0, dp: 20, page: "CC p. 80",
+  },
+
+  // ── Internal accessories (CC pp. 80–81) ──
+  "Gas Vent II": {
+    category: "Internal", skill: "(Weapon) B/R", tn: 5, hours: 24, mount: ["Barrel"],
+    tools: "Shop", weight: 0.5, fcu: -0.5, dp: 90, rc: 2, conceal: -1, page: "CC p. 80; SR3 p. 280",
+  },
+  "Gas Vent III": {
+    category: "Internal", skill: "(Weapon) B/R", tn: 5, hours: 24, mount: ["Barrel"],
+    tools: "Shop", weight: 0.75, fcu: -0.75, dp: 140, rc: 3, conceal: -2, page: "CC p. 80; SR3 p. 280",
+  },
+  "Gas Vent IV": {
+    category: "Internal", skill: "(Weapon) B/R", tn: 5, hours: 24, mount: ["Barrel"],
+    tools: "Shop", weight: 0.75, fcu: -1, dp: 200, rc: 4, conceal: -2, page: "CC pp. 34, 80",
+    note: "Cannot be removed once installed.",
+  },
+  "Safe Target System": {
+    category: "Internal", skill: "Electronics B/R, (Weapon) B/R", tn: 5, hours: 18, mount: [],
+    tools: "Shop", weight: 1, fcu: -0.25, dp: 40, conceal: -1, page: "CC pp. 33, 81",
+  },
+  "Secondary Weapon": {
+    category: "Internal", skill: "(Weapon) B/R", tn: 8, hours: 48, mount: [],
+    tools: "Shop", weight: 0.5, fcu: -0.75, dp: 450, requiresMods: ["Biometric Safety"], page: "CC p. 81",
+    note: "Handle spikes (6M), electroshock (6S Stun) or chemical release (1 dose, 1 m). Resisted with Body only.",
+  },
+  "Smartgun System (Internal)": {
+    category: "Internal", skill: "Electronics B/R, (Weapon) B/R", tn: 5, hours: 24, mount: [],
+    tools: "Shop", weight: 0.5, fcu: -0.5, dpFrameMultiplier: 1, page: "CC p. 81",
+    incompatibleWith: ["Smartgun System 2 (Internal)"],
+    note: "–2 TN with smart goggles or smartlink. DP = frame's base DPV.",
+  },
+  "Smartgun System 2 (Internal)": {
+    category: "Internal", skill: "Electronics B/R, (Weapon) B/R", tn: 5, hours: 24, mount: [],
+    tools: "Shop", weight: 0.25, fcu: -0.5, dpFrameMultiplier: 1.5, page: "CC p. 81; M&M p. 31",
+    incompatibleWith: ["Smartgun System (Internal)"],
+    note: "Smartlink-2. DP = 1.5 × frame's base DPV.",
+  },
+  "Voice Activation": {
+    category: "Internal", skill: "Electronics B/R", tn: 6, hours: 24, mount: [],
+    tools: "Shop", weight: 0.1, fcu: -0.25, dp: 50,
+    requiresAnyMods: ["Smartgun System (Internal)", "Smartgun System 2 (Internal)"], page: "CC p. 81",
+    note: "Effects at gamemaster's discretion.",
+  },
+
+  // ── Physical (CC pp. 81–84) ──
+  "Biometric Safety": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 6, hours: 24, mount: [],
+    tools: "Shop", weight: 0.1, fcu: -0.25, dp: 450, page: "CC pp. 32, 81",
+  },
+  "Bipod": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 3, hours: 8, mount: ["Under"],
+    tools: "Kit", weight: 2, fcu: 0, dp: 80, rc: 2, excludeClasses: ["smg"], page: "CC p. 81",
+    note: "RC only when extended (Simple Action).",
+  },
+  "Extended Clip": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 3, hours: 8, mount: [],
+    tools: "Shop", weight: 0, fcu: 0, dpPerRound: 2, requiresLoad: "c", maxClipRounds: 50, page: "CC p. 81",
+    note: "+2 DP per round added (per clip). Clip guns max 50 rounds.",
+  },
+  "Foregrip": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 3, hours: 36, mount: ["Under"],
+    tools: "Kit", weight: 0.5, fcu: 0, dp: 50, rc: 1, conceal: -1,
+    allowedFrames: ["Submachine Gun", "Assault Rifle", "Shotgun"], page: "CC pp. 34, 81",
+    note: "RC when used two-handed.",
+  },
+  "Imaging System": {
+    category: "Physical", skill: "Electronics B/R", tn: 4, hours: 24, mount: ["Top", "Under"],
+    tools: "Kit", weight: 0.25, fcu: -0.25, fcuR: true, imaging: true, maxTypes: 3,
+    incompatibleWith: [...SMARTGUNS, "Range Finder"], page: "CC pp. 34, 82",
+    note: "Up to three imaging types can be combined into one scope (add their DP and FCU); installed as one item.",
+  },
+  "Laser Sight (Low-power)": {
+    category: "Physical", skill: "Electronics B/R", tn: 4, hours: 24, mount: ["Top", "Under"],
+    tools: "Kit", weight: 0.25, fcu: -0.25, fcuR: true, dp: 100, conceal: -1,
+    incompatibleWith: [...SMARTGUNS, "Laser Sight (High-power)"], page: "CC p. 82; SR3 p. 281",
+    note: "–1 TN.",
+  },
+  "Laser Sight (High-power)": {
+    category: "Physical", skill: "Electronics B/R", tn: 4, hours: 24, mount: ["Top", "Under"],
+    tools: "Kit", weight: 0.25, fcu: -0.25, fcuR: true, dp: 280, conceal: -1,
+    incompatibleWith: [...SMARTGUNS, "Laser Sight (Low-power)"], page: "CC pp. 35, 82",
+    note: "–1 TN; extended range.",
+  },
+  "Laser Target Designator": {
+    category: "Physical", skill: "Electronics B/R", tn: 4, hours: 48, mount: ["Top", "Under"],
+    tools: "Kit", weight: 0.5, fcu: -0.25, fcuR: true, dp: 740, conceal: -2, page: "CC pp. 35, 82",
+    note: "Marks targets for seeker munitions; smoke modifiers doubled.",
+  },
+  "Personalized Grip": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 5, hours: 24, mount: [],
+    tools: "Kit", weight: 0, fcu: 0, dp: 25, page: "CC p. 82",
+    note: "–1 recoil modifier for the designated user only.",
+  },
+  "Range Finder": {
+    category: "Physical", skill: "Electronics B/R", tn: 4, hours: 24, mount: ["Top", "Under"],
+    tools: "Kit", weight: 0.1, fcu: -0.25, fcuR: true, dp: 30,
+    requiresAnyMods: SMARTGUNS, incompatibleWith: ["Imaging System"], page: "CC pp. 33, 82",
+    note: "Feeds range data through a smartgun link.",
+  },
+  "Remove Safety": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 5, hours: 18, mount: [],
+    tools: "Kit", weight: 0, fcu: 0, dp: 30, page: "CC p. 82",
+    note: "May fire in surprise situations; may discharge if struck (GM).",
+  },
+  "Remove Trigger": {
+    category: "Physical", skill: "Electronics B/R", tn: 5, hours: 24, mount: [],
+    tools: "Shop", weight: 0, fcu: -0.5, fcuR: true, dp: 50,
+    requiresAnyMods: SMARTGUNS, page: "CC p. 82",
+    note: "Fires only through a smartlink.",
+  },
+  "Shock Pads": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 3, hours: 2, mount: [],
+    tools: "Kit", weight: 2.5, fcu: 0, dp: 40, rc: 1, classes: RIFLE_SIZED, page: "CC p. 83",
+  },
+  "Hip Pads": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 3, hours: 2, mount: [],
+    tools: "Kit", weight: 2, fcu: 0, dp: 40, rc: 1, conceal: -4, classes: ["mg", "cannon"], page: "CC pp. 34, 83",
+    note: "For trolls and others large enough to carry heavy weapons.",
+  },
+  "Silencer": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 24, mount: ["Barrel"],
+    tools: "Kit", weight: 0.2, fcu: -0.25, fcuR: true, dp: 100, conceal: -2,
+    requiresModes: ["SS", "SA"], excludeLoads: ["cy"], excludeClasses: ["smg", "shotgun"],
+    incompatibleWith: ["Sound Suppressor"], page: "CC p. 83; SR3 pp. 278–279, 281",
+    note: "SS and SA modes only.",
+  },
+  "Sound Suppressor": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 24, mount: ["Barrel"],
+    tools: "Kit", weight: 0.5, fcu: -0.25, fcuR: true, dp: 150, conceal: -2,
+    requiresModes: ["BF", "FA"], excludeClasses: ["shotgun"],
+    incompatibleWith: ["Silencer"], page: "CC p. 83; SR3 pp. 279, 281",
+    note: "BF and FA modes only.",
+  },
+  "Smartgun System (External)": {
+    category: "Physical", skill: "Electronics B/R", tn: 4, hours: 2, mount: ["Top", "Under"],
+    tools: "Kit", weight: 1, fcu: -0.25, fcuR: true, dp: 120, conceal: -2,
+    incompatibleWith: ["Smartgun System 2 (External)"], page: "CC p. 83; SR3 p. 282",
+  },
+  "Smartgun System 2 (External)": {
+    category: "Physical", skill: "Electronics B/R", tn: 4, hours: 2, mount: ["Top", "Under"],
+    tools: "Kit", weight: 0.75, fcu: -0.25, fcuR: true, dp: 160, conceal: -2,
+    incompatibleWith: ["Smartgun System (External)"], page: "CC p. 83",
+  },
+  "Stock (Rigid)": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 36, mount: [],
+    tools: "Kit", weight: 0.5, fcu: 0, dp: 40, rc: 1, conceal: -1, classes: ["pistol", "smg", "taser"],
+    incompatibleWith: ["Stock (Folding)"], page: "CC pp. 34, 83",
+  },
+  "Stock (Folding)": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 36, mount: [],
+    tools: "Kit", weight: 0.5, fcu: 0, dp: 40, rc: 1, conceal: -1, classes: ["pistol", "smg", "taser"],
+    incompatibleWith: ["Stock (Rigid)"], page: "CC pp. 34, 83",
+    note: "RC and –1 Concealability only when unfolded.",
+  },
+  "Tripod": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 3, hours: 12, mount: ["Under"],
+    tools: "Kit", weight: 8, fcu: 0, dp: 120, rc: 6, classes: ["mg", "cannon"], page: "CC p. 83",
+    note: "Cannot be concealed. Simple Action to set up; fire prone or sitting.",
+  },
+  "Ultrasound Sight": {
+    category: "Physical", skill: "Electronics B/R", tn: 4, hours: 24, mount: ["Top", "Under"],
+    tools: "Kit", weight: 0.25, fcu: -0.25, fcuR: true, dp: 260, conceal: -2, page: "CC p. 83; SR3 p. 282",
+    note: "Halves visibility/lighting modifiers (round up).",
+  },
+  "Underbarrel Weapon (Bayonet)": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 24, mount: ["Under"],
+    tools: "Kit", weight: 0.75, fcu: -0.25, fcuR: true, dp: 10, conceal: -1, classes: RIFLE_SIZED, page: "CC pp. 33, 84",
+  },
+  "Underbarrel Weapon (Grapple Gun)": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 24, mount: ["Under"],
+    tools: "Kit", weight: 2, fcu: -0.25, fcuR: true, dp: 100, conceal: -1, classes: RIFLE_SIZED, page: "CC pp. 33, 84",
+  },
+  "Underbarrel Weapon (Grenade Launcher)": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 24, mount: ["Under"],
+    tools: "Kit", weight: 2, fcu: -0.25, fcuR: true, dp: 360, classes: RIFLE_SIZED, page: "CC p. 84; SR3 p. 279",
+  },
+  "Underbarrel Weapon (Flamethrower)": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 24, mount: ["Under"],
+    tools: "Kit", weight: 0, fcu: -0.25, fcuR: true, dp: 240, classes: RIFLE_SIZED, page: "CC pp. 30, 84",
+  },
+  "Underbarrel Weight": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 24, mount: ["Under"],
+    tools: "Kit", weight: 1, fcu: -0.25, fcuR: true, dp: 25, rc: 1, conceal: -1, page: "CC pp. 34, 84",
+  },
 };
 
 export default WeaponModifications;

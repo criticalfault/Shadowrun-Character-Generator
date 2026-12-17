@@ -407,7 +407,7 @@ export default function BasicTabs() {
 
     // Custom designed weapons
     (Character.customWeapons ?? []).forEach(function (w) {
-      tempCashSpent += w.estimatedCost ?? w.finalCost ?? 0;
+      tempCashSpent += w.estimatedCost ?? w.finalCost ?? w.stats?.finalCost ?? 0;
     });
 
     // Custom designed cyberdecks (VR2)
