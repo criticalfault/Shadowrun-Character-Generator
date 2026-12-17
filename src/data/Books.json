@@ -21,7 +21,8 @@
     },
     "cus":{
         "name":"Custom Gear",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     },
     "ct":{
         "name":"CyberTechnology",
@@ -70,7 +71,8 @@
     },
     "sr1":{
         "name":"Shadowrun 1st",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     },
     "sr2":{
         "name":"Shadowrun 2nd",
@@ -200,43 +202,53 @@
     },
     "cb1":{
         "name":"Chrome Book 1 (conversion)",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     },
     "cb2":{
         "name":"Chrome Book 2 (conversion)",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     },
     "cb3":{
         "name":"Chrome Book 3 (conversion)",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     },
     "cb4":{
         "name":"Chrome Book 4 (conversion)",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     },
     "cp":{
         "name":"Cyberpunk 2020 (conversion)",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     },
     "nagee":{
         "name":"Neo-Anarchist Guide to Everything Else (Collected)",
-        "loadByDefault":true
+        "loadByDefault":false,
+        "edition":"both"
     },
     "nagee7":{
         "name":"Neo-Anarchist Guide to Everything Else (Issue 7)",
-        "loadByDefault":true
+        "loadByDefault":false,
+        "edition":"both"
     },
     "nagee8":{
         "name":"Neo-Anarchist Guide to Everything Else (Issue 8)",
-        "loadByDefault":true
+        "loadByDefault":false,
+        "edition":"both"
     },
     "nagee9":{
         "name":"Neo-Anarchist Guide to Everything Else (Issue 9)",
-        "loadByDefault":true
+        "loadByDefault":false,
+        "edition":"both"
     },
     "pw":{
         "name":"Plastic Warriors",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     },
     "n/sl":{
         "name":"NERPS: ShadowLore",
@@ -245,14 +257,17 @@
     },
     "adh":{
         "name":"Adept's Handybook",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     },
     "bjf":{
         "name":"Blackjack's Firearms",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     },
     "ray":{
         "name":"Raygun's Firearms",
-        "loadByDefault":false
+        "loadByDefault":false,
+        "edition":"both"
     }
 }

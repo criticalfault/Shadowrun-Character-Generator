@@ -1,12 +1,7 @@
 ﻿import React, { useState } from 'react';
 import FilteredMenuItem from './FilteredMenuItem';
-import AllBooks from '../data/Books.json';
 
-const wrongEdition = (bookCode, edition) => {
-  if (!bookCode) return false;
-  const b = AllBooks[bookCode];
-  return b?.edition && b.edition !== edition;
-};
+import { isWrongEdition as wrongEdition } from '../utils/editions';
 import SearchableSelect from './SearchableSelect';
 import Button from '@mui/material/Button';
 import TextField from '@mui/material/TextField';

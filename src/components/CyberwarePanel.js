@@ -1,13 +1,8 @@
 ﻿import React, { useState, useEffect } from 'react';
 import { needsDescription, applyDescription, makeUid } from '../utils/chipware';
 import FilteredMenuItem from './FilteredMenuItem';
-import AllBooks from '../data/Books.json';
 
-const wrongEdition = (bookCode, edition) => {
-  if (!bookCode) return false;
-  const b = AllBooks[bookCode];
-  return b?.edition && b.edition !== edition;
-};
+import { isWrongEdition as wrongEdition } from '../utils/editions';
 import SearchableSelect from './SearchableSelect';
 import BiowareEffects from './BiowareEffects';
 import { MAX_BIO_INDEX } from '../utils/bioware';
@@ -429,7 +424,10 @@ const handleCyberOrBioChange = (event) => {
     <hr></hr>
     <h3>Bioware</h3>
     <Box sx={{ width: '100%' }}>Body Index / Essence Index: {BodyIndexPointsSpent}/{parseFloat(props.Essence-EssencePointsSpent+3).toFixed(2)}</Box>
-    <BiowareEffects showIndex={false} character={{ bioware: SelectedBioware, cyberware: props.Cyberware, powers: props.Powers }} />
+    {/* Bioware stress and drawbacks follow Man & Machine (SR3). */}
+    {props.Edition === 'SR3' && (
+      <BiowareEffects showIndex={false} character={{ bioware: SelectedBioware, cyberware: props.Cyberware, powers: props.Powers }} />
+    )}
     {BiowareError && <Box sx={{ color: '#a00', fontWeight: 700 }}>{BiowareError}</Box>}
     <br></br>
     <FormControl style={{'width':'200px'}}>

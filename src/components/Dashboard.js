@@ -7,6 +7,7 @@ import PriorityPanel from "./PriorityPanel";
 import PointBuyPanel from "./PointBuyPanel";
 import EdgesFlawsPanel from "./EdgesFlawsPanel";
 import IdentityPanel from "./IdentityPanel";
+import { hasEditionPicks } from "../utils/editions";
 import AttributesPanel from "./AttributesPanel";
 import SR2SkillsPanel from "./SR2SkillsPanel";
 import SR3SkillsPanel from "./SR3SkillsPanel";
@@ -419,6 +420,8 @@ export default function BasicTabs() {
   }, [Character]);
 
   const handleChangeEdition = (edition) => {
+    // SR2 and SR3 picks don't carry over; the Identity tab locks the switch.
+    if (edition !== Edition && hasEditionPicks(Character)) return;
     setEdition(edition);
     setCharacter((prevCharacter) => ({ ...prevCharacter, Edition:edition }));
     trackEditionChanged(edition);
@@ -490,6 +493,11 @@ export default function BasicTabs() {
   };
 
   const tabNames = ['Identity','Priorities','Edges & Flaws','Attributes','Skills','Magic/Otaku','Cyberware','Gear','Decking','Vehicles','Contacts','Karma','Sheet','Vehicle Designer','Weapon Designer'];
+  // Edges & Flaws data is SR3 (Shadowrun Companion, SR3 edition). SR2 characters
+  // only see the tab if they already have edges or flaws, so they can remove them.
+  const showEdgesFlaws =
+    Edition === "SR3" || (Character.edges?.length ?? 0) + (Character.flaws?.length ?? 0) > 0;
+
   const handleChange = (event, newValue) => {
     setValue(newValue);
     trackTabChanged(tabNames[newValue] ?? `Tab ${newValue}`);
@@ -734,30 +742,32 @@ export default function BasicTabs() {
             scrollButtons="auto"
             allowScrollButtonsMobile
           >
-            <Tab label="Identity" {...a11yProps(0)} />
+            <Tab label="Identity" value={0} {...a11yProps(0)} />
             {(Character.cgmethod === 'priorities') ? 
-            <Tab label="Priorities" {...a11yProps(1)} />
+            <Tab label="Priorities" value={1} {...a11yProps(1)} />
             :
-             <Tab label="Point Buy" {...a11yProps(1)} />
+             <Tab label="Point Buy" value={1} {...a11yProps(1)} />
             }
-            <Tab label="Edges &amp; Flaws" {...a11yProps(2)} />
-            <Tab label="Attributes" {...a11yProps(3)} />
-            <Tab label="Skills" {...a11yProps(4)} />
+            {showEdgesFlaws && (
+              <Tab label={Edition === "SR3" ? "Edges & Flaws" : "Edges & Flaws (SR3 rules)"} value={2} {...a11yProps(2)} />
+            )}
+            <Tab label="Attributes" value={3} {...a11yProps(3)} />
+            <Tab label="Skills" value={4} {...a11yProps(4)} />
 
             {(Character.isOtaku) ?
-            <Tab label="Otaku" {...a11yProps(5)} />
+            <Tab label="Otaku" value={5} {...a11yProps(5)} />
             :
-            <Tab label="Magic" {...a11yProps(5)} /> }
+            <Tab label="Magic" value={5} {...a11yProps(5)} /> }
 
-            <Tab label="Cyberware" {...a11yProps(6)} />
-            <Tab label="Gear" {...a11yProps(7)} />
-            <Tab label="Decking" {...a11yProps(8)} />
-            <Tab label="Vehicles" {...a11yProps(9)} />
-            <Tab label="Contacts" {...a11yProps(10)} />
-            <Tab label="Karma" {...a11yProps(11)} />
-            <Tab label="Sheet Display" {...a11yProps(12)} />
+            <Tab label="Cyberware" value={6} {...a11yProps(6)} />
+            <Tab label="Gear" value={7} {...a11yProps(7)} />
+            <Tab label="Decking" value={8} {...a11yProps(8)} />
+            <Tab label="Vehicles" value={9} {...a11yProps(9)} />
+            <Tab label="Contacts" value={10} {...a11yProps(10)} />
+            <Tab label="Karma" value={11} {...a11yProps(11)} />
+            <Tab label="Sheet Display" value={12} {...a11yProps(12)} />
             {Character.characterTabs?.VehicleDesigner && <Tab label="Vehicle Designer" value={13} {...a11yProps(13)} />}
-            {Character.characterTabs?.WeaponDesigner && <Tab label="Weapon Designer" value={14} {...a11yProps(14)} />}
+            {Character.characterTabs?.WeaponDesigner && Edition === "SR3" && <Tab label="Weapon Designer" value={14} {...a11yProps(14)} />}
             {Character.characterTabs?.CyberdeckDesigner && <Tab label="Cyberdeck Designer" value={15} {...a11yProps(15)} />}
             {Character.characterTabs?.ProgrammingCalculator && <Tab label="Programming" value={16} {...a11yProps(16)} />}
           </Tabs>
@@ -847,6 +857,7 @@ export default function BasicTabs() {
         }
         </CustomTabPanel>
 
+        {showEdgesFlaws && (
         <CustomTabPanel value={value} index={2}>
           <EdgesFlawsPanel
             edges={Character.edges ?? []}
@@ -856,6 +867,7 @@ export default function BasicTabs() {
             onChangeFlaws={(flaws) => setCharacter({ ...Character, flaws })}
           />
         </CustomTabPanel>
+        )}
 
         <CustomTabPanel value={value} index={3}>
           <AttributesPanel
