@@ -24,7 +24,7 @@ const ModdedValue = ({ base, modified, lowerIsBetter = false }) => {
   );
 };
 
-const VehicleCard = ({ vehicle, index, onChange }) => {
+const VehicleCard = ({ vehicle, index, onChange, onUpdate }) => {
   const mods = vehicle.vehicleMods || [];
   const applied = applyVehicleMods(vehicle, mods);
 
@@ -76,7 +76,7 @@ const VehicleCard = ({ vehicle, index, onChange }) => {
         </div>
       )}
 
-      <MountedWeaponsBlock vehicle={vehicle} />
+      <MountedWeaponsBlock vehicle={vehicle} onChange={onUpdate ? (updated) => onUpdate(index, updated) : undefined} />
 
       {/* Notes */}
       {vehicle.Notes && (
@@ -111,13 +111,17 @@ const VehiclesTable = ({ vehicles, onChangeVehicles }) => {
     onChangeVehicles(updated);
   };
 
+  const handleUpdate = onChangeVehicles
+    ? (index, updated) => onChangeVehicles(vehicles.map((x, i) => (i === index ? updated : x)))
+    : undefined;
+
   return (
     <Grid size={12}>
       <SRSection title="Vehicles">
         <div style={{ padding: '0 0 4px 0' }}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(440px, 1fr))', gap: 12, padding: '0 0 4px 0' }}>
             {vehicles.map((vehicle, index) => (
-              <VehicleCard key={vehicle.name + index} vehicle={vehicle} index={index} onChange={handleDamageChange} />
+              <VehicleCard key={vehicle.name + index} vehicle={vehicle} index={index} onChange={handleDamageChange} onUpdate={handleUpdate} />
             ))}
           </div>
         </div>

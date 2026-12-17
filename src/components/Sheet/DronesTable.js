@@ -24,7 +24,7 @@ const ModdedValue = ({ base, modified, lowerIsBetter = false }) => {
   );
 };
 
-const DroneCard = ({ drone, index, onChange }) => {
+const DroneCard = ({ drone, index, onChange, onUpdate }) => {
   const mods = drone.vehicleMods || [];
   const applied = applyVehicleMods(drone, mods);
 
@@ -76,7 +76,7 @@ const DroneCard = ({ drone, index, onChange }) => {
         </div>
       )}
 
-      <MountedWeaponsBlock vehicle={drone} />
+      <MountedWeaponsBlock vehicle={drone} onChange={onUpdate ? (updated) => onUpdate(index, updated) : undefined} />
 
       {/* Notes */}
       {drone.Notes && (
@@ -111,13 +111,17 @@ const DronesTable = ({ drones, onChangeDrones }) => {
     onChangeDrones(updated);
   };
 
+  const handleUpdate = onChangeDrones
+    ? (index, updated) => onChangeDrones(drones.map((x, i) => (i === index ? updated : x)))
+    : undefined;
+
   return (
     <Grid size={12}>
       <SRSection title="Drones">
         <div style={{ padding: '0 0 4px 0' }}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(400px, 1fr))', gap: 12, padding: '0 0 4px 0' }}>
             {drones.map((drone, index) => (
-              <DroneCard key={drone.name + index} drone={drone} index={index} onChange={handleDamageChange} />
+              <DroneCard key={drone.name + index} drone={drone} index={index} onChange={handleDamageChange} onUpdate={handleUpdate} />
             ))}
           </div>
         </div>
