@@ -21,6 +21,7 @@ import DeckingPanel from "./DeckingPanel";
 import VehiclesPanel from "./VehiclesPanel";
 import VehicleDesigner from "./VehicleDesigner";
 import WeaponDesigner from "./WeaponDesigner";
+import { applyWeaponMods } from "./WeaponModsModal";
 import CyberdeckDesigner from "./CyberdeckDesigner";
 import ProgrammingCalculator from "./ProgrammingCalculator";
 import SR2ProgrammingCalculator from "./SR2ProgrammingCalculator";
@@ -316,6 +317,8 @@ export default function BasicTabs() {
     Character.gear.forEach(function (gear) {
       let amount = gear.Amount ?? 1;
       tempCashSpent += parseFloat(gear.Cost * amount);
+      // Firearm modifications (CC p. 80): DP × 8 nuyen
+      if (gear.weaponMods?.length) tempCashSpent += applyWeaponMods(gear, gear.weaponMods).cost;
     });
 
     Character.decks.forEach(function (deck) {

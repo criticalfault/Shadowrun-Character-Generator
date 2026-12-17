@@ -1,8 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import {
   Box, Typography, TextField, Button, Chip, Divider, Tooltip, Alert, Paper, Grid,
-  FormControl, InputLabel, Select, MenuItem, Checkbox, FormControlLabel, IconButton,
-  Table, TableBody, TableCell, TableRow,
+  FormControl, InputLabel, Select, MenuItem, Checkbox, IconButton,
 } from '@mui/material';
 import AddIcon from '@mui/icons-material/Add';
 import RemoveIcon from '@mui/icons-material/Remove';
@@ -10,14 +9,11 @@ import SaveIcon from '@mui/icons-material/Save';
 import DownloadIcon from '@mui/icons-material/Download';
 import UploadIcon from '@mui/icons-material/Upload';
 import weaponFrames from '../data/SR3/WeaponFrames';
-import WeaponModifications, { IMAGING_TYPES } from '../data/SR3/WeaponModifications';
+import WeaponModsEditor from './WeaponModsEditor';
 import WeaponOptions, { AMMO_LOADING, AMMO_LOAD_LABELS, FIRING_MODE_COSTS } from '../data/SR3/WeaponOptions';
 import {
-  computeWeaponDesign, emptyDesign, optionCap, optionBlockReason, modBlockReason,
-  newModEntry, freeMountsFor, DAMAGE_LEVELS,
+  computeWeaponDesign, emptyDesign, optionCap, optionBlockReason, DAMAGE_LEVELS,
 } from '../utils/weaponDesign';
-
-const MOD_CATEGORIES = ['Cosmetic', 'Internal', 'Physical'];
 
 function fmt(n) {
   return `${n > 0 ? '+' : ''}${n}`;
@@ -31,21 +27,6 @@ function optionSummary(opt) {
     opt.conceal ? `Conceal ${fmt(opt.conceal)}` : null,
     opt.rc ? `RC ${fmt(opt.rc)}` : null,
     opt.power ? `Power ${fmt(opt.power)}` : null,
-  ].filter(Boolean).join(' · ');
-}
-
-function modSummary(frame, mod) {
-  let dp;
-  if (mod.dpFrameMultiplier) dp = `DP ${fmt(frame.DPV * mod.dpFrameMultiplier)}`;
-  else if (mod.dpPerRound) dp = `DP +${mod.dpPerRound}/round`;
-  else if (mod.imaging) dp = 'DP by type';
-  else dp = mod.dp != null ? `DP ${fmt(mod.dp)}` : null;
-  return [
-    dp,
-    mod.fcu ? `FCU ${fmt(mod.fcu)}${mod.fcuR ? ' (r)' : ''}` : null,
-    mod.rc ? `RC +${mod.rc}` : null,
-    mod.conceal ? `Conceal ${fmt(mod.conceal)}` : null,
-    `Mount: ${mod.mount.length ? mod.mount.join('/') : 'None'}`,
   ].filter(Boolean).join(' · ');
 }
 
@@ -101,98 +82,10 @@ function OptionRow({ frame, design, name, onSetLevel, onSetMetatype }) {
   );
 }
 
-function InstalledModRow({ frame, design, entry, index, onChange, onRemove }) {
-  const mod = WeaponModifications[entry.key];
-  const freeMounts = freeMountsFor(frame, design, entry.key, index);
-  const mountChoices = [...new Set([...(entry.mount ? [entry.mount] : []), ...freeMounts])];
-  const canAttach = mod.mount.length > 0;
-
-  return (
-    <TableRow>
-      <TableCell sx={{ fontWeight: 'bold', verticalAlign: 'top' }}>
-        {entry.key}
-        <Typography variant="caption" color="text.secondary" display="block">{modSummary(frame, mod)}</Typography>
-      </TableCell>
-      <TableCell sx={{ verticalAlign: 'top' }}>
-        <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, alignItems: 'center' }}>
-          {canAttach && (
-            <FormControl size="small" sx={{ minWidth: 120 }} disabled={!!entry.builtIn}>
-              <InputLabel shrink>Mount</InputLabel>
-              <Select
-                label="Mount"
-                value={entry.builtIn ? '' : (entry.mount ?? '')}
-                onChange={(e) => onChange(index, { ...entry, mount: e.target.value })}
-              >
-                {mountChoices.length === 0 && <MenuItem value="" disabled>No free mount</MenuItem>}
-                {mountChoices.map((m) => <MenuItem key={m} value={m}>{m}</MenuItem>)}
-              </Select>
-            </FormControl>
-          )}
-          {mod.fcuR && canAttach && (
-            <Tooltip title="(r): uses FCU only when permanently built in rather than attached to a mount (CC p. 80)">
-              <FormControlLabel
-                control={
-                  <Checkbox
-                    size="small"
-                    checked={!!entry.builtIn}
-                    onChange={(e) => onChange(index, e.target.checked
-                      ? { ...entry, builtIn: true, mount: undefined }
-                      : { ...entry, builtIn: false, mount: freeMounts[0] })}
-                  />
-                }
-                label={<Typography variant="body2">Built in</Typography>}
-              />
-            </Tooltip>
-          )}
-          {mod.fcuR && !canAttach && (
-            <Chip size="small" label="Built in (uses FCU)" variant="outlined" />
-          )}
-          {mod.dpPerRound && (
-            <TextField
-              size="small" type="number" label="Rounds added per clip" sx={{ width: 170 }}
-              inputProps={{ min: 1, max: mod.maxClipRounds }}
-              value={entry.rounds ?? 1}
-              onChange={(e) => onChange(index, { ...entry, rounds: Math.max(0, parseInt(e.target.value || '0', 10)) })}
-            />
-          )}
-          {mod.imaging && (
-            <FormControl size="small" sx={{ minWidth: 240 }}>
-              <InputLabel shrink>Imaging types (up to {mod.maxTypes})</InputLabel>
-              <Select
-                multiple
-                label={`Imaging types (up to ${mod.maxTypes})`}
-                value={entry.types ?? []}
-                onChange={(e) => {
-                  const types = e.target.value.slice(0, mod.maxTypes);
-                  onChange(index, { ...entry, types });
-                }}
-                renderValue={(v) => v.join(' + ')}
-              >
-                {Object.entries(IMAGING_TYPES).map(([t, d]) => (
-                  <MenuItem key={t} value={t}>
-                    <Checkbox size="small" checked={(entry.types ?? []).includes(t)} />
-                    {t} (DP +{d.dp})
-                  </MenuItem>
-                ))}
-              </Select>
-            </FormControl>
-          )}
-        </Box>
-        {mod.note && <Typography variant="caption" color="text.secondary" display="block" sx={{ mt: 0.5 }}>{mod.note}</Typography>}
-      </TableCell>
-      <TableCell align="right" sx={{ verticalAlign: 'top' }}>
-        <Button size="small" color="error" onClick={() => onRemove(index)}>Remove</Button>
-      </TableCell>
-    </TableRow>
-  );
-}
-
 export default function WeaponDesigner({ edition = 'SR3', onSave }) {
   const [weaponName, setWeaponName] = useState('Custom Weapon');
   const [frameKey, setFrameKey] = useState('Heavy Pistol');
   const [design, setDesign] = useState(emptyDesign());
-  const [modSearch, setModSearch] = useState('');
-  const [addMessage, setAddMessage] = useState(null);
 
   const frame = weaponFrames[frameKey];
   const stats = useMemo(() => computeWeaponDesign(frameKey, design), [frameKey, design]);
@@ -200,7 +93,6 @@ export default function WeaponDesigner({ edition = 'SR3', onSave }) {
   const onFrameChange = (e) => {
     setFrameKey(e.target.value);
     setDesign(emptyDesign());
-    setAddMessage(null);
   };
 
   const setLevel = (name, lvl) => {
@@ -210,16 +102,6 @@ export default function WeaponDesigner({ edition = 'SR3', onSave }) {
       return { ...d, options };
     });
   };
-
-  const addMod = (key) => {
-    const { entry, reason } = newModEntry(frame, design, key);
-    if (!entry) { setAddMessage(`${key}: ${reason}`); return; }
-    setAddMessage(null);
-    setDesign((d) => ({ ...d, mods: [...d.mods, entry] }));
-  };
-
-  const changeMod = (index, entry) => setDesign((d) => ({ ...d, mods: d.mods.map((m, i) => (i === index ? entry : m)) }));
-  const removeMod = (index) => setDesign((d) => ({ ...d, mods: d.mods.filter((_, i) => i !== index) }));
 
   const buildSave = () => ({ version: 2, weaponName, frameKey, design, stats, finalCost: stats.finalCost });
 
@@ -265,8 +147,6 @@ export default function WeaponDesigner({ edition = 'SR3', onSave }) {
   const ammoLoadOptions = frame.AmmoLoading ?? [];
   const firingModeOptions = frame.FiringModes ?? [];
   const optionNames = Object.keys(frame.Options ?? {}).sort();
-  const modKeys = Object.keys(WeaponModifications).filter((k) =>
-    modSearch === '' || k.toLowerCase().includes(modSearch.toLowerCase()));
 
   return (
     <Box sx={{ p: 1 }}>
@@ -395,56 +275,11 @@ export default function WeaponDesigner({ edition = 'SR3', onSave }) {
               </Typography>
             </Typography>
 
-            {design.mods.length > 0 && (
-              <Table size="small" sx={{ mb: 2 }}>
-                <TableBody>
-                  {design.mods.map((entry, i) => (
-                    <InstalledModRow
-                      key={entry.key} frame={frame} design={design} entry={entry} index={i}
-                      onChange={changeMod} onRemove={removeMod}
-                    />
-                  ))}
-                </TableBody>
-              </Table>
-            )}
-
-            {addMessage && <Alert severity="warning" sx={{ mb: 1 }} onClose={() => setAddMessage(null)}>{addMessage}</Alert>}
-
-            <TextField size="small" fullWidth label="Search modifications…" sx={{ mb: 1.5 }} value={modSearch} onChange={(e) => setModSearch(e.target.value)} />
-            <Box sx={{ maxHeight: 360, overflowY: 'auto' }}>
-              {MOD_CATEGORIES.map((cat) => {
-                const keys = modKeys.filter((k) => WeaponModifications[k].category === cat);
-                if (!keys.length) return null;
-                return (
-                  <Box key={cat} sx={{ mb: 1 }}>
-                    <Typography variant="body2" sx={{ fontWeight: 'bold', mt: 1 }}>{cat}</Typography>
-                    {keys.map((key) => {
-                      const mod = WeaponModifications[key];
-                      const isInstalled = design.mods.some((m) => m.key === key);
-                      const reason = isInstalled ? null : modBlockReason(frame, design, key);
-                      return (
-                        <Box key={key} sx={{ display: 'flex', alignItems: 'center', gap: 1, py: 0.25, opacity: reason ? 0.5 : 1 }}>
-                          <Button
-                            size="small" variant="outlined" sx={{ minWidth: 72 }}
-                            disabled={isInstalled || !!reason}
-                            onClick={() => addMod(key)}
-                          >
-                            {isInstalled ? 'Added' : 'Add'}
-                          </Button>
-                          <Tooltip title={[mod.note, `Skill: ${mod.skill}`, `TN ${mod.tn} / ${mod.hours} h`, `Tools: ${mod.tools}`, mod.page].filter(Boolean).join(' — ')} placement="right">
-                            <Box>
-                              <Typography variant="body2" component="span">{key}</Typography>{' '}
-                              <Typography variant="caption" color="text.secondary">({modSummary(frame, mod)})</Typography>
-                              {reason && <Typography variant="caption" color="warning.main" display="block">{reason}</Typography>}
-                            </Box>
-                          </Tooltip>
-                        </Box>
-                      );
-                    })}
-                  </Box>
-                );
-              })}
-            </Box>
+            <WeaponModsEditor
+              frame={frame}
+              design={design}
+              onChangeMods={(mods) => setDesign((d) => ({ ...d, mods }))}
+            />
           </Paper>
         </Grid>
 

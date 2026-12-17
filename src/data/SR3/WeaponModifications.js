@@ -13,8 +13,9 @@
 //              accessory tables (SR3 pp. 281–282; CC pp. 33–35) where listed
 //   classes    frame classes allowed (omit = any); excludeClasses = not allowed
 //
-// Full-Auto and Sawed-Off Shotgun Barrel cannot be included when a gun is
-// designed (CC p. 78), so they are not offered in the Weapon Designer.
+//   customizeOnly  can be added to an existing gun but not included in a new
+//              design: Full-Auto and Sawed-Off Shotgun Barrel (CC p. 78)
+//   modeChange / power  changes to the gun's firing modes or Power
 
 export const IMAGING_TYPES = {
   "Flashlight": { dp: 25, conceal: -1 },
@@ -101,6 +102,13 @@ const WeaponModifications = {
     tools: "Shop", weight: 0, fcu: 0, dpPerRound: 2, requiresLoad: "c", maxClipRounds: 50, page: "CC p. 81",
     note: "+2 DP per round added (per clip). Clip guns max 50 rounds.",
   },
+  "Full-Auto": {
+    category: "Physical", skill: "(Weapon) B/R", tn: 9, hours: 72, mount: [],
+    tools: "Kit", weight: 0, fcu: -1, fcuR: true, dp: 120, customizeOnly: true,
+    allowedFrames: ["Machine Pistol", "Submachine Gun"], requiresModes: ["BF"],
+    modeChange: { from: "BF", to: "FA" }, page: "CC p. 82",
+    note: "Burst fire replaced by full-auto; +1 recoil modifier whenever fired full-auto.",
+  },
   "Foregrip": {
     category: "Physical", skill: "(Weapon) B/R", tn: 3, hours: 36, mount: ["Under"],
     tools: "Kit", weight: 0.5, fcu: 0, dp: 50, rc: 1, conceal: -1,
@@ -151,6 +159,18 @@ const WeaponModifications = {
     tools: "Shop", weight: 0, fcu: -0.5, fcuR: true, dp: 50,
     requiresAnyMods: SMARTGUNS, page: "CC p. 82",
     note: "Fires only through a smartlink.",
+  },
+  "Sawed-Off Shotgun Barrel (Kit)": {
+    category: "Physical", skill: "Shotguns B/R", tn: 3, hours: 2, mount: ["Barrel"],
+    tools: "Kit", weight: -1, fcu: 0, dp: 8, conceal: 2, power: -1, customizeOnly: true,
+    allowedFrames: ["Shotgun"], incompatibleWith: ["Sawed-Off Shotgun Barrel (Shop)"], page: "CC p. 83",
+    note: "Heavy pistol ranges; choke max 6. Kit job: +1 TN on all shots with this weapon.",
+  },
+  "Sawed-Off Shotgun Barrel (Shop)": {
+    category: "Physical", skill: "Shotguns B/R", tn: 3, hours: 2, mount: ["Barrel"],
+    tools: "Shop", weight: -1, fcu: 0, dp: 8, conceal: 2, power: -1, customizeOnly: true,
+    allowedFrames: ["Shotgun"], incompatibleWith: ["Sawed-Off Shotgun Barrel (Kit)"], page: "CC p. 83",
+    note: "Heavy pistol ranges; choke max 6.",
   },
   "Shock Pads": {
     category: "Physical", skill: "(Weapon) B/R", tn: 3, hours: 2, mount: [],

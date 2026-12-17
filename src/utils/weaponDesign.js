@@ -75,8 +75,10 @@ export function modBlockReason(frame, design, key, selfIndex = -1) {
   const mod = WeaponModifications[key];
   if (!mod) return 'Unknown modification';
   const others = (design.mods ?? []).filter((_, i) => i !== selfIndex);
-  const has = (k) => others.some((m) => m.key === k);
+  // FactoryMods: equipment a stock gun already has (e.g. a built-in smartlink).
+  const has = (k) => others.some((m) => m.key === k) || (frame.FactoryMods ?? []).includes(k);
   if (selfIndex < 0 && installed(design, key)) return 'Already installed (each modification once per gun)';
+  if (mod.customizeOnly && !frame.Stock) return 'Only for existing guns, not new designs (CC p. 78)';
   if (mod.classes && !mod.classes.includes(frame.Class)) return 'Not available for this frame';
   if (mod.excludeClasses?.includes(frame.Class)) return 'Not available for this frame';
   if (mod.allowedFrames && !mod.allowedFrames.includes(frameKeyOf(frame))) return 'Not available for this frame';
@@ -97,8 +99,8 @@ export function modBlockReason(frame, design, key, selfIndex = -1) {
   return null;
 }
 
-function frameKeyOf(frame) {
-  return Object.keys(weaponFrames).find((k) => weaponFrames[k] === frame);
+export function frameKeyOf(frame) {
+  return frame.Key ?? Object.keys(weaponFrames).find((k) => weaponFrames[k] === frame);
 }
 
 export function usedMounts(design, selfIndex = -1) {
@@ -115,7 +117,7 @@ export function freeMountsFor(frame, design, key, selfIndex = -1) {
 
 // A new entry for an installed modification with sensible defaults, or null
 // with a reason when it has nowhere to go.
-export function newModEntry(frame, design, key) {
+export function newModEntry(frame, design, key, remainingFcu = (trial) => computeWeaponDesign(frameKeyOf(frame), trial).fcuRemaining) {
   const mod = WeaponModifications[key];
   const reason = modBlockReason(frame, design, key);
   if (reason) return { entry: null, reason };
@@ -132,7 +134,7 @@ export function newModEntry(frame, design, key) {
   if (mod.dpPerRound) entry.rounds = 1;
   if (mod.imaging) entry.types = ['Magnification 1'];
   const trial = { ...design, mods: [...(design.mods ?? []), entry] };
-  if (computeWeaponDesign(frameKeyOf(frame), trial).fcuRemaining < 0) {
+  if (remainingFcu(trial) < 0) {
     return { entry: null, reason: 'Not enough FCU' };
   }
   return { entry, reason: null };
@@ -224,50 +226,14 @@ export function computeWeaponDesign(frameKey, design = emptyDesign()) {
 
   // Modifications (CC pp. 78–84)
   const clips = level(design, 'Selectable Clip') > 0 ? 2 : 1;
-  const mounts = frameMounts(frame, design);
-  const mountUse = {};
-  (design.mods ?? []).forEach((entry, i) => {
-    const mod = WeaponModifications[entry.key];
-    if (!mod) { errors.push(`Unknown modification ${entry.key}`); return; }
-    const reason = modBlockReason(frame, design, entry.key, i);
-    if (reason) errors.push(`${entry.key}: ${reason}`);
-    if ((design.mods ?? []).findIndex((m) => m.key === entry.key) !== i) errors.push(`${entry.key}: installed more than once`);
-
-    if (mod.mount.length && !entry.builtIn) {
-      if (!entry.mount || !mod.mount.includes(entry.mount)) errors.push(`${entry.key}: choose a ${mod.mount.join(' or ').toLowerCase()} mount`);
-      else if (!mounts.includes(entry.mount)) errors.push(`${entry.key}: this weapon has no ${entry.mount.toLowerCase()} mount`);
-      else if (mountUse[entry.mount]) errors.push(`${entry.key}: ${entry.mount.toLowerCase()} mount already holds ${mountUse[entry.mount]}`);
-      else mountUse[entry.mount] = entry.key;
-    }
-    if (entry.builtIn && !mod.fcuR) errors.push(`${entry.key}: cannot be built in`);
-
-    let thisDp;
-    if (mod.dpPerRound) {
-      const r = Math.max(0, Math.floor(entry.rounds ?? 0));
-      if (r < 1) errors.push(`${entry.key}: enter the rounds added`);
-      if (ammoCap + r > mod.maxClipRounds) errors.push(`${entry.key}: clips hold at most ${mod.maxClipRounds} rounds`);
-      thisDp = mod.dpPerRound * r * clips;
-      ammoCap += r;
-    } else if (mod.imaging) {
-      const types = (entry.types ?? []).filter((t) => IMAGING_TYPES[t]);
-      if (types.length < 1 || types.length > mod.maxTypes) errors.push(`${entry.key}: choose 1 to ${mod.maxTypes} imaging types`);
-      thisDp = types.reduce((s, t) => s + IMAGING_TYPES[t].dp, 0);
-      // FCU and DP add up for a combined scope (CC p. 82).
-      if (modUsesFcu(mod, entry)) fcu += mod.fcu * Math.max(1, types.length);
-      // Concealability for a combined scope is not given; use the largest single penalty.
-      addConceal(Math.min(0, ...types.map((t) => IMAGING_TYPES[t].conceal)));
-    } else {
-      thisDp = modDp(frame, mod);
-    }
-    dp += thisDp;
-    if (!mod.imaging && modUsesFcu(mod, entry)) fcu += mod.fcu ?? 0;
-    weight += mod.weight ?? 0;
-    if (!mod.imaging) addConceal(mod.conceal ?? 0);
-    rc += mod.rc ?? 0;
-    const label = mod.imaging ? `Imaging System (${(entry.types ?? []).join(' + ')})` : entry.key;
-    if (mod.note) notes.push(`${label}: ${mod.note}`);
-    buildNotes.push({ name: label, skill: mod.skill, time: mod.hours, tn: mod.tn, tools: mod.tools });
-  });
+  const fx = modsEffect(frame, design, { ammoCap, clips });
+  dp += fx.dp; fcu += fx.fcu; weight += fx.weight; rc += fx.rc; power += fx.power;
+  addConceal(fx.conceal);
+  ammoCap = fx.ammoCap;
+  errors.push(...fx.errors);
+  notes.push(...fx.notes);
+  buildNotes.push(...fx.buildNotes);
+  const { mounts, mountUse } = fx;
 
   if (fcu < -1e-9) errors.push(`Not enough FCU: ${round2(-fcu)} over the frame's space`);
 
@@ -291,4 +257,57 @@ export function computeWeaponDesign(frameKey, design = emptyDesign()) {
     buildNotes,
     errors,
   };
+}
+
+// Effect of the installed modifications on a gun: used for new designs and for
+// customizing stock guns (src/utils/weaponCustomize.js).
+export function modsEffect(frame, design, { ammoCap = 0, clips = 1 } = {}) {
+  const fx = { dp: 0, fcu: 0, weight: 0, conceal: 0, rc: 0, power: 0, ammoCap, modeChanges: [], errors: [], notes: [], buildNotes: [], mountUse: {} };
+  const mounts = frameMounts(frame, design);
+  fx.mounts = mounts;
+  (design.mods ?? []).forEach((entry, i) => {
+    const mod = WeaponModifications[entry.key];
+    if (!mod) { fx.errors.push(`Unknown modification ${entry.key}`); return; }
+    const reason = modBlockReason(frame, design, entry.key, i);
+    if (reason) fx.errors.push(`${entry.key}: ${reason}`);
+    if ((design.mods ?? []).findIndex((m) => m.key === entry.key) !== i) fx.errors.push(`${entry.key}: installed more than once`);
+
+    if (mod.mount.length && !entry.builtIn) {
+      if (!entry.mount || !mod.mount.includes(entry.mount)) fx.errors.push(`${entry.key}: choose a ${mod.mount.join(' or ').toLowerCase()} mount`);
+      else if (!mounts.includes(entry.mount)) fx.errors.push(`${entry.key}: no free ${entry.mount.toLowerCase()} mount on this weapon`);
+      else if (fx.mountUse[entry.mount]) fx.errors.push(`${entry.key}: ${entry.mount.toLowerCase()} mount already holds ${fx.mountUse[entry.mount]}`);
+      else fx.mountUse[entry.mount] = entry.key;
+    }
+    if (entry.builtIn && !mod.fcuR) fx.errors.push(`${entry.key}: cannot be built in`);
+
+    let thisDp;
+    if (mod.dpPerRound) {
+      const r = Math.max(0, Math.floor(entry.rounds ?? 0));
+      if (r < 1) fx.errors.push(`${entry.key}: enter the rounds added`);
+      if (fx.ammoCap + r > mod.maxClipRounds) fx.errors.push(`${entry.key}: clips hold at most ${mod.maxClipRounds} rounds`);
+      thisDp = mod.dpPerRound * r * clips;
+      fx.ammoCap += r;
+    } else if (mod.imaging) {
+      const types = (entry.types ?? []).filter((t) => IMAGING_TYPES[t]);
+      if (types.length < 1 || types.length > mod.maxTypes) fx.errors.push(`${entry.key}: choose 1 to ${mod.maxTypes} imaging types`);
+      thisDp = types.reduce((s, t) => s + IMAGING_TYPES[t].dp, 0);
+      // FCU and DP add up for a combined scope (CC p. 82).
+      if (modUsesFcu(mod, entry)) fx.fcu += mod.fcu * Math.max(1, types.length);
+      // Concealability for a combined scope is not given; use the largest single penalty.
+      fx.conceal += Math.min(0, ...types.map((t) => IMAGING_TYPES[t].conceal));
+    } else {
+      thisDp = modDp(frame, mod);
+    }
+    fx.dp += thisDp;
+    if (!mod.imaging && modUsesFcu(mod, entry)) fx.fcu += mod.fcu ?? 0;
+    fx.weight += mod.weight ?? 0;
+    if (!mod.imaging) fx.conceal += mod.conceal ?? 0;
+    fx.rc += mod.rc ?? 0;
+    fx.power += mod.power ?? 0;
+    if (mod.modeChange) fx.modeChanges.push(mod.modeChange);
+    const label = mod.imaging ? `Imaging System (${(entry.types ?? []).join(' + ')})` : entry.key;
+    if (mod.note) fx.notes.push(`${label}: ${mod.note}`);
+    fx.buildNotes.push({ name: label, skill: mod.skill, time: mod.hours, tn: mod.tn, tools: mod.tools, dp: thisDp });
+  });
+  return fx;
 }
