@@ -159,5 +159,8 @@ yarn-error.log*
 
 # Scratch scripts
 add_r2_batch*.py
-emAGENTS.md
+em
+
+# Local-only docs and sourcebook PDFs (never commit)
 AGENTS.md
+source_books/
