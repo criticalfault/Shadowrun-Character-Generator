@@ -11,6 +11,7 @@ import { hasEditionPicks } from "../utils/editions";
 import AttributesPanel from "./AttributesPanel";
 import SR2SkillsPanel from "./SR2SkillsPanel";
 import SR3SkillsPanel from "./SR3SkillsPanel";
+import { knowledgeSkillPoints, languageSkillPoints } from "../utils/skills";
 import OtakuPanel from "./OtakuPanel";
 import MagicPanel from "./MagicPanel";
 import GearPanel from "./GearPanel";
@@ -672,10 +673,8 @@ export default function BasicTabs() {
           characterSkills={Character.skills}
           onUpdateSkills={handleSkillsUpdate}
           activeSkillPoints={Character.maxSkillPoints}
-          KnowledgeSkillsMax={Character.attributes.Intelligence * 5}
-          LanguageSkillsMax={Math.floor(
-            Character.attributes.Intelligence * 1.5
-          )}
+          KnowledgeSkillsMax={knowledgeSkillPoints(Character)}
+          LanguageSkillsMax={languageSkillPoints(Character)}
         />
       );
     } else {

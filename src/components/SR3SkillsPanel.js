@@ -12,7 +12,11 @@ import Box from "@mui/material/Box";
 import { Container, Grid } from "@mui/material";
 import skillsData from "../data/SR3/ActiveSkills.json";
 import LanguageSkillsData from "../data/SR3/LanguageSkills.json";
-import { edgeAttributeBonus } from "../utils/edgeAttributes";
+import {
+  naturalAttribute, linkedAttributeValue, skillCost, languageOverflow, readWriteRating,
+  knowledgeCategoryProblem, activeSkillProblem, languageProblem,
+  isMartialArt, maxManeuvers, minManeuvers, MANEUVER_COST,
+} from "../utils/skills";
 function SR3SkillsPanel({
   currentCharacter,
   characterSkills,
@@ -31,8 +35,9 @@ function SR3SkillsPanel({
     "Technical skills",
     "Vehicle skills",
     "Otaku (MATRIX) skills",
-    "Martial Arts(MA)",
   ];
+  // Martial arts have their own section below (Cannon Companion pp. 88–91).
+  const MA_CATEGORY = "Martial Arts(MA)";
   const CUSTOM_KNOWLEDGE = "__custom__";
   // "Street (ST)" -> "ST"
   const categoryPrefix = (cat) => (String(cat).match(/\(([A-Z]+)\)\s*$/) || [])[1] ?? "";
@@ -72,11 +77,16 @@ function SR3SkillsPanel({
     characterSkills.filter((skill) => skill.type === "Active")
   );
 
-  // Martial Arts Maneuvers (CC p.88) — 2 pts each, max = style rating
+  // Martial arts maneuvers (CC p. 90): 2 Active Skill Points each, one per 2 full points of the style
   const [selectedManeuvers, setSelectedManeuvers] = useState(
     characterSkills.filter((skill) => skill.type === "Maneuver")
   );
   const [maneuverSelections, setManeuverSelections] = useState({});
+  const [maStyle, setMaStyle] = useState(skillsData[MA_CATEGORY]?.[0]?.name ?? "");
+  const [maRating, setMaRating] = useState(1);
+  const [maError, setMaError] = useState("");
+  const [activeError, setActiveError] = useState("");
+  const [languageError, setLanguageError] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("Combat skills");
   const [skillRating, setSkillRating] = useState(1);
   const [skillPointsSpent, setSkillPointsSpent] = useState(
@@ -138,21 +148,56 @@ function SR3SkillsPanel({
     setSelectedManeuvers((prev) => prev.filter((m) => m !== maneuver));
   };
 
-  // Recalculate active skill costs whenever attributes or race bonuses change
+  // ── Martial arts styles (CC pp. 88–90) ──
+  // Styles are Combat skills linked to Strength and can't be specialized. They're stored as
+  // Active skills named "MA:<style>"; maneuvers are stored with type "Maneuver" and their style.
+  const maCost = (rating) => skillCost(rating, naturalAttribute(currentCharacter, "Strength"));
+
+  const handleAddStyle = () => {
+    if (!maStyle) return;
+    if (selectedSkills.some((sk) => sk.name === maStyle)) {
+      setMaError(`${maStyle} is already on the character. Change its rating below.`);
+      return;
+    }
+    setMaError("");
+    setSelectedSkills((prev) => [
+      ...prev,
+      { name: maStyle, cost: maCost(maRating), rating: maRating, attribute: "STR", specialization: "", type: "Active" },
+    ]);
+    setMaRating(1);
+  };
+
+  const handleStyleRating = (style, delta) => {
+    const rating = style.rating + delta;
+    if (rating < 1 || rating > 6) return;
+    const learned = selectedManeuvers.filter((m) => m.style === style.name).length;
+    if (delta < 0 && learned > maxManeuvers(rating)) {
+      setMaError(`Remove a ${style.name} maneuver first: rating ${rating} allows ${maxManeuvers(rating)} (CC p. 90).`);
+      return;
+    }
+    setMaError("");
+    setSelectedSkills((prev) => prev.map((sk) => (sk === style ? { ...sk, rating, cost: maCost(rating) } : sk)));
+  };
+
+  const handleRemoveStyle = (style) => {
+    setSelectedSkills((prev) => prev.filter((sk) => sk !== style));
+    setSelectedManeuvers((prev) => prev.filter((m) => m.style !== style.name));
+  };
+
+  // Recalculate skill costs whenever attributes, racial modifiers or edges change (SR3 pp. 57–58).
+  // Reaction-linked skills use (Quickness + Intelligence) / 2; knowledge and languages use Intelligence.
   useEffect(() => {
-    setSelectedSkills(prev => {
-      const recalculated = prev.map(skill => {
-        const attrName = AcronymToAttribute[skill.attribute] ?? skill.attribute;
-        const attrVal = (parseInt(currentCharacter.attributes?.[attrName]) || 0)
-                      + (parseInt(currentCharacter.raceBonuses?.[attrName]) || 0)
-                      + edgeAttributeBonus(currentCharacter, attrName);
-        const rating = parseInt(skill.rating);
-        const costDiff = rating - attrVal;
-        const cost = costDiff > 0 ? rating + costDiff : rating;
+    const recalc = (list, attrOf) => {
+      const next = list.map((skill) => {
+        const cost = skillCost(skill.rating, attrOf(skill));
         return cost === skill.cost ? skill : { ...skill, cost };
       });
-      return recalculated.some((s, i) => s !== prev[i]) ? recalculated : prev;
-    });
+      return next.some((sk, i) => sk !== list[i]) ? next : list;
+    };
+    const intelligence = naturalAttribute(currentCharacter, "Intelligence");
+    setSelectedSkills((prev) => recalc(prev, (sk) => linkedAttributeValue(currentCharacter, sk.attribute)));
+    setKnowledgeSelectedSkills((prev) => recalc(prev, () => intelligence));
+    setLanguageSelectedSkills((prev) => recalc(prev, () => intelligence));
   }, [currentCharacter.attributes, currentCharacter.raceBonuses, currentCharacter.edges]);
 
   useEffect(() => {
@@ -307,19 +352,13 @@ function SR3SkillsPanel({
 
   const handleAddSkill = () => {
     if (newSkill) {
-      let costDiff =
-        parseInt(skillRating) -
-        (parseInt(
-          currentCharacter.attributes[AcronymToAttribute[newSkillAttribute]]
-        ) +
-          parseInt(
-            currentCharacter.raceBonuses[AcronymToAttribute[newSkillAttribute]]
-          ) +
-          edgeAttributeBonus(currentCharacter, AcronymToAttribute[newSkillAttribute]));
-      let cost = skillRating;
-      if (costDiff > 0) {
-        cost += costDiff;
+      const problem = activeSkillProblem(currentCharacter, { name: newSkill, category: selectedCategory, rating: skillRating });
+      if (problem) {
+        setActiveError(problem);
+        return;
       }
+      setActiveError("");
+      const cost = skillCost(skillRating, linkedAttributeValue(currentCharacter, newSkillAttribute));
 
       const skillToAdd = {
         name: newSkill,
@@ -357,13 +396,13 @@ function SR3SkillsPanel({
       return;
     }
     if (newKnowledgeSkill) {
-      setKnowledgeError("");
-      let costDiff =
-        skillKnowledgeRating - currentCharacter.attributes["Intelligence"];
-      let cost = skillKnowledgeRating;
-      if (costDiff > 0) {
-        cost += costDiff;
+      const categoryProblem = knowledgeCategoryProblem(currentCharacter, String(skillName).split(":")[0]);
+      if (categoryProblem) {
+        setKnowledgeError(categoryProblem);
+        return;
       }
+      setKnowledgeError("");
+      const cost = skillCost(skillKnowledgeRating, naturalAttribute(currentCharacter, "Intelligence"));
       const skillToAdd = {
         name: skillName,
         cost: cost,
@@ -389,12 +428,13 @@ function SR3SkillsPanel({
 
   const handleLanguageAddSkill = () => {
     if (newLanguageSkill) {
-      let costDiff =
-        skillLanguageRating - currentCharacter.attributes["Intelligence"];
-      let cost = skillLanguageRating;
-      if (costDiff > 0) {
-        cost += costDiff;
+      const problem = languageProblem(currentCharacter, selectedLanguageSkills);
+      if (problem) {
+        setLanguageError(problem);
+        return;
       }
+      setLanguageError("");
+      const cost = skillCost(skillLanguageRating, naturalAttribute(currentCharacter, "Intelligence"));
       const skillToAdd = {
         name: newLanguageSkill,
         cost: cost,
@@ -530,12 +570,17 @@ function SR3SkillsPanel({
             marginBottom: "20px",
           }}
         >
-          Knowledge Skills {skillKnowledgePointsSpent}/{KnowledgeSkillsMax}
+          Knowledge Skills {skillKnowledgePointsSpent + languageOverflow(skillLanguagePointsSpent, LanguageSkillsMax)}/{KnowledgeSkillsMax}
           <LinearProgress
             variant="determinate"
-            value={(skillKnowledgePointsSpent / KnowledgeSkillsMax) * 100}
+            value={Math.min(100, ((skillKnowledgePointsSpent + languageOverflow(skillLanguagePointsSpent, LanguageSkillsMax)) / KnowledgeSkillsMax) * 100)}
             sx={{ marginTop: "20px", marginBottom: "20px" }}
           />
+          {languageOverflow(skillLanguagePointsSpent, LanguageSkillsMax) > 0 && (
+            <div style={{ fontSize: "0.8rem", color: "#666" }}>
+              Includes {languageOverflow(skillLanguagePointsSpent, LanguageSkillsMax)} points spent on languages (SR3 p. 58).
+            </div>
+          )}
         </Box>
 
         <Box
@@ -549,7 +594,7 @@ function SR3SkillsPanel({
           Language Skills {skillLanguagePointsSpent}/{LanguageSkillsMax}
           <LinearProgress
             variant="determinate"
-            value={(skillLanguagePointsSpent / LanguageSkillsMax) * 100}
+            value={Math.min(100, (skillLanguagePointsSpent / LanguageSkillsMax) * 100)}
             sx={{ marginTop: "20px" }}
           />
         </Box>
@@ -658,6 +703,9 @@ function SR3SkillsPanel({
             >
               Add Skill
             </Button>
+            {activeError && (
+              <div style={{ color: "#a00", marginTop: "8px" }}>{activeError}</div>
+            )}
 
             <h3 style={{ marginTop: "40px" }}>Knowledge Skills</h3>
             <FormControl style={{ width: "200px" }}>
@@ -811,10 +859,13 @@ function SR3SkillsPanel({
             >
               Add Skill
             </Button>
+            {languageError && (
+              <div style={{ color: "#a00", marginTop: "8px" }}>{languageError}</div>
+            )}
             <hr></hr>
             <h3>Active Skills</h3>
             <List style={{ maxWidth: "500px" }}>
-              {characterSkills.filter(sk => sk.type === 'Active').map((skill, index) => (
+              {selectedSkills.map((skill, index) => isMartialArt(skill.name) ? null : (
                 <ListItem key={index}>
                   <ListItemText
                     primary={
@@ -839,110 +890,100 @@ function SR3SkillsPanel({
                 </ListItem>
               ))}
             </List>
-            {/* Martial Arts Maneuvers — Canon Companion p.88 */}
-            {selectedSkills.filter((sk) => sk.name.startsWith("MA:")).length > 0 && (
-              <>
-                <h3 style={{ marginTop: "40px" }}>
-                  Martial Arts Maneuvers{" "}
-                  <small style={{ fontWeight: "normal", fontSize: "0.75rem" }}>
-                    (Canon Companion p.88 — 2 pts each, max = style rating)
-                  </small>
-                </h3>
-                {selectedSkills
-                  .filter((sk) => sk.name.startsWith("MA:"))
-                  .map((style) => {
-                    const styleManeuvers = selectedManeuvers.filter(
-                      (m) => m.style === style.name
-                    );
-                    const allManeuvers =
-                      skillsData["Martial Arts(MA)"].find(
-                        (s) => s.name === style.name
-                      )?.specializations ?? [];
-                    const availableManeuvers = allManeuvers.filter(
-                      (m) => !styleManeuvers.find((sm) => sm.name === m.name)
-                    );
-                    const atMax = styleManeuvers.length >= style.rating;
-                    const selected =
-                      maneuverSelections[style.name] ??
-                      availableManeuvers[0]?.name ??
-                      "";
+            {/* Martial arts (Cannon Companion pp. 88–91) */}
+            <h3 style={{ marginTop: "40px" }}>
+              Martial Arts{" "}
+              <small style={{ fontWeight: "normal", fontSize: "0.75rem" }}>(Cannon Companion)</small>
+            </h3>
+            <div style={{ fontSize: "0.85rem", color: "#666", maxWidth: "800px", marginBottom: "12px" }}>
+              Each style is a Combat skill linked to Strength and can't be specialized (CC p. 88). For every 2 full
+              points in a style you can learn one of its maneuvers, at {MANEUVER_COST} Active Skill Points each, and a
+              maneuver must be learned before the style rises another 2 points. Brawling needs no maneuvers (CC p. 90).
+            </div>
+            <Box sx={{ display: "flex", alignItems: "center", gap: 2, flexWrap: "wrap" }}>
+              <FormControl style={{ width: "260px" }}>
+                <InputLabel shrink>Style</InputLabel>
+                <NativeSelect
+                  value={maStyle}
+                  onChange={(e) => { setMaStyle(e.target.value); setMaError(""); }}
+                  inputProps={{ "aria-label": "Martial arts style" }}
+                >
+                  {(skillsData[MA_CATEGORY] ?? []).map((st) => (
+                    <option key={st.name} value={st.name}>{st.name.replace("MA:", "")}</option>
+                  ))}
+                </NativeSelect>
+              </FormControl>
+              <TextField
+                style={{ width: "140px" }}
+                label="Rating (1-6)"
+                type="number"
+                value={maRating}
+                onChange={(e) => { const r = parseInt(e.target.value, 10); if (r >= 1 && r <= 6) setMaRating(r); }}
+                inputProps={{ min: 1, max: 6, "aria-label": "Martial arts rating" }}
+              />
+              <Button variant="contained" onClick={handleAddStyle}>Add Style</Button>
+            </Box>
+            {maError && <div style={{ color: "#a00", marginTop: "8px" }}>{maError}</div>}
 
-                    return (
-                      <Box
-                        key={style.name}
-                        sx={{
-                          mb: 2,
-                          pl: 2,
-                          borderLeft: "3px solid #1976d2",
-                        }}
-                      >
-                        <strong>
-                          {style.name} (Rating {style.rating}) —{" "}
-                          {styleManeuvers.length}/{style.rating} maneuvers
-                        </strong>
-                        <List dense style={{ maxWidth: "500px" }}>
-                          {styleManeuvers.map((m) => (
-                            <ListItem key={m.name} dense>
-                              <ListItemText
-                                primary={`${m.name.replace("MN:", "")} [2 pts]`}
-                              />
-                              <Button
-                                size="small"
-                                color="secondary"
-                                onClick={() => handleRemoveManeuver(m)}
-                              >
-                                Remove
-                              </Button>
-                            </ListItem>
+            {selectedSkills.filter((sk) => isMartialArt(sk.name)).map((style) => {
+              const styleManeuvers = selectedManeuvers.filter((m) => m.style === style.name);
+              const allManeuvers = (skillsData[MA_CATEGORY] ?? []).find((st) => st.name === style.name)?.specializations ?? [];
+              const availableManeuvers = allManeuvers.filter((m) => !styleManeuvers.find((sm) => sm.name === m.name));
+              const max = maxManeuvers(style.rating);
+              const min = minManeuvers(style.name, style.rating);
+              const atMax = styleManeuvers.length >= max;
+              const selected = maneuverSelections[style.name] ?? availableManeuvers[0]?.name ?? "";
+              return (
+                <Box key={style.name} sx={{ mt: 2, mb: 2, pl: 2, borderLeft: "3px solid #1976d2" }} data-testid={`style-${style.name}`}>
+                  <Box sx={{ display: "flex", alignItems: "center", gap: 1, flexWrap: "wrap" }}>
+                    <strong>{style.name.replace("MA:", "")} {style.rating}</strong>
+                    <span style={{ color: "#666" }}>Cost:[{style.cost}] · Maneuvers {styleManeuvers.length}/{max}</span>
+                    <Button size="small" variant="outlined" onClick={() => handleStyleRating(style, 1)} aria-label={`Raise ${style.name}`}>+</Button>
+                    <Button size="small" variant="outlined" onClick={() => handleStyleRating(style, -1)} aria-label={`Lower ${style.name}`}>-</Button>
+                    <Button size="small" color="secondary" onClick={() => handleRemoveStyle(style)}>Remove</Button>
+                  </Box>
+                  {style.specialization && (
+                    <small style={{ color: "#a00" }}>Martial arts can't be specialized (CC p. 88); the old specialization {style.specialization} doesn't count.</small>
+                  )}
+                  {styleManeuvers.length < min && (
+                    <div style={{ color: "#a00", fontSize: "0.85rem" }}>
+                      {style.name.replace("MA:", "")} {style.rating} needs at least {min} maneuver{min > 1 ? "s" : ""} (CC p. 90).
+                    </div>
+                  )}
+                  <List dense style={{ maxWidth: "500px" }}>
+                    {styleManeuvers.map((m) => (
+                      <ListItem key={m.name} dense>
+                        <ListItemText primary={`${m.name.replace("MN:", "")} [${m.cost} pts]`} />
+                        <Button size="small" color="secondary" onClick={() => handleRemoveManeuver(m)}>Remove</Button>
+                      </ListItem>
+                    ))}
+                  </List>
+                  {!atMax && availableManeuvers.length > 0 && (
+                    <Box sx={{ display: "flex", alignItems: "center", gap: 2, mt: 1 }}>
+                      <FormControl>
+                        <NativeSelect
+                          value={selected}
+                          onChange={(e) => setManeuverSelections((prev) => ({ ...prev, [style.name]: e.target.value }))}
+                          inputProps={{ "aria-label": `${style.name} maneuver` }}
+                        >
+                          {availableManeuvers.map((m) => (
+                            <option key={m.name} value={m.name}>{m.name.replace("MN:", "")}</option>
                           ))}
-                        </List>
-                        {!atMax && availableManeuvers.length > 0 && (
-                          <Box
-                            sx={{
-                              display: "flex",
-                              alignItems: "center",
-                              gap: 2,
-                              mt: 1,
-                            }}
-                          >
-                            <FormControl>
-                              <NativeSelect
-                                value={selected}
-                                onChange={(e) =>
-                                  setManeuverSelections((prev) => ({
-                                    ...prev,
-                                    [style.name]: e.target.value,
-                                  }))
-                                }
-                              >
-                                {availableManeuvers.map((m) => (
-                                  <option key={m.name} value={m.name}>
-                                    {m.name.replace("MN:", "")}
-                                  </option>
-                                ))}
-                              </NativeSelect>
-                            </FormControl>
-                            <Button
-                              variant="contained"
-                              size="small"
-                              onClick={() =>
-                                handleAddManeuver(style.name, selected)
-                              }
-                            >
-                              Add Maneuver
-                            </Button>
-                          </Box>
-                        )}
-                        {atMax && (
-                          <small style={{ color: "#666" }}>
-                            Max maneuvers reached — raise style rating to learn more.
-                          </small>
-                        )}
-                      </Box>
-                    );
-                  })}
-              </>
-            )}
+                        </NativeSelect>
+                      </FormControl>
+                      <Button variant="contained" size="small" onClick={() => handleAddManeuver(style.name, selected)}>
+                        Add Maneuver
+                      </Button>
+                    </Box>
+                  )}
+                  {atMax && (
+                    <small style={{ color: "#666" }}>
+                      {max === 0 ? "Raise the style to 2 to learn a maneuver." : "Maneuver limit reached. Raise the style 2 more points to learn another."}
+                    </small>
+                  )}
+                </Box>
+              );
+            })}
 
             <h3>Knowledge Skills</h3>
             <List style={{ maxWidth: "500px" }}>
@@ -985,6 +1026,7 @@ function SR3SkillsPanel({
                           } (${skill.rating + 1}) Cost:[${skill.cost}]`
                         : `${skill.name} (${skill.rating}) Cost:[${skill.cost}]`
                     }
+                    secondary={`Read/Write ${readWriteRating(skill.rating, currentCharacter)}`}
                   />
                   <Button
                     color="primary"
