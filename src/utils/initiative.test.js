@@ -1,0 +1,77 @@
+import { woundLevel, woundInitiativeModifier, initiativeRows, dicePools, totalIncrementalCost } from './initiative';
+import { rollInitiative, rerollFailures } from '../dice/rollSR';
+
+const base = (over = {}) => ({
+  attributes: { Body: 4, Quickness: 5, Strength: 4, Charisma: 4, Intelligence: 6, Willpower: 5, Magic: 6 },
+  raceBonuses: {}, cyberAttributeBonuses: {}, magicalAttributeBonuses: {}, cyberware: [], skills: [],
+  karmaPool: 1, karmaPoolBurned: 0, ...over,
+});
+const row = (rows, key) => rows.find((r) => r.key === key);
+
+describe('wounds (SR3 p. 126)', () => {
+  it('maps boxes to Light/Moderate/Serious', () => {
+    expect([0, 1, 2, 3, 5, 6, 10].map(woundLevel)).toEqual([0, 1, 1, 2, 2, 3, 3]);
+  });
+  it('adds Stun and Physical: Serious physical + Light stun = -4', () => {
+    expect(woundInitiativeModifier(1, 6)).toBe(-4);
+    expect(woundInitiativeModifier(2, 2, 2)).toBe(-0);
+  });
+});
+
+describe('initiative rows', () => {
+  it('physical: Reaction + 1D6 plus wired reflexes', () => {
+    const r = row(initiativeRows(base({ cyberAttributeBonuses: { Reaction: 4, Initative: 2 } })), 'physical');
+    expect(r).toMatchObject({ reaction: 9, dice: 3 }); // (5+6)/2 = 5, +4
+  });
+  it('astral: Intelligence + 20 + 1D6, + initiate grade, full magicians only', () => {
+    const c = base({ initiateGrade: 2, cyberAttributeBonuses: { Reaction: 4, Initative: 2 } });
+    expect(row(initiativeRows(c, { magicalChoice: 'Full Magician' }), 'astral')).toMatchObject({ reaction: 28, dice: 1 });
+    expect(row(initiativeRows(c, { magicalChoice: 'Physical Adept' }), 'astral')).toBeUndefined();
+    expect(row(initiativeRows(c, { magicalChoice: 'Aspected Magician' }), 'astral')).toBeUndefined();
+  });
+  it('rigger: Reaction + 2 per VCR level and +1D6 per level, ignoring wired reflexes', () => {
+    const c = base({ cyberAttributeBonuses: { Reaction: 4, Initative: 2, Vehicle_Control_Rig_Level: 2, Vehicle_Control_Reaction: 4, Vehicle_Initative: 2 } });
+    expect(row(initiativeRows(c), 'rigger')).toMatchObject({ reaction: 9, dice: 3 });
+  });
+  it('matrix: pure DNI on a hot deck uses Intelligence + 2 + RI', () => {
+    const c = base({ decks: [{ Name: 'Test', Persona: 8, 'Response Increase': 2 }] });
+    expect(row(initiativeRows(c), 'matrix')).toMatchObject({ reaction: 12, dice: 4 }); // 6 + 2 + 4; 1 + 1 + 2
+  });
+  it('otaku: Intelligence + 4D6, + Improved Reaction and Overclock echoes', () => {
+    const c = base({ submersions: [{ echoName: 'Improved Reaction' }, { echoName: 'Overclock' }] });
+    expect(row(initiativeRows(c, { isOtaku: true }), 'otaku')).toMatchObject({ reaction: 7, dice: 5 });
+  });
+});
+
+describe('dice pools (SR3 p. 43)', () => {
+  it('Astral Combat Pool only for full magicians; Spell Pool needs Sorcery', () => {
+    const c = base({ skills: [{ name: 'Sorcery', rating: 5 }] });
+    const labels = (mc) => dicePools(c, { magicalChoice: mc, effectiveMagicRating: 6 }).map((p) => p.label);
+    expect(labels('Full Magician')).toEqual(expect.arrayContaining(['Spell Pool', 'Astral Combat Pool']));
+    expect(labels('Physical Adept')).not.toContain('Astral Combat Pool');
+    expect(labels('Aspected Magician')).not.toContain('Astral Combat Pool');
+    expect(dicePools(base(), { magicalChoice: 'Full Magician' }).map((p) => p.label)).not.toContain('Spell Pool');
+  });
+  it('Karma Pool refreshes per scene and loses burned points', () => {
+    const k = dicePools(base({ karmaPool: 3, karmaPoolBurned: 1 })).find((p) => p.label === 'Karma Pool');
+    expect(k).toMatchObject({ value: 2, refresh: 'scene' });
+  });
+  it('Karma costs rise 1, 2, 3 (SR3 p. 246)', () => {
+    expect([1, 2, 3].map(totalIncrementalCost)).toEqual([1, 3, 6]);
+  });
+});
+
+describe('dice helpers', () => {
+  it('initiative sums the dice with no Rule of Six and lists passes', () => {
+    const seq = [5 / 6, 1, 0.1]; let i = 0;
+    const r = rollInitiative(9, 3, -2, () => seq[i++]);
+    expect(r.values).toEqual([5, 6, 1]);
+    expect(r.total).toBe(19);
+    expect(r.passes).toEqual([19, 9]);
+  });
+  it('re-rolls only the failures', () => {
+    const r = rerollFailures([{ initial: 6, total: 9 }, { initial: 1, total: 1 }], 5);
+    expect(r.dice[0]).toEqual({ initial: 6, total: 9 });
+    expect(r.dice[1].rerolled).toBe(true);
+  });
+});
