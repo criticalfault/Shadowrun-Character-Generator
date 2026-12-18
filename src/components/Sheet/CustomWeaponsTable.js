@@ -4,7 +4,7 @@ import DownloadIcon from '@mui/icons-material/Download';
 import SRSection from './SRSection';
 import { tablePaperSx } from './sheetTheme';
 
-const DAMAGE_LEVELS = { 1: 'L', 2: 'M', 3: 'S', 4: 'D', 7: 'Stun' };
+const DAMAGE_LEVELS = { 1: 'L', 2: 'M', 3: 'S', 4: 'D', 7: 'S (Stun)' };
 
 function exportDesign(design) {
   const blob = new Blob([JSON.stringify({ type: 'sr-custom-weapon', version: 1, design }, null, 2)], { type: 'application/json' });
@@ -50,9 +50,9 @@ const CustomWeaponsTable = ({ customWeapons }) => {
                     <TableCell align="center">{s.power}</TableCell>
                     <TableCell align="center">{DAMAGE_LEVELS[s.damageLevel] ?? s.damageLevel}</TableCell>
                     <TableCell align="center">{Array.isArray(s.mode) ? s.mode.join('/') : s.mode}</TableCell>
-                    <TableCell align="center">{s.concealability}</TableCell>
+                    <TableCell align="center">{s.concealability ?? '—'}</TableCell>
                     <TableCell align="center">{s.rc ?? 0}</TableCell>
-                    <TableCell align="center">{s.ammoCap} ({s.ammoLoad})</TableCell>
+                    <TableCell align="center">{s.ammoCap} {String(s.ammoLoad ?? '').startsWith('(') ? s.ammoLoad : `(${s.ammoLoad})`}</TableCell>
                     <TableCell align="center">{s.weight} kg</TableCell>
                     <TableCell align="center">{s.fcu}</TableCell>
                     <TableCell align="center">{s.finalCost?.toLocaleString()}</TableCell>
