@@ -183,14 +183,14 @@ const WeaponModifications = {
   },
   "Silencer": {
     category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 24, mount: ["Barrel"],
-    tools: "Kit", weight: 0.2, fcu: -0.25, fcuR: true, dp: 100, conceal: -2,
+    tools: "Kit", weight: 0.2, fcu: -0.25, fcuR: true, dp: 100, conceal: -2, builtInConceal: 0,
     requiresModes: ["SS", "SA"], excludeLoads: ["cy"], excludeClasses: ["smg", "shotgun"],
     incompatibleWith: ["Sound Suppressor"], page: "CC p. 83; SR3 pp. 278–279, 281",
     note: "SS and SA modes only.",
   },
   "Sound Suppressor": {
     category: "Physical", skill: "(Weapon) B/R", tn: 4, hours: 24, mount: ["Barrel"],
-    tools: "Kit", weight: 0.5, fcu: -0.25, fcuR: true, dp: 150, conceal: -2,
+    tools: "Kit", weight: 0.5, fcu: -0.25, fcuR: true, dp: 150, conceal: -2, builtInConceal: 0,
     requiresModes: ["BF", "FA"], excludeClasses: ["shotgun"],
     incompatibleWith: ["Silencer"], page: "CC p. 83; SR3 pp. 279, 281",
     note: "BF and FA modes only.",
