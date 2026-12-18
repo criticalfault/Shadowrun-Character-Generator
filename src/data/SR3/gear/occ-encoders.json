@@ -1,0 +1,95 @@
+{
+  "Name": "OCC Encoders",
+  "attributes": [
+    "Rating",
+    "Weight",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Sony Encoder I",
+      "Rating": "0",
+      "Weight": "3",
+      "Availability": "4/24hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "mat.168"
+    },
+    {
+      "Name": "Cross Cooker 1000",
+      "Rating": "1",
+      "Weight": "3",
+      "Availability": "4/72hrs",
+      "Cost": "2000",
+      "Street Index": "1.5",
+      "BookPage": "mat.168"
+    },
+    {
+      "Name": "Novatech Burner",
+      "Rating": "2",
+      "Weight": "3",
+      "Availability": "6/24hrs",
+      "Cost": "2700",
+      "Street Index": "1",
+      "BookPage": "mat.168"
+    },
+    {
+      "Name": "Transys T-1000",
+      "Rating": "3",
+      "Weight": "3",
+      "Availability": "8/24hrs",
+      "Cost": "3400",
+      "Street Index": "1.5",
+      "BookPage": "mat.168"
+    },
+    {
+      "Name": "Sony Encoder II",
+      "Rating": "4",
+      "Weight": "3",
+      "Availability": "8/72hrs",
+      "Cost": "6000",
+      "Street Index": "1.5",
+      "BookPage": "mat.168"
+    },
+    {
+      "Name": "Novatech Novahot",
+      "Rating": "5",
+      "Weight": "3",
+      "Availability": "10/72hrs",
+      "Cost": "7500",
+      "Street Index": "2",
+      "BookPage": "mat.168"
+    },
+    {
+      "Name": "Hitachi RM-AX",
+      "Rating": "6",
+      "Weight": "3",
+      "Availability": "10/7days",
+      "Cost": "9500",
+      "Street Index": "2",
+      "BookPage": "mat.168"
+    },
+    {
+      "Name": "Cross Angelic",
+      "Rating": "7",
+      "Weight": "3",
+      "Availability": "10/7days",
+      "Cost": "12000",
+      "Street Index": "3",
+      "BookPage": "mat.168"
+    },
+    {
+      "Name": "Transys Quantum I",
+      "Rating": "8",
+      "Weight": "3",
+      "Availability": "8/1mo",
+      "Cost": "15000",
+      "Street Index": "3",
+      "BookPage": "mat.168"
+    }
+  ]
+}

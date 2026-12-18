@@ -1,0 +1,6105 @@
+{
+  "Name": "Ammunition",
+  "attributes": [
+    "Concealability",
+    "Damage",
+    "Weight",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "4-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".85",
+      "Availability": "14/14days",
+      "Cost": "33",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "5-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".875",
+      "Availability": "14/14days",
+      "Cost": "40",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "6-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".9",
+      "Availability": "14/14days",
+      "Cost": "47",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "7-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".925",
+      "Availability": "14/14days",
+      "Cost": "54",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "8-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".95",
+      "Availability": "14/14days",
+      "Cost": "61",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "10-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1",
+      "Availability": "14/14days",
+      "Cost": "75",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "11-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.025",
+      "Availability": "14/14days",
+      "Cost": "82",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "12-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "14/14days",
+      "Cost": "89",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "14-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.1",
+      "Availability": "14/14days",
+      "Cost": "103",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "15-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.125",
+      "Availability": "14/14days",
+      "Cost": "110",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "16-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.15",
+      "Availability": "14/14days",
+      "Cost": "117",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "18-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.2",
+      "Availability": "14/14days",
+      "Cost": "131",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "20-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.25",
+      "Availability": "14/14days",
+      "Cost": "145",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "24-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "14/14days",
+      "Cost": "173",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "25-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.375",
+      "Availability": "14/14days",
+      "Cost": "180",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "28-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.45",
+      "Availability": "14/14days",
+      "Cost": "201",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "30-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "14/14days",
+      "Cost": "215",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "32-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "14/14days",
+      "Cost": "229",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "35-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.625",
+      "Availability": "14/14days",
+      "Cost": "250",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "38-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.7",
+      "Availability": "14/14days",
+      "Cost": "271",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "40-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "14/14days",
+      "Cost": "285",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "42-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.8",
+      "Availability": "14/14days",
+      "Cost": "299",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "50-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2",
+      "Availability": "14/14days",
+      "Cost": "355",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "60-Rnd Clip (APDS)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "14/14days",
+      "Cost": "425",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "4-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.15",
+      "Availability": "16/14days",
+      "Cost": "85",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "5-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.25",
+      "Availability": "16/14days",
+      "Cost": "105",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "6-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "16/14days",
+      "Cost": "125",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "7-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.45",
+      "Availability": "16/14days",
+      "Cost": "145",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "8-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "16/14days",
+      "Cost": "165",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "10-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "16/14days",
+      "Cost": "205",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "11-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.85",
+      "Availability": "16/14days",
+      "Cost": "225",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "12-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.95",
+      "Availability": "16/14days",
+      "Cost": "245",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "14-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.15",
+      "Availability": "16/14days",
+      "Cost": "285",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "15-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "16/14days",
+      "Cost": "305",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "16-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.35",
+      "Availability": "16/14days",
+      "Cost": "325",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "18-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.55",
+      "Availability": "16/14days",
+      "Cost": "365",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "20-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.75",
+      "Availability": "16/14days",
+      "Cost": "405",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "24-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.15",
+      "Availability": "16/14days",
+      "Cost": "485",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "25-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.25",
+      "Availability": "16/14days",
+      "Cost": "505",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "28-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.55",
+      "Availability": "16/14days",
+      "Cost": "565",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "30-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.75",
+      "Availability": "16/14days",
+      "Cost": "605",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "32-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.95",
+      "Availability": "16/14days",
+      "Cost": "625",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "35-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "4.25",
+      "Availability": "16/14days",
+      "Cost": "685",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "38-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "4.55",
+      "Availability": "16/14days",
+      "Cost": "745",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "40-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "4.75",
+      "Availability": "16/14days",
+      "Cost": "785",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "42-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "4.95",
+      "Availability": "16/14days",
+      "Cost": "825",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "50-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "5.75",
+      "Availability": "16/14days",
+      "Cost": "985",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "60-Rnd Clip (AV)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "6.75",
+      "Availability": "16/14days",
+      "Cost": "1085",
+      "Street Index": "4",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "8-Rnd Clip (Big D",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "16/14days",
+      "Cost": "165",
+      "Street Index": "5",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "10-Rnd Clip (Big D",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "16/14days",
+      "Cost": "205",
+      "Street Index": "5",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "50-Rnd Clip (Big D",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "5.75",
+      "Availability": "16/14days",
+      "Cost": "1005",
+      "Street Index": "5",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "8-Rnd Clip (Bola)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "5/72hrs",
+      "Cost": "85",
+      "Street Index": "2",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "10-Rnd Clip (Bola)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "5/72hrs",
+      "Cost": "105",
+      "Street Index": "2",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "50-Rnd Clip (Bola)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "5.75",
+      "Availability": "5/72hrs",
+      "Cost": "505",
+      "Street Index": "2",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "4-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".85",
+      "Availability": "4/48hrs",
+      "Cost": "9",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "5-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".875",
+      "Availability": "4/48hrs",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "6-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".9",
+      "Availability": "4/48hrs",
+      "Cost": "11",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "7-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".925",
+      "Availability": "4/48hrs",
+      "Cost": "12",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "8-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".95",
+      "Availability": "4/48hrs",
+      "Cost": "13",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "10-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "15",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "11-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.025",
+      "Availability": "4/48hrs",
+      "Cost": "16",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "12-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "4/48hrs",
+      "Cost": "17",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "14-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.1",
+      "Availability": "4/48hrs",
+      "Cost": "19",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "15-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.125",
+      "Availability": "4/48hrs",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "16-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.15",
+      "Availability": "4/48hrs",
+      "Cost": "21",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "18-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.2",
+      "Availability": "4/48hrs",
+      "Cost": "23",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "20-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.25",
+      "Availability": "4/48hrs",
+      "Cost": "25",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "24-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "4/48hrs",
+      "Cost": "29",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "25-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.375",
+      "Availability": "4/48hrs",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "28-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.45",
+      "Availability": "4/48hrs",
+      "Cost": "33",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "30-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "4/48hrs",
+      "Cost": "35",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "32-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "4/48hrs",
+      "Cost": "37",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "35-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.625",
+      "Availability": "4/48hrs",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "38-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.7",
+      "Availability": "4/48hrs",
+      "Cost": "43",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "40-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "4/48hrs",
+      "Cost": "45",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "42-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.8",
+      "Availability": "4/48hrs",
+      "Cost": "47",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "50-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2",
+      "Availability": "4/48hrs",
+      "Cost": "55",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "60-Rnd Clip (Capsule)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "4/48hrs",
+      "Cost": "65",
+      "Street Index": "2",
+      "BookPage": "cc.37"
+    },
+    {
+      "Name": "4-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "3/36hrs",
+      "Cost": "25",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "5-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.125",
+      "Availability": "3/36hrs",
+      "Cost": "30",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "6-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.2",
+      "Availability": "3/36hrs",
+      "Cost": "35",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "7-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.275",
+      "Availability": "3/36hrs",
+      "Cost": "40",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "8-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "3/36hrs",
+      "Cost": "45",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "10-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "3/36hrs",
+      "Cost": "55",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "11-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.575",
+      "Availability": "3/36hrs",
+      "Cost": "60",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "12-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.65",
+      "Availability": "3/36hrs",
+      "Cost": "65",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "14-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.8",
+      "Availability": "3/36hrs",
+      "Cost": "75",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "15-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.875",
+      "Availability": "3/36hrs",
+      "Cost": "80",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "16-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.95",
+      "Availability": "3/36hrs",
+      "Cost": "85",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "18-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.1",
+      "Availability": "3/36hrs",
+      "Cost": "95",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "20-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "3/36hrs",
+      "Cost": "105",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "24-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.55",
+      "Availability": "3/36hrs",
+      "Cost": "125",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "25-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.625",
+      "Availability": "3/36hrs",
+      "Cost": "130",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "28-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.85",
+      "Availability": "3/36hrs",
+      "Cost": "145",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "30-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3",
+      "Availability": "3/36hrs",
+      "Cost": "155",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "32-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.15",
+      "Availability": "3/36hrs",
+      "Cost": "165",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "35-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.375",
+      "Availability": "3/36hrs",
+      "Cost": "180",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "38-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.6",
+      "Availability": "3/36hrs",
+      "Cost": "195",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "40-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.75",
+      "Availability": "3/36hrs",
+      "Cost": "205",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "42-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.9",
+      "Availability": "3/36hrs",
+      "Cost": "215",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "50-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "4.5",
+      "Availability": "3/36hrs",
+      "Cost": "255",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "60-Rnd Clip (Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "5.25",
+      "Availability": "3/36hrs",
+      "Cost": "305",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "4-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "6/72hrs",
+      "Cost": "45",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "5-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.125",
+      "Availability": "6/72hrs",
+      "Cost": "55",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "6-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.2",
+      "Availability": "6/72hrs",
+      "Cost": "65",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "7-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.275",
+      "Availability": "6/72hrs",
+      "Cost": "75",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "8-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "6/72hrs",
+      "Cost": "85",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "10-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "6/72hrs",
+      "Cost": "105",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "11-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.575",
+      "Availability": "6/72hrs",
+      "Cost": "115",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "12-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.65",
+      "Availability": "6/72hrs",
+      "Cost": "125",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "14-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.8",
+      "Availability": "6/72hrs",
+      "Cost": "145",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "15-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.875",
+      "Availability": "6/72hrs",
+      "Cost": "155",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "16-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.95",
+      "Availability": "6/72hrs",
+      "Cost": "165",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "18-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.1",
+      "Availability": "6/72hrs",
+      "Cost": "185",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "20-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "6/72hrs",
+      "Cost": "205",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "24-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.55",
+      "Availability": "6/72hrs",
+      "Cost": "245",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "25-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.625",
+      "Availability": "6/72hrs",
+      "Cost": "255",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "28-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.85",
+      "Availability": "6/72hrs",
+      "Cost": "285",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "30-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3",
+      "Availability": "6/72hrs",
+      "Cost": "305",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "32-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.15",
+      "Availability": "6/72hrs",
+      "Cost": "325",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "35-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.375",
+      "Availability": "6/72hrs",
+      "Cost": "355",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "38-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.6",
+      "Availability": "6/72hrs",
+      "Cost": "385",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "40-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.75",
+      "Availability": "6/72hrs",
+      "Cost": "405",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "42-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.9",
+      "Availability": "6/72hrs",
+      "Cost": "425",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "50-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "4.5",
+      "Availability": "6/72hrs",
+      "Cost": "505",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "60-Rnd Clip (EX Explosive)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "5.25",
+      "Availability": "6/72hrs",
+      "Cost": "605",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "8-Rnd Clip (Flare)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "4/48hrs",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "10-Rnd Clip (Flare)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "4/48hrs",
+      "Cost": "30",
+      "Street Index": "1",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "50-Rnd Clip (Flare)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "5.75",
+      "Availability": "4/48hrs",
+      "Cost": "130",
+      "Street Index": "1",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "4-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".95",
+      "Availability": "3/36hrs",
+      "Cost": "45",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "5-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1",
+      "Availability": "3/36hrs",
+      "Cost": "55",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "6-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "3/36hrs",
+      "Cost": "65",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "7-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.1",
+      "Availability": "3/36hrs",
+      "Cost": "75",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "8-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.15",
+      "Availability": "3/36hrs",
+      "Cost": "85",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "10-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.25",
+      "Availability": "3/36hrs",
+      "Cost": "105",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "11-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.3",
+      "Availability": "3/36hrs",
+      "Cost": "115",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "12-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "3/36hrs",
+      "Cost": "125",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "14-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.45",
+      "Availability": "3/36hrs",
+      "Cost": "145",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "15-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "3/36hrs",
+      "Cost": "155",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "16-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "3/36hrs",
+      "Cost": "165",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "18-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.65",
+      "Availability": "3/36hrs",
+      "Cost": "185",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "20-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "3/36hrs",
+      "Cost": "205",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "24-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.95",
+      "Availability": "3/36hrs",
+      "Cost": "245",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "25-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2",
+      "Availability": "3/36hrs",
+      "Cost": "255",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "28-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.15",
+      "Availability": "3/36hrs",
+      "Cost": "285",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "30-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "3/36hrs",
+      "Cost": "305",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "32-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.35",
+      "Availability": "3/36hrs",
+      "Cost": "325",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "35-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.5",
+      "Availability": "3/36hrs",
+      "Cost": "355",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "38-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.65",
+      "Availability": "3/36hrs",
+      "Cost": "385",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "40-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.75",
+      "Availability": "3/36hrs",
+      "Cost": "405",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "42-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.85",
+      "Availability": "3/36hrs",
+      "Cost": "425",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "50-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.25",
+      "Availability": "3/36hrs",
+      "Cost": "505",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "60-Rnd Clip (Flechette)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.75",
+      "Availability": "3/36hrs",
+      "Cost": "605",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "4-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".85",
+      "Availability": "4/48hrs",
+      "Cost": "17",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "5-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".875",
+      "Availability": "4/48hrs",
+      "Cost": "20",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "6-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".9",
+      "Availability": "4/48hrs",
+      "Cost": "23",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "7-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".925",
+      "Availability": "4/48hrs",
+      "Cost": "26",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "8-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".95",
+      "Availability": "4/48hrs",
+      "Cost": "29",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "10-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "35",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "11-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.025",
+      "Availability": "4/48hrs",
+      "Cost": "38",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "12-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "4/48hrs",
+      "Cost": "41",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "14-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.1",
+      "Availability": "4/48hrs",
+      "Cost": "47",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "15-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.125",
+      "Availability": "4/48hrs",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "16-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.15",
+      "Availability": "4/48hrs",
+      "Cost": "53",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "18-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.2",
+      "Availability": "4/48hrs",
+      "Cost": "59",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "20-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.25",
+      "Availability": "4/48hrs",
+      "Cost": "65",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "24-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "4/48hrs",
+      "Cost": "77",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "25-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.375",
+      "Availability": "4/48hrs",
+      "Cost": "80",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "28-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.45",
+      "Availability": "4/48hrs",
+      "Cost": "89",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "30-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "4/48hrs",
+      "Cost": "95",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "32-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "4/48hrs",
+      "Cost": "101",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "35-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.625",
+      "Availability": "4/48hrs",
+      "Cost": "110",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "38-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.7",
+      "Availability": "4/48hrs",
+      "Cost": "119",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "40-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "4/48hrs",
+      "Cost": "125",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "42-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.8",
+      "Availability": "4/48hrs",
+      "Cost": "131",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "50-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2",
+      "Availability": "4/48hrs",
+      "Cost": "155",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "60-Rnd Clip (Gel)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "4/48hrs",
+      "Cost": "185",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "4-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".95",
+      "Availability": "10/1wk",
+      "Cost": "35",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "5-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1",
+      "Availability": "10/1wk",
+      "Cost": "42.5",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "6-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "10/1wk",
+      "Cost": "50",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "7-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.1",
+      "Availability": "10/1wk",
+      "Cost": "57.5",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "8-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.15",
+      "Availability": "10/1wk",
+      "Cost": "65",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "10-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.25",
+      "Availability": "10/1wk",
+      "Cost": "80",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "11-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.3",
+      "Availability": "10/1wk",
+      "Cost": "87.5",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "12-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "10/1wk",
+      "Cost": "95",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "14-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.45",
+      "Availability": "10/1wk",
+      "Cost": "110",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "15-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "10/1wk",
+      "Cost": "117.5",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "16-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "10/1wk",
+      "Cost": "125",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "18-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.65",
+      "Availability": "10/1wk",
+      "Cost": "140",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "20-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "10/1wk",
+      "Cost": "155",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "24-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.95",
+      "Availability": "10/1wk",
+      "Cost": "185",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "25-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2",
+      "Availability": "10/1wk",
+      "Cost": "192.5",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "28-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.15",
+      "Availability": "10/1wk",
+      "Cost": "215",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "30-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "10/1wk",
+      "Cost": "230",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "32-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.35",
+      "Availability": "10/1wk",
+      "Cost": "245",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "35-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.5",
+      "Availability": "10/1wk",
+      "Cost": "267.5",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "38-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.65",
+      "Availability": "10/1wk",
+      "Cost": "290",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "40-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.75",
+      "Availability": "10/1wk",
+      "Cost": "305",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "42-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.85",
+      "Availability": "10/1wk",
+      "Cost": "320",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "50-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.25",
+      "Availability": "10/1wk",
+      "Cost": "380",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "60-Rnd Clip (Glazer)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.75",
+      "Availability": "10/1wk",
+      "Cost": "455",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "4-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".85",
+      "Availability": "6/1wk",
+      "Cost": "65",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "5-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".875",
+      "Availability": "6/1wk",
+      "Cost": "80",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "6-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".9",
+      "Availability": "6/1wk",
+      "Cost": "95",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "7-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".925",
+      "Availability": "6/1wk",
+      "Cost": "110",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "8-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".95",
+      "Availability": "6/1wk",
+      "Cost": "125",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "10-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1",
+      "Availability": "6/1wk",
+      "Cost": "155",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "11-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.025",
+      "Availability": "6/1wk",
+      "Cost": "170",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "12-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "6/1wk",
+      "Cost": "185",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "14-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.1",
+      "Availability": "6/1wk",
+      "Cost": "215",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "15-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.125",
+      "Availability": "6/1wk",
+      "Cost": "230",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "16-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.15",
+      "Availability": "6/1wk",
+      "Cost": "245",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "18-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.2",
+      "Availability": "6/1wk",
+      "Cost": "275",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "20-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.25",
+      "Availability": "6/1wk",
+      "Cost": "305",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "24-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "6/1wk",
+      "Cost": "365",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "25-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.375",
+      "Availability": "6/1wk",
+      "Cost": "380",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "28-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.45",
+      "Availability": "6/1wk",
+      "Cost": "425",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "30-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "6/1wk",
+      "Cost": "455",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "32-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "6/1wk",
+      "Cost": "485",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "35-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.625",
+      "Availability": "6/1wk",
+      "Cost": "530",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "38-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.7",
+      "Availability": "6/1wk",
+      "Cost": "575",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "40-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "6/1wk",
+      "Cost": "605",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "42-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.8",
+      "Availability": "6/1wk",
+      "Cost": "635",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "50-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2",
+      "Availability": "6/1wk",
+      "Cost": "755",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "60-Rnd Clip (Hi-C)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "6/1wk",
+      "Cost": "905",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "4-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".95",
+      "Availability": "5/48hrs",
+      "Cost": "25",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "5-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1",
+      "Availability": "5/48hrs",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "6-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "5/48hrs",
+      "Cost": "35",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "7-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.1",
+      "Availability": "5/48hrs",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "8-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.15",
+      "Availability": "5/48hrs",
+      "Cost": "45",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "10-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.25",
+      "Availability": "5/48hrs",
+      "Cost": "55",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "11-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.3",
+      "Availability": "5/48hrs",
+      "Cost": "60",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "12-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "5/48hrs",
+      "Cost": "65",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "14-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.45",
+      "Availability": "5/48hrs",
+      "Cost": "75",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "15-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "5/48hrs",
+      "Cost": "80",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "16-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "5/48hrs",
+      "Cost": "85",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "18-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.65",
+      "Availability": "5/48hrs",
+      "Cost": "95",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "20-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "5/48hrs",
+      "Cost": "105",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "24-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.95",
+      "Availability": "5/48hrs",
+      "Cost": "125",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "25-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2",
+      "Availability": "5/48hrs",
+      "Cost": "130",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "28-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.15",
+      "Availability": "5/48hrs",
+      "Cost": "145",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "30-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "5/48hrs",
+      "Cost": "155",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "32-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.35",
+      "Availability": "5/48hrs",
+      "Cost": "165",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "35-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.5",
+      "Availability": "5/48hrs",
+      "Cost": "180",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "38-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.65",
+      "Availability": "5/48hrs",
+      "Cost": "195",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "40-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.75",
+      "Availability": "5/48hrs",
+      "Cost": "205",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "42-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.85",
+      "Availability": "5/48hrs",
+      "Cost": "215",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "50-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.25",
+      "Availability": "5/48hrs",
+      "Cost": "255",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "60-Rnd Clip (Hollow Point)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.75",
+      "Availability": "5/48hrs",
+      "Cost": "305",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "4-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "10/1wk",
+      "Cost": "65",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "5-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.125",
+      "Availability": "10/1wk",
+      "Cost": "80",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "6-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.2",
+      "Availability": "10/1wk",
+      "Cost": "95",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "7-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.275",
+      "Availability": "10/1wk",
+      "Cost": "110",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "8-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "10/1wk",
+      "Cost": "125",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "10-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "10/1wk",
+      "Cost": "155",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "11-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.575",
+      "Availability": "10/1wk",
+      "Cost": "170",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "12-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.65",
+      "Availability": "10/1wk",
+      "Cost": "185",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "14-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.8",
+      "Availability": "10/1wk",
+      "Cost": "215",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "15-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.875",
+      "Availability": "10/1wk",
+      "Cost": "230",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "16-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.95",
+      "Availability": "10/1wk",
+      "Cost": "245",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "18-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.1",
+      "Availability": "10/1wk",
+      "Cost": "275",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "20-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "10/1wk",
+      "Cost": "305",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "24-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.55",
+      "Availability": "10/1wk",
+      "Cost": "365",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "25-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.625",
+      "Availability": "10/1wk",
+      "Cost": "380",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "28-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.85",
+      "Availability": "10/1wk",
+      "Cost": "425",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "30-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3",
+      "Availability": "10/1wk",
+      "Cost": "455",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "32-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.15",
+      "Availability": "10/1wk",
+      "Cost": "485",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "35-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.375",
+      "Availability": "10/1wk",
+      "Cost": "530",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "38-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.6",
+      "Availability": "10/1wk",
+      "Cost": "575",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "40-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.75",
+      "Availability": "10/1wk",
+      "Cost": "605",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "42-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.9",
+      "Availability": "10/1wk",
+      "Cost": "635",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "50-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "4.5",
+      "Availability": "10/1wk",
+      "Cost": "755",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "60-Rnd Clip (Incendiary)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "5.25",
+      "Availability": "10/1wk",
+      "Cost": "905",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "4-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "6/48hrs",
+      "Cost": "25",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "5-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.125",
+      "Availability": "6/48hrs",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "6-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.2",
+      "Availability": "6/48hrs",
+      "Cost": "35",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "7-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.275",
+      "Availability": "6/48hrs",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "8-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "6/48hrs",
+      "Cost": "45",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "10-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "6/48hrs",
+      "Cost": "55",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "11-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.575",
+      "Availability": "6/48hrs",
+      "Cost": "60",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "12-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.65",
+      "Availability": "6/48hrs",
+      "Cost": "65",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "14-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.8",
+      "Availability": "6/48hrs",
+      "Cost": "75",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "15-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.875",
+      "Availability": "6/48hrs",
+      "Cost": "80",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "16-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.95",
+      "Availability": "6/48hrs",
+      "Cost": "85",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "18-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.1",
+      "Availability": "6/48hrs",
+      "Cost": "95",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "20-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "6/48hrs",
+      "Cost": "105",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "24-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.55",
+      "Availability": "6/48hrs",
+      "Cost": "125",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "25-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.625",
+      "Availability": "6/48hrs",
+      "Cost": "130",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "28-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.85",
+      "Availability": "6/48hrs",
+      "Cost": "145",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "30-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3",
+      "Availability": "6/48hrs",
+      "Cost": "155",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "32-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.15",
+      "Availability": "6/48hrs",
+      "Cost": "165",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "35-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.375",
+      "Availability": "6/48hrs",
+      "Cost": "180",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "38-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.6",
+      "Availability": "6/48hrs",
+      "Cost": "195",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "40-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.75",
+      "Availability": "6/48hrs",
+      "Cost": "205",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "42-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.9",
+      "Availability": "6/48hrs",
+      "Cost": "215",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "50-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "4.5",
+      "Availability": "6/48hrs",
+      "Cost": "255",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "60-Rnd Clip (Mercury)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "5.25",
+      "Availability": "6/48hrs",
+      "Cost": "305",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "4-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".95",
+      "Availability": "2/24hrs",
+      "Cost": "13",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "5-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1",
+      "Availability": "2/24hrs",
+      "Cost": "15",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "6-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.05",
+      "Availability": "2/24hrs",
+      "Cost": "17",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "7-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.1",
+      "Availability": "2/24hrs",
+      "Cost": "19",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "8-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.15",
+      "Availability": "2/24hrs",
+      "Cost": "21",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "10-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.25",
+      "Availability": "2/24hrs",
+      "Cost": "25",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "11-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.3",
+      "Availability": "2/24hrs",
+      "Cost": "27",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "12-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.35",
+      "Availability": "2/24hrs",
+      "Cost": "29",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "14-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.45",
+      "Availability": "2/24hrs",
+      "Cost": "33",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "15-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.5",
+      "Availability": "2/24hrs",
+      "Cost": "35",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "16-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.55",
+      "Availability": "2/24hrs",
+      "Cost": "37",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "18-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.65",
+      "Availability": "2/24hrs",
+      "Cost": "41",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "20-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.75",
+      "Availability": "2/24hrs",
+      "Cost": "45",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "24-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.95",
+      "Availability": "2/24hrs",
+      "Cost": "53",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "25-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2",
+      "Availability": "2/24hrs",
+      "Cost": "55",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "28-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.15",
+      "Availability": "2/24hrs",
+      "Cost": "61",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "30-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.25",
+      "Availability": "2/24hrs",
+      "Cost": "65",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "32-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.35",
+      "Availability": "2/24hrs",
+      "Cost": "69",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "35-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.5",
+      "Availability": "2/24hrs",
+      "Cost": "75",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "38-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.65",
+      "Availability": "2/24hrs",
+      "Cost": "81",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "40-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.75",
+      "Availability": "2/24hrs",
+      "Cost": "85",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "42-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "2.85",
+      "Availability": "2/24hrs",
+      "Cost": "89",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "50-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.25",
+      "Availability": "2/24hrs",
+      "Cost": "105",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "60-Rnd Clip (Regular)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.75",
+      "Availability": "2/24hrs",
+      "Cost": "125",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "8-Rnd Clip (Shock Lock)",
+      "Concealability": "8",
+      "Damage": "1/2 Door Barrier",
+      "Weight": "1.35",
+      "Availability": "5/48hrs",
+      "Cost": "61",
+      "Street Index": "2",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "10-Rnd Clip (Shock Lock)",
+      "Concealability": "8",
+      "Damage": "1/2 Door Barrier",
+      "Weight": "1.5",
+      "Availability": "5/48hrs",
+      "Cost": "75",
+      "Street Index": "2",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "50-Rnd Clip (Shock Lock)",
+      "Concealability": "8",
+      "Damage": "1/2 Door Barrier",
+      "Weight": "4.5",
+      "Availability": "5/48hrs",
+      "Cost": "355",
+      "Street Index": "2",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "8-Rnd Clip (Stun Shells)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.15",
+      "Availability": "3/12hrs",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "10-Rnd Clip (Stun Shells)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "1.25",
+      "Availability": "3/12hrs",
+      "Cost": "30",
+      "Street Index": "1",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "50-Rnd Clip (Stun Shells)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": "3.25",
+      "Availability": "3/12hrs",
+      "Cost": "130",
+      "Street Index": "1",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Spare Clip",
+      "Concealability": "-",
+      "Damage": "-",
+      "Weight": ".75",
+      "Availability": "2/24hrs",
+      "Cost": "5",
+      "Street Index": ".75",
+      "BookPage": "sr3.282"
+    },
+    {
+      "Name": "Spare Clip (Nostal. Ind. PN5)",
+      "Concealability": "-",
+      "Damage": "-",
+      "Weight": "-",
+      "Availability": ".75",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "tss.2"
+    },
+    {
+      "Name": "Regular Rnds",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".05",
+      "Availability": "2/24hrs",
+      "Cost": "2",
+      "Street Index": ".75",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "Triplex Rnds(HPonly)  5",
+      "Concealability": "9",
+      "Damage": "(see rules)",
+      "Weight": ".05",
+      "Availability": "4/60hrs",
+      "Cost": "5",
+      "Street Index": "1.25",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "30mm-Explosiv Rnds",
+      "Concealability": "8",
+      "Damage": "+1 Power",
+      "Weight": ".1",
+      "Availability": "6/36hrs",
+      "Cost": "10",
+      "Street Index": "1.5",
+      "BookPage": "cp.35"
+    },
+    {
+      "Name": "30mm-massiv Rnds",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".1",
+      "Availability": "4/24hrs",
+      "Cost": "4",
+      "Street Index": "1",
+      "BookPage": "cp.35"
+    },
+    {
+      "Name": "30mm-Schrot Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".1",
+      "Availability": "4/24hrs",
+      "Cost": "4",
+      "Street Index": "1",
+      "BookPage": "cp.35"
+    },
+    {
+      "Name": "Acid Rnds",
+      "Concealability": "8",
+      "Damage": "as weapon",
+      "Weight": ".05",
+      "Availability": "14/8days",
+      "Cost": "10",
+      "Street Index": "4",
+      "BookPage": "cb1.36"
+    },
+    {
+      "Name": "Anti-Personnel Rnds",
+      "Concealability": "8",
+      "Damage": "+2 Power, +1 Damage",
+      "Weight": ".075",
+      "Availability": "12/10days",
+      "Cost": "10",
+      "Street Index": "3.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Anti-Vehicular Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".025",
+      "Availability": "16/14days",
+      "Cost": "30",
+      "Street Index": "4",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "APDS Rnds",
+      "Concealability": "8",
+      "Damage": "1/2 Ballistic",
+      "Weight": ".025",
+      "Availability": "14/14days",
+      "Cost": "7",
+      "Street Index": "4",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "APDS Flechette Rnds",
+      "Concealability": "8",
+      "Damage": "+1 Damage, 1/2 Ballistic",
+      "Weight": ".025",
+      "Availability": "14/14days",
+      "Cost": "10",
+      "Street Index": "4",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Armor Piercing Rnds",
+      "Concealability": "8",
+      "Damage": "-2 Ballistic",
+      "Weight": ".05",
+      "Availability": "2/24hrs",
+      "Cost": "2",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "APiercing Flechette Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".05",
+      "Availability": "6/3days",
+      "Cost": "15",
+      "Street Index": "3.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "APiercing Incendiary Rnds",
+      "Concealability": "8",
+      "Damage": "1/2 Ballistic",
+      "Weight": ".025",
+      "Availability": "16/14days",
+      "Cost": "8",
+      "Street Index": "4.5",
+      "BookPage": "cb1.36"
+    },
+    {
+      "Name": "AV Rnds",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "16/2wks",
+      "Cost": "20",
+      "Street Index": "4",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Barret Model 121 Rnds",
+      "Concealability": "6",
+      "Damage": "1/2 Ballistic  and  Barrier Ratings",
+      "Weight": ".075",
+      "Availability": "14/30days",
+      "Cost": "20",
+      "Street Index": "5",
+      "BookPage": "cc.21"
+    },
+    {
+      "Name": "Blowgun Needles (20)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".25",
+      "Availability": "2/24hrs",
+      "Cost": "5",
+      "Street Index": "1",
+      "BookPage": "cc.31"
+    },
+    {
+      "Name": "Crawler Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".05",
+      "Availability": "14/14days",
+      "Cost": "10",
+      "Street Index": "6",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Capsule Rnds",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".025",
+      "Availability": "4/48hrs",
+      "Cost": "1",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Dartgun Cyberfinger Darts",
+      "Concealability": "10",
+      "Damage": "3L",
+      "Weight": ".01",
+      "Availability": "6/48hrs",
+      "Cost": "2",
+      "Street Index": ".05",
+      "BookPage": "cb1.25"
+    },
+    {
+      "Name": "Depleted Uranium Core Rnds",
+      "Concealability": "8",
+      "Damage": "+2 Power",
+      "Weight": ".075",
+      "Availability": "8/12days",
+      "Cost": "75",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Dragon",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".075",
+      "Availability": "12/7days",
+      "Cost": "9",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Dual-Purpose Rnds",
+      "Concealability": "8",
+      "Damage": "1/2 Ballistic + special",
+      "Weight": ".05",
+      "Availability": "16/14days",
+      "Cost": "8",
+      "Street Index": "4",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Duplex Rnds",
+      "Concealability": "8",
+      "Damage": "(two bullets)",
+      "Weight": ".075",
+      "Availability": "5/36hrs",
+      "Cost": "9",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Explosive Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".075",
+      "Availability": "3/36hrs",
+      "Cost": "5",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "EX Explosive Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".075",
+      "Availability": "6/72hrs",
+      "Cost": "10",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281,fof.51"
+    },
+    {
+      "Name": "Firepower Rnds (10) (HP only)",
+      "Concealability": "8",
+      "Damage": "+1 Power",
+      "Weight": ".5",
+      "Availability": "3/36hrs",
+      "Cost": "35",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Flare Rnds(Shotgun only)",
+      "Concealability": "8",
+      "Damage": "6M",
+      "Weight": ".05",
+      "Availability": "4/24hrs",
+      "Cost": "5",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Flash Rnds(Shotgun only)",
+      "Concealability": "8",
+      "Damage": "none",
+      "Weight": ".05",
+      "Availability": "4/24hrs",
+      "Cost": "6",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Flechette Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".05",
+      "Availability": "3/36hrs",
+      "Cost": "10",
+      "Street Index": ".8",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "Frag. Flechette Rnds",
+      "Concealability": "8",
+      "Damage": "+1 Power",
+      "Weight": ".05",
+      "Availability": "12/10days",
+      "Cost": "10",
+      "Street Index": "4.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Gas Rnds(Shotgun only)",
+      "Concealability": "8",
+      "Damage": "gas",
+      "Weight": ".05",
+      "Availability": "6/48hrs",
+      "Cost": "5",
+      "Street Index": "1.1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Gauss Gun ammo(Gauss Gun only)",
+      "Concealability": "6",
+      "Damage": "normal",
+      "Weight": "1.5",
+      "Availability": "-",
+      "Cost": "300",
+      "Street Index": "-",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Gel Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".025",
+      "Availability": "4/48hrs",
+      "Cost": "3",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "Glazer Rnds (1)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".05",
+      "Availability": "10/1wk",
+      "Cost": "7.5",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Glazer Rnds  (10)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".5",
+      "Availability": "10/1wk",
+      "Cost": "75",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Hi-C Plastic Rnds",
+      "Concealability": "9",
+      "Damage": "(See Rules)",
+      "Weight": ".025",
+      "Availability": "6/1wk",
+      "Cost": "15",
+      "Street Index": "3",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "High Explosive AP Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".1",
+      "Availability": "18/21days",
+      "Cost": "20",
+      "Street Index": "5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "HEP Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".075",
+      "Availability": "5/36hrs",
+      "Cost": "6",
+      "Street Index": "1.1",
+      "BookPage": "cb1.36"
+    },
+    {
+      "Name": "HESH Rnds",
+      "Concealability": "8",
+      "Damage": "(Special)",
+      "Weight": ".075",
+      "Availability": "18/14days",
+      "Cost": "20",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Hollow Point Rnds",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".05",
+      "Availability": "5/48hrs",
+      "Cost": "5",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Incendiary Rnds",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".075",
+      "Availability": "10/1wk",
+      "Cost": "15",
+      "Street Index": "2",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Light APiercing",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".075",
+      "Availability": "16/14days",
+      "Cost": "10",
+      "Street Index": "2.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mal. Arms Sliver Gun ammo (7)",
+      "Concealability": "8",
+      "Damage": "6S(f)",
+      "Weight": ".5",
+      "Availability": "6/72hrs",
+      "Cost": "7",
+      "Street Index": "3",
+      "BookPage": "cb1.7"
+    },
+    {
+      "Name": "Mal. Arms Sliver Gun batteries",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".5",
+      "Availability": "6/72hrs",
+      "Cost": "7",
+      "Street Index": "3",
+      "BookPage": "cb1.7"
+    },
+    {
+      "Name": "Mercury Rnds",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".075",
+      "Availability": "6/48hrs",
+      "Cost": "5",
+      "Street Index": "1.5",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Multi-Flechette Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".05",
+      "Availability": "5/48hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "cb1.33"
+    },
+    {
+      "Name": "Ramjet Rnds (RamjetRonly)",
+      "Concealability": "8",
+      "Damage": "-",
+      "Weight": ".05",
+      "Availability": "8/72hrs",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Rostovic Wrist Racate (6 rnds)",
+      "Concealability": "5",
+      "Damage": "10S stun",
+      "Weight": "1.25",
+      "Availability": "14/20 days",
+      "Cost": "200",
+      "Street Index": "3.5",
+      "BookPage": "cb1.34"
+    },
+    {
+      "Name": "Rubber Rnds",
+      "Concealability": "8",
+      "Damage": "Stun",
+      "Weight": ".05",
+      "Availability": "3/12hrs",
+      "Cost": "1",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Silver Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".05",
+      "Availability": "6/6days",
+      "Cost": "5",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Smoke Rnds(Shotgun only)",
+      "Concealability": "8",
+      "Damage": "none",
+      "Weight": ".05",
+      "Availability": "3/12hrs",
+      "Cost": "4",
+      "Street Index": ".8",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Stinger Rnds(Shotgun only)",
+      "Concealability": "8",
+      "Damage": "Stun",
+      "Weight": ".05",
+      "Availability": "4/18hrs",
+      "Cost": "3",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Stun Rnds",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".1",
+      "Availability": "4/48hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Tracer Rnds (10)",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".5",
+      "Availability": "3/24hrs",
+      "Cost": "75",
+      "Street Index": "1",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "Tungesten Rnds",
+      "Concealability": "8",
+      "Damage": "+1 Power",
+      "Weight": ".06",
+      "Availability": "6/6days",
+      "Cost": "5",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Wirtz-Bet",
+      "Concealability": "6",
+      "Damage": "12M Stun",
+      "Weight": ".15",
+      "Availability": "8/36hrs",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Wirtz-Schrot Rnds",
+      "Concealability": "8",
+      "Damage": "11S(f)",
+      "Weight": ".125",
+      "Availability": "8/36hrs",
+      "Cost": "8",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Duplex Rnds (50)",
+      "Concealability": "6",
+      "Damage": "+2 power, as-rifle only",
+      "Weight": "1.2",
+      "Availability": "6/72hrs",
+      "Cost": "35",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "DE8025.01 ap (for P-61) (50)",
+      "Concealability": "6",
+      "Damage": ".75 armor rating",
+      "Weight": "3.25",
+      "Availability": "6/48hrs",
+      "Cost": "200",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "DE8025.04 fr (for P-61) (50)",
+      "Concealability": "6",
+      "Damage": "frangible",
+      "Weight": "3.25",
+      "Availability": "6/48hrs",
+      "Cost": "250",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Tracker Rnds (AOD)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "Rating/1wk",
+      "Cost": "200 x Rating",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker AOD Rating [1]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "1/1wk",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker AOD Rating [2]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "2/1wk",
+      "Cost": "400",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker AOD Rating [3]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "3/1wk",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker AOD Rating [4]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "4/1wk",
+      "Cost": "800",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker AOD Rating [5]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "5/1wk",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker AOD Rating [6]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "6/1wk",
+      "Cost": "1200",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker Rnds (Standard)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "Rating/1wk",
+      "Cost": "300 x Rating",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker Standard Rating [1]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "1/1wk",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker Standard Rating [2]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".2",
+      "Availability": "1/1wk",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker Standard Rating [3]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".3",
+      "Availability": "1/1wk",
+      "Cost": "900",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker Standard Rating [4]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".4",
+      "Availability": "1/1wk",
+      "Cost": "1200",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker Standard Rating [5]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".5",
+      "Availability": "1/1wk",
+      "Cost": "1500",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "Tracker Standard Rating [6]",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".6",
+      "Availability": "1/1wk",
+      "Cost": "1800",
+      "Street Index": "1",
+      "BookPage": "cc.38"
+    },
+    {
+      "Name": "APDU Heavy Pistol (50)",
+      "Concealability": "8",
+      "Damage": "B -30%/-10%",
+      "Weight": "1",
+      "Availability": "GM",
+      "Cost": "125",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "APDU Submachine Gun (100)",
+      "Concealability": "4",
+      "Damage": "B -35%/-15%",
+      "Weight": "2",
+      "Availability": "GM",
+      "Cost": "250",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "APDU LMG",
+      "Concealability": "4",
+      "Damage": "B -55%/-20%",
+      "Weight": "1.2",
+      "Availability": "GM",
+      "Cost": "250",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "APDU MMG",
+      "Concealability": "4",
+      "Damage": "B -55%/-20%",
+      "Weight": "2.8",
+      "Availability": "GM",
+      "Cost": "400",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "APDU Sport",
+      "Concealability": "8",
+      "Damage": "B -55%/-20%",
+      "Weight": "1.4",
+      "Availability": "GM",
+      "Cost": "200",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "APDS-DU Sport",
+      "Concealability": "8",
+      "Damage": "B -65%/-20%",
+      "Weight": "1.3",
+      "Availability": "GM",
+      "Cost": "225",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "APDS-DU MMG",
+      "Concealability": "8",
+      "Damage": "B -65%/-20%",
+      "Weight": "2.6",
+      "Availability": "GM",
+      "Cost": "450",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "APDS-DU HMG",
+      "Concealability": "8",
+      "Damage": "B -100%/-35%",
+      "Weight": "11.5",
+      "Availability": "GM",
+      "Cost": "1125",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "APDS-DU AMR",
+      "Concealability": "8",
+      "Damage": "B -100%/-50%",
+      "Weight": "21",
+      "Availability": "GM",
+      "Cost": "4500",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Frangible pistol",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": "2",
+      "Availability": "5/36hrs",
+      "Cost": "150",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Frangible sport rifle (20)",
+      "Concealability": "6",
+      "Damage": "(see rules)",
+      "Weight": "1.5",
+      "Availability": "5/36hrs",
+      "Cost": "100",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Frangible sniper rifle (20)",
+      "Concealability": "6",
+      "Damage": "(see rules)",
+      "Weight": "1.5",
+      "Availability": "5/36hrs",
+      "Cost": "120",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "H Lead Hollowpoint (HP) (50)",
+      "Concealability": "8",
+      "Damage": "P+1 or B+25%",
+      "Weight": "2",
+      "Availability": "per regular",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "H semi-j Hollowpoint(SJHP)(50)",
+      "Concealability": "8",
+      "Damage": "P+1 or B+25%",
+      "Weight": "2",
+      "Availability": "per regular",
+      "Cost": "12",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "H jacket Hollowpoint(JHP) (50)",
+      "Concealability": "8",
+      "Damage": "P+1 or B+25%",
+      "Weight": "2",
+      "Availability": "per regular",
+      "Cost": "15",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "H soft point (SP) (50)",
+      "Concealability": "8",
+      "Damage": "P+1 or B+25%",
+      "Weight": "2",
+      "Availability": "per regular",
+      "Cost": "12",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "H Expand Full-M Jack(EFMJ)(50)",
+      "Concealability": "8",
+      "Damage": "P+1 if B=4 or less",
+      "Weight": "2",
+      "Availability": "per regular",
+      "Cost": "20",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "R Lead Hollowpoint (HP) (20)",
+      "Concealability": "6",
+      "Damage": "P+1 or B+25%",
+      "Weight": "1",
+      "Availability": "per regular",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "R semi-j Hollowpoint(SJHP)(20)",
+      "Concealability": "6",
+      "Damage": "P+1 or B+25%",
+      "Weight": "1",
+      "Availability": "per regular",
+      "Cost": "12",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "R jacket Hollowpoint(JHP) (20)",
+      "Concealability": "6",
+      "Damage": "P+1 or B+25%",
+      "Weight": "1",
+      "Availability": "per regular",
+      "Cost": "15",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "R soft point (SP) (20)",
+      "Concealability": "6",
+      "Damage": "P+1 or B+25%",
+      "Weight": "1",
+      "Availability": "per regular",
+      "Cost": "12",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Match Pistol (20)",
+      "Concealability": "8",
+      "Damage": "range +35%",
+      "Weight": "1",
+      "Availability": "3/36hrs",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Match Sport Rifle (20)",
+      "Concealability": "6",
+      "Damage": "range +35%",
+      "Weight": "1.2",
+      "Availability": "3/36hrs",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Match Sniper Rifle (20)",
+      "Concealability": "6",
+      "Damage": "range +35%",
+      "Weight": "1.4",
+      "Availability": "3/36hrs",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "HPBT Match Pistol (20)",
+      "Concealability": "8",
+      "Damage": "range +30%, P+1vs unarmored",
+      "Weight": "1",
+      "Availability": "3/36hrs",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "HPBT Match Sport Rifle (20)",
+      "Concealability": "6",
+      "Damage": "range +30%, P+1vs unarmored",
+      "Weight": "1.2",
+      "Availability": "3/36hrs",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "HPBT Match Sniper Rifle (20)",
+      "Concealability": "6",
+      "Damage": "range +30%, P+1vs unarmored",
+      "Weight": "1.4",
+      "Availability": "3/36hrs",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Poly-Tip Match Pistol (20)",
+      "Concealability": "8",
+      "Damage": "range +30%, P+1vs unarmored",
+      "Weight": "1",
+      "Availability": "3/36hrs",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Poly-Tip Match Sport-R (20)",
+      "Concealability": "6",
+      "Damage": "range +30%, P+1vs unarmored",
+      "Weight": "1.2",
+      "Availability": "3/36hrs",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Poly-Tip Match Snip-R (20)",
+      "Concealability": "6",
+      "Damage": "range +30%, P+1vs unarmored",
+      "Weight": "1.4",
+      "Availability": "3/36hrs",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Reverse Ogive Pistol",
+      "Concealability": "8",
+      "Damage": "P+1, less range",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Reverse Ogive 12-g Slug (20)",
+      "Concealability": "5",
+      "Damage": "P+1, less range",
+      "Weight": "4",
+      "Availability": "4/48hrs",
+      "Cost": "35",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "AP Reverse-O Pistol",
+      "Concealability": "8",
+      "Damage": "P+1, B-25%, less range",
+      "Weight": "1",
+      "Availability": "8/72hrs",
+      "Cost": "25",
+      "Street Index": "4",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "AP Reverse-O 12-g Slug (20)",
+      "Concealability": "5",
+      "Damage": "P+1, B-25%, less range",
+      "Weight": "3.5",
+      "Availability": "8/72hrs",
+      "Cost": "40",
+      "Street Index": "4",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "SLAP Sport",
+      "Concealability": "8",
+      "Damage": "AV, B-65%/-20%, range mods",
+      "Weight": "1.3",
+      "Availability": "GM",
+      "Cost": "150",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "SLAP MMG",
+      "Concealability": "4",
+      "Damage": "AV, B-65%/-20%, range mods",
+      "Weight": "2.6",
+      "Availability": "GM",
+      "Cost": "300",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "SLAP HMG",
+      "Concealability": "-",
+      "Damage": "AV, B-100%/-35%, range mods",
+      "Weight": "11.5",
+      "Availability": "GM",
+      "Cost": "750",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "APDS AMR",
+      "Concealability": "-",
+      "Damage": "AV, B-100%/-50%, range mods",
+      "Weight": "21",
+      "Availability": "GM",
+      "Cost": "3000",
+      "Street Index": "GM",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "PIE med",
+      "Concealability": "6",
+      "Damage": "P+1",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "250",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "PIE SMG",
+      "Concealability": "6",
+      "Damage": "P+1",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "250",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "PIE Carbine",
+      "Concealability": "8",
+      "Damage": "P+1",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "PIE Sport Rifle",
+      "Concealability": "8",
+      "Damage": "P+1",
+      "Weight": "1.5",
+      "Availability": "4/48hrs",
+      "Cost": "140",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "PIE Sniper Rifle (20)",
+      "Concealability": "8",
+      "Damage": "P+1",
+      "Weight": "1.5",
+      "Availability": "6/48hrs",
+      "Cost": "160",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "HEI Sniper Rifle (20)",
+      "Concealability": "8",
+      "Damage": "P+2, incendiary",
+      "Weight": "1.5",
+      "Availability": "6/48hrs",
+      "Cost": "180",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "HEI H-Sniper Rifle",
+      "Concealability": "4",
+      "Damage": "P+3, incendiary, AV, B-50%",
+      "Weight": "2",
+      "Availability": "6/72hrs",
+      "Cost": "250",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "HEIAP H-Sniper Rifle",
+      "Concealability": "4",
+      "Damage": "P+3, incendiary, AV, B-75%",
+      "Weight": "2",
+      "Availability": "6/6 days",
+      "Cost": "500",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "HEI Fused AMR",
+      "Concealability": "4",
+      "Damage": "P+4, incendiary, AV, B-100%",
+      "Weight": "40",
+      "Availability": "6/10 days",
+      "Cost": "4500",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "HEDP AMR",
+      "Concealability": "4",
+      "Damage": "P+4, incendiary, AV, B-100%",
+      "Weight": "40",
+      "Availability": "6/10 days",
+      "Cost": "5200",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "PIE Shotgun slug (20)",
+      "Concealability": "4",
+      "Damage": "P+2",
+      "Weight": "3",
+      "Availability": "4/48hrs",
+      "Cost": "140",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "HEI Shotgun slug (20)",
+      "Concealability": "4",
+      "Damage": "P+2, incendiary, AV",
+      "Weight": "3",
+      "Availability": "6/48hrs",
+      "Cost": "160",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "HEIAP Shotgun slug (20)",
+      "Concealability": "4",
+      "Damage": "P+2, incendiary, AV, B-50%",
+      "Weight": "3",
+      "Availability": "6/6 days",
+      "Cost": "200",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "API AsRF",
+      "Concealability": "8",
+      "Damage": "B-55%/-20%, incendiary",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "API Sport Rifle",
+      "Concealability": "8",
+      "Damage": "B-55%/-20%, incendiary",
+      "Weight": "1.5",
+      "Availability": "4/48hrs",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "API Sniper Rifle (20)",
+      "Concealability": "8",
+      "Damage": "B-60%/-30%, incendiary",
+      "Weight": "1.5",
+      "Availability": "4/48hrs",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "API H-Sniper Rifle",
+      "Concealability": "5",
+      "Damage": "B-100%/-40%, incendiary",
+      "Weight": "3",
+      "Availability": "4/48hrs",
+      "Cost": "120",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "API AMR",
+      "Concealability": "-",
+      "Damage": "B-100%/-50%, incendiary",
+      "Weight": "10",
+      "Availability": "4/48hrs",
+      "Cost": "1200",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "API Shutgun (AV slug) (20)",
+      "Concealability": "5",
+      "Damage": "B-60%/-30%, incendiary",
+      "Weight": "2",
+      "Availability": "4/48hrs",
+      "Cost": "120",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "AsRF",
+      "Concealability": "8",
+      "Damage": "incendiary",
+      "Weight": "-",
+      "Availability": "+2/12hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Sport Rifle",
+      "Concealability": "8",
+      "Damage": "incendiary",
+      "Weight": "-",
+      "Availability": "+2/12hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Sniper Rifle (",
+      "Concealability": "8",
+      "Damage": "incendiary",
+      "Weight": "-",
+      "Availability": "+2/12hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "H-Sniper Rifle",
+      "Concealability": "5",
+      "Damage": "incendiary",
+      "Weight": "-",
+      "Availability": "+2/12hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "AMR",
+      "Concealability": "-",
+      "Damage": "incendiary",
+      "Weight": "-",
+      "Availability": "+2/12hrs",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Shutgun (AV slug) (",
+      "Concealability": "5",
+      "Damage": "incendiary",
+      "Weight": "-",
+      "Availability": "+2/12hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Subsonic Lgt",
+      "Concealability": "8",
+      "Damage": "range/2",
+      "Weight": "1.5",
+      "Availability": "per regular",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Subsonic Heavy pistol (",
+      "Concealability": "8",
+      "Damage": "P-2, range/2",
+      "Weight": "1.5",
+      "Availability": "per regular",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Subsonic SMG",
+      "Concealability": "8",
+      "Damage": "P-1, range/2",
+      "Weight": "2",
+      "Availability": "per regular",
+      "Cost": "0",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Subsonic Carb",
+      "Concealability": "8",
+      "Damage": "DL-1, range/2",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Subsonic Sport Rifle (",
+      "Concealability": "8",
+      "Damage": "P-2, DL-1, range/2",
+      "Weight": "1.5",
+      "Availability": "4/48hrs",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Subsonic Sniper Rifle (",
+      "Concealability": "8",
+      "Damage": "P-4, DL-1, range/2",
+      "Weight": "1.5",
+      "Availability": "4/48hrs",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Dart, Empty",
+      "Concealability": "8",
+      "Damage": "as toxin",
+      "Weight": ".01",
+      "Availability": "4/48hrs",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "mm.116"
+    },
+    {
+      "Name": "Dart, Atropine",
+      "Concealability": "8",
+      "Damage": "6D",
+      "Weight": ".01",
+      "Availability": "5/48hrs",
+      "Cost": "620",
+      "Street Index": "1",
+      "BookPage": "mm.116"
+    },
+    {
+      "Name": "Dart, Cyanide",
+      "Concealability": "8",
+      "Damage": "7D",
+      "Weight": ".01",
+      "Availability": "4/48hrs",
+      "Cost": "380",
+      "Street Index": "1",
+      "BookPage": "mm.116"
+    },
+    {
+      "Name": "Dart, Fugu 5",
+      "Concealability": "8",
+      "Damage": "3D",
+      "Weight": ".01",
+      "Availability": "4/72hrs",
+      "Cost": "10020",
+      "Street Index": ".5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Dart, Fugu 6",
+      "Concealability": "8",
+      "Damage": "6D",
+      "Weight": ".01",
+      "Availability": "5/1week",
+      "Cost": "20020",
+      "Street Index": ".5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Dart, Fugu 8",
+      "Concealability": "8",
+      "Damage": "8D",
+      "Weight": ".01",
+      "Availability": "8/2weeks",
+      "Cost": "30020",
+      "Street Index": ".5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Dart, Gamma-Scopolamine",
+      "Concealability": "8",
+      "Damage": "10D stun",
+      "Weight": ".01",
+      "Availability": "8/2weeks",
+      "Cost": "320",
+      "Street Index": "3",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Dart, Hyper",
+      "Concealability": "8",
+      "Damage": "6S stun",
+      "Weight": ".01",
+      "Availability": "4/48hrs",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "mm.119"
+    },
+    {
+      "Name": "Dart, Insecticide",
+      "Concealability": "8",
+      "Damage": "Special",
+      "Weight": ".01",
+      "Availability": "4/48hrs",
+      "Cost": "25",
+      "Street Index": "2",
+      "BookPage": "mm.113"
+    },
+    {
+      "Name": "Dart, MAO",
+      "Concealability": "8",
+      "Damage": "Special",
+      "Weight": ".01",
+      "Availability": "5/48hrs",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "mm.119"
+    },
+    {
+      "Name": "Dart, Narcoject",
+      "Concealability": "8",
+      "Damage": "6D stun",
+      "Weight": ".01",
+      "Availability": "4/48hrs",
+      "Cost": "170",
+      "Street Index": "1",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Stundart Rnds(HP only)",
+      "Concealability": "8",
+      "Damage": "10S Stun",
+      "Weight": ".075",
+      "Availability": "6/72hrs",
+      "Cost": "8",
+      "Street Index": "2",
+      "BookPage": "cb1.34"
+    },
+    {
+      "Name": "Taser Darts",
+      "Concealability": "3",
+      "Damage": "special",
+      "Weight": ".05",
+      "Availability": "6/36hrs",
+      "Cost": "5",
+      "Street Index": "1.5",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "Big D",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "16/14days",
+      "Cost": "20",
+      "Street Index": "5",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Big D",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": "1",
+      "Availability": "16/14days",
+      "Cost": "200",
+      "Street Index": "5",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Bola Rnds (1)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "5/72hrs",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Bola Rnds (10)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": "1",
+      "Availability": "5/72hrs",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Flare Rnds (1)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".1",
+      "Availability": "4/48hrs",
+      "Cost": "2.5",
+      "Street Index": "1",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Flare Rnds (10)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Shock Lock Rnds (1)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".075",
+      "Availability": "5/48hrs",
+      "Cost": "7",
+      "Street Index": "2",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Shock Lock Rnds (10)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": ".75",
+      "Availability": "5/48hrs",
+      "Cost": "70",
+      "Street Index": "2",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Stun Rnds (1)",
+      "Concealability": "8",
+      "Damage": "(As Weapon)Stun",
+      "Weight": ".05",
+      "Availability": "3/12hrs",
+      "Cost": "2.5",
+      "Street Index": "1",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Stun Rnds (10)",
+      "Concealability": "8",
+      "Damage": "(As Weapon)Stun",
+      "Weight": ".5",
+      "Availability": "3/12hrs",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "cc.39"
+    },
+    {
+      "Name": "Dragon",
+      "Concealability": "8",
+      "Damage": "14M/10L, white phosphorus rules",
+      "Weight": "1.5",
+      "Availability": "6/5days",
+      "Cost": "150",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Flare (20)",
+      "Concealability": "6",
+      "Damage": "(see rules)",
+      "Weight": "1.2",
+      "Availability": "3/36hrs",
+      "Cost": "75",
+      "Street Index": "1.5",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Light Flechette Rnds(12g) (25)",
+      "Concealability": "6",
+      "Damage": "range+50%",
+      "Weight": "1.2",
+      "Availability": "2/24hrs",
+      "Cost": "75",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Heavy Flechette Rnds(12g) (25)",
+      "Concealability": "6",
+      "Damage": "range+50%, B-25%",
+      "Weight": "1.2",
+      "Availability": "2/24hrs",
+      "Cost": "80",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Heavy Flechette Rnds(10g) (25)",
+      "Concealability": "6",
+      "Damage": "range+50%, B-25%",
+      "Weight": "1.4",
+      "Availability": "2/24hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Lockbuster Rnds (20)",
+      "Concealability": "6",
+      "Damage": "P+2 (-3/m), DL+1 (-1/m), use stand-off brake",
+      "Weight": "1.5",
+      "Availability": "4/48hrs",
+      "Cost": "125",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Agricultural Bomb (20)",
+      "Concealability": "6",
+      "Damage": "10S stun (-3/m), flash, GRLN ranges",
+      "Weight": "1.5",
+      "Availability": "4/48hrs",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Assault Cannon Belt (100)",
+      "Concealability": "-",
+      "Damage": "-",
+      "Weight": "12.5",
+      "Availability": "6/3days",
+      "Cost": "4250",
+      "Street Index": "2",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "AV Assault Cannon Belt (100)",
+      "Concealability": "-",
+      "Damage": "(As Weapon)",
+      "Weight": "15",
+      "Availability": "16/2wks",
+      "Cost": "9500",
+      "Street Index": "4",
+      "BookPage": "cc.40"
+    },
+    {
+      "Name": "Assault Cannon Rnds",
+      "Concealability": "3",
+      "Damage": "-",
+      "Weight": ".125",
+      "Availability": "5/3days",
+      "Cost": "45",
+      "Street Index": "2",
+      "BookPage": "sr3.281"
+    },
+    {
+      "Name": "AV Assault Cannon Rnds",
+      "Concealability": "3",
+      "Damage": "(As Weapon)",
+      "Weight": ".15",
+      "Availability": "16/2wks",
+      "Cost": "100",
+      "Street Index": "4",
+      "BookPage": "cc.40"
+    },
+    {
+      "Name": "Extra High Impact",
+      "Concealability": "3",
+      "Damage": "special",
+      "Weight": ".15",
+      "Availability": "8/4 days",
+      "Cost": "1000",
+      "Street Index": "2.25",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Gyrojet Rockets (Stand.)(10)",
+      "Concealability": "8",
+      "Damage": "(As Weapon)",
+      "Weight": "1.75",
+      "Availability": "4/48hrs",
+      "Cost": "80",
+      "Street Index": "2.5",
+      "BookPage": "cc.40"
+    },
+    {
+      "Name": "Gyrojet Rockets (Plus)  (10)",
+      "Concealability": "8",
+      "Damage": "(See Rules)",
+      "Weight": "2",
+      "Availability": "14/3wks",
+      "Cost": "120",
+      "Street Index": "4",
+      "BookPage": "cc.40"
+    },
+    {
+      "Name": "Gyrojet Seeker Heads Stand(10)",
+      "Concealability": "7",
+      "Damage": "(As Rocket)",
+      "Weight": ".25",
+      "Availability": "5/72hrs",
+      "Cost": "160",
+      "Street Index": "2.5",
+      "BookPage": "cc.40"
+    },
+    {
+      "Name": "Gyrojet Seeker Heads Plus.(10)",
+      "Concealability": "7",
+      "Damage": "(As Rocket)",
+      "Weight": ".25",
+      "Availability": "15/4.5wks",
+      "Cost": "240",
+      "Street Index": "4",
+      "BookPage": "cc.40"
+    },
+    {
+      "Name": "Net Rnds (Normal)",
+      "Concealability": "7",
+      "Damage": "(See Rules)",
+      "Weight": "5",
+      "Availability": "4/48hrs",
+      "Cost": "1500",
+      "Street Index": "1",
+      "BookPage": "cc.40"
+    },
+    {
+      "Name": "Net Rnds (Large)",
+      "Concealability": "5",
+      "Damage": "(See Rules)",
+      "Weight": "7.5",
+      "Availability": "4/48hrs",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "cc.40"
+    },
+    {
+      "Name": "Speargun Spears",
+      "Concealability": "8",
+      "Damage": "(As Weapon)",
+      "Weight": "10",
+      "Availability": "2/24hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "cc.40"
+    },
+    {
+      "Name": "AP Mortar Round B",
+      "Concealability": "3",
+      "Damage": "18D(f)",
+      "Weight": "4",
+      "Availability": "18/2wks",
+      "Cost": "250",
+      "Street Index": "3",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "AV Mortar Round B",
+      "Concealability": "3",
+      "Damage": "16D",
+      "Weight": "4",
+      "Availability": "18/3wks",
+      "Cost": "250",
+      "Street Index": "4",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "Duel Charge Round B",
+      "Concealability": "3",
+      "Damage": "(Special)",
+      "Weight": "5",
+      "Availability": "18/3wks",
+      "Cost": "500",
+      "Street Index": "4",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "HE Mortar Round B",
+      "Concealability": "3",
+      "Damage": "18D",
+      "Weight": "4",
+      "Availability": "18/2wks",
+      "Cost": "200",
+      "Street Index": "3",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "Incendiary Round B",
+      "Concealability": "3",
+      "Damage": "(Special)",
+      "Weight": "4",
+      "Availability": "18/2wks",
+      "Cost": "150",
+      "Street Index": "3",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "Seeker Round B",
+      "Concealability": "-",
+      "Damage": "(As Round)",
+      "Weight": "+.5",
+      "Availability": "+2/+1wk",
+      "Cost": "+1000",
+      "Street Index": "+1",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "Smoke Mortar Round",
+      "Concealability": "3",
+      "Damage": "-",
+      "Weight": "3.5",
+      "Availability": "18/2wks",
+      "Cost": "175",
+      "Street Index": "2",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "Smoke (IR) Mortar Round",
+      "Concealability": "3",
+      "Damage": "-",
+      "Weight": "3.5",
+      "Availability": "18/3wks",
+      "Cost": "200",
+      "Street Index": "3",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "Solar Mortar Round B",
+      "Concealability": "3",
+      "Damage": "(Special)",
+      "Weight": "3.5",
+      "Availability": "18/2wks",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "Splash Mortar Round B",
+      "Concealability": "3",
+      "Damage": "(Special)",
+      "Weight": "5",
+      "Availability": "18/1wk",
+      "Cost": "300",
+      "Street Index": "3",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "White Phosphorus Round B",
+      "Concealability": "3",
+      "Damage": "15S/12L",
+      "Weight": "4",
+      "Availability": "18/2wks",
+      "Cost": "350",
+      "Street Index": "3",
+      "BookPage": "cc.43"
+    },
+    {
+      "Name": "Arasaka Restraint Caster (20)",
+      "Concealability": "5",
+      "Damage": "none",
+      "Weight": ".75",
+      "Availability": "6/72hrs",
+      "Cost": "60",
+      "Street Index": "2",
+      "BookPage": "cb1.6"
+    },
+    {
+      "Name": "Arasaka Rest. Cas. Solvant(10)",
+      "Concealability": "5",
+      "Damage": "none",
+      "Weight": ".4",
+      "Availability": "6/72hrs",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "cb1.6"
+    },
+    {
+      "Name": "Carbosteel Wire Net",
+      "Concealability": "5",
+      "Damage": "10S Stun",
+      "Weight": "1",
+      "Availability": "6/48hrs",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "FEN Dz-55 Det-Web",
+      "Concealability": "5",
+      "Damage": "8D",
+      "Weight": "2",
+      "Availability": "10/72hrs",
+      "Cost": "450",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Large Net",
+      "Concealability": "5",
+      "Damage": "none",
+      "Weight": ".75",
+      "Availability": "8/48hrs",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "cs.70"
+    },
+    {
+      "Name": "Small Net",
+      "Concealability": "7",
+      "Damage": "none",
+      "Weight": ".5",
+      "Availability": "6/48hrs",
+      "Cost": "150",
+      "Street Index": "2",
+      "BookPage": "cs.70"
+    },
+    {
+      "Name": "DTox Spetsdod Round",
+      "Concealability": "8",
+      "Damage": "3D",
+      "Weight": "*",
+      "Availability": "14/14days",
+      "Cost": "GM",
+      "Street Index": "GM",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "ShokTox Spetsdod Round",
+      "Concealability": "8",
+      "Damage": "6D Stun",
+      "Weight": "*",
+      "Availability": "4/48hrs",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "SPAZM Spetsdod Round",
+      "Concealability": "8",
+      "Damage": "6D+Special",
+      "Weight": "*",
+      "Availability": "14/30days",
+      "Cost": "GM",
+      "Street Index": "GM",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Stinger Spetsdod Round",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": "*",
+      "Availability": "4/48hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "FEN Dz 22",
+      "Concealability": "7",
+      "Damage": "8S",
+      "Weight": ".25",
+      "Availability": "6/10days",
+      "Cost": "65",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Finger Bomb (A)",
+      "Concealability": "10",
+      "Damage": "8M",
+      "Weight": ".1",
+      "Availability": "6/6days",
+      "Cost": "35",
+      "Street Index": "1.5",
+      "BookPage": "cb1.25"
+    },
+    {
+      "Name": "Flash-Pak (A)",
+      "Concealability": "12",
+      "Damage": "(Special)",
+      "Weight": ".2",
+      "Availability": "3/36hrs",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "sr3.283"
+    },
+    {
+      "Name": "HEP (High-Explosive Cratering)",
+      "Concealability": "8",
+      "Damage": "10S (see rules)",
+      "Weight": ".1",
+      "Availability": "9/5days",
+      "Cost": "60",
+      "Street Index": "2.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Militech PDU-3 (A)",
+      "Concealability": "8",
+      "Damage": "10S",
+      "Weight": ".25",
+      "Availability": "10/7days",
+      "Cost": "150",
+      "Street Index": "2.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Stench Bomb (A)",
+      "Concealability": "6",
+      "Damage": "-",
+      "Weight": ".25",
+      "Availability": "3/48hrs",
+      "Cost": "20",
+      "Street Index": ".8",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Thermal Smoke (A)",
+      "Concealability": "6",
+      "Damage": "-",
+      "Weight": ".25",
+      "Availability": "5/4days",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "FEN Dz 22",
+      "Concealability": "7",
+      "Damage": "8S",
+      "Weight": ".25",
+      "Availability": "6/10days",
+      "Cost": "65",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Finger Bomb (N)",
+      "Concealability": "10",
+      "Damage": "8M",
+      "Weight": ".1",
+      "Availability": "6/6days",
+      "Cost": "35",
+      "Street Index": "1.5",
+      "BookPage": "cb1.25"
+    },
+    {
+      "Name": "Flash-Pak (N)",
+      "Concealability": "12",
+      "Damage": "(Special)",
+      "Weight": ".2",
+      "Availability": "3/36hrs",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "sr3.283"
+    },
+    {
+      "Name": "HEP (High-Explosive Cratering)",
+      "Concealability": "8",
+      "Damage": "10S (see rules)",
+      "Weight": ".1",
+      "Availability": "9/5days",
+      "Cost": "60",
+      "Street Index": "2.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Militech PDU-3 (N)",
+      "Concealability": "8",
+      "Damage": "10S",
+      "Weight": ".25",
+      "Availability": "10/7days",
+      "Cost": "150",
+      "Street Index": "2.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Stench Bomb (N)",
+      "Concealability": "6",
+      "Damage": "-",
+      "Weight": ".25",
+      "Availability": "3/48hrs",
+      "Cost": "20",
+      "Street Index": ".8",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Thermal Smoke (N)",
+      "Concealability": "6",
+      "Damage": "-",
+      "Weight": ".25",
+      "Availability": "5/4days",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Anti-Personnel Flechette",
+      "Concealability": "8",
+      "Damage": "10D(f)",
+      "Weight": ".1",
+      "Availability": "9/14days",
+      "Cost": "100",
+      "Street Index": "3.5",
+      "BookPage": "fof.48"
+    },
+    {
+      "Name": "Tr",
+      "Concealability": "8",
+      "Damage": "8M",
+      "Weight": ".15",
+      "Availability": "4/24hrs",
+      "Cost": "50",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "XM1822 Adapter",
+      "Concealability": "10",
+      "Damage": "12D(f)",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "12 Gauge Adapter",
+      "Concealability": "10",
+      "Damage": "per shotgun load",
+      "Weight": ".75",
+      "Availability": "4/48hrs",
+      "Cost": "80",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm Offensive HE",
+      "Concealability": "10",
+      "Damage": "10S (-1/m)",
+      "Weight": ".25",
+      "Availability": "5/4 days",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm Defensive HE",
+      "Concealability": "10",
+      "Damage": "10S (-0.5/m)",
+      "Weight": ".25",
+      "Availability": "5/4 days",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm Concussion",
+      "Concealability": "10",
+      "Damage": "12M stun (-1/m)",
+      "Weight": ".25",
+      "Availability": "5/4 days",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm White Phosphorus",
+      "Concealability": "10",
+      "Damage": "12M/8L (-1/m)",
+      "Weight": ".25",
+      "Availability": "6/5 days",
+      "Cost": "440",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm Flash",
+      "Concealability": "10",
+      "Damage": "(see rules)",
+      "Weight": ".25",
+      "Availability": "4/2 days",
+      "Cost": "160",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm Flechete",
+      "Concealability": "10",
+      "Damage": "10D(f) (-1/m)",
+      "Weight": ".25",
+      "Availability": "5/4 days",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm DSAT Offensive HE",
+      "Concealability": "10",
+      "Damage": "9S (-5/m)",
+      "Weight": ".35",
+      "Availability": "7/5 days",
+      "Cost": "150",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm DSAT Defensive HE",
+      "Concealability": "10",
+      "Damage": "9S (-5/m)",
+      "Weight": ".35",
+      "Availability": "7/5 days",
+      "Cost": "150",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm DSAT Concussion",
+      "Concealability": "10",
+      "Damage": "11M stun (-5/m)",
+      "Weight": ".35",
+      "Availability": "7/5 days",
+      "Cost": "150",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm DSAT White Phosphorus",
+      "Concealability": "10",
+      "Damage": "11M/8L (-5/m)",
+      "Weight": ".35",
+      "Availability": "8/6 days",
+      "Cost": "660",
+      "Street Index": "4",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm DSAT Flash",
+      "Concealability": "10",
+      "Damage": "(see rules)",
+      "Weight": ".35",
+      "Availability": "6/3 days",
+      "Cost": "240",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm DSAT Flech",
+      "Concealability": "10",
+      "Damage": "9D(f) (-5/m)",
+      "Weight": ".35",
+      "Availability": "7/5 days",
+      "Cost": "150",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm ATAT Offensive HE",
+      "Concealability": "10",
+      "Damage": "8S (-1/m)",
+      "Weight": ".5",
+      "Availability": "11/19 days",
+      "Cost": "300",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm ATAT Defensive HE",
+      "Concealability": "10",
+      "Damage": "8S (-0.5/m)",
+      "Weight": ".5",
+      "Availability": "11/19 days",
+      "Cost": "300",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm ATAT Concussion",
+      "Concealability": "10",
+      "Damage": "10M stun (-1/m)",
+      "Weight": ".5",
+      "Availability": "11/19 days",
+      "Cost": "300",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm ATAT White Phosphorus",
+      "Concealability": "10",
+      "Damage": "10M/8L (-1/m)",
+      "Weight": ".5",
+      "Availability": "12/20 days",
+      "Cost": "1320",
+      "Street Index": "4",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm ATAT Flash",
+      "Concealability": "10",
+      "Damage": "(see rules)",
+      "Weight": ".5",
+      "Availability": "10/17 days",
+      "Cost": "480",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "20mm ATAT Flech",
+      "Concealability": "10",
+      "Damage": "8D(f) (-1/m)",
+      "Weight": ".5",
+      "Availability": "11/19 days",
+      "Cost": "300",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm IPE Offensive HE",
+      "Concealability": "8",
+      "Damage": "15S (-1/m)",
+      "Weight": ".75",
+      "Availability": "5/4 days",
+      "Cost": "120",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm IPE Defensive HE",
+      "Concealability": "8",
+      "Damage": "15S (-0.5/m)",
+      "Weight": ".75",
+      "Availability": "5/4 days",
+      "Cost": "120",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm IPE Concussion",
+      "Concealability": "8",
+      "Damage": "16M stun (-1/m)",
+      "Weight": ".75",
+      "Availability": "5/4 days",
+      "Cost": "120",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm White Phosphorus",
+      "Concealability": "8",
+      "Damage": "14M/10L (-1/m)",
+      "Weight": ".75",
+      "Availability": "6/5 days",
+      "Cost": "480",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm Flash",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".75",
+      "Availability": "4/2 days",
+      "Cost": "160",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm Flechete",
+      "Concealability": "8",
+      "Damage": "15D(f) (-1/m)",
+      "Weight": ".75",
+      "Availability": "5/4 days",
+      "Cost": "120",
+      "Street Index": "2",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm DSAT IPE Offensive HE",
+      "Concealability": "8",
+      "Damage": "14S (-5/m)",
+      "Weight": ".85",
+      "Availability": "7/5 days",
+      "Cost": "180",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm DSAT IPE Defensive HE",
+      "Concealability": "8",
+      "Damage": "14S (-5/m)",
+      "Weight": ".85",
+      "Availability": "7/5 days",
+      "Cost": "180",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm DSAT IPE Concussion",
+      "Concealability": "8",
+      "Damage": "15M stun (-5/m)",
+      "Weight": ".85",
+      "Availability": "7/5 days",
+      "Cost": "180",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm DSAT White Phosphorus",
+      "Concealability": "8",
+      "Damage": "13M/8L (-5/m)",
+      "Weight": ".85",
+      "Availability": "8/6 days",
+      "Cost": "720",
+      "Street Index": "4",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm DSAT Flash",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": ".85",
+      "Availability": "6/3 days",
+      "Cost": "240",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm DSAT Flech",
+      "Concealability": "8",
+      "Damage": "14D(f) (-5/m)",
+      "Weight": ".85",
+      "Availability": "7/5 days",
+      "Cost": "180",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm DSAT Light Anti-Armor",
+      "Concealability": "8",
+      "Damage": "12D(f) (-6/m)",
+      "Weight": "1",
+      "Availability": "20/45 days",
+      "Cost": "225",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm ATAT IPE Offensive HE",
+      "Concealability": "8",
+      "Damage": "13S (-1/m)",
+      "Weight": "1",
+      "Availability": "11/19 days",
+      "Cost": "360",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm ATAT IPE Defensive HE",
+      "Concealability": "8",
+      "Damage": "13S (-0.5/m)",
+      "Weight": "1",
+      "Availability": "11/19 days",
+      "Cost": "360",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm ATAT IPE Concussion",
+      "Concealability": "8",
+      "Damage": "14M stun (-1/m)",
+      "Weight": "1",
+      "Availability": "11/19 days",
+      "Cost": "360",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm ATAT White Phosphorus",
+      "Concealability": "8",
+      "Damage": "12M/8L (-1/m)",
+      "Weight": "1",
+      "Availability": "12/20 days",
+      "Cost": "1440",
+      "Street Index": "4",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm ATAT Flash",
+      "Concealability": "8",
+      "Damage": "(see rules)",
+      "Weight": "1",
+      "Availability": "10/17 days",
+      "Cost": "480",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "40mm ATAT Flech",
+      "Concealability": "8",
+      "Damage": "10D(f) (-1/m)",
+      "Weight": "1",
+      "Availability": "11/19 days",
+      "Cost": "360",
+      "Street Index": "3",
+      "BookPage": "ray.000"
+    },
+    {
+      "Name": "Anti-Tank",
+      "Concealability": "4",
+      "Damage": "16D",
+      "Weight": ".5",
+      "Availability": "8/8 days",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Concussion",
+      "Concealability": "4",
+      "Damage": "12M Stun",
+      "Weight": ".5",
+      "Availability": "8/8 days",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Defensive",
+      "Concealability": "4",
+      "Damage": "10S",
+      "Weight": ".5",
+      "Availability": "8/8 days",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Offensive",
+      "Concealability": "4",
+      "Damage": "10S",
+      "Weight": ".5",
+      "Availability": "8/8 days",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Smoke",
+      "Concealability": "6",
+      "Damage": "-",
+      "Weight": ".25",
+      "Availability": "4/4 days",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Smoke",
+      "Concealability": "8",
+      "Damage": "gas",
+      "Weight": ".1",
+      "Availability": "6/7 days",
+      "Cost": "20",
+      "Street Index": "2.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Anti-Personnel Mine",
+      "Concealability": "8",
+      "Damage": "As grenade",
+      "Weight": "2",
+      "Availability": "As grenade",
+      "Cost": "As grenade x 10",
+      "Street Index": "2",
+      "BookPage": "cc.42"
+    },
+    {
+      "Name": "Anti-Vehicle Mine",
+      "Concealability": "6",
+      "Damage": "12D",
+      "Weight": "5",
+      "Availability": "10/1wk",
+      "Cost": "500",
+      "Street Index": "3",
+      "BookPage": "cc.42"
+    },
+    {
+      "Name": "Antitank Mine",
+      "Concealability": "4",
+      "Damage": "14D",
+      "Weight": ".5",
+      "Availability": "10/7days",
+      "Cost": "40",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Claymore",
+      "Concealability": "4",
+      "Damage": "10D/10S",
+      "Weight": "1.5",
+      "Availability": "8/6days",
+      "Cost": "175",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Claymore",
+      "Concealability": "6",
+      "Damage": "16D",
+      "Weight": "1",
+      "Availability": "8/2wks",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sota.74"
+    },
+    {
+      "Name": "Directional A-P Mine",
+      "Concealability": "4",
+      "Damage": "8D(f)/8S",
+      "Weight": ".5",
+      "Availability": "10/7days",
+      "Cost": "100",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Explosive-Tipped Spike",
+      "Concealability": "10",
+      "Damage": "2D",
+      "Weight": ".1",
+      "Availability": "8/10days",
+      "Cost": "5",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Thermite Limpet Mine",
+      "Concealability": "8",
+      "Damage": "10S",
+      "Weight": ".25",
+      "Availability": "9/7days",
+      "Cost": "80",
+      "Street Index": "2.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Trapdoor Smart Mine",
+      "Concealability": "8",
+      "Damage": "14D",
+      "Weight": "15",
+      "Availability": "14/21days",
+      "Cost": "10000",
+      "Street Index": "4",
+      "BookPage": "cc.42"
+    },
+    {
+      "Name": "Bangalore Torpedo",
+      "Concealability": "3",
+      "Damage": "20D",
+      "Weight": "6",
+      "Availability": "14/2wks",
+      "Cost": "25000",
+      "Street Index": "-",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Cratering Charge",
+      "Concealability": "-",
+      "Damage": "special",
+      "Weight": "50",
+      "Availability": "14/2wks",
+      "Cost": "50000",
+      "Street Index": "3",
+      "BookPage": "sota.74"
+    },
+    {
+      "Name": "Detcord (30m)",
+      "Concealability": "3",
+      "Damage": "12S",
+      "Weight": "1",
+      "Availability": "14/2wks",
+      "Cost": "2500",
+      "Street Index": "2",
+      "BookPage": "sota.74"
+    },
+    {
+      "Name": "Micro Flares",
+      "Concealability": "10",
+      "Damage": "6M",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "75",
+      "Street Index": "1",
+      "BookPage": "sr3.293"
+    }
+  ]
+}

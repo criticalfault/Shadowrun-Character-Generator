@@ -1,0 +1,94 @@
+{
+  "Name": "Lifestyles",
+  "attributes": [
+    "Cost",
+    "BookPage",
+    "Street Index"
+  ],
+  "entries": [
+    {
+      "Name": "Street - 1 Month",
+      "Availability": "Always",
+      "Cost": "0",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "Squatter - 1 Month",
+      "Availability": "Always",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "Low - 1 Month",
+      "Availability": "Always",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "Middle - 1 Month",
+      "Availability": "Always",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "High - 1 Month",
+      "Availability": "Always",
+      "Cost": "10000",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "Luxury - 1 Month",
+      "Availability": "Always",
+      "Cost": "100000",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "Street - Permanent",
+      "Availability": "Always",
+      "Cost": "0",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "Squatter - Permanent",
+      "Availability": "Always",
+      "Cost": "10000",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "Low - Permanent",
+      "Availability": "Always",
+      "Cost": "100000",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "Middle - Permanent",
+      "Availability": "Always",
+      "Cost": "500000",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "High - Permanent",
+      "Availability": "Always",
+      "Cost": "1000000",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "Luxury - Permanent",
+      "Availability": "Always",
+      "Cost": "10000000",
+      "Street Index": "1",
+      "BookPage": "sr3.240"
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "Name": "Nanoware Ratings",
+  "attributes": [
+    "Type",
+    "Rating",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Cancerand Plus (Free Float)",
+      "Type": "Free Float",
+      "Rating": "-",
+      "Availability": "12/2wks",
+      "Cost": "30000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Cancerand Plus (Transient)",
+      "Type": "Transient",
+      "Rating": "-",
+      "Availability": "10/2wks",
+      "Cost": "7000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Cutters",
+      "Type": "Transient",
+      "Rating": "7M",
+      "Availability": "20/1mo",
+      "Cost": "20000",
+      "Street Index": "5",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Fingerprint Mappers [1]",
+      "Type": "Transient",
+      "Rating": "1",
+      "Availability": "12/1mo",
+      "Cost": "5000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Fingerprint Mappers [2]",
+      "Type": "Transient",
+      "Rating": "2",
+      "Availability": "12/1mo",
+      "Cost": "10000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Fingerprint Mappers [3]",
+      "Type": "Transient",
+      "Rating": "3",
+      "Availability": "12/1mo",
+      "Cost": "15000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Fingerprint Mappers [4]",
+      "Type": "Transient",
+      "Rating": "4",
+      "Availability": "12/1mo",
+      "Cost": "20000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Fingerprint Mappers [5]",
+      "Type": "Transient",
+      "Rating": "5",
+      "Availability": "12/1mo",
+      "Cost": "25000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Fingerprint Mappers [6]",
+      "Type": "Transient",
+      "Rating": "6",
+      "Availability": "12/1mo",
+      "Cost": "30000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Fingerprint Mappers [7]",
+      "Type": "Transient",
+      "Rating": "7",
+      "Availability": "12/1mo",
+      "Cost": "35000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Fingerprint Mappers [8]",
+      "Type": "Transient",
+      "Rating": "8",
+      "Availability": "12/1mo",
+      "Cost": "40000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Fingerprint Mappers [9]",
+      "Type": "Transient",
+      "Rating": "9",
+      "Availability": "12/1mo",
+      "Cost": "45000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Fingerprint Mappers [10]",
+      "Type": "Transient",
+      "Rating": "10",
+      "Availability": "12/1mo",
+      "Cost": "50000",
+      "Street Index": "2",
+      "BookPage": "mm.92"
+    },
+    {
+      "Name": "Gemini",
+      "Type": "Transient",
+      "Rating": "-",
+      "Availability": "14/48hrs",
+      "Cost": "20500",
+      "Street Index": "3",
+      "BookPage": "mm.93"
+    },
+    {
+      "Name": "Gremlins",
+      "Type": "Transient",
+      "Rating": "-",
+      "Availability": "14/2wks",
+      "Cost": "20000",
+      "Street Index": "3",
+      "BookPage": "mm.93"
+    },
+    {
+      "Name": "Nanite Hunnters",
+      "Type": "Transient",
+      "Rating": "-",
+      "Availability": "16/3wks",
+      "Cost": "20000",
+      "Street Index": "3",
+      "BookPage": "mm.93"
+    },
+    {
+      "Name": "NanoSymbiotes",
+      "Type": "Free-Float",
+      "Rating": "-",
+      "Availability": "12/1wk",
+      "Cost": "70000",
+      "Street Index": "2",
+      "BookPage": "mm.93"
+    },
+    {
+      "Name": "NanoTatoos",
+      "Type": "Free-Float",
+      "Rating": "-",
+      "Availability": "8/2wks",
+      "Cost": "5000",
+      "Street Index": "3",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Nantidotes (Free-Float)",
+      "Type": "Free-Float",
+      "Rating": "-",
+      "Availability": "8/2wks",
+      "Cost": "500 x Toxin",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Nantidotes (Transient)",
+      "Type": "Transient",
+      "Rating": "-",
+      "Availability": "8/2wks",
+      "Cost": "500 x Toxin",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Oxy-rush",
+      "Type": "Transient",
+      "Rating": "-",
+      "Availability": "8/2wks",
+      "Cost": "10000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Retinal Tailors [1]",
+      "Type": "Transient",
+      "Rating": "1",
+      "Availability": "12/1mo",
+      "Cost": "6000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Retinal Tailors [2]",
+      "Type": "Transient",
+      "Rating": "2",
+      "Availability": "12/1mo",
+      "Cost": "12000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Retinal Tailors [3]",
+      "Type": "Transient",
+      "Rating": "3",
+      "Availability": "12/1mo",
+      "Cost": "18000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Retinal Tailors [4]",
+      "Type": "Transient",
+      "Rating": "4",
+      "Availability": "12/1mo",
+      "Cost": "24000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Retinal Tailors [5]",
+      "Type": "Transient",
+      "Rating": "5",
+      "Availability": "12/1mo",
+      "Cost": "30000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Retinal Tailors [6]",
+      "Type": "Transient",
+      "Rating": "6",
+      "Availability": "12/1mo",
+      "Cost": "36000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Retinal Tailors [7]",
+      "Type": "Transient",
+      "Rating": "7",
+      "Availability": "12/1mo",
+      "Cost": "42000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Retinal Tailors [8]",
+      "Type": "Transient",
+      "Rating": "8",
+      "Availability": "12/1mo",
+      "Cost": "48000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Retinal Tailors [9]",
+      "Type": "Transient",
+      "Rating": "9",
+      "Availability": "12/1mo",
+      "Cost": "54000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Retinal Tailors [10]",
+      "Type": "Transient",
+      "Rating": "10",
+      "Availability": "12/1mo",
+      "Cost": "60000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Markers",
+      "Type": "Free-Float",
+      "Rating": "-",
+      "Availability": "8/2wks",
+      "Cost": "10000",
+      "Street Index": "2",
+      "BookPage": "mm.94"
+    },
+    {
+      "Name": "Etchers",
+      "Type": "Transient",
+      "Rating": "-",
+      "Availability": "6/2wks",
+      "Cost": "5000",
+      "Street Index": "1.5",
+      "BookPage": "mm.94"
+    }
+  ]
+}

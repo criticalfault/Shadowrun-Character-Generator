@@ -1,0 +1,49 @@
+{
+  "Name": "Miscellaneous Weapons",
+  "attributes": [
+    "Intelligence",
+    "Concealability",
+    "Weight",
+    "Cost",
+    "Availability",
+    "Street Index",
+    "Accessories",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "APEX Mobile Point Defense Sys.",
+      "Intelligence": "6",
+      "Concealability": "-",
+      "Weight": "20",
+      "Cost": "25000",
+      "Availability": "11/21 days",
+      "Street Index": "4",
+      "Accessories": "400 amm(belt)FA/8M Init.15+2d6 RC:6",
+      "BookPage": "cb1.5"
+    },
+    {
+      "Name": "Arasaka WXA Comp.Aim.Wpn (LMG)",
+      "Intelligence": "5",
+      "Concealability": "-",
+      "Weight": "50",
+      "Cost": "30000",
+      "Availability": "12/21 days",
+      "Street Index": "4",
+      "Accessories": "500 amm(belt)FA/7S Int.10+2d6 RC:6",
+      "BookPage": "cb1.6"
+    },
+    {
+      "Name": "Sentry Weapons",
+      "Intelligence": "6",
+      "Concealability": "-",
+      "Weight": "4.0*",
+      "Cost": "22000",
+      "Availability": "12/21days",
+      "Street Index": "4",
+      "Accessories": "None",
+      "BookPage": "fof.46"
+    }
+  ]
+}

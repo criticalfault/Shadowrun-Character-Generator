@@ -1,0 +1,138 @@
+[
+  {
+    "category": "Melee weapons",
+    "file": "melee-weapons.json"
+  },
+  {
+    "category": "Bow and crossbow",
+    "file": "bow-and-crossbow.json"
+  },
+  {
+    "category": "Firearms",
+    "file": "firearms.json"
+  },
+  {
+    "category": "Rigger Gear",
+    "file": "rigger-gear.json"
+  },
+  {
+    "category": "Rockets and Missiles",
+    "file": "rockets-and-missiles.json"
+  },
+  {
+    "category": "Ammunition",
+    "file": "ammunition.json"
+  },
+  {
+    "category": "Firearms Accessories",
+    "file": "firearms-accessories.json"
+  },
+  {
+    "category": "Explosives",
+    "file": "explosives.json"
+  },
+  {
+    "category": "Clothing and Armor",
+    "file": "clothing-and-armor.json"
+  },
+  {
+    "category": "S+S Vision Enhancers",
+    "file": "s-and-s-vision-enhancers.json"
+  },
+  {
+    "category": "Surveillance and Security",
+    "file": "surveillance-and-security.json"
+  },
+  {
+    "category": "SOTA Gear",
+    "file": "sota-gear.json"
+  },
+  {
+    "category": "Biotech",
+    "file": "biotech.json"
+  },
+  {
+    "category": "Lifestyle Extras",
+    "file": "lifestyle-extras.json"
+  },
+  {
+    "category": "Ritual Sorcery Materials",
+    "file": "ritual-sorcery-materials.json"
+  },
+  {
+    "category": "Magical Equipment",
+    "file": "magical-equipment.json"
+  },
+  {
+    "category": "Vehicle Gear",
+    "file": "vehicle-gear.json"
+  },
+  {
+    "category": "Vehicle Weapons",
+    "file": "vehicle-weapons.json"
+  },
+  {
+    "category": "Chips",
+    "file": "chips.json"
+  },
+  {
+    "category": "Stuff With Ratings",
+    "file": "stuff-with-ratings.json"
+  },
+  {
+    "category": "Drugs",
+    "file": "drugs.json"
+  },
+  {
+    "category": "Lifestyles",
+    "file": "lifestyles.json"
+  },
+  {
+    "category": "Miscellaneous Weapons",
+    "file": "miscellaneous-weapons.json"
+  },
+  {
+    "category": "Simsense",
+    "file": "simsense.json"
+  },
+  {
+    "category": "Chemicals",
+    "file": "chemicals.json"
+  },
+  {
+    "category": "Pocket Secretaries",
+    "file": "pocket-secretaries.json"
+  },
+  {
+    "category": "FireForce Storage Frames",
+    "file": "fireforce-storage-frames.json"
+  },
+  {
+    "category": "FireForce Attachments",
+    "file": "fireforce-attachments.json"
+  },
+  {
+    "category": "Toxins",
+    "file": "toxins.json"
+  },
+  {
+    "category": "Nanoware Ratings",
+    "file": "nanoware-ratings.json"
+  },
+  {
+    "category": "OCC Encoders",
+    "file": "occ-encoders.json"
+  },
+  {
+    "category": "Credstick",
+    "file": "credstick.json"
+  },
+  {
+    "category": "Miscellaneous Components",
+    "file": "miscellaneous-components.json"
+  },
+  {
+    "category": "Grenades",
+    "file": "grenades.json"
+  }
+]

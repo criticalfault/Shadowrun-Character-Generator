@@ -1,0 +1,3635 @@
+{
+  "Name": "Chips",
+  "attributes": [
+    "Type",
+    "Rating",
+    "Memory",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Autonav Chip",
+      "Type": "Nav",
+      "Rating": "1",
+      "Memory": "-",
+      "Availability": "Always",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Optical Memory Chip 50MP",
+      "Type": "Mem",
+      "Rating": "1",
+      "Memory": "50",
+      "Availability": "Always",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Optical Memory Chip 100MP",
+      "Type": "Mem",
+      "Rating": "1",
+      "Memory": "100",
+      "Availability": "Always",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "BTL Direct Input Chip",
+      "Type": "BTL",
+      "Rating": "1",
+      "Memory": "?",
+      "Availability": "3/12hrs",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "BTL DreamDeck Chip",
+      "Type": "BTL",
+      "Rating": "1",
+      "Memory": "?",
+      "Availability": "3/12hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "BTL-modified simdeck",
+      "Type": "BTL",
+      "Rating": "1",
+      "Memory": "?",
+      "Availability": "3/12hrs",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "sr3.294"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 2 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "120",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 3 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "180",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 4 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "240",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 5 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 6 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "360",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 7 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "420",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 8 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "480",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 9 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "540",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 10 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 11 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "660",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 12 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "720",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 13 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "780",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 14 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "840",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 3MP 15 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "3/72hrs",
+      "Cost": "900",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 2 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "480",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 3 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "720",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 4 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "960",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 5 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "1200",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 6 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "1440",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 7 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "1680",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 8 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "1920",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 9 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "2160",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 10 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "2400",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 11 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "2640",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 12 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "2880",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 13 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "3120",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 14 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "3360",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 12MP 15 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "12",
+      "Availability": "3/72hrs",
+      "Cost": "3600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 2 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "1080",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 3 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "1620",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 4 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "2160",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 5 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "2700",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 6 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "3240",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 7 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "3780",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 8 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "4320",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 9 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "4860",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 10 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "5400",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 11 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "5940",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 12 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "6480",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 13 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "7020",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 14 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "7560",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 27MP 15 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "27",
+      "Availability": "3/72hrs",
+      "Cost": "8100",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 2 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "1920",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 3 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "2880",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 4 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "3840",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 5 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "4800",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 6 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "5760",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 7 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "6720",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 8 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "7680",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 9 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "8640",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 10 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "9600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 11 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "10560",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 12 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "11520",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 13 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "12480",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 14 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "13440",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 48MP 15 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "48",
+      "Availability": "3/72hrs",
+      "Cost": "14400",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 2 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 3 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "4500",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 4 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "6000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 5 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "7500",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 6 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "9000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 7 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "10500",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 8 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "12000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 9 ports",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "13500",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 10 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "15000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 11 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "16500",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 12 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "18000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 13 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "19500",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 14 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "21000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 75MP 15 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "75",
+      "Availability": "3/72hrs",
+      "Cost": "22500",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 2 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "4320",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 3 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "6480",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 4 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "8640",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 5 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "10800",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 6 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "12960",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 7 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "15120",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 8 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "17280",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 9 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "19440",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 10 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "21600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 11 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "23760",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 12 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "25920",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 13 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "28080",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 14 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "30240",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 108MP 15 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "108",
+      "Availability": "3/72hrs",
+      "Cost": "32400",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 2 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "5880",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 3 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "8820",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 4 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "11760",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 5 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "14700",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 6 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "17640",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 7 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "20580",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 8 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "23520",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 9 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "26460",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 10 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "29400",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 11 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "32340",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 12 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "35280",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 13 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "38220",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 14 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "41160",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 147MP 15 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "147",
+      "Availability": "3/72hrs",
+      "Cost": "44100",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 2 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "7680",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 3 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "11520",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 4 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "15360",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 5 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "19200",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 6 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "23040",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 7 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "26880",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 8 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "30720",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 9 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "34560",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 10 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "38400",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 11 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "42240",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 12 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "46080",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 13 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "49920",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 14 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "53760",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 192MP 15 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "192",
+      "Availability": "3/72hrs",
+      "Cost": "57600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 2 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "9720",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 3 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "14580",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 4 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "19440",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 5 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "24300",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 6 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "29160",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 7 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "34020",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 8 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "38880",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 9 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "43740",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 10 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "48600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 11 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "53460",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 12 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "58320",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 13 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "63180",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 14 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "68040",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 243MP 15 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "243",
+      "Availability": "3/72hrs",
+      "Cost": "72900",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 2 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "12000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 3 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "18000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 4 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "24000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 5 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "30000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 6 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "36000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 7 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "42000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 8 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "48000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 9 prts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "54000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 10 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "60000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 11 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "66000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 12 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "72000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 13 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "78000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 14 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "84000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "SkillSoft Jukebox 300MP 15 pts",
+      "Type": "Juk",
+      "Rating": "1",
+      "Memory": "300",
+      "Availability": "3/72hrs",
+      "Cost": "90000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Gen. [1]->",
+      "Type": "Active",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "6/4days",
+      "Cost": "300",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Gen. [2]->",
+      "Type": "Active",
+      "Rating": "2",
+      "Memory": "12",
+      "Availability": "6/4days",
+      "Cost": "1200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Gen. [3]->",
+      "Type": "Active",
+      "Rating": "3",
+      "Memory": "27",
+      "Availability": "6/4days",
+      "Cost": "2700",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Gen. [4]->",
+      "Type": "Active",
+      "Rating": "4",
+      "Memory": "48",
+      "Availability": "6/4days",
+      "Cost": "4800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Gen. [5]->",
+      "Type": "Active",
+      "Rating": "5",
+      "Memory": "75",
+      "Availability": "6/4days",
+      "Cost": "7500",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Gen. [6]->",
+      "Type": "Active",
+      "Rating": "6",
+      "Memory": "108",
+      "Availability": "6/4days",
+      "Cost": "10800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Gen. [7]->",
+      "Type": "Active",
+      "Rating": "7",
+      "Memory": "147",
+      "Availability": "6/4days",
+      "Cost": "14700",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Gen. [8]->",
+      "Type": "Active",
+      "Rating": "8",
+      "Memory": "192",
+      "Availability": "6/4days",
+      "Cost": "19200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Gen. [9]->",
+      "Type": "Active",
+      "Rating": "9",
+      "Memory": "243",
+      "Availability": "6/4days",
+      "Cost": "24300",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Gen. [10]->",
+      "Type": "Active",
+      "Rating": "10",
+      "Memory": "300",
+      "Availability": "6/4days",
+      "Cost": "30000",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Spec. [1]->",
+      "Type": "Active",
+      "Rating": "1",
+      "Memory": "2",
+      "Availability": "6/4days",
+      "Cost": "200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Spec. [2]->",
+      "Type": "Active",
+      "Rating": "2",
+      "Memory": "8",
+      "Availability": "6/4days",
+      "Cost": "800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Spec. [3]->",
+      "Type": "Active",
+      "Rating": "3",
+      "Memory": "18",
+      "Availability": "6/4days",
+      "Cost": "1800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Spec. [4]->",
+      "Type": "Active",
+      "Rating": "4",
+      "Memory": "32",
+      "Availability": "6/4days",
+      "Cost": "3200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Spec. [5]->",
+      "Type": "Active",
+      "Rating": "5",
+      "Memory": "50",
+      "Availability": "6/4days",
+      "Cost": "5000",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Spec. [6]->",
+      "Type": "Active",
+      "Rating": "6",
+      "Memory": "72",
+      "Availability": "6/4days",
+      "Cost": "7200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Spec. [7]->",
+      "Type": "Active",
+      "Rating": "7",
+      "Memory": "98",
+      "Availability": "6/4days",
+      "Cost": "9800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Spec. [8]->",
+      "Type": "Active",
+      "Rating": "8",
+      "Memory": "128",
+      "Availability": "6/4days",
+      "Cost": "12800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Spec. [9]->",
+      "Type": "Active",
+      "Rating": "9",
+      "Memory": "162",
+      "Availability": "6/4days",
+      "Cost": "16200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "ActiveSoft Spec. [10]->",
+      "Type": "Active",
+      "Rating": "10",
+      "Memory": "200",
+      "Availability": "6/4days",
+      "Cost": "20000",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Ambidexterity Chip [1]",
+      "Type": "Active",
+      "Rating": "1",
+      "Memory": "10",
+      "Availability": "6/4days",
+      "Cost": "1000",
+      "Street Index": "1.25",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Ambidexterity Chip [2]",
+      "Type": "Active",
+      "Rating": "2",
+      "Memory": "20",
+      "Availability": "6/4days",
+      "Cost": "2000",
+      "Street Index": "1.25",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Ambidexterity Chip [3]",
+      "Type": "Active",
+      "Rating": "3",
+      "Memory": "30",
+      "Availability": "6/4days",
+      "Cost": "3000",
+      "Street Index": "1.25",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Ambidexterity Chip [4]",
+      "Type": "Active",
+      "Rating": "4",
+      "Memory": "200",
+      "Availability": "6/4days",
+      "Cost": "20000",
+      "Street Index": "1.25",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Ambidexterity Chip [5]",
+      "Type": "Active",
+      "Rating": "5",
+      "Memory": "250",
+      "Availability": "6/4days",
+      "Cost": "25000",
+      "Street Index": "1.25",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "DeathTrance Chip",
+      "Type": "Active",
+      "Rating": "1",
+      "Memory": "50",
+      "Availability": "20/10days",
+      "Cost": "5000",
+      "Street Index": ".9",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Mister Lover Chip [1]",
+      "Type": "Active",
+      "Rating": "1",
+      "Memory": "5",
+      "Availability": "5/48hrs",
+      "Cost": "100",
+      "Street Index": ".9",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mister Lover Chip [2]",
+      "Type": "Active",
+      "Rating": "2",
+      "Memory": "10",
+      "Availability": "5/48hrs",
+      "Cost": "200",
+      "Street Index": ".9",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mister Lover Chip [3]",
+      "Type": "Active",
+      "Rating": "3",
+      "Memory": "15",
+      "Availability": "5/48hrs",
+      "Cost": "300",
+      "Street Index": ".9",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Poser Impersonation W",
+      "Type": "Active",
+      "Rating": "4 and 6",
+      "Memory": "440 Mp",
+      "Availability": "24/20days",
+      "Cost": "40000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Poser Impersonation W",
+      "Type": "Active",
+      "Rating": "4 and 6",
+      "Memory": "320 Mp",
+      "Availability": "20/20days",
+      "Cost": "30000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "SpeedReading Chip [1]",
+      "Type": "Active",
+      "Rating": "1",
+      "Memory": "-",
+      "Availability": "6/4days",
+      "Cost": "300",
+      "Street Index": "1.25",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "SpeedReading Chip [2]",
+      "Type": "Active",
+      "Rating": "2",
+      "Memory": "-",
+      "Availability": "6/4days",
+      "Cost": "1200",
+      "Street Index": "1.25",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "SpeedReading Chip [3]",
+      "Type": "Active",
+      "Rating": "3",
+      "Memory": "-",
+      "Availability": "6/4days",
+      "Cost": "2700",
+      "Street Index": "1.25",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "SpeedReading Chip [4]",
+      "Type": "Active",
+      "Rating": "4",
+      "Memory": "-",
+      "Availability": "6/4days",
+      "Cost": "4800",
+      "Street Index": "1.25",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "SpeedReading Chip [5]",
+      "Type": "Active",
+      "Rating": "5",
+      "Memory": "-",
+      "Availability": "6/4days",
+      "Cost": "7500",
+      "Street Index": "1.25",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "SpeedReading Chip [6]",
+      "Type": "Active",
+      "Rating": "6",
+      "Memory": "-",
+      "Availability": "6/4days",
+      "Cost": "10800",
+      "Street Index": "1.25",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "SpeedReading Chip [7]",
+      "Type": "Active",
+      "Rating": "7",
+      "Memory": "-",
+      "Availability": "6/4days",
+      "Cost": "14700",
+      "Street Index": "1.25",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "SpeedReading Chip [8]",
+      "Type": "Active",
+      "Rating": "8",
+      "Memory": "-",
+      "Availability": "6/4days",
+      "Cost": "19200",
+      "Street Index": "1.25",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "SpeedReading Chip [9]",
+      "Type": "Active",
+      "Rating": "9",
+      "Memory": "-",
+      "Availability": "6/4days",
+      "Cost": "24300",
+      "Street Index": "1.25",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "SpeedReading Chip [10]",
+      "Type": "Active",
+      "Rating": "10",
+      "Memory": "-",
+      "Availability": "6/4days",
+      "Cost": "30000",
+      "Street Index": "1.25",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Adrenalin",
+      "Type": "(Special)",
+      "Rating": "1",
+      "Memory": "150",
+      "Availability": "6/72hrs",
+      "Cost": "12500",
+      "Street Index": "2",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Adrenalin",
+      "Type": "(Special)",
+      "Rating": "2",
+      "Memory": "300",
+      "Availability": "6/72hrs",
+      "Cost": "25000",
+      "Street Index": "2",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Adrenalin",
+      "Type": "(Special)",
+      "Rating": "3",
+      "Memory": "450",
+      "Availability": "6/72hrs",
+      "Cost": "37500",
+      "Street Index": "2",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Adrenalin",
+      "Type": "(Special)",
+      "Rating": "4",
+      "Memory": "600",
+      "Availability": "6/72hrs",
+      "Cost": "50000",
+      "Street Index": "2",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Adrenalin",
+      "Type": "(Special)",
+      "Rating": "5",
+      "Memory": "750",
+      "Availability": "6/72hrs",
+      "Cost": "62500",
+      "Street Index": "2",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Adrenalin",
+      "Type": "(Special)",
+      "Rating": "6",
+      "Memory": "900",
+      "Availability": "6/72hrs",
+      "Cost": "75000",
+      "Street Index": "2",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Stress Chip",
+      "Type": "(Special)",
+      "Rating": "-",
+      "Memory": "20",
+      "Availability": "4/36hrs",
+      "Cost": "3500",
+      "Street Index": "1",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "DataSoft Gen.[1]->",
+      "Type": "Data",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "4/4days",
+      "Cost": "300",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Gen.[2]->",
+      "Type": "Data",
+      "Rating": "2",
+      "Memory": "12",
+      "Availability": "4/4days",
+      "Cost": "1200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Gen.[3]->",
+      "Type": "Data",
+      "Rating": "3",
+      "Memory": "27",
+      "Availability": "4/4days",
+      "Cost": "2700",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Gen.[4]->",
+      "Type": "Data",
+      "Rating": "4",
+      "Memory": "48",
+      "Availability": "4/4days",
+      "Cost": "4800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Gen.[5]->",
+      "Type": "Data",
+      "Rating": "5",
+      "Memory": "75",
+      "Availability": "4/4days",
+      "Cost": "7500",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Gen.[6]->",
+      "Type": "Data",
+      "Rating": "6",
+      "Memory": "108",
+      "Availability": "4/4days",
+      "Cost": "10800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Gen.[7]->",
+      "Type": "Data",
+      "Rating": "7",
+      "Memory": "147",
+      "Availability": "4/4days",
+      "Cost": "14700",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Gen.[8]->",
+      "Type": "Data",
+      "Rating": "8",
+      "Memory": "192",
+      "Availability": "4/4days",
+      "Cost": "19200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Gen.[9]->",
+      "Type": "Data",
+      "Rating": "9",
+      "Memory": "243",
+      "Availability": "4/4days",
+      "Cost": "24300",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Gen.[10]->",
+      "Type": "Data",
+      "Rating": "10",
+      "Memory": "300",
+      "Availability": "4/4days",
+      "Cost": "30000",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Spec.[1]->",
+      "Type": "Data",
+      "Rating": "1",
+      "Memory": "2",
+      "Availability": "4/4days",
+      "Cost": "200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Spec.[2]->",
+      "Type": "Data",
+      "Rating": "2",
+      "Memory": "8",
+      "Availability": "4/4days",
+      "Cost": "800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Spec.[3]->",
+      "Type": "Data",
+      "Rating": "3",
+      "Memory": "18",
+      "Availability": "4/4days",
+      "Cost": "1800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Spec.[4]->",
+      "Type": "Data",
+      "Rating": "4",
+      "Memory": "32",
+      "Availability": "4/4days",
+      "Cost": "3200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Spec.[5]->",
+      "Type": "Data",
+      "Rating": "5",
+      "Memory": "50",
+      "Availability": "4/4days",
+      "Cost": "5000",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Spec.[6]->",
+      "Type": "Data",
+      "Rating": "6",
+      "Memory": "72",
+      "Availability": "4/4days",
+      "Cost": "7200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Spec.[7]->",
+      "Type": "Data",
+      "Rating": "7",
+      "Memory": "98",
+      "Availability": "4/4days",
+      "Cost": "9800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Spec.[8]->",
+      "Type": "Data",
+      "Rating": "8",
+      "Memory": "128",
+      "Availability": "4/4days",
+      "Cost": "12800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Spec.[9]->",
+      "Type": "Data",
+      "Rating": "9",
+      "Memory": "162",
+      "Availability": "4/4days",
+      "Cost": "16200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "DataSoft Spec.[10]->",
+      "Type": "Data",
+      "Rating": "10",
+      "Memory": "200",
+      "Availability": "4/4days",
+      "Cost": "20000",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft  Facedown",
+      "Type": "Know",
+      "Rating": "+1",
+      "Memory": "50",
+      "Availability": "5/4days",
+      "Cost": "7500",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "KnowSoft Gen.[1]->",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "4/4days",
+      "Cost": "450",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Gen.[2]->",
+      "Type": "Know",
+      "Rating": "2",
+      "Memory": "12",
+      "Availability": "4/4days",
+      "Cost": "1800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Gen.[3]->",
+      "Type": "Know",
+      "Rating": "3",
+      "Memory": "27",
+      "Availability": "4/4days",
+      "Cost": "4050",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Gen.[4]->",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "48",
+      "Availability": "4/4days",
+      "Cost": "7200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Gen.[5]->",
+      "Type": "Know",
+      "Rating": "5",
+      "Memory": "75",
+      "Availability": "4/4days",
+      "Cost": "11250",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Gen.[6]->",
+      "Type": "Know",
+      "Rating": "6",
+      "Memory": "108",
+      "Availability": "4/4days",
+      "Cost": "16200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Gen.[7]->",
+      "Type": "Know",
+      "Rating": "7",
+      "Memory": "147",
+      "Availability": "4/4days",
+      "Cost": "22050",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Gen.[8]->",
+      "Type": "Know",
+      "Rating": "8",
+      "Memory": "192",
+      "Availability": "4/4days",
+      "Cost": "28800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Gen.[9]->",
+      "Type": "Know",
+      "Rating": "9",
+      "Memory": "243",
+      "Availability": "4/4days",
+      "Cost": "36450",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Gen.[10]->",
+      "Type": "Know",
+      "Rating": "10",
+      "Memory": "300",
+      "Availability": "4/4days",
+      "Cost": "45000",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Spec.[1]->",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "2",
+      "Availability": "4/4days",
+      "Cost": "300",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Spec.[2]->",
+      "Type": "Know",
+      "Rating": "2",
+      "Memory": "8",
+      "Availability": "4/4days",
+      "Cost": "1200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Spec.[3]->",
+      "Type": "Know",
+      "Rating": "3",
+      "Memory": "18",
+      "Availability": "4/4days",
+      "Cost": "2700",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Spec.[4]->",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "32",
+      "Availability": "4/4days",
+      "Cost": "4800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Spec.[5]->",
+      "Type": "Know",
+      "Rating": "5",
+      "Memory": "50",
+      "Availability": "4/4days",
+      "Cost": "7500",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Spec.[6]->",
+      "Type": "Know",
+      "Rating": "6",
+      "Memory": "72",
+      "Availability": "4/4days",
+      "Cost": "10800",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Spec.[7]->",
+      "Type": "Know",
+      "Rating": "7",
+      "Memory": "98",
+      "Availability": "4/4days",
+      "Cost": "14700",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Spec.[8]->",
+      "Type": "Know",
+      "Rating": "8",
+      "Memory": "128",
+      "Availability": "4/4days",
+      "Cost": "19200",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Spec.[9]->",
+      "Type": "Know",
+      "Rating": "9",
+      "Memory": "162",
+      "Availability": "4/4days",
+      "Cost": "24300",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "KnowSoft Spec.[10]->",
+      "Type": "Know",
+      "Rating": "10",
+      "Memory": "200",
+      "Availability": "4/4days",
+      "Cost": "30000",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Auditory Recognition Chip [1]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "50",
+      "Availability": "7/4days",
+      "Cost": "7500",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "Auditory Recognition Chip [2]",
+      "Type": "Know",
+      "Rating": "2",
+      "Memory": "100",
+      "Availability": "7/4days",
+      "Cost": "15000",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "Auditory Recognition Chip [3]",
+      "Type": "Know",
+      "Rating": "3",
+      "Memory": "150",
+      "Availability": "7/4days",
+      "Cost": "22500",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "Auditory Recognition Chip [4]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "200",
+      "Availability": "7/4days",
+      "Cost": "30000",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "Auditory Recognition Chip [5]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "200",
+      "Availability": "7/4days",
+      "Cost": "37500",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "Auditory Recognition Chip [6]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "200",
+      "Availability": "7/4days",
+      "Cost": "45000",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "Auditory Recognition Chip [7]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "200",
+      "Availability": "7/4days",
+      "Cost": "52500",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "Auditory Recognition Chip [8]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "200",
+      "Availability": "7/4days",
+      "Cost": "60000",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "Auditory Recognition Chip [9]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "200",
+      "Availability": "7/4days",
+      "Cost": "67500",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "Auditory Recognition Chip [10]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "200",
+      "Availability": "7/4days",
+      "Cost": "75000",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "DataEdge Inc. Stutter Chipping",
+      "Type": "Know",
+      "Rating": "-",
+      "Memory": "20",
+      "Availability": "4/48hrs",
+      "Cost": "3100",
+      "Street Index": "1.5",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "Digi-Tone ID Chip [1]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "2",
+      "Availability": "2/4days",
+      "Cost": "70",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Digi-Tone ID Chip [2]",
+      "Type": "Know",
+      "Rating": "2",
+      "Memory": "4",
+      "Availability": "2/4days",
+      "Cost": "140",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Digi-Tone ID Chip [3]",
+      "Type": "Know",
+      "Rating": "3",
+      "Memory": "6",
+      "Availability": "3/4days",
+      "Cost": "210",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Digi-Tone ID Chip [4]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "8",
+      "Availability": "4/4days",
+      "Cost": "280",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Digi-Tone ID Chip [5]",
+      "Type": "Know",
+      "Rating": "5",
+      "Memory": "10",
+      "Availability": "5/4days",
+      "Cost": "350",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Digi-Tone ID Chip [6]",
+      "Type": "Know",
+      "Rating": "6",
+      "Memory": "12",
+      "Availability": "6/4days",
+      "Cost": "420",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mind Games Chip",
+      "Type": "Know",
+      "Rating": "-",
+      "Memory": "depends on game",
+      "Availability": "always",
+      "Cost": "750",
+      "Street Index": ".6",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "M.O. Chip",
+      "Type": "Know",
+      "Rating": "-",
+      "Memory": "300",
+      "Availability": "10/14days",
+      "Cost": "12000",
+      "Street Index": "10",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Dataware Crypto20",
+      "Type": "Lingua",
+      "Rating": "1",
+      "Memory": "+10",
+      "Availability": "7/37hrs",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "cb3.101"
+    },
+    {
+      "Name": "LinguaSoft Gen.  [1]->",
+      "Type": "Lingua",
+      "Rating": "1",
+      "Memory": "3",
+      "Availability": "6/36hrs",
+      "Cost": "150",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Gen.  [2]->",
+      "Type": "Lingua",
+      "Rating": "2",
+      "Memory": "12",
+      "Availability": "6/36hrs",
+      "Cost": "600",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Gen.  [3]->",
+      "Type": "Lingua",
+      "Rating": "3",
+      "Memory": "27",
+      "Availability": "6/36hrs",
+      "Cost": "1350",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Gen.  [4]->",
+      "Type": "Lingua",
+      "Rating": "4",
+      "Memory": "48",
+      "Availability": "6/36hrs",
+      "Cost": "2400",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Gen.  [5]->",
+      "Type": "Lingua",
+      "Rating": "5",
+      "Memory": "75",
+      "Availability": "6/36hrs",
+      "Cost": "3750",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Gen.  [6]->",
+      "Type": "Lingua",
+      "Rating": "6",
+      "Memory": "108",
+      "Availability": "6/36hrs",
+      "Cost": "5400",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Gen.  [7]->",
+      "Type": "Lingua",
+      "Rating": "7",
+      "Memory": "147",
+      "Availability": "6/36hrs",
+      "Cost": "7350",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Gen.  [8]->",
+      "Type": "Lingua",
+      "Rating": "8",
+      "Memory": "192",
+      "Availability": "6/36hrs",
+      "Cost": "9600",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Gen.  [9]->",
+      "Type": "Lingua",
+      "Rating": "9",
+      "Memory": "243",
+      "Availability": "6/36hrs",
+      "Cost": "12150",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Gen.  [10]->",
+      "Type": "Lingua",
+      "Rating": "10",
+      "Memory": "300",
+      "Availability": "6/36hrs",
+      "Cost": "15000",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Spec  [1]->",
+      "Type": "Lingua",
+      "Rating": "1",
+      "Memory": "2",
+      "Availability": "6/36hrs",
+      "Cost": "100",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Spec  [2]->",
+      "Type": "Lingua",
+      "Rating": "2",
+      "Memory": "8",
+      "Availability": "6/36hrs",
+      "Cost": "400",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Spec  [3]->",
+      "Type": "Lingua",
+      "Rating": "3",
+      "Memory": "18",
+      "Availability": "6/36hrs",
+      "Cost": "900",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Spec  [4]->",
+      "Type": "Lingua",
+      "Rating": "4",
+      "Memory": "32",
+      "Availability": "6/36hrs",
+      "Cost": "1600",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Spec  [5]->",
+      "Type": "Lingua",
+      "Rating": "5",
+      "Memory": "50",
+      "Availability": "6/36hrs",
+      "Cost": "2500",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Spec  [6]->",
+      "Type": "Lingua",
+      "Rating": "6",
+      "Memory": "72",
+      "Availability": "6/36hrs",
+      "Cost": "3600",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Spec  [7]->",
+      "Type": "Lingua",
+      "Rating": "7",
+      "Memory": "98",
+      "Availability": "6/36hrs",
+      "Cost": "4900",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Spec  [8]->",
+      "Type": "Lingua",
+      "Rating": "8",
+      "Memory": "128",
+      "Availability": "6/36hrs",
+      "Cost": "6400",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Spec  [9]->",
+      "Type": "Lingua",
+      "Rating": "9",
+      "Memory": "162",
+      "Availability": "6/36hrs",
+      "Cost": "8100",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "LinguaSoft Spec  [10]->",
+      "Type": "Lingua",
+      "Rating": "10",
+      "Memory": "200",
+      "Availability": "6/36hrs",
+      "Cost": "10000",
+      "Street Index": "1.25",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Gen. Inst1Lev1->",
+      "Type": "Virt",
+      "Rating": "1",
+      "Memory": "6",
+      "Availability": "2/72hrs",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Gen. Inst2Lev2->",
+      "Type": "Virt",
+      "Rating": "2",
+      "Memory": "24",
+      "Availability": "4/72hrs",
+      "Cost": "2400",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Gen. Inst3Lev3->",
+      "Type": "Virt",
+      "Rating": "3",
+      "Memory": "54",
+      "Availability": "6/72hrs",
+      "Cost": "5400",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Gen. Inst4Lev4->",
+      "Type": "Virt",
+      "Rating": "4",
+      "Memory": "96",
+      "Availability": "8/72hrs",
+      "Cost": "9600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Gen. Inst4Lev5->",
+      "Type": "Virt",
+      "Rating": "5",
+      "Memory": "123",
+      "Availability": "9/72hrs",
+      "Cost": "12300",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Gen. Inst4Lev6->",
+      "Type": "Virt",
+      "Rating": "6",
+      "Memory": "156",
+      "Availability": "10/72hrs",
+      "Cost": "15600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Gen. Inst4Lev7->",
+      "Type": "Virt",
+      "Rating": "7",
+      "Memory": "195",
+      "Availability": "11/72hrs",
+      "Cost": "19500",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Gen. Inst4Lev8->",
+      "Type": "Virt",
+      "Rating": "8",
+      "Memory": "240",
+      "Availability": "12/72hrs",
+      "Cost": "24000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Gen. Inst4Lev9->",
+      "Type": "Virt",
+      "Rating": "9",
+      "Memory": "291",
+      "Availability": "13/72hrs",
+      "Cost": "29100",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Gen. Inst4Lev10->",
+      "Type": "Virt",
+      "Rating": "10",
+      "Memory": "348",
+      "Availability": "14/72hrs",
+      "Cost": "34800",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Spec Inst1Lev1->",
+      "Type": "Virt",
+      "Rating": "1",
+      "Memory": "5",
+      "Availability": "2/72hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Spec Inst2Lev2->",
+      "Type": "Virt",
+      "Rating": "2",
+      "Memory": "20",
+      "Availability": "4/72hrs",
+      "Cost": "2000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Spec Inst3Lev3->",
+      "Type": "Virt",
+      "Rating": "3",
+      "Memory": "45",
+      "Availability": "6/72hrs",
+      "Cost": "4500",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Spec Inst4Lev4->",
+      "Type": "Virt",
+      "Rating": "4",
+      "Memory": "80",
+      "Availability": "8/72hrs",
+      "Cost": "8000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Spec Inst4Lev5->",
+      "Type": "Virt",
+      "Rating": "5",
+      "Memory": "98",
+      "Availability": "9/72hrs",
+      "Cost": "9800",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Spec Inst4Lev6->",
+      "Type": "Virt",
+      "Rating": "6",
+      "Memory": "120",
+      "Availability": "10/72hrs",
+      "Cost": "12000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Spec Inst4Lev7->",
+      "Type": "Virt",
+      "Rating": "7",
+      "Memory": "146",
+      "Availability": "11/72hrs",
+      "Cost": "14600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Spec Inst4Lev8->",
+      "Type": "Virt",
+      "Rating": "8",
+      "Memory": "176",
+      "Availability": "12/72hrs",
+      "Cost": "17600",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Spec Inst4Lev9->",
+      "Type": "Virt",
+      "Rating": "9",
+      "Memory": "210",
+      "Availability": "13/72hrs",
+      "Cost": "21000",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Virt Instr Spec Inst4Lev10->",
+      "Type": "Virt",
+      "Rating": "10",
+      "Memory": "248",
+      "Availability": "14/72hrs",
+      "Cost": "24800",
+      "Street Index": "1",
+      "BookPage": "sr3.296"
+    },
+    {
+      "Name": "Corp. Officer VisRec Chip[1]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "40",
+      "Availability": "10/4days",
+      "Cost": "6000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Corp. Officer VisRec Chip[2]",
+      "Type": "Know",
+      "Rating": "2",
+      "Memory": "80",
+      "Availability": "10/4days",
+      "Cost": "12000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Corp. Officer VisRec Chip[3]",
+      "Type": "Know",
+      "Rating": "3",
+      "Memory": "120",
+      "Availability": "10/4days",
+      "Cost": "18000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Corp. Officer VisRec Chip[4]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "160",
+      "Availability": "10/4days",
+      "Cost": "24000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Military VisRec Chip [1]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "100",
+      "Availability": "10/4days",
+      "Cost": "15000",
+      "Street Index": "2.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Military VisRec Chip [2]",
+      "Type": "Know",
+      "Rating": "2",
+      "Memory": "200",
+      "Availability": "10/4days",
+      "Cost": "30000",
+      "Street Index": "2.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Military VisRec Chip [3]",
+      "Type": "Know",
+      "Rating": "3",
+      "Memory": "300",
+      "Availability": "10/4days",
+      "Cost": "45000",
+      "Street Index": "2.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Military VisRec Chip [4]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "400",
+      "Availability": "10/4days",
+      "Cost": "60000",
+      "Street Index": "2.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Police VisRec Chip [1]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "65",
+      "Availability": "10/4days",
+      "Cost": "16250",
+      "Street Index": "2.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Police VisRec Chip [2]",
+      "Type": "Know",
+      "Rating": "2",
+      "Memory": "130",
+      "Availability": "10/4days",
+      "Cost": "32500",
+      "Street Index": "2.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Police VisRec Chip [3]",
+      "Type": "Know",
+      "Rating": "3",
+      "Memory": "195",
+      "Availability": "10/4days",
+      "Cost": "48750",
+      "Street Index": "2.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Police VisRec Chip [4]",
+      "Type": "Know",
+      "Rating": "4",
+      "Memory": "260",
+      "Availability": "10/4days",
+      "Cost": "65000",
+      "Street Index": "2.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Rocker VisRec Chip [1]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "50",
+      "Availability": "5/4days",
+      "Cost": "7500",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Rocker VisRec Chip [2]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "100",
+      "Availability": "5/4days",
+      "Cost": "15000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Rocker VisRec Chip [3]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "150",
+      "Availability": "5/4days",
+      "Cost": "22500",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Rocker VisRec Chip [4]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "200",
+      "Availability": "5/4days",
+      "Cost": "30000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Secretarial VisRec Chip [1]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "50",
+      "Availability": "8/4days",
+      "Cost": "7500",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Secretarial VisRec Chip [2]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "100",
+      "Availability": "8/4days",
+      "Cost": "15000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Secretarial VisRec Chip [3]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "150",
+      "Availability": "8/4days",
+      "Cost": "22500",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Secretarial VisRec Chip [4]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "200",
+      "Availability": "8/4days",
+      "Cost": "30000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Techie VisRec Chip [1]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "50",
+      "Availability": "6/4days",
+      "Cost": "7500",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Techie VisRec Chip [2]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "100",
+      "Availability": "6/4days",
+      "Cost": "15000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Techie VisRec Chip [3]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "150",
+      "Availability": "6/4days",
+      "Cost": "22500",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Techie VisRec Chip [4]",
+      "Type": "Know",
+      "Rating": "1",
+      "Memory": "200",
+      "Availability": "6/4days",
+      "Cost": "30000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.42"
+    },
+    {
+      "Name": "Business Trip Chip",
+      "Type": "Active/Lingua",
+      "Rating": "4",
+      "Memory": "424",
+      "Availability": "4/24hrs",
+      "Cost": "42500",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Dream Suppressant Chip",
+      "Type": "(Special)",
+      "Rating": "-",
+      "Memory": "-",
+      "Availability": "8/7days",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "N",
+      "Type": "(Special)",
+      "Rating": "-",
+      "Memory": "20",
+      "Availability": "4/4days",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "cb1.41"
+    },
+    {
+      "Name": "Home Chip [1]",
+      "Type": "(Special)",
+      "Rating": "1",
+      "Memory": "-",
+      "Availability": "5/5days",
+      "Cost": "300",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Home Chip [2]",
+      "Type": "(Special)",
+      "Rating": "2",
+      "Memory": "-",
+      "Availability": "5/5days",
+      "Cost": "1200",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Home Chip [3]",
+      "Type": "(Special)",
+      "Rating": "3",
+      "Memory": "-",
+      "Availability": "5/5days",
+      "Cost": "3700",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Home Chip [4]",
+      "Type": "(Special)",
+      "Rating": "4",
+      "Memory": "-",
+      "Availability": "5/5days",
+      "Cost": "4800",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Home Chip [5]",
+      "Type": "(Special)",
+      "Rating": "5",
+      "Memory": "-",
+      "Availability": "5/5days",
+      "Cost": "7500",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Home Chip [6]",
+      "Type": "(Special)",
+      "Rating": "6",
+      "Memory": "-",
+      "Availability": "5/5days",
+      "Cost": "10800",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Home Chip [7]",
+      "Type": "(Special)",
+      "Rating": "7",
+      "Memory": "-",
+      "Availability": "5/5days",
+      "Cost": "14700",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Home Chip [8]",
+      "Type": "(Special)",
+      "Rating": "8",
+      "Memory": "-",
+      "Availability": "5/5days",
+      "Cost": "19200",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Home Chip [9]",
+      "Type": "(Special)",
+      "Rating": "9",
+      "Memory": "-",
+      "Availability": "5/5days",
+      "Cost": "24300",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Home Chip [10]",
+      "Type": "(Special)",
+      "Rating": "10",
+      "Memory": "-",
+      "Availability": "5/5days",
+      "Cost": "30000",
+      "Street Index": "1.5",
+      "BookPage": "cb4.138"
+    },
+    {
+      "Name": "Special Operative Chip",
+      "Type": "Active/Know/Lingua",
+      "Rating": "4",
+      "Memory": "500",
+      "Availability": "8/6days",
+      "Cost": "60000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Tourism Chip",
+      "Type": "Active/Lingua",
+      "Rating": "4",
+      "Memory": "344",
+      "Availability": "4/24hrs",
+      "Cost": "42500",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Rigger Protocol Emulation [1]",
+      "Type": "(Special/Security)",
+      "Rating": "1",
+      "Memory": "4",
+      "Availability": "*",
+      "Cost": "*",
+      "Street Index": "*",
+      "BookPage": "cs.77"
+    },
+    {
+      "Name": "Rigger Protocol Emulation [2]",
+      "Type": "(Special/Security)",
+      "Rating": "2",
+      "Memory": "8",
+      "Availability": "*",
+      "Cost": "*",
+      "Street Index": "*",
+      "BookPage": "cs.77"
+    },
+    {
+      "Name": "Rigger Protocol Emulation [3]",
+      "Type": "(Special/Security)",
+      "Rating": "3",
+      "Memory": "36",
+      "Availability": "*",
+      "Cost": "*",
+      "Street Index": "*",
+      "BookPage": "cs.77"
+    },
+    {
+      "Name": "Rigger Protocol Emulation [4]",
+      "Type": "(Special/Security)",
+      "Rating": "4",
+      "Memory": "64",
+      "Availability": "*",
+      "Cost": "*",
+      "Street Index": "*",
+      "BookPage": "cs.77"
+    },
+    {
+      "Name": "Rigger Protocol Emulation [5]",
+      "Type": "(Special/Security)",
+      "Rating": "5",
+      "Memory": "100",
+      "Availability": "*",
+      "Cost": "*",
+      "Street Index": "*",
+      "BookPage": "cs.77"
+    },
+    {
+      "Name": "Rigger Protocol Emulation [6]",
+      "Type": "(Special/Security)",
+      "Rating": "6",
+      "Memory": "144",
+      "Availability": "*",
+      "Cost": "*",
+      "Street Index": "*",
+      "BookPage": "cs.77"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Ext.[1]",
+      "Type": "(Special/Security)",
+      "Rating": "1",
+      "Memory": "-",
+      "Availability": "1hour/1day",
+      "Cost": "7500",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Int.[1]",
+      "Type": "(Special/Security)",
+      "Rating": "1",
+      "Memory": "-",
+      "Availability": "3hours/1day",
+      "Cost": "7000",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Ext.[2]",
+      "Type": "(Special/Security)",
+      "Rating": "2",
+      "Memory": "-",
+      "Availability": "2hour/2days",
+      "Cost": "15000",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Int.[2]",
+      "Type": "(Special/Security)",
+      "Rating": "2",
+      "Memory": "-",
+      "Availability": "4hours/2days",
+      "Cost": "14000",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Ext.[3]",
+      "Type": "(Special/Security)",
+      "Rating": "3",
+      "Memory": "-",
+      "Availability": "3hour/3days",
+      "Cost": "22500",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Int.[3]",
+      "Type": "(Special/Security)",
+      "Rating": "3",
+      "Memory": "-",
+      "Availability": "5hours/3days",
+      "Cost": "21000",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Ext.[4]",
+      "Type": "(Special/Security)",
+      "Rating": "4",
+      "Memory": "-",
+      "Availability": "4hour/4days",
+      "Cost": "30000",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Int.[4]",
+      "Type": "(Special/Security)",
+      "Rating": "4",
+      "Memory": "-",
+      "Availability": "6hours/4days",
+      "Cost": "28000",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Ext.[5]",
+      "Type": "(Special/Security)",
+      "Rating": "5",
+      "Memory": "-",
+      "Availability": "5hour/5days",
+      "Cost": "37500",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Int.[5]",
+      "Type": "(Special/Security)",
+      "Rating": "5",
+      "Memory": "-",
+      "Availability": "7hours/5days",
+      "Cost": "35000",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Ext.[6]",
+      "Type": "(Special/Security)",
+      "Rating": "6",
+      "Memory": "-",
+      "Availability": "6hour/6days",
+      "Cost": "45500",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Rigger DeCrypt Module Int.[6]",
+      "Type": "(Special/Security)",
+      "Rating": "6",
+      "Memory": "-",
+      "Availability": "8hours/6days",
+      "Cost": "42000",
+      "Street Index": "2",
+      "BookPage": "cs.78"
+    },
+    {
+      "Name": "Aliaschip [1]",
+      "Type": "BTL",
+      "Rating": "1",
+      "Memory": "-",
+      "Availability": "6/24hrs",
+      "Cost": "75",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Aliaschip [2]",
+      "Type": "BTL",
+      "Rating": "2",
+      "Memory": "-",
+      "Availability": "6/24hrs",
+      "Cost": "150",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Aliaschip [3]",
+      "Type": "BTL",
+      "Rating": "3",
+      "Memory": "-",
+      "Availability": "6/24hrs",
+      "Cost": "225",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Aliaschip [4]",
+      "Type": "BTL",
+      "Rating": "4",
+      "Memory": "-",
+      "Availability": "6/24hrs",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Aliaschip [5]",
+      "Type": "BTL",
+      "Rating": "5",
+      "Memory": "-",
+      "Availability": "6/24hrs",
+      "Cost": "375",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Aliaschip [6]",
+      "Type": "BTL",
+      "Rating": "6",
+      "Memory": "-",
+      "Availability": "6/24hrs",
+      "Cost": "450",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Aliaschip [7]",
+      "Type": "BTL",
+      "Rating": "7",
+      "Memory": "-",
+      "Availability": "6/24hrs",
+      "Cost": "525",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Aliaschip [8]",
+      "Type": "BTL",
+      "Rating": "8",
+      "Memory": "-",
+      "Availability": "6/24hrs",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Aliaschip [9]",
+      "Type": "BTL",
+      "Rating": "9",
+      "Memory": "-",
+      "Availability": "6/24hrs",
+      "Cost": "675",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Aliaschip [10]",
+      "Type": "BTL",
+      "Rating": "10",
+      "Memory": "-",
+      "Availability": "6/24hrs",
+      "Cost": "750",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    }
+  ]
+}

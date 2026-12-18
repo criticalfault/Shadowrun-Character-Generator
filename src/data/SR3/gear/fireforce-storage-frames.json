@@ -1,0 +1,61 @@
+{
+  "Name": "FireForce Storage Frames",
+  "attributes": [
+    "Weight",
+    "Points",
+    "Cost",
+    "Notes",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Utility Vest",
+      "Weight": "3",
+      "Points": "8",
+      "Cost": "1200",
+      "Notes": "Acts as 4/2 Armor",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Ammo Vest",
+      "Weight": "1",
+      "Points": "12",
+      "Cost": "750",
+      "Notes": "Only one vest may be worn",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Combat Harness",
+      "Weight": "1",
+      "Points": "15",
+      "Cost": "500",
+      "Notes": "Acts as Climbing Harness",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Rucksack",
+      "Weight": "1",
+      "Points": "5",
+      "Cost": "500",
+      "Notes": "Has 2 side pouches that zip into a small pack",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Combat Trousers",
+      "Weight": "1",
+      "Points": "10",
+      "Cost": "250",
+      "Notes": "-",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Extra point",
+      "Weight": "-",
+      "Points": "1",
+      "Cost": "20",
+      "Notes": "Up to 100% additional points may be added",
+      "BookPage": "sr2.???"
+    }
+  ]
+}

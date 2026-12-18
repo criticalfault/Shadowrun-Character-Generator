@@ -1,0 +1,103 @@
+{
+  "Name": "FireForce Attachments",
+  "attributes": [
+    "Points Used",
+    "Cost",
+    "Notes",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Utility Pouch",
+      "Points Used": "2",
+      "Cost": "10",
+      "Notes": "Dimensions 12cmX8cmX20cm",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Canteen Carrier",
+      "Points Used": "2",
+      "Cost": "15",
+      "Notes": "Holds 1L bottle  and  cup",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Pistol Ammo Pouch",
+      "Points Used": "1",
+      "Cost": "5",
+      "Notes": "Holds 2 pistol clips",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Rifle Ammo Pouch",
+      "Points Used": "2",
+      "Cost": "10",
+      "Notes": "Holds 2 rifle/shotgun clips",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "SMG Ammo Pouch",
+      "Points Used": "2",
+      "Cost": "10",
+      "Notes": "Holds 3 SMG clips",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Shell Dispenser",
+      "Points Used": "2",
+      "Cost": "10",
+      "Notes": "Holds 20 shotgun shells",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Shell Carrier",
+      "Points Used": "1",
+      "Cost": "5",
+      "Notes": "Holds 5 shells in loops",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Light Pistol Holster",
+      "Points Used": "1",
+      "Cost": "25",
+      "Notes": "-",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Heavy Pistol Holster",
+      "Points Used": "2",
+      "Cost": "35",
+      "Notes": "For machine pistols too",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Large Holster",
+      "Points Used": "3",
+      "Cost": "50",
+      "Notes": "For SMG's, shotguns, etc.",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Knife Sheath",
+      "Points Used": "1",
+      "Cost": "5",
+      "Notes": "Holds any Reach 0 blade",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Baton",
+      "Points Used": "2",
+      "Cost": "5",
+      "Notes": "Holds flashlight, stun baton",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Handcuff Carrier",
+      "Points Used": "1",
+      "Cost": "5",
+      "Notes": "Holds 2 pairs of cuffs",
+      "BookPage": "sr2.???"
+    }
+  ]
+}

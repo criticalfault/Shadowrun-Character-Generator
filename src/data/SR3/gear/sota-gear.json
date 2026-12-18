@@ -1,0 +1,226 @@
+{
+  "Name": "SOTA Gear",
+  "attributes": [
+    "Concealability",
+    "Weight",
+    "Cost",
+    "Street Index",
+    "Availability",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Mine Detection Rating 1",
+      "Concealability": "-",
+      "Weight": "1.5",
+      "Cost": "12500",
+      "Street Index": "2",
+      "Availability": "1/72hrs",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Mine Detection Rating 2",
+      "Concealability": "-",
+      "Weight": "1.5",
+      "Cost": "25000",
+      "Street Index": "2",
+      "Availability": "2/72hrs",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Mine Detection Rating 3",
+      "Concealability": "-",
+      "Weight": "1.5",
+      "Cost": "37500",
+      "Street Index": "2",
+      "Availability": "3/72hrs",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Mine Detection Rating 4",
+      "Concealability": "-",
+      "Weight": "1.5",
+      "Cost": "50000",
+      "Street Index": "2",
+      "Availability": "4/72hrs",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Mine Detection Rating 5",
+      "Concealability": "-",
+      "Weight": "1.5",
+      "Cost": "62500",
+      "Street Index": "2",
+      "Availability": "5/72hrs",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Mine Detection Rating 6",
+      "Concealability": "-",
+      "Weight": "1.5",
+      "Cost": "75000",
+      "Street Index": "2",
+      "Availability": "6/72hrs",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Ares Light Rope (standard)",
+      "Concealability": "0",
+      "Weight": "0",
+      "Cost": "20",
+      "Street Index": "1",
+      "Availability": "2/24hrs",
+      "BookPage": "tss.5"
+    },
+    {
+      "Name": "Ares Light Rope (color)",
+      "Concealability": "0",
+      "Weight": "0",
+      "Cost": "30",
+      "Street Index": "1",
+      "Availability": "2/24hrs",
+      "BookPage": "tss.5"
+    },
+    {
+      "Name": "Ares Light Rope (dynamic)",
+      "Concealability": "0",
+      "Weight": "0",
+      "Cost": "40",
+      "Street Index": "1",
+      "Availability": "2/24hrs",
+      "BookPage": "tss.5"
+    },
+    {
+      "Name": "Ares Colorstrip Coordinator",
+      "Concealability": "0",
+      "Weight": "0",
+      "Cost": "300",
+      "Street Index": "1",
+      "Availability": "2/24hrs",
+      "BookPage": "tss.5"
+    },
+    {
+      "Name": "Behring Chemical Alarm",
+      "Concealability": "-",
+      "Weight": ".1",
+      "Cost": "500",
+      "Street Index": "2",
+      "Availability": "8/6days",
+      "BookPage": "tss.6"
+    },
+    {
+      "Name": "Hardcover Book (100ecu",
+      "Concealability": "7",
+      "Weight": ".5",
+      "Cost": "60",
+      "Street Index": "2",
+      "Availability": "8/96hrs",
+      "BookPage": "sota2.35"
+    },
+    {
+      "Name": "False-Bottom suitcase (.2CF)",
+      "Concealability": "4",
+      "Weight": "1",
+      "Cost": "330",
+      "Street Index": "2",
+      "Availability": "8/96hrs",
+      "BookPage": "sota2.35"
+    },
+    {
+      "Name": "Sample Collector-Designer Ring",
+      "Concealability": "6",
+      "Cost": "275",
+      "Street Index": "1",
+      "Availability": "4/48hrs",
+      "BookPage": "tss.5"
+    },
+    {
+      "Name": "Sample Collectors-Generic Ring",
+      "Concealability": "6",
+      "Cost": "70",
+      "Street Index": "1",
+      "Availability": "4/48hrs",
+      "BookPage": "tss.5"
+    },
+    {
+      "Name": "Sample Collectors-Kit",
+      "Concealability": "6",
+      "Cost": "480",
+      "Street Index": "1",
+      "Availability": "4/48hrs",
+      "BookPage": "tss.5"
+    },
+    {
+      "Name": "Sample Storage Unit",
+      "Concealability": "6",
+      "Cost": "11175",
+      "Street Index": "1",
+      "Availability": "5/7days",
+      "BookPage": "tss.5"
+    },
+    {
+      "Name": "Makeup Compact (3chem",
+      "Concealability": "9",
+      "Weight": "-",
+      "Cost": "300",
+      "Street Index": "2",
+      "Availability": "8/96hrs",
+      "BookPage": "sota2.035"
+    },
+    {
+      "Name": "Lipstick (1 chem",
+      "Concealability": "10",
+      "Weight": "-",
+      "Cost": "1500",
+      "Street Index": "2",
+      "Availability": "8/96hrs",
+      "BookPage": "sota2.035"
+    },
+    {
+      "Name": "Cologne (1 chem",
+      "Concealability": "9",
+      "Weight": "-",
+      "Cost": "1000",
+      "Street Index": "2",
+      "Availability": "8/96hrs",
+      "BookPage": "sota2.035"
+    },
+    {
+      "Name": "Deodorant",
+      "Concealability": "9",
+      "Weight": "-",
+      "Cost": "1000",
+      "Street Index": "2",
+      "Availability": "8/96hrs",
+      "BookPage": "sota2.035"
+    },
+    {
+      "Name": "Aerosol (1 chem",
+      "Concealability": "9",
+      "Weight": "-",
+      "Cost": "2000",
+      "Street Index": "2",
+      "Availability": "8/96hrs",
+      "BookPage": "sota2.035"
+    },
+    {
+      "Name": "Electronic Paper (Standard, 20 Mp)",
+      "Concealability": "-",
+      "Weight": "-",
+      "Cost": "2",
+      "Street Index": "0.5",
+      "Availability": "Always",
+      "BookPage": "ssg.123"
+    },
+    {
+      "Name": "Electronic Paper (Tabloid, 50 Mp)",
+      "Concealability": "-",
+      "Weight": "-",
+      "Cost": "5",
+      "Street Index": "0.5",
+      "Availability": "Always",
+      "BookPage": "ssg.123"
+    }
+  ]
+}

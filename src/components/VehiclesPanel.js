@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+﻿import React, { useMemo, useState } from 'react';
 import FilteredMenuItem from './FilteredMenuItem';
 
 import { isWrongEdition as wrongEdition } from '../utils/editions';
@@ -20,20 +20,17 @@ const allVehicles = import.meta.glob('../data/*/Vehicles.json', { eager: true })
 const allDrones = import.meta.glob('../data/*/Drones.json', { eager: true });
 import VehicleModsModal, { applyVehicleMods, parseSplit, StatDelta } from './VehicleModsModal';
 import VehicleWeaponMounts from './VehicleWeaponMounts';
-const allGearData = import.meta.glob('../data/*/Gear.json', { eager: true });
+import { useGearData } from '../utils/gearData';
 
 // Vehicle weapon names → their Type (MMG, Autocannon…), used to size them for mounts.
-const vehicleWeaponTypeCache = {};
-function vehicleWeaponTypes(edition) {
-  if (!vehicleWeaponTypeCache[edition]) {
-    const gearData = allGearData[`../data/${edition}/Gear.json`]?.default ?? {};
-    const map = {};
-    for (const cat of ['Vehicle Weapons', 'VehicleFire']) {
-      for (const w of gearData[cat]?.entries ?? []) if (w.Name && w.Type) map[w.Name] = w.Type;
-    }
-    vehicleWeaponTypeCache[edition] = map;
+// Only these gear categories are loaded for the Vehicles tab.
+const VEHICLE_WEAPON_CATEGORIES = ['Vehicle Weapons', 'VehicleFire'];
+function vehicleWeaponTypeMap(gearData) {
+  const map = {};
+  for (const cat of VEHICLE_WEAPON_CATEGORIES) {
+    for (const w of gearData?.[cat]?.entries ?? []) if (w.Name && w.Type) map[w.Name] = w.Type;
   }
-  return vehicleWeaponTypeCache[edition];
+  return map;
 }
 
 const VEHICLE_CATEGORY_ORDER = [
@@ -61,6 +58,8 @@ function sortVehiclesByCategory(list) {
 }
 
 export default function VehiclesPanel(props) {
+  const { data: vehicleWeaponGear } = useGearData(props.Edition, VEHICLE_WEAPON_CATEGORIES);
+  const vehicleWeaponTypes = useMemo(() => vehicleWeaponTypeMap(vehicleWeaponGear), [vehicleWeaponGear]);
   // Sort vehicles into catalog groups (motorcycles, vans, boats...) keeping book order within each group.
   const VehicleData = sortVehiclesByCategory(allVehicles[`../data/${props.Edition}/Vehicles.json`]?.default);
   const DronesData = allDrones[`../data/${props.Edition}/Drones.json`]?.default;
@@ -292,7 +291,7 @@ export default function VehiclesPanel(props) {
         gear={props.Gear ?? []}
         allVehicles={props.Vehicles}
         allDrones={props.Drones}
-        vehicleWeaponTypes={vehicleWeaponTypes(props.Edition)}
+        vehicleWeaponTypes={vehicleWeaponTypes}
       />
     </Grid>
   );

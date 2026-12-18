@@ -1,0 +1,205 @@
+{
+  "Name": "S+S Vision Enhancers",
+  "attributes": [
+    "Concealability",
+    "Mag:",
+    "Weight",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Binoculars",
+      "Concealability": "5",
+      "Mag:": "50x",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "100",
+      "Street Index": ".8",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Binoculars - Low Light",
+      "Concealability": "5",
+      "Mag:": "50x",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "300",
+      "Street Index": "1.25",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Binoculars - Thermographic",
+      "Concealability": "5",
+      "Mag:": "50x",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "350",
+      "Street Index": "1.25",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "DataScope",
+      "Concealability": "8",
+      "Mag:": "-",
+      "Weight": ".25",
+      "Availability": "4/36hrs",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "cp.29"
+    },
+    {
+      "Name": "Face Mask",
+      "Concealability": "-",
+      "Mag:": "-",
+      "Weight": ".1",
+      "Availability": "4/48hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "tss.12"
+    },
+    {
+      "Name": "Flashlight - Pocket",
+      "Concealability": "12",
+      "Mag:": "-",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Flashlight - Large",
+      "Concealability": "7",
+      "Mag:": "-",
+      "Weight": "2",
+      "Availability": "Always",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Goggles",
+      "Concealability": "6",
+      "Mag:": "20x",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "1500",
+      "Street Index": "1.5",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Goggles - Low Light",
+      "Concealability": "6",
+      "Mag:": "20x",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "2000",
+      "Street Index": "2",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Goggles - Thermographic",
+      "Concealability": "6",
+      "Mag:": "20x",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "2200",
+      "Street Index": "2",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Goggles - Low Light + Thermographic",
+      "Concealability": "6",
+      "Mag:": "20x",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "2700",
+      "Street Index": "2",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Night Vision Contacts",
+      "Concealability": "12",
+      "Mag:": "-",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "sota2.36"
+    },
+    {
+      "Name": "Shades",
+      "Concealability": "6",
+      "Mag:": "20x",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "3000",
+      "Street Index": "1.5",
+      "BookPage": "sr3.XXX"
+    },
+    {
+      "Name": "Shades - Low Light",
+      "Concealability": "6",
+      "Mag:": "20x",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "4000",
+      "Street Index": "2",
+      "BookPage": "sr3.XXX"
+    },
+    {
+      "Name": "Shades - Thermographic",
+      "Concealability": "6",
+      "Mag:": "20x",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "4400",
+      "Street Index": "2",
+      "BookPage": "sr3.XXX"
+    },
+    {
+      "Name": "Shades - Low Light + Thermographic",
+      "Concealability": "6",
+      "Mag:": "20x",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "5400",
+      "Street Index": "2",
+      "BookPage": "sr3.XXX"
+    },
+    {
+      "Name": "Helmet",
+      "Concealability": "-",
+      "Mag:": "-",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "tss.12"
+    },
+    {
+      "Name": "Monocular",
+      "Concealability": "5",
+      "Mag:": "-",
+      "Weight": ".2",
+      "Availability": "8/4days",
+      "Cost": "5500",
+      "Street Index": "3",
+      "BookPage": "tss.12"
+    },
+    {
+      "Name": "Optitech MagViewer",
+      "Concealability": "4",
+      "Mag:": "20x",
+      "Weight": "1",
+      "Availability": "always",
+      "Cost": "375",
+      "Street Index": ".8",
+      "BookPage": "sr2.???"
+    }
+  ]
+}
