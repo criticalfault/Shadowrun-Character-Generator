@@ -2,7 +2,7 @@
 import { Grid } from '@mui/material';
 import SRSection from './SRSection';
 import { useDice } from '../../dice/DiceContext';
-import { effectiveMagic } from '../../utils/essence';
+import { effectiveMagic, calcEssence } from '../../utils/essence';
 
 const rollableTr = { cursor: 'pointer', transition: 'background 0.15s' };
 const onEnter = (e) => { e.currentTarget.style.background = 'rgba(25,118,210,0.08)'; };
@@ -10,27 +10,8 @@ const onLeave = (e) => { e.currentTarget.style.background = ''; };
 
 const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magicBonuses = {}, edgeBonuses = {}, bioIndex = 0, Cyberware = [] }) => {
   const dice = useDice();
-  const CalcEssenceSpent = () => {
-    let EssenceSpent = 0;
-    let EyeEssenceSpent = 0;
-    let ReplacedCyberEyes = false;
-    Cyberware.forEach((cyber) => {
-      if (cyber.hasOwnProperty('Replacement') && cyber.Replacement === true) {
-        ReplacedCyberEyes = true;
-      }
-      if (cyber.Type === 'EYES' && !cyber.hasOwnProperty('Replacement')) {
-        EyeEssenceSpent += parseFloat(cyber.EssCost);
-      } else {
-        EssenceSpent += parseFloat(cyber.EssCost);
-      }
-    });
-    if (ReplacedCyberEyes) {
-      if (EyeEssenceSpent - 0.5 > 0) EssenceSpent += EyeEssenceSpent - 0.5;
-    } else {
-      EssenceSpent += EyeEssenceSpent;
-    }
-    return (6 - EssenceSpent).toFixed(2);
-  };
+  // Same Essence rules as the Cyberware tab (cybereyes and cyberears hold .5 Essence of accessories free).
+  const CalcEssenceSpent = () => calcEssence(Cyberware).toFixed(2);
 
   attributes['Reaction'] = (attributes['Quickness'] + attributes['Willpower']) / 2;
 

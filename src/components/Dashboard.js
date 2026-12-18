@@ -214,6 +214,8 @@ export default function BasicTabs() {
     magicalTradition: false,
     magicalTotem: false,
     moreMetahumansOption:false,
+    // SR3 p. 60: gear bought at creation has Availability 8 or less. On unless the GM turns it off.
+    enforceAvailability: true,
     foci: [],
     spells: [],
     powers: [],
@@ -431,6 +433,10 @@ export default function BasicTabs() {
     setCGMethod(method);
     setCharacter((prevCharacter) => ({ ...prevCharacter, cgmethod:method }));
   }
+
+  const handleChangeEnforceAvailability = (enforce) => {
+    setCharacter((prevCharacter) => ({ ...prevCharacter, enforceAvailability: !!enforce }));
+  };
 
   const handleChangeMoreMetahumansOption = (options) => {
     setCharacter((prevCharacter) => ({ ...prevCharacter, moreMetahumansOption:!prevCharacter.moreMetahumansOption }));
@@ -786,6 +792,8 @@ export default function BasicTabs() {
             Edition={Edition}
             CGMethod={Character.cgmethod}
             ChangePowerLevel={handleChangePowerLevel}
+            EnforceAvailability={Character.enforceAvailability !== false}
+            ChangeEnforceAvailability={handleChangeEnforceAvailability}
           />
         </CustomTabPanel>
 
@@ -984,6 +992,8 @@ export default function BasicTabs() {
             onChangeBodyIndex={handleBodyIndexChange}
             onChangeCyberAttributes={handleCyberAttributeUpdates}
             BooksFilter={Character.allowedBooks}
+            step={Character.step}
+            EnforceAvailability={Character.enforceAvailability !== false}
           />
         </CustomTabPanel>
         <CustomTabPanel value={value} index={7}>

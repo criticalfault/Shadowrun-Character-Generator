@@ -1,21 +1,35 @@
 // Essence and the Magic it allows.
-// Cybereyes: Essence for eye cyberware is reduced by 0.5 when the eyes are replaced
-// (an item with Replacement: true), matching the Cyberware tab and the sheet.
+// Cybereyes and cyberears each hold up to .5 Essence of accessories with no further Essence
+// loss (SR3 p. 299). The replacement eyes or ears carry Replacement: true; accessories of the
+// same type have no Replacement field. Items with Replacement: false (e.g. independent
+// cybereyes) are neither accessories nor a replacement.
+
+export const FREE_ACCESSORY_ESSENCE = 0.5;
+const ACCESSORY_TYPES = ['EYES', 'EARS'];
+
+// Characters saved before cyberears were marked as replacements still get the allowance.
+const isReplacement = (cyber) =>
+  cyber?.Replacement === true || (cyber?.Type === 'EARS' && /^ears cyber repl/i.test(String(cyber?.Name ?? '')));
 
 export const calcEssenceSpent = (cyberware = []) => {
   let spent = 0;
-  let eyeSpent = 0;
-  let replacedEyes = false;
+  const pool = { EYES: 0, EARS: 0 };
+  const replaced = { EYES: false, EARS: false };
   (cyberware ?? []).forEach((cyber) => {
-    if (cyber?.Replacement === true) replacedEyes = true;
     const cost = parseFloat(cyber?.EssCost) || 0;
-    if (cyber?.Type === 'EYES' && !Object.prototype.hasOwnProperty.call(cyber, 'Replacement')) {
-      eyeSpent += cost;
+    const type = ACCESSORY_TYPES.includes(cyber?.Type) ? cyber.Type : null;
+    if (isReplacement(cyber)) {
+      replaced[type ?? 'EYES'] = true; // old saves may lack Type on the cybereyes
+      spent += cost;
+    } else if (type && !Object.prototype.hasOwnProperty.call(cyber, 'Replacement')) {
+      pool[type] += cost;
     } else {
       spent += cost;
     }
   });
-  spent += replacedEyes ? Math.max(0, eyeSpent - 0.5) : eyeSpent;
+  ACCESSORY_TYPES.forEach((type) => {
+    spent += replaced[type] ? Math.max(0, pool[type] - FREE_ACCESSORY_ESSENCE) : pool[type];
+  });
   return Number(spent.toFixed(2));
 };
 

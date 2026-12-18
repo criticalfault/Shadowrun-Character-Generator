@@ -83,6 +83,18 @@ export default function IdentityPanel(props) {
                 Priorities <Switch checked={LocalMethod} onChange={handleSwitchMethod} {...label2} /> Point Buy
             </div>
 
+            {props.Edition === 'SR3' && (
+            <div style={{ marginBottom: 12 }}>
+                <FormControlLabel
+                    control={<Switch checked={props.EnforceAvailability !== false} onChange={(e) => props.ChangeEnforceAvailability?.(e.target.checked)} inputProps={{ 'aria-label': 'Enforce Availability 8' }} />}
+                    label="Enforce Availability 8 at character creation"
+                />
+                <div style={{ fontSize: '0.85em', color: '#888' }}>
+                    SR3 p. 60: gear bought at character creation can't have an Availability higher than 8. Turn off if your GM allows it.
+                </div>
+            </div>
+            )}
+
             <FormControl component="fieldset" style={{ marginBottom: 12 }}>
                 <FormLabel component="legend">Optional Tabs</FormLabel>
                 <FormGroup aria-label="position" row>

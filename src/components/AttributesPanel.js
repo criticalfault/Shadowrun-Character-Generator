@@ -4,6 +4,7 @@ import Button from '@mui/material/Button';
 import Modal from '@mui/material/Modal';
 import Box from '@mui/material/Box';
 import { calcEssence, calcBioIndex, effectiveMagic } from '../utils/essence';
+import { reactionExcludedQuickness } from '../utils/cyberware';
 import { getEdgeAttributeBonuses, exceptionalAttributeBonus } from '../utils/edgeAttributes';
 import { effectiveRaceKey, sr3RacialLimit, sr3AttributeKarmaCost } from '../utils/sr3Chargen';
 
@@ -628,6 +629,8 @@ export default function AttributesPanel(props) {
 
     // Current Essence after cyberware, and the character's Magic attribute
     const Essence = calcEssence(props.currentCharacter.cyberware);
+    // Muscle replacement and move-by-wire Quickness doesn't raise Reaction (SR3 p. 301, M&M p. 30).
+    const noReactionQuickness = props.Edition === 'SR3' ? reactionExcludedQuickness(props.currentCharacter.cyberware) : 0;
     const Magic = parseInt(props.currentCharacter.attributes?.Magic) || 0;
     // Bioware lowers the Magic Rating used in play (not Magic itself)
     const bioIndex = calcBioIndex(props.currentCharacter.bioware);
@@ -882,7 +885,8 @@ export default function AttributesPanel(props) {
                         <td>{Math.floor(
                                         (parseInt(Quickness)+
                                         parseInt(props.currentCharacter.raceBonuses['Quickness'])+
-                                        parseInt(props.currentCharacter.cyberAttributeBonuses['Quickness'])+
+                                        parseInt(props.currentCharacter.cyberAttributeBonuses['Quickness'])-
+                                        noReactionQuickness+
                                         parseInt(props.currentCharacter.magicalAttributeBonuses['Quickness'])+
                                         parseInt(Intelligence)+
                                         parseInt(props.currentCharacter.raceBonuses['Intelligence'])+
@@ -892,7 +896,10 @@ export default function AttributesPanel(props) {
                                         (edgeBonuses['Intelligence'] ?? 0))
                                     /2)+
                                         parseInt(props.currentCharacter.cyberAttributeBonuses['Reaction'])+
-                                        parseInt(props.currentCharacter.magicalAttributeBonuses['Reaction'])}</td>
+                                        parseInt(props.currentCharacter.magicalAttributeBonuses['Reaction'])}
+                            {noReactionQuickness > 0 && (
+                                <div style={{ fontSize: '0.75em', color: '#666' }}>Muscle replacement / move-by-wire Quickness (+{noReactionQuickness}) doesn't count (SR3 p. 301, M&M p. 30)</div>
+                            )}</td>
                     </tr>
                     <tr>
                         <td>Initative:</td>
