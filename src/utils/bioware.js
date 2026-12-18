@@ -2,6 +2,7 @@
 // Everything here is derived from the character's bioware, cyberware and adept powers.
 import { calcEssence, calcBioIndex } from './essence';
 import BiowareData from '../data/SR3/Bioware.json';
+import { parseAvailability, CHARGEN_MAX_AVAILABILITY } from './cyberware';
 
 export const MAX_BIO_INDEX = 9;
 
@@ -135,6 +136,101 @@ export const getBiowareWarnings = (character = {}) => {
   if (arrester && hasName(powers, /^suspended state/i)) out.push({ level: 'info', text: `${arrester} and Suspended State don't stack; only the strongest effect applies.` });
 
   return out;
+};
+
+// ── Checks when adding an implant ──────────────────────────────────────
+// Acquiring basic bioware as cultured (M&M p. 77 box): Cost x4, Bio Index x.75,
+// Availability +2 / time x5. Items in the Cultured Bioware section already include this.
+export const CULTURED_COST_MULTIPLIER = 4;
+export const CULTURED_INDEX_MULTIPLIER = 0.75;
+export const CULTURED_AVAILABILITY_MOD = 2;
+export const CULTURED_TIME_MULTIPLIER = 5; // "+2/x5" (M&M p. 77 box; ruling: Dean, 2026-12-18)
+// Used bioware (M&M p. 77): 60% of the cost, 1 permanent Stress point, basic only.
+export const USED_BIOWARE_COST_MULTIPLIER = 0.6;
+export const USED_BIOWARE_STRESS = 1;
+
+// Can this item be bought as cultured? Not the Cultured section (already cultured),
+// not nanoware/genetech, and not the basic tailored pheromones, which have their own
+// cultured entries with the doubled benefit (M&M p. 70).
+export const culturedAllowed = (item, category) =>
+  ['STANDARD', 'COSMETIC'].includes(category) && !/^tailored pherom/i.test(String(item?.Name ?? ''));
+
+// Used bioware: basic grade only (M&M p. 77).
+export const usedBiowareAllowed = (category, grade = 'standard') =>
+  ['STANDARD', 'COSMETIC'].includes(category) && grade !== 'cultured';
+
+export const biowareAvailability = (availability, grade = 'standard') => {
+  const n = parseAvailability(availability);
+  if (n === null) return null;
+  return grade === 'cultured' ? n + CULTURED_AVAILABILITY_MOD : n;
+};
+
+// Full availability text for a grade, e.g. "6/6 days" as cultured -> "8/30 days".
+// Cloning time is extra (M&M p. 77).
+export const biowareAvailabilityText = (availability, grade = 'standard') => {
+  const text = String(availability ?? '');
+  if (grade !== 'cultured') return text;
+  const m = text.match(/^\s*(\d+)\s*\/\s*(\d+(?:\.\d+)?)(\s*)(.*)$/);
+  if (!m) return text;
+  const rating = parseInt(m[1], 10) + CULTURED_AVAILABILITY_MOD;
+  const time = Math.round(parseFloat(m[2]) * CULTURED_TIME_MULTIPLIER * 100) / 100;
+  return `${rating}/${time}${m[3]}${m[4]}`;
+};
+
+// Bioware that clashes with other bioware (M&M pp. 69, 76).
+const BIO_VS_BIO = [
+  { a: /^suprathyroid/i, b: /^metabolic arrest/i },
+  { a: /^skin pigmentation/i, b: /^chloroplast skin/i },
+];
+
+// Implants whose level is capped at half the unaugmented Body, rounded down (M&M pp. 68, 72).
+const BODY_CAPPED = /^(pathogenic def|tracheal filter)/i;
+export const implantLevel = (name) => {
+  const m = String(name ?? '').match(/\[(\d+)\]/);
+  return m ? parseInt(m[1], 10) : null;
+};
+
+// Problems that stop `item` being added. Returns a list of messages (empty = OK).
+export const biowareAddProblems = (item, {
+  bioware = [], cyberware = [], chargen = false, enforceAvailability = true,
+  grade = 'standard', unaugmentedBody = null, edition = 'SR3',
+} = {}) => {
+  const problems = [];
+  const name = String(item?.Name ?? '');
+  const key = baseImplantName(name);
+
+  // Only one of each implant (p. 77); reflex recorders are bought once per skill
+  if (key && !/^reflex rec/.test(key) && (bioware ?? []).some((b) => baseImplantName(b?.Name) === key)) {
+    problems.push(`${name.replace(/\s*\[[^\]]*\].*$/, '')} is already installed; a bioware implant can only be installed once (M&M p. 77).`);
+  }
+
+  if (edition !== 'SR3') return problems;
+
+  BIO_VS_CYBER.forEach((rule) => {
+    if (!rule.bio.test(name)) return;
+    const clash = rule.cyberCheck ? rule.cyberCheck(cyberware) : hasName(cyberware, rule.cyber);
+    if (clash) problems.push(`${name} is not compatible with ${rule.other} (M&M p. 79).`);
+  });
+  BIO_VS_BIO.forEach(({ a, b }) => {
+    const other = a.test(name) ? firstMatch(bioware, b) : b.test(name) ? firstMatch(bioware, a) : null;
+    if (other) problems.push(`${name} is not compatible with ${other} (M&M pp. 69, 76).`);
+  });
+
+  if (BODY_CAPPED.test(name) && unaugmentedBody !== null && unaugmentedBody !== undefined) {
+    const level = implantLevel(name);
+    const max = Math.floor((parseInt(unaugmentedBody, 10) || 0) / 2);
+    if (level !== null && level > max) {
+      problems.push(`${name}: the highest level allowed is half the unaugmented Body, rounded down (${max}) (M&M pp. 68, 72).`);
+    }
+  }
+
+  if (chargen && enforceAvailability) {
+    const avail = biowareAvailability(item?.Availability, grade);
+    if (avail !== null && avail > CHARGEN_MAX_AVAILABILITY) {
+      problems.push(`Availability ${avail} is over ${CHARGEN_MAX_AVAILABILITY}, the limit for gear bought at character creation (SR3 p. 60).`);
+    }
+  }
+  return problems;
 };
 
 // ── Stress (pp. 124-128) ───────────────────────────────────────────────

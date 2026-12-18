@@ -7,6 +7,7 @@ import SearchableSelect from './SearchableSelect';
 import BiowareEffects from './BiowareEffects';
 import { MAX_BIO_INDEX } from '../utils/bioware';
 import { calcBioIndex, calcEssenceSpent } from '../utils/essence';
+import { culturedAllowed, usedBiowareAllowed, biowareAvailability, biowareAvailabilityText, biowareAddProblems, CULTURED_COST_MULTIPLIER, CULTURED_INDEX_MULTIPLIER, USED_BIOWARE_COST_MULTIPLIER, USED_BIOWARE_STRESS } from '../utils/bioware';
 import { CYBERWARE_GRADES, usedAllowed, gradeCost, gradeEssence, gradeAvailability, cyberwareAddProblems, CHARGEN_MAX_AVAILABILITY } from '../utils/cyberware';
 import Checkbox from '@mui/material/Checkbox';
 import InputLabel from '@mui/material/InputLabel';
@@ -147,7 +148,8 @@ export default function CyberwarePanel(props) {
       setBiowareSelectedCategory(event.target.value);
       setNewBioware(null);
       setNewBiowareIndex(0);
-      setNewBiowareGrade('standard');
+      setNewBiowareGrade('standard');    setNewBiowareUsed(false);
+      setBiowareError('');
   }
   const convertModsToAttributes = (mods) => {
     const ModToAttributes ={ 
@@ -234,21 +236,35 @@ const handleCyberOrBioChange = (event) => {
       setNewBiowareCost(TempCyber.Cost);
       setNewBiowareDesc(TempCyber.Notes)
       setNewBiowareGrade('standard');
+      setNewBiowareUsed(false);
+      setBiowareError('');
   }
 
-  const biowareCulturedEligible = BiowareSelectedCategory && BiowareSelectedCategory !== 'CULTURED';
+  // Grades and used bioware (M&M p. 77)
+  const [NewBiowareUsed, setNewBiowareUsed] = useState(false);
+  const biowareCulturedEligible = Boolean(BiowareSelectedCategory) && culturedAllowed(NewBioware, BiowareSelectedCategory);
+  const biowareUsedEligible = Boolean(BiowareSelectedCategory) && usedBiowareAllowed(BiowareSelectedCategory, NewBiowareGrade);
 
-  const biowareDisplayCost = () => {
-    if (!NewBiowareCost) return 0;
-    const base = parseFloat(NewBiowareCost);
-    return NewBiowareGrade === 'cultured' ? base * 4 : base;
+  const biowareCostFor = (base) => {
+    let cost = parseFloat(base) || 0;
+    if (biowareCulturedEligible && NewBiowareGrade === 'cultured') cost *= CULTURED_COST_MULTIPLIER;
+    if (biowareUsedEligible && NewBiowareUsed) cost *= USED_BIOWARE_COST_MULTIPLIER;
+    return Math.round(cost);
   };
+
+  const biowareDisplayCost = () => (NewBiowareCost ? biowareCostFor(NewBiowareCost) : 0);
 
   const biowareDisplayBioIndex = () => {
     if (!NewBioware?.BioIndex) return '—';
     const base = parseFloat(NewBioware.BioIndex);
-    const val = NewBiowareGrade === 'cultured' ? base * 0.75 : base;
+    const val = biowareCulturedEligible && NewBiowareGrade === 'cultured' ? base * CULTURED_INDEX_MULTIPLIER : base;
     return val.toFixed(2);
+  };
+
+  const biowareDisplayAvailability = () => {
+    if (!NewBioware) return '';
+    const grade = biowareCulturedEligible ? NewBiowareGrade : 'standard';
+    return biowareAvailabilityText(NewBioware.Availability, grade);
   };
 
   const [BiowareError, setBiowareError] = useState('');
@@ -256,11 +272,32 @@ const handleCyberOrBioChange = (event) => {
   const handleAddBioware = () => {
       if (NewBioware) {
         const bioToAdd = {...NewBioware, Category: BiowareSelectedCategory};
-        if (biowareCulturedEligible && NewBiowareGrade === 'cultured') {
-          bioToAdd.Cost = (parseFloat(NewBioware.Cost) * 4).toFixed(0);
-          bioToAdd.BioIndex = (parseFloat(NewBioware.BioIndex) * 0.75).toFixed(2);
+        const grade = biowareCulturedEligible && NewBiowareGrade === 'cultured' ? 'cultured' : 'standard';
+        const problems = biowareAddProblems(NewBioware, {
+          bioware: SelectedBioware,
+          cyberware: props.Cyberware,
+          chargen: isSR3 && inChargen,
+          enforceAvailability,
+          grade,
+          unaugmentedBody: props.UnaugmentedBody ?? null,
+          edition: props.Edition,
+        });
+        if (problems.length) {
+          setBiowareError(`Can't add ${NewBioware.Name}: ${problems.join(' ')}`);
+          return;
+        }
+        if (grade === 'cultured') {
+          bioToAdd.BioIndex = (parseFloat(NewBioware.BioIndex) * CULTURED_INDEX_MULTIPLIER).toFixed(2);
           bioToAdd.Grade = 'cultured';
         }
+        const avail = biowareDisplayAvailability();
+        if (avail) bioToAdd.Availability = avail;
+        if (biowareUsedEligible && NewBiowareUsed) {
+          // 1 permanent Stress point that can't be removed (M&M p. 77)
+          bioToAdd.Used = true;
+          bioToAdd.StressPoints = Math.max(parseInt(bioToAdd.StressPoints, 10) || 0, USED_BIOWARE_STRESS);
+        }
+        bioToAdd.Cost = String(biowareCostFor(NewBioware.Cost));
         // Maximum Bioware (Man & Machine p. 77): a Bio Index over 9 is fatal
         const newBioIndex = calcBioIndex([...SelectedBioware, bioToAdd]);
         if (newBioIndex > MAX_BIO_INDEX) {
@@ -272,6 +309,7 @@ const handleCyberOrBioChange = (event) => {
         setNewBioware(null);
         setNewBiowareIndex(-1);
         setNewBiowareGrade('standard');
+        setNewBiowareUsed(false);
         props.onChangeBioware([...SelectedBioware, bioToAdd]);
       }
   }
@@ -493,17 +531,29 @@ const handleCyberOrBioChange = (event) => {
         {biowareCulturedEligible && (
           <div style={{ margin: '8px 0' }}>
             <FormLabel component="legend" style={{ fontSize: '0.85em', marginBottom: 4 }}>Grade</FormLabel>
-            <RadioGroup row value={NewBiowareGrade} onChange={(e) => setNewBiowareGrade(e.target.value)}>
-              <FormControlLabel value="standard" control={<Radio />} label="Standard" />
-              <FormControlLabel value="cultured" control={<Radio />} label={`Cultured (BioIndex ×0.75, Cost ×4)`} />
+            <RadioGroup row value={NewBiowareGrade} onChange={(e) => { setNewBiowareGrade(e.target.value); if (e.target.value === 'cultured') setNewBiowareUsed(false); setBiowareError(''); }}>
+              <FormControlLabel value="standard" control={<Radio />} label="Basic" />
+              <FormControlLabel value="cultured" control={<Radio />} label={`Cultured (BioIndex ×0.75, Cost ×4, Availability +2/×5)`} />
             </RadioGroup>
           </div>
+        )}
+        {biowareUsedEligible && (
+          <FormControlLabel
+            control={<Checkbox checked={NewBiowareUsed} onChange={(e) => setNewBiowareUsed(e.target.checked)} />}
+            label="Used (60% cost, 1 permanent Stress point)"
+          />
         )}
         <TextField style={{'width':'120px', 'marginRight':'20px'}}
           id="bioware-bioindex-display"
           disabled={true}
           label="BioIndex"
           value={biowareDisplayBioIndex()}
+        />
+        <TextField style={{'width':'140px', 'marginRight':'20px'}}
+          id="bioware-availability-display"
+          disabled={true}
+          label="Availability"
+          value={biowareDisplayAvailability()}
         />
         <TextField style={{'width':'140px', 'marginRight':'20px'}}
         id="power-cost-input"
@@ -537,7 +587,7 @@ const handleCyberOrBioChange = (event) => {
             {props.Bioware.map((bioware, index) => (
                 <TableRow key={bioware.Name+index}>
                     <TableCell component="th" scope="row">{bioware.Name}</TableCell>
-                    <TableCell align="right">{bioware.Grade === 'cultured' ? 'Cultured' : '—'}</TableCell>
+                    <TableCell align="right">{bioware.Grade === 'cultured' ? 'Cultured' : bioware.Used ? 'Used' : '—'}</TableCell>
                     <TableCell align="right">{bioware.BioIndex}</TableCell>
                     <TableCell align="right">{new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(bioware.Cost)}</TableCell>
                     <TableCell align="right">{bioware.BookPage}</TableCell>
