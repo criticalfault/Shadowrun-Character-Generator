@@ -1,0 +1,22 @@
+import { vehicleAddProblems } from './vehicles';
+
+describe('vehicleAddProblems', () => {
+  const opts = { edition: 'SR3', chargen: true, enforceAvailability: true };
+  it('allows Availability 8 or lower at chargen', () => {
+    expect(vehicleAddProblems({ Availability: '8/8 days' }, opts)).toEqual([]);
+    expect(vehicleAddProblems({ Availability: '3/72hrs' }, opts)).toEqual([]);
+  });
+  it('blocks Availability above 8 at chargen', () => {
+    expect(vehicleAddProblems({ Availability: '10/10 days' }, opts)).toHaveLength(1);
+  });
+  it('does not check codes without a number', () => {
+    expect(vehicleAddProblems({ Availability: '-' }, opts)).toEqual([]);
+    expect(vehicleAddProblems({ Availability: 'NA' }, opts)).toEqual([]);
+  });
+  it('is off after chargen, with the toggle off, and for SR2', () => {
+    const v = { Availability: '15/15 days' };
+    expect(vehicleAddProblems(v, { ...opts, chargen: false })).toEqual([]);
+    expect(vehicleAddProblems(v, { ...opts, enforceAvailability: false })).toEqual([]);
+    expect(vehicleAddProblems(v, { ...opts, edition: 'SR2' })).toEqual([]);
+  });
+});

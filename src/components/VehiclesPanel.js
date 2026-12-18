@@ -21,6 +21,8 @@ const allDrones = import.meta.glob('../data/*/Drones.json', { eager: true });
 import VehicleModsModal, { applyVehicleMods, parseSplit, StatDelta } from './VehicleModsModal';
 import VehicleWeaponMounts from './VehicleWeaponMounts';
 import { useGearData } from '../utils/gearData';
+import { vehicleAddProblems } from '../utils/vehicles';
+import Alert from '@mui/material/Alert';
 
 // Vehicle weapon names → their Type (MMG, Autocannon…), used to size them for mounts.
 // Only these gear categories are loaded for the Vehicles tab.
@@ -105,8 +107,15 @@ export default function VehiclesPanel(props) {
     }
   }
 
+  const chargen = props.Edition === 'SR3' && props.step !== 'finalized';
+  const addOpts = { edition: props.Edition, chargen, enforceAvailability: props.EnforceAvailability !== false };
+  const [AddError, setAddError] = useState('');
+
   const handleAddDrone = () => {
     if (NewDrone) {
+      const problems = vehicleAddProblems(NewDrone, addOpts);
+      if (problems.length) { setAddError(`${NewDrone.name}: ${problems.join(' ')}`); return; }
+      setAddError('');
       const DroneToAdd = {...NewDrone};
       DroneToAdd.vehicleMods = [];
       setSelectedDrone(prevDrone => [...prevDrone, DroneToAdd]);
@@ -138,6 +147,9 @@ export default function VehiclesPanel(props) {
 
   const handleAddVehicle = () => {
     if (NewVehicle) {
+      const problems = vehicleAddProblems(NewVehicle, addOpts);
+      if (problems.length) { setAddError(`${NewVehicle.name}: ${problems.join(' ')}`); return; }
+      setAddError('');
       const VehicleToAdd = {...NewVehicle};
       VehicleToAdd.vehicleMods = [];
       setSelectedVehicle(prevVehicle => [...prevVehicle, VehicleToAdd]);
@@ -375,6 +387,7 @@ export default function VehiclesPanel(props) {
     <div style={{ width: '250px' }}>
         Nuyen Spent: {new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(CalcTotalNuyenSpent())}
     </div>
+    {AddError && <Alert severity="error" onClose={() => setAddError('')} sx={{ my: 1 }}>{AddError}</Alert>}
     <h3>Vehicles</h3>
     <SearchableSelect
       items={VehicleData}

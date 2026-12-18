@@ -1061,6 +1061,8 @@ export default function BasicTabs() {
             rcd={Character.rcd}
             onChangeRCD={(rcd) => setCharacter({ ...Character, rcd })}
             BooksFilter={Character.allowedBooks}
+            step={Character.step}
+            EnforceAvailability={Character.enforceAvailability !== false}
           />
         </CustomTabPanel>
         <CustomTabPanel value={value} index={10}>
