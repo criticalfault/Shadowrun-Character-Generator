@@ -1,363 +1,195 @@
-﻿import React, { useState } from "react";
-import Modal from "@mui/material/Modal";
-import Box from "@mui/material/Box";
-import Typography from "@mui/material/Typography";
-import Button from "@mui/material/Button";
-import Divider from "@mui/material/Divider";
-import Paper from "@mui/material/Paper";
-import Chip from "@mui/material/Chip";
-import Select from "@mui/material/Select";
-import MenuItem from "@mui/material/MenuItem";
-import FormControl from "@mui/material/FormControl";
-import InputLabel from "@mui/material/InputLabel";
-import TextField from "@mui/material/TextField";
-import Table from "@mui/material/Table";
-import TableBody from "@mui/material/TableBody";
-import TableCell from "@mui/material/TableCell";
-import TableRow from "@mui/material/TableRow";
-import Alert from "@mui/material/Alert";
-
-import WeaponModsData from "../data/SR3/WeaponMods.json";
+// Modify window for stock firearms on the Gear tab (SR3).
+// Cannon Companion pp. 79–84: each modification once per gun, one item per
+// mount location, must fit the frame's FCU; parts cost DP × 8 nuyen.
+import React, { useState, useEffect, useMemo } from 'react';
+import {
+  Modal, Box, Typography, Button, Divider, Paper, Select, MenuItem, FormControl, InputLabel,
+  Alert, Checkbox, FormControlLabel,
+} from '@mui/material';
+import weaponFrames from '../data/SR3/WeaponFrames';
+import WeaponModsEditor from './WeaponModsEditor';
+import {
+  computeCustomization, defaultSetup, stockFrame, stockRemainingFcu, isLegacyMods,
+  guessFrame, STOCK_MARK_UP, MOUNT_LOCATIONS,
+} from '../utils/weaponCustomize';
 
 const modalStyle = {
-  position: "absolute",
-  top: "50%",
-  left: "50%",
-  transform: "translate(-50%, -50%)",
-  width: "min(900px, 95vw)",
-  maxHeight: "90vh",
-  overflowY: "auto",
-  bgcolor: "background.paper",
-  border: "1px solid #555",
-  borderRadius: 2,
-  boxShadow: 24,
-  p: 3,
+  position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%, -50%)',
+  width: 'min(960px, 95vw)', maxHeight: '90vh', overflowY: 'auto', bgcolor: 'background.paper',
+  border: '1px solid #555', borderRadius: 2, boxShadow: 24, p: 3,
 };
 
-// Parse damage string like "9M" or "10S" into { power, level }
-function parseDamage(dmgStr) {
-  if (!dmgStr) return null;
-  const m = String(dmgStr).match(/^(\d+)([A-Z]+)(.*)$/);
-  if (!m) return null;
-  return { power: parseInt(m[1]), level: m[2], suffix: m[3] ?? "" };
-}
-
+// Kept for the Gear tab and Sheet tables: the gun's stats with its mods.
 export function applyWeaponMods(weapon, weaponMods = []) {
-  const allMods = WeaponModsData.mods;
-  let conceal = parseInt(weapon.Concealability ?? 0);
-  let mode = weapon.Mode ?? "";
-  let recoilComp = 0;
-  let powerMod = 0;
-  let tnMod = 0;
-
-  for (const applied of weaponMods) {
-    const def = allMods.find((d) => d.id === applied.id);
-    if (!def) continue;
-
-    // For mods with dpOptions (variable stats), use the chosen option's values if provided
-    if (def.dpOptions && applied.dpOptionIndex != null) {
-      const opt = def.dpOptions[applied.dpOptionIndex];
-      if (opt?.concealMod != null) conceal += opt.concealMod;
-      if (opt?.recoilCompMod != null) recoilComp += opt.recoilCompMod;
-    } else {
-      conceal += def.concealMod ?? 0;
-      recoilComp += def.recoilCompMod ?? 0;
-    }
-
-    powerMod += def.powerMod ?? 0;
-    tnMod += def.tnMod ?? 0;
-    if (def.modeChange) mode = def.modeChange;
-  }
-
-  // Build modified damage string
-  let damage = weapon.Damage ?? "";
-  if (powerMod !== 0) {
-    const parsed = parseDamage(damage);
-    if (parsed) {
-      damage = `${parsed.power + powerMod}${parsed.level}${parsed.suffix}`;
-    }
-  }
-
-  return { conceal, mode, damage, recoilComp, tnMod };
+  const c = computeCustomization(weapon, weapon?.weaponModSetup, weaponMods);
+  return { conceal: c.conceal, mode: c.mode, damage: c.damage, recoilComp: c.recoilComp, tnMod: 0, cost: c.cost };
 }
 
-function StatDelta({ base, modified, label, lowerIsBetter = false }) {
-  if (base === modified) return <span>{base}</span>;
-  const improved = lowerIsBetter ? modified < base : modified > base;
+function StatDelta({ base, modified }) {
+  if (String(base) === String(modified)) return <span>{base}</span>;
   return (
     <span>
-      <span style={{ textDecoration: "line-through", opacity: 0.5 }}>{base}</span>{" "}
-      <span style={{ color: improved ? "#4caf50" : "#f44336", fontWeight: "bold" }}>
-        {modified}
-      </span>
+      <span style={{ textDecoration: 'line-through', opacity: 0.5 }}>{base}</span>{' '}
+      <span style={{ fontWeight: 'bold' }}>{modified}</span>
     </span>
   );
 }
 
-function getIncompatibleIds(selectedMods, allMods) {
-  const blocked = new Set();
-  for (const applied of selectedMods) {
-    const def = allMods.find((d) => d.id === applied.id);
-    if (def?.incompatibleWith) def.incompatibleWith.forEach((id) => blocked.add(id));
-  }
-  return blocked;
-}
-
-function getAlreadyInstalledIds(selectedMods) {
-  return new Set(selectedMods.map((m) => m.id));
+function Stat({ label, children, color }) {
+  return (
+    <Box>
+      <Typography variant="caption" color="text.secondary">{label}</Typography>
+      <Typography variant="body1" fontWeight="bold" color={color}>{children}</Typography>
+    </Box>
+  );
 }
 
 export default function WeaponModsModal({ open, weapon, weaponIndex, onClose, onSave }) {
-  const [pendingId, setPendingId] = useState("");
-  const [pendingOptionIndex, setPendingOptionIndex] = useState(null);
-  const [pendingNote, setPendingNote] = useState("");
-  const [mods, setMods] = useState(weapon?.weaponMods ?? []);
+  const [setup, setSetup] = useState(null);
+  const [mods, setMods] = useState([]);
 
-  // Re-sync mods when weapon changes (different row opened)
-  React.useEffect(() => {
-    setMods(weapon?.weaponMods ?? []);
-    setPendingId("");
-    setPendingOptionIndex(null);
-    setPendingNote("");
+  useEffect(() => {
+    if (!weapon) return;
+    const s = weapon.weaponModSetup ?? defaultSetup(weapon);
+    setSetup(s);
+    setMods(computeCustomization(weapon, s, weapon.weaponMods ?? []).mods);
   }, [weapon, weaponIndex]);
 
-  if (!weapon) return null;
+  const result = useMemo(
+    () => (weapon && setup ? computeCustomization(weapon, setup, mods) : null),
+    [weapon, setup, mods],
+  );
 
-  const allMods = WeaponModsData.mods;
-  const baseConceal = parseInt(weapon.Concealability ?? 0);
-  const baseMode = weapon.Mode ?? "";
-  const baseDamage = weapon.Damage ?? "";
+  if (!weapon || !setup || !result) return null;
 
-  const { conceal, mode, damage, recoilComp, tnMod } = applyWeaponMods(weapon, mods);
+  const frame = stockFrame(weapon, setup);
+  const baseFrame = weaponFrames[setup.frameKey];
+  const legacy = isLegacyMods(weapon.weaponMods ?? []);
+  const guessed = guessFrame(weapon);
 
-  const blockedIds = getIncompatibleIds(mods, allMods);
-  const installedIds = getAlreadyInstalledIds(mods);
-
-  const pendingDef = allMods.find((d) => d.id === pendingId);
-  const hasOptions = pendingDef?.dpOptions?.length > 0;
-
-  const handleAdd = () => {
-    if (!pendingId) return;
-    const def = allMods.find((d) => d.id === pendingId);
-    // Build label
-    let label = def.name;
-    let cost = def.costNuyen;
-    if (def.dpOptions && pendingOptionIndex != null) {
-      const opt = def.dpOptions[pendingOptionIndex];
-      label = `${def.name} — ${opt.label}`;
-      cost = opt.costNuyen;
-    }
-    const entry = {
-      id: pendingId,
-      label,
-      cost: cost ?? 0,
-      note: pendingNote || undefined,
-      dpOptionIndex: pendingOptionIndex ?? undefined,
-    };
-    const next = [...mods, entry];
-    setMods(next);
-    setPendingId("");
-    setPendingOptionIndex(null);
-    setPendingNote("");
+  const changeSetup = (next) => {
+    setSetup(next);
+    // Re-place mods on the new frame's mounts.
+    setMods(computeCustomization(weapon, next, mods.map(({ mount, builtIn, ...rest }) => rest)).mods);
   };
-
-  const handleRemove = (i) => setMods(mods.filter((_, idx) => idx !== i));
 
   const handleSave = () => {
-    onSave(weaponIndex, mods);
+    onSave(weaponIndex, mods, setup);
     onClose();
   };
-
-  const totalModCost = mods.reduce((s, m) => s + (m.cost ?? 0), 0);
-
-  const categories = [...new Set(allMods.map((m) => m.category))];
 
   return (
     <Modal open={open} onClose={onClose}>
       <Box sx={modalStyle}>
-        <Typography variant="h6" gutterBottom>
-          Modify: {weapon.Name}
+        <Typography variant="h6">Modify: {weapon.Name}</Typography>
+        <Typography variant="caption" color="text.secondary" display="block" sx={{ mb: 2 }}>
+          Cannon Companion pp. 79–84. Each modification once per gun; one item per mount; must fit the frame's FCU.
+          Parts for a gun you own cost DP × {STOCK_MARK_UP}¥.
         </Typography>
 
-        {/* Stat preview */}
-        <Paper variant="outlined" sx={{ p: 1.5, mb: 2, display: "flex", flexWrap: "wrap", gap: 3 }}>
-          <Box>
-            <Typography variant="caption" color="text.secondary">Conceal</Typography>
-            <Typography variant="body1" fontWeight="bold">
-              <StatDelta base={baseConceal} modified={conceal} lowerIsBetter={false} />
-            </Typography>
-          </Box>
-          <Box>
-            <Typography variant="caption" color="text.secondary">Mode</Typography>
-            <Typography variant="body1" fontWeight="bold">
-              <StatDelta base={baseMode} modified={mode} />
-            </Typography>
-          </Box>
-          <Box>
-            <Typography variant="caption" color="text.secondary">Damage</Typography>
-            <Typography variant="body1" fontWeight="bold">
-              <StatDelta base={baseDamage} modified={damage} />
-            </Typography>
-          </Box>
-          {recoilComp > 0 && (
-            <Box>
-              <Typography variant="caption" color="text.secondary">RC from Mods</Typography>
-              <Typography variant="body1" fontWeight="bold" color="success.main">+{recoilComp}</Typography>
-            </Box>
-          )}
-          {tnMod !== 0 && (
-            <Box>
-              <Typography variant="caption" color="text.secondary">TN Mod</Typography>
-              <Typography variant="body1" fontWeight="bold" color={tnMod < 0 ? "success.main" : "error.main"}>
-                {tnMod > 0 ? "+" : ""}{tnMod}
-              </Typography>
-            </Box>
-          )}
-          <Box>
-            <Typography variant="caption" color="text.secondary">Mod Cost</Typography>
-            <Typography variant="body1" fontWeight="bold">
-              ¥{totalModCost.toLocaleString()}
-            </Typography>
-          </Box>
-        </Paper>
-
-        {/* Installed mods */}
-        <Typography variant="subtitle1" gutterBottom>Installed Modifications ({mods.length})</Typography>
-        {mods.length === 0 ? (
-          <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>None.</Typography>
-        ) : (
-          <Table size="small" sx={{ mb: 2 }}>
-            <TableBody>
-              {mods.map((m, i) => {
-                const def = allMods.find((d) => d.id === m.id);
-                return (
-                  <TableRow key={i}>
-                    <TableCell sx={{ fontWeight: "bold" }}>{m.label}</TableCell>
-                    <TableCell sx={{ fontSize: "0.78rem", color: "text.secondary" }}>
-                      {def?.notes ?? ""}
-                      {m.note ? ` (${m.note})` : ""}
-                    </TableCell>
-                    <TableCell align="right">¥{(m.cost ?? 0).toLocaleString()}</TableCell>
-                    <TableCell align="right">
-                      <Button size="small" color="error" onClick={() => handleRemove(i)}>Remove</Button>
-                    </TableCell>
-                  </TableRow>
-                );
-              })}
-            </TableBody>
-          </Table>
-        )}
-
-        <Divider sx={{ my: 2 }} />
-
-        {/* Add mod picker */}
-        <Typography variant="subtitle1" gutterBottom>Add Modification</Typography>
-        <Box sx={{ display: "flex", flexWrap: "wrap", gap: 1, alignItems: "flex-end", mb: 1 }}>
-          <FormControl size="small" sx={{ minWidth: 260 }}>
-            <InputLabel shrink>Modification</InputLabel>
-            <Select
-              value={pendingId}
-              label="Modification"
-              onChange={(e) => { setPendingId(e.target.value); setPendingOptionIndex(null); setPendingNote(""); }}
-            >
-              <MenuItem value="">— choose —</MenuItem>
-              {categories.map((cat) => [
-                <MenuItem key={`cat-${cat}`} disabled sx={{ fontWeight: "bold", opacity: 1 }}>
-                  — {allMods.find((m) => m.category === cat)
-                      ? WeaponModsData.categories.find((c) => c.id === cat)?.name ?? cat
-                      : cat} —
-                </MenuItem>,
-                ...allMods
-                  .filter((m) => m.category === cat)
-                  .map((m) => {
-                    const isBlocked = blockedIds.has(m.id);
-                    const isInstalled = installedIds.has(m.id);
-                    const disabled = isBlocked || isInstalled;
-                    const costLabel = m.dpOptions
-                      ? `¥${m.dpOptions[0].costNuyen?.toLocaleString() ?? "var"}+`
-                      : m.costNuyen != null ? `¥${m.costNuyen.toLocaleString()}` : "var";
-                    return (
-                      <MenuItem key={m.id} value={m.id} disabled={disabled}>
-                        {m.name} ({costLabel})
-                        {isInstalled ? " ✓" : ""}
-                        {isBlocked ? " [conflict]" : ""}
-                      </MenuItem>
-                    );
-                  }),
-              ])}
-            </Select>
-          </FormControl>
-
-          {pendingDef && hasOptions && (
-            <FormControl size="small" sx={{ minWidth: 220 }}>
-              <InputLabel shrink>Option</InputLabel>
-              <Select
-                value={pendingOptionIndex ?? ""}
-                label="Option"
-                onChange={(e) => setPendingOptionIndex(Number(e.target.value))}
-              >
-                {pendingDef.dpOptions.map((opt, i) => (
-                  <MenuItem key={i} value={i}>
-                    {opt.label} {opt.costNuyen != null ? `(¥${opt.costNuyen.toLocaleString()})` : ""}
-                  </MenuItem>
-                ))}
-              </Select>
-            </FormControl>
-          )}
-
-          {pendingDef?.userInput && (
-            <TextField
-              size="small"
-              label={pendingDef.userInput}
-              value={pendingNote}
-              onChange={(e) => setPendingNote(e.target.value)}
-              sx={{ minWidth: 140 }}
-            />
-          )}
-
-          <Button
-            variant="outlined"
-            size="small"
-            onClick={handleAdd}
-            disabled={!pendingId || (hasOptions && pendingOptionIndex == null)}
-          >
-            Add
-          </Button>
-        </Box>
-
-        {/* Show description and restrictions for selected mod */}
-        {pendingDef && (
-          <Paper variant="outlined" sx={{ p: 1, mb: 2, fontSize: "0.82rem" }}>
-            <strong>{pendingDef.name}</strong>
-            {pendingDef.restrictions && (
-              <Chip label={pendingDef.restrictions} size="small" color="warning" sx={{ ml: 1 }} />
-            )}
-            <br />
-            {pendingDef.description}
-            {pendingDef.notes && (
-              <Box sx={{ mt: 0.5, color: "text.secondary" }}>
-                <em>{pendingDef.notes}</em>
-              </Box>
-            )}
-            <Box sx={{ mt: 0.5, color: "text.secondary", fontSize: "0.78rem" }}>
-              Mount: {pendingDef.mount} | Tools: {pendingDef.tools} | Skill: {pendingDef.skill}
-              {" "}| Install TN: {pendingDef.installTN} | Base Time: {pendingDef.baseTimeHours}h
-            </Box>
-          </Paper>
-        )}
-
-        {pendingDef?.incompatibleWith?.length > 0 && (
-          <Alert severity="info" sx={{ mb: 1, fontSize: "0.8rem" }}>
-            Incompatible with: {pendingDef.incompatibleWith
-              .map((id) => allMods.find((m) => m.id === id)?.name ?? id)
-              .join(", ")}
+        {legacy && (
+          <Alert severity="info" sx={{ mb: 2 }}>
+            These modifications were saved by the old Modify window and have been converted. Check the mounts and save to keep them.
           </Alert>
         )}
 
+        {/* Frame and factory fittings */}
+        <Paper variant="outlined" sx={{ p: 1.5, mb: 2 }}>
+          <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 2, alignItems: 'center' }}>
+            <FormControl size="small" sx={{ minWidth: 220 }}>
+              <InputLabel shrink>Frame (CC p. 75)</InputLabel>
+              <Select
+                label="Frame (CC p. 75)"
+                value={setup.frameKey ?? ''}
+                displayEmpty
+                onChange={(e) => changeSetup({ ...setup, frameKey: e.target.value || null, occupiedMounts: [] })}
+              >
+                <MenuItem value="" disabled>Choose a frame</MenuItem>
+                {Object.keys(weaponFrames).map((k) => (
+                  <MenuItem key={k} value={k}>{k}{k === guessed ? ' (matches weapon type)' : ''}</MenuItem>
+                ))}
+              </Select>
+            </FormControl>
+            <FormControlLabel
+              control={
+                <Checkbox
+                  size="small"
+                  checked={!!setup.factorySmartgun}
+                  onChange={(e) => changeSetup({ ...setup, factorySmartgun: e.target.checked })}
+                />
+              }
+              label={<Typography variant="body2">Has a built-in smartgun system</Typography>}
+            />
+          </Box>
+          <Typography variant="body2" sx={{ mt: 1 }}>
+            <strong>Factory accessories:</strong> {weapon.Accessories || 'None listed'}
+          </Typography>
+          {baseFrame && baseFrame.Mounts.length > 0 && (
+            <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, flexWrap: 'wrap' }}>
+              <Typography variant="body2">Mounts already taken by factory accessories:</Typography>
+              {MOUNT_LOCATIONS.filter((m) => baseFrame.Mounts.includes(m)).map((m) => (
+                <FormControlLabel
+                  key={m}
+                  control={
+                    <Checkbox
+                      size="small"
+                      checked={(setup.occupiedMounts ?? []).includes(m)}
+                      onChange={(e) => changeSetup({
+                        ...setup,
+                        occupiedMounts: e.target.checked
+                          ? [...(setup.occupiedMounts ?? []), m]
+                          : (setup.occupiedMounts ?? []).filter((x) => x !== m),
+                      })}
+                    />
+                  }
+                  label={<Typography variant="body2">{m}</Typography>}
+                />
+              ))}
+            </Box>
+          )}
+          {!setup.frameKey && (
+            <Alert severity="warning" sx={{ mt: 1 }}>
+              This weapon's type doesn't match a Cannon Companion frame on its own. Choose the closest frame to set its mounts and FCU.
+            </Alert>
+          )}
+        </Paper>
+
+        {/* Stat preview */}
+        <Paper variant="outlined" sx={{ p: 1.5, mb: 2, display: 'flex', flexWrap: 'wrap', gap: 3 }}>
+          <Stat label="Conceal"><StatDelta base={parseInt(weapon.Concealability ?? 0, 10) || 0} modified={result.conceal} /></Stat>
+          <Stat label="Mode"><StatDelta base={weapon.Mode ?? ''} modified={result.mode} /></Stat>
+          <Stat label="Damage"><StatDelta base={weapon.Damage ?? ''} modified={result.damage} /></Stat>
+          <Stat label="RC from mods" color={result.recoilComp ? 'success.main' : undefined}>+{result.recoilComp}</Stat>
+          {frame && <Stat label="FCU used" color={result.fcuUsed > result.fcuCap ? 'error.main' : undefined}>{result.fcuUsed} / {result.fcuCap}</Stat>}
+          {frame && (
+            <Stat label="Mounts">
+              {frame.Mounts.length ? frame.Mounts.map((m) => `${m}: ${result.mountUse[m] ?? 'free'}`).join(', ') : 'None free'}
+            </Stat>
+          )}
+          <Stat label="Mod cost">{result.cost.toLocaleString()}¥</Stat>
+        </Paper>
+
+        {result.errors.length > 0 && (
+          <Alert severity="error" sx={{ mb: 2, fontSize: '0.85rem' }}>
+            {result.errors.map((e, i) => <div key={i}>{e}</div>)}
+          </Alert>
+        )}
+
+        {frame ? (
+          <WeaponModsEditor
+            frame={frame}
+            design={{ options: {}, mods }}
+            onChangeMods={setMods}
+            remainingFcu={stockRemainingFcu(weapon, setup)}
+            costMultiplier={STOCK_MARK_UP}
+            maxListHeight={300}
+          />
+        ) : null}
+
         <Divider sx={{ my: 2 }} />
-        <Box sx={{ display: "flex", gap: 1, justifyContent: "flex-end" }}>
+        <Box sx={{ display: 'flex', gap: 1, justifyContent: 'flex-end' }}>
           <Button onClick={onClose}>Cancel</Button>
-          <Button variant="contained" onClick={handleSave}>Save Modifications</Button>
+          <Button variant="contained" onClick={handleSave} disabled={result.errors.length > 0}>Save Modifications</Button>
         </Box>
       </Box>
     </Modal>

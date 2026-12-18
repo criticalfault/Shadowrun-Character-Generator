@@ -34,6 +34,8 @@ export default function GearPanel(props) {
       let TotalNuyen = 0;
       props.Gear.forEach(function(gear){
           TotalNuyen += parseInt(gear.Cost)*parseInt(gear.Amount);
+          // Firearm modifications (CC p. 80): DP × 8 nuyen
+          if (gear.weaponMods?.length) TotalNuyen += applyWeaponMods(gear, gear.weaponMods).cost;
       });
       return TotalNuyen;
   }
@@ -114,9 +116,9 @@ export default function GearPanel(props) {
       props.onChangeGear(updated);
     };
 
-    const handleSaveWeaponMods = (index, newMods) => {
+    const handleSaveWeaponMods = (index, newMods, setup) => {
       const editedGear = SelectedGear.map((g, i) =>
-        i === index ? { ...g, weaponMods: newMods } : g
+        i === index ? { ...g, weaponMods: newMods, weaponModSetup: setup } : g
       );
       setSelectedGear(editedGear);
       props.onChangeGear(editedGear);
