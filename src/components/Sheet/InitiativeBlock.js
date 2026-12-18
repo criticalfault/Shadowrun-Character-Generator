@@ -7,7 +7,7 @@ import { initiativeRows, woundInitiativeModifier } from '../../utils/initiative'
 import { drugBonuses as drugEffects } from '../../utils/drugs';
 
 // Every initiative the character can use (physical, astral, Matrix, rigging), so a player with
-// bonuses sees the right total for what they're doing. Wound modifiers apply to all (SR3 pp. 42-44, 126).
+// bonuses sees the right total for what they're doing. Wound modifiers apply to all (SR3 pp. 42, 126).
 const InitiativeBlock = ({ character, drugBonuses = {} }) => {
   const dice = useDice();
   const drugs = drugEffects(character.drugState);
@@ -57,7 +57,7 @@ const InitiativeBlock = ({ character, drugBonuses = {} }) => {
           </div>
         )}
         <div style={{ fontSize: '0.8em', color: '#666', marginTop: 4 }}>
-          Hover a row for the rule. Act on your score, then every 10 lower (SR3 p. 100).
+          Hover a row for the rule. Act on your score, then every 10 lower (SR3 p. 102).
         </div>
       </SRSection>
     </Grid>

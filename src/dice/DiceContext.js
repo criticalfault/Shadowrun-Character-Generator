@@ -84,7 +84,7 @@ export function DiceProvider({ children }) {
   // openRoll — called by sheet/panel components. opts: { label, pool, tn }
   const openRoll = useCallback((opts) => { setRollDialog(opts); }, []);
 
-  // Initiative: Reaction + dice, no Rule of Six; wound modifiers subtract (SR3 pp. 100, 126).
+  // Initiative: Reaction + dice, no Rule of Six; wound modifiers subtract (SR3 pp. 42, 102, 126).
   const rollInitiative = useCallback(({ label, reaction, dice, modifier = 0 }) => {
     setResult({ mode: 'initiative', label, ...rollInit(reaction, dice, modifier) });
   }, []);

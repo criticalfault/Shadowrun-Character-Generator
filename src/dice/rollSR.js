@@ -34,7 +34,7 @@ export function rerollFailures(dice, tn) {
   return { dice: next, successes: next.filter((d) => d.total >= tn).length, allOnes: false };
 }
 
-// Initiative (SR3 p. 100): Reaction + Initiative dice, summed; the Rule of Six doesn't apply.
+// Initiative (SR3 pp. 42, 102): Reaction + Initiative dice, summed; the Rule of Six doesn't apply.
 // Wound modifiers come off the score (p. 126). A character acts at the score, then every 10 lower.
 export function rollInitiative(reaction, diceCount, modifier = 0, rand = Math.random) {
   const values = Array.from({ length: Math.max(0, diceCount) }, () => Math.ceil(rand() * 6));

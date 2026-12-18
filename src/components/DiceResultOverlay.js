@@ -120,7 +120,7 @@ export default function DiceResultOverlay({ result, rolling, karma, onClose }) {
             </Typography>
           </Box>
           <Typography variant="caption" sx={{ color: '#666', display: 'block', mt: 1 }}>
-            No Rule of Six on Initiative; −10 each pass (SR3 p. 100). Click to dismiss.
+            No Rule of Six on Initiative; −10 each pass (SR3 p. 102). Click to dismiss.
           </Typography>
         </>
       )}

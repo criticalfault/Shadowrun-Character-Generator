@@ -1,6 +1,6 @@
 // SR3 initiative and dice pools for the Sheet.
-// Sources: SR3 pp. 42-44 (Reaction, Initiative and pools by situation), p. 54, p. 100,
-// p. 126 (Damage Modifiers Table), p. 301 (vehicle control rig); Matrix pp. 18-24, 137, 145;
+// Sources: SR3 p. 42 (Reaction and Initiative by situation), p. 43 (pools), p. 44 (Control Pool),
+// pp. 55, 63 (who projects), p. 102 (passes), p. 126 (Damage Modifiers Table), p. 299 (vehicle control rig); Matrix pp. 18-24, 137, 145;
 // Magic in the Shadows p. 58 (initiate Astral Reaction and Astral Pool).
 import { naturalAttribute } from './skills';
 import { reactionExcludedQuickness } from './cyberware';
@@ -29,7 +29,7 @@ export function woundInitiativeModifier(stun = 0, physical = 0, painResistance =
 // ── Helpers ────────────────────────────────────────────────────────────
 const sumBonus = (character, key) => n(character?.cyberAttributeBonuses?.[key]) + n(character?.magicalAttributeBonuses?.[key]);
 
-export const canAstrallyProject = (magicalChoice) => magicalChoice === 'Full Magician'; // SR3 p. 54
+export const canAstrallyProject = (magicalChoice) => magicalChoice === 'Full Magician'; // SR3 pp. 55, 63
 export const isAwakenedMagician = (magicalChoice) => ['Full Magician', 'Aspected Magician', 'Aspected'].includes(magicalChoice);
 
 // Current rating: natural (base + racial + Bonus Attribute Point) + cyberware/bioware + magic + drugs.
@@ -63,7 +63,7 @@ export const selectedDeck = (character) => {
 
 /**
  * Every initiative a character can use, for the Sheet. Each row: { key, label, reaction, dice, note }.
- * Wound modifiers apply to all of them (SR3 pp. 42-44); the caller adds them.
+ * Wound modifiers apply to all of them (SR3 p. 42); the caller adds them.
  */
 export function initiativeRows(character, { drugBonuses = {}, drugInitiativeDice = 0, magicalChoice, isOtaku } = {}) {
   const rows = [];
@@ -71,7 +71,7 @@ export function initiativeRows(character, { drugBonuses = {}, drugInitiativeDice
   rows.push({
     key: 'physical', label: 'Physical Init',
     reaction: physicalReaction(character, drugBonuses), dice: physDice,
-    note: 'Reaction + 1D6, plus wired reflexes, adept powers and drugs (SR3 p. 100). Also used for astral perception.',
+    note: 'Reaction + 1D6, plus wired reflexes, adept powers and drugs (SR3 p. 42). Also used for astral perception.',
   });
 
   const hasDatajack = (character?.cyberware ?? []).some((c) => /datajack/i.test(String(c?.Name ?? '')));
@@ -79,7 +79,7 @@ export function initiativeRows(character, { drugBonuses = {}, drugInitiativeDice
     rows.push({
       key: 'datajack', label: 'Driving (datajack port)',
       reaction: attributeReaction(character, drugBonuses) + 1, dice: 1,
-      note: 'Driving a vehicle with a datajack port: +1 Reaction; no other Reaction or Initiative modifiers (SR3 p. 44).',
+      note: 'Driving a vehicle with a datajack port: +1 Reaction; no other Reaction or Initiative modifiers (SR3 p. 42).',
     });
   }
 
@@ -88,7 +88,7 @@ export function initiativeRows(character, { drugBonuses = {}, drugInitiativeDice
     rows.push({
       key: 'astral', label: 'Astral Init',
       reaction: naturalAttribute(character, 'Intelligence') + grade + 20, dice: 1,
-      note: `Astral projection: Intelligence${grade ? ` + initiate grade ${grade}` : ''} + 20 + 1D6; no other modifiers (SR3 p. 44; MitS p. 58).`,
+      note: `Astral projection: Intelligence${grade ? ` + initiate grade ${grade}` : ''} + 20 + 1D6; no other modifiers (SR3 p. 42; MitS p. 58).`,
     });
   }
 
@@ -129,13 +129,13 @@ export function initiativeRows(character, { drugBonuses = {}, drugInitiativeDice
     rows.push({
       key: 'rigger', label: `Rigger Init (VCR ${vcr})`,
       reaction: attributeReaction(character, drugBonuses) + vcrReaction, dice: 1 + vcrDice,
-      note: 'Jumped in: Reaction + 2 per VCR level, +1D6 per level; no other Reaction or Initiative modifiers (SR3 pp. 44, 301).',
+      note: 'Jumped in: Reaction + 2 per VCR level, +1D6 per level; no other Reaction or Initiative modifiers (SR3 pp. 42, 299).',
     });
   }
   return rows;
 }
 
-// ── Dice pools (SR3 pp. 43, 54) ────────────────────────────────────────
+// ── Dice pools (SR3 pp. 43-44, 63) ────────────────────────────────────────
 export function dicePools(character, { drugBonuses = {}, magicalChoice, isOtaku, effectiveMagicRating = 0 } = {}) {
   const pools = [];
   const t = (a) => totalAttr(character, a, drugBonuses);
@@ -165,7 +165,7 @@ export function dicePools(character, { drugBonuses = {}, magicalChoice, isOtaku,
   const vcr = n(character?.cyberAttributeBonuses?.Vehicle_Control_Rig_Level);
   if (vcr > 0) {
     const vcrReaction = n(character?.cyberAttributeBonuses?.Vehicle_Control_Reaction) || vcr * 2;
-    pools.push({ label: `Control Pool (VCR ${vcr})`, value: attributeReaction(character, drugBonuses) + vcrReaction, refresh: 'turn', note: 'Only for vehicles you are rigged into (SR3 p. 43).' });
+    pools.push({ label: `Control Pool (VCR ${vcr})`, value: attributeReaction(character, drugBonuses) + vcrReaction, refresh: 'turn', note: 'Only for vehicles you are rigged into (SR3 p. 44).' });
   }
   const karma = n(character?.karmaPool) - n(character?.karmaPoolBurned);
   if (karma > 0) pools.push({ label: 'Karma Pool', value: karma, refresh: 'scene', note: 'Refreshes each scene or session, not each Combat Turn (SR3 p. 246).' });
