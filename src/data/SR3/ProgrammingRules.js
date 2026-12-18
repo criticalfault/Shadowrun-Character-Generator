@@ -59,14 +59,14 @@ export const ProgrammingModifiers = [
 
 // ── Program Plan ──────────────────────────────────────────────────────────────
 // Plan creation time (hours) = (rating + options) × multiplier
-// Plan size (Mp) = program size + 10
+// Plan size (Mp) = program size ÷ 10, round down (Matrix p. 78; example on p. 79: 256 ÷ 10 = 25)
 // Plan TN = 4 + plan modifiers
 
 export function planTimeHours(rating, options, multiplier) {
   return (rating + options) * multiplier;
 }
 export function planSizeMp(programSizeMp) {
-  return programSizeMp + 10;
+  return Math.floor(programSizeMp / 10);
 }
 
 export const PlanModifiers = [

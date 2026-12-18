@@ -12,7 +12,7 @@ import AttributesPanel from "./AttributesPanel";
 import SR2SkillsPanel from "./SR2SkillsPanel";
 import SR3SkillsPanel from "./SR3SkillsPanel";
 import { gearLineCost } from "../utils/gear";
-import { knowledgeSkillPoints, languageSkillPoints, naturalAttribute } from "../utils/skills";
+import { knowledgeSkillPoints, languageSkillPoints, naturalAttribute, naturalReaction } from "../utils/skills";
 import OtakuPanel from "./OtakuPanel";
 import MagicPanel from "./MagicPanel";
 import GearPanel from "./GearPanel";
@@ -1037,8 +1037,11 @@ export default function BasicTabs() {
             }
             Edition={Edition}
             BooksFilter={Character.allowedBooks}
-            intelligence={parseInt(Character.attributes?.Intelligence) || 0}
-            reaction={parseInt(Character.attributes?.Reaction) || 0}
+            // SR3: natural ratings incl. racial modifiers; physical Reaction boosts don't count in the Matrix (SR3 p. 223)
+            intelligence={Edition === 'SR3' ? naturalAttribute(Character, 'Intelligence') : (parseInt(Character.attributes?.Intelligence) || 0)}
+            reaction={Edition === 'SR3' ? naturalReaction(Character) : (parseInt(Character.attributes?.Reaction) || 0)}
+            step={Character.step}
+            EnforceAvailability={Character.enforceAvailability !== false}
           />
         </CustomTabPanel>
         <CustomTabPanel value={value} index={9}>
