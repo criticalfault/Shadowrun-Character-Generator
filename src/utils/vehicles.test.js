@@ -9,9 +9,13 @@ describe('vehicleAddProblems', () => {
   it('blocks Availability above 8 at chargen', () => {
     expect(vehicleAddProblems({ Availability: '10/10 days' }, opts)).toHaveLength(1);
   });
-  it('does not check codes without a number', () => {
+  it('blocks Not Available (NA, n/a) at chargen', () => {
+    expect(vehicleAddProblems({ Availability: 'NA' }, opts)).toHaveLength(1);
+    expect(vehicleAddProblems({ Availability: 'n/a' }, opts)).toHaveLength(1);
+    expect(vehicleAddProblems({ Availability: 'NA' }, { ...opts, chargen: false })).toEqual([]);
+  });
+  it('does not check "-"', () => {
     expect(vehicleAddProblems({ Availability: '-' }, opts)).toEqual([]);
-    expect(vehicleAddProblems({ Availability: 'NA' }, opts)).toEqual([]);
   });
   it('is off after chargen, with the toggle off, and for SR2', () => {
     const v = { Availability: '15/15 days' };
