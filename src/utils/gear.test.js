@@ -206,3 +206,9 @@ describe('gear audit pass 3 rulings (Dean, 2026-12-18)', () => {
     expect(cost('Smart Shades, Smartlink-2 (infrared)')).toBe('9000');
   });
 });
+
+test('credstick tiers are forged sticks at SR3 p. 239 forgery prices (Dean, 2026-12-18)', () => {
+  const sticks = loadSR3Gear().Credstick.entries;
+  expect(sticks.find((e) => e.Name === 'Forged Credstick (Gold) [5]').Cost).toBe('25000');
+  expect(sticks.some((e) => /^(Standard|Silver|Gold|Platinum|Ebony) Credstick/.test(e.Name))).toBe(false);
+});
