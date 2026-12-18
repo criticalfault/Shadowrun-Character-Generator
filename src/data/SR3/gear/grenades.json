@@ -74,7 +74,7 @@
     {
       "Name": "Defensive AP Grenade",
       "Concealability": "6",
-      "Damage": "10S(f)",
+      "Damage": "10D(f)",
       "Weight": ".25",
       "Availability": "4/4days",
       "Cost": "30",
@@ -304,7 +304,7 @@
     {
       "Name": "Offensive AP Grenade",
       "Concealability": "6",
-      "Damage": "10S(f)",
+      "Damage": "10D(f)",
       "Weight": ".25",
       "Availability": "4/4days",
       "Cost": "30",
@@ -735,7 +735,7 @@
     {
       "Name": "Defensive AP Minigrenade",
       "Concealability": "8",
-      "Damage": "10S(f)",
+      "Damage": "10D(f)",
       "Weight": ".1",
       "Availability": "6/4days",
       "Cost": "60",
@@ -885,7 +885,7 @@
     {
       "Name": "Offensive AP Minigrenade",
       "Concealability": "8",
-      "Damage": "10S(f)",
+      "Damage": "10D(f)",
       "Weight": ".1",
       "Availability": "6/4days",
       "Cost": "60",

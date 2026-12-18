@@ -188,3 +188,21 @@ describe('gear audit pass 3 data checks', () => {
     expect(one('Miscellaneous Components', 'Power Cord').Cost).toBe('150');
   });
 });
+
+describe('gear audit pass 3 rulings (Dean, 2026-12-18)', () => {
+  const data = loadSR3Gear();
+  test('AP grenades use the flechette rules: +1 Damage Level and (f) (SR3 p. 116, CC p. 41)', () => {
+    const dmg = (n) => data.Grenades.entries.find((e) => e.Name === n).Damage;
+    expect(dmg('Offensive AP Grenade')).toBe('10D(f)');
+    expect(dmg('Defensive AP Minigrenade')).toBe('10D(f)');
+    expect(dmg('IPE Offensive AP Grenade (A)')).toBe('15D(f)');
+  });
+  test('CC firearm modifications are sold through the weapon mods editor, not the catalog', () => {
+    expect(data['Firearms Accessories'].entries.filter((e) => /^cc\.8[0-3]$/.test(e.BookPage))).toHaveLength(0);
+  });
+  test('smart shades double the cost after the low-light/infrared option (SR3 p. 281)', () => {
+    const cost = (n) => data['Firearms Accessories'].entries.find((e) => e.Name === n).Cost;
+    expect(cost('Smart Shades (low-light)')).toBe('8000');
+    expect(cost('Smart Shades, Smartlink-2 (infrared)')).toBe('9000');
+  });
+});
