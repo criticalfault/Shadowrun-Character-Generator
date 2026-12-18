@@ -5382,7 +5382,7 @@
       "BookPage": "cb1.25"
     },
     {
-      "Name": "Flash-Pak (A)",
+      "Name": "Flash-Pak",
       "Concealability": "12",
       "Damage": "(Special)",
       "Weight": ".2",
@@ -5450,16 +5450,6 @@
       "Cost": "35",
       "Street Index": "1.5",
       "BookPage": "cb1.25"
-    },
-    {
-      "Name": "Flash-Pak (N)",
-      "Concealability": "12",
-      "Damage": "(Special)",
-      "Weight": ".2",
-      "Availability": "3/36hrs",
-      "Cost": "250",
-      "Street Index": "1",
-      "BookPage": "sr3.283"
     },
     {
       "Name": "HEP (High-Explosive Cratering)",

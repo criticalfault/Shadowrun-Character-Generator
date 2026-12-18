@@ -187,10 +187,10 @@
       "Ammunition": "200",
       "Mode": "SS",
       "Damage": "22D(AV)",
-      "Weight": "500,00",
+      "Weight": "500",
       "Availability": "NA",
       "Cost": "15000",
-      "Street Index": "0,00",
+      "Street Index": "-",
       "BookPage": "twl.130"
     },
     {
@@ -271,10 +271,10 @@
       "Ammunition": "NA",
       "Mode": "SA",
       "Damage": "8M",
-      "Weight": "20,00",
+      "Weight": "20",
       "Availability": "NA",
       "Cost": "1500",
-      "Street Index": "0,00",
+      "Street Index": "-",
       "BookPage": "twl.131"
     },
     {
@@ -283,10 +283,22 @@
       "Ammunition": "NA",
       "Mode": "SA",
       "Damage": "10M",
-      "Weight": "25,00",
+      "Weight": "25",
       "Availability": "NA",
       "Cost": "2000",
-      "Street Index": "0,00",
+      "Street Index": "-",
+      "BookPage": "twl.131"
+    },
+    {
+      "Name": "Snake-Spine Electric Discharge Arm",
+      "Type": "Mechanical Tentacle",
+      "Ammunition": "NA",
+      "Mode": "SA",
+      "Damage": "12S Stun",
+      "Weight": "25",
+      "Availability": "NA",
+      "Cost": "2500",
+      "Street Index": "-",
       "BookPage": "twl.131"
     },
     {
@@ -294,11 +306,11 @@
       "Type": "Mechanical Tentacle",
       "Ammunition": "NA",
       "Mode": "SA",
-      "Damage": "6MN",
-      "Weight": "50,00",
+      "Damage": "6M",
+      "Weight": "50",
       "Availability": "NA",
       "Cost": "5000",
-      "Street Index": "0,00",
+      "Street Index": "-",
       "BookPage": "twl.131"
     },
     {

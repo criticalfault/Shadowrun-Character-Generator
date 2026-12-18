@@ -89,3 +89,14 @@ test('a formula price needs the rating before it can be added', () => {
   fireEvent.click(screen.getByText('Add to character'));
   expect(onAdd.mock.calls[0][0]).toMatchObject({ Cost: '6000', Rating: '3' });
 });
+
+test('rated electronics are split into sub-groups like firearms', () => {
+  const { ratedClass } = require('../utils/gearCatalog');
+  expect(ratedClass({ Name: 'Nanoscanner [3]' })).toBe('Survival and medical');
+  expect(ratedClass({ Name: 'Bug Scanner [4]' })).toBe('Surveillance countermeasures');
+  expect(ratedClass({ Name: 'Type III Maglock [5]' })).toBe('Security devices and B&E tools');
+  expect(ratedClass({ Name: 'Laser Microphone [2]' })).toBe('Surveillance');
+  expect(ratedClass({ Name: 'Transceiver [6]' })).toBe('Communications');
+  expect(ratedClass({ Name: 'Thermal Dampening [2]' })).toBe('Armor modifications');
+  expect(ratedClass({ Name: 'Zetatech Gizmo [1]' })).toBe('Other rated gear');
+});

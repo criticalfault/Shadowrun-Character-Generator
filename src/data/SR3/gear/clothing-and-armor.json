@@ -112,7 +112,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Real Leather Jacket",
+      "Name": "Leather, Real",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "2",
@@ -123,29 +123,7 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "Real Leather Pants",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "2",
-      "Weight": "1",
-      "Availability": "Always",
-      "Cost": "750",
-      "Street Index": ".75",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "Synth Leather Jacket",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "1",
-      "Weight": "1",
-      "Availability": "Always",
-      "Cost": "250",
-      "Street Index": ".6",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "Synth Leather Pants",
+      "Name": "Leather, Synthetic",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "1",
@@ -380,7 +358,7 @@
       "Concealability": "14",
       "Ballistic": ".75",
       "Impact": "0",
-      "Weight": ".3",
+      "Weight": ".1",
       "Availability": "2/48hrs",
       "Cost": "600",
       "Street Index": ".75",
@@ -388,10 +366,10 @@
     },
     {
       "Name": "Armante \"Dallas\" Jacket",
-      "Concealability": "14",
+      "Concealability": "12",
       "Ballistic": "2",
       "Impact": "2",
-      "Weight": ".3",
+      "Weight": "1.5",
       "Availability": "2/48hrs",
       "Cost": "1000",
       "Street Index": ".75",
@@ -399,10 +377,10 @@
     },
     {
       "Name": "Armante \"Dallas\" Short Jacket",
-      "Concealability": "14",
+      "Concealability": "13",
       "Ballistic": "1",
       "Impact": ".5",
-      "Weight": ".3",
+      "Weight": ".5",
       "Availability": "2/48hrs",
       "Cost": "600",
       "Street Index": ".75",
@@ -411,9 +389,9 @@
     {
       "Name": "Armante \"Dallas\" Slacks",
       "Concealability": "14",
-      "Ballistic": ".5",
+      "Ballistic": ".75",
       "Impact": ".25",
-      "Weight": ".3",
+      "Weight": ".1",
       "Availability": "2/48hrs",
       "Cost": "400",
       "Street Index": ".75",
@@ -422,9 +400,9 @@
     {
       "Name": "Armante \"Dallas\" Vest",
       "Concealability": "14",
-      "Ballistic": "3",
-      "Impact": "1",
-      "Weight": ".3",
+      "Ballistic": ".5",
+      "Impact": ".25",
+      "Weight": ".5",
       "Availability": "2/48hrs",
       "Cost": "250",
       "Street Index": ".75",
@@ -454,7 +432,7 @@
     },
     {
       "Name": "Armante \"London Fog\" Chairman",
-      "Concealability": "12",
+      "Concealability": "11",
       "Ballistic": "2",
       "Impact": "2",
       "Weight": "2",
@@ -475,24 +453,24 @@
       "BookPage": "cc.46"
     },
     {
-      "Name": "Armante \"London Fog\" Profsnl",
-      "Concealability": "11",
-      "Ballistic": "2",
-      "Impact": "2",
-      "Weight": "1",
-      "Availability": "4/48hrs",
-      "Cost": "1500",
-      "Street Index": ".75",
-      "BookPage": "cc.46"
-    },
-    {
-      "Name": "Armante \"London Fog\" Merlin",
+      "Name": "Armante \"London Fog\" Professional",
       "Concealability": "13",
       "Ballistic": "2",
       "Impact": "2",
       "Weight": "2",
       "Availability": "4/48hrs",
       "Cost": "1000",
+      "Street Index": ".75",
+      "BookPage": "cc.46"
+    },
+    {
+      "Name": "Armante \"London Fog\" Merlin",
+      "Concealability": "12",
+      "Ballistic": "2",
+      "Impact": "2",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "1500",
       "Street Index": ".75",
       "BookPage": "cc.46"
     },
@@ -1245,7 +1223,40 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "V-Island \"Sleeping Tiger\" Jack",
+      "Name": "V-Island \"Sleeping Tiger\" Shirt",
+      "Concealability": "10",
+      "Ballistic": ".5",
+      "Impact": "1",
+      "Weight": "1",
+      "Availability": "5/48hrs",
+      "Cost": "300",
+      "Street Index": ".75",
+      "BookPage": "cc.49"
+    },
+    {
+      "Name": "V-Island \"Sleeping Tiger\" Jacket",
+      "Concealability": "8",
+      "Ballistic": ".5",
+      "Impact": "1.5",
+      "Weight": "1.25",
+      "Availability": "5/48hrs",
+      "Cost": "1000",
+      "Street Index": ".75",
+      "BookPage": "cc.49"
+    },
+    {
+      "Name": "V-Island \"Sleeping Tiger\" Slacks/Skirt",
+      "Concealability": "12",
+      "Ballistic": ".5",
+      "Impact": ".5",
+      "Weight": "1",
+      "Availability": "5/48hrs",
+      "Cost": "400",
+      "Street Index": ".75",
+      "BookPage": "cc.49"
+    },
+    {
+      "Name": "V-Island \"Sleeping Tiger\" Vest",
       "Concealability": "10",
       "Ballistic": ".5",
       "Impact": "1",
@@ -1256,7 +1267,7 @@
       "BookPage": "cc.49"
     },
     {
-      "Name": "V-Island \"Sleeping Tiger\" Slac",
+      "Name": "V-Island \"Grand Dame\" Gown",
       "Concealability": "15",
       "Ballistic": "1",
       "Impact": "1",
@@ -1273,9 +1284,9 @@
       "Impact": "0",
       "Weight": "1",
       "Availability": "2/24hrs",
-      "Cost": "540",
+      "Cost": "400",
       "Street Index": ".5",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Industrious\" Coverall",
@@ -1286,7 +1297,7 @@
       "Availability": "2/24hrs",
       "Cost": "800",
       "Street Index": ".5",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Industrious\" Hardhat",
@@ -1295,9 +1306,9 @@
       "Impact": "+1",
       "Weight": ".5",
       "Availability": "2/24hrs",
-      "Cost": "300",
+      "Cost": "25",
       "Street Index": ".5",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Industrious\" Winter.",
@@ -1308,7 +1319,7 @@
       "Availability": "2/24hrs",
       "Cost": "1000",
       "Street Index": ".75",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Wild Hunt\" C.Jacket",
@@ -1319,7 +1330,7 @@
       "Availability": "4/24hrs",
       "Cost": "1000",
       "Street Index": "1",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Wild Hunt\" C.Jumpsuit",
@@ -1330,7 +1341,7 @@
       "Availability": "4/24hrs",
       "Cost": "750",
       "Street Index": "1",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Wild Hunt\" C.Vest",
@@ -1341,7 +1352,7 @@
       "Availability": "4/24hrs",
       "Cost": "400",
       "Street Index": "1",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Wild Hunt\" Lgt Armor",
@@ -1352,7 +1363,7 @@
       "Availability": "4/24hrs",
       "Cost": "400",
       "Street Index": "1",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Wild Hunt\" Hvy Armor",
@@ -1363,7 +1374,7 @@
       "Availability": "4/24hrs",
       "Cost": "600",
       "Street Index": "1",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Wild Hunt\" Fatigues",
@@ -1371,10 +1382,10 @@
       "Ballistic": "2",
       "Impact": "0",
       "Weight": "2",
-      "Availability": "2/24hrs",
+      "Availability": "4/24hrs",
       "Cost": "500",
       "Street Index": "1",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Rapid Transit\" Lgt J.",
@@ -1385,7 +1396,7 @@
       "Availability": "4/24hrs",
       "Cost": "250",
       "Street Index": "1",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Rapid Transit\" Hvy J. ",
@@ -1396,7 +1407,7 @@
       "Availability": "4/24hrs",
       "Cost": "500",
       "Street Index": "1",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Victory \"Rapid Transit\" Helmet",
@@ -1407,7 +1418,7 @@
       "Availability": "4/24hrs",
       "Cost": "50",
       "Street Index": "1",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Massaging Liners - Accessory",
@@ -1418,7 +1429,7 @@
       "Availability": "+2/+1wk",
       "Cost": "+1000",
       "Street Index": "+1",
-      "BookPage": "cc.49"
+      "BookPage": "cc.50"
     },
     {
       "Name": "Plastic Restraint Melters-Acc",
@@ -1428,8 +1439,8 @@
       "Weight": "-",
       "Availability": "(As Jumpsuit)",
       "Cost": "+50",
-      "Street Index": "1",
-      "BookPage": "cc.49"
+      "Street Index": "As jumpsuit",
+      "BookPage": "cc.50"
     },
     {
       "Name": "Zoe \"Country Club\" Blazer",
@@ -1454,7 +1465,7 @@
       "BookPage": "cc.49"
     },
     {
-      "Name": "Zoe \"Futura\" Slacks",
+      "Name": "Zoe \"Futura\" Skirt/Slacks",
       "Concealability": "13",
       "Ballistic": "1",
       "Impact": "1",
@@ -1855,7 +1866,7 @@
       "Ballistic": "9",
       "Impact": "8",
       "Weight": "(16+BODY)",
-      "Availability": "28/1mth",
+      "Availability": "28/2mo",
       "Cost": "70000",
       "Street Index": "3",
       "BookPage": "cc.51"
@@ -1872,7 +1883,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Electric Vision Mag 3",
+      "Name": "+Electronic Magnification 3 (military armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -1883,7 +1894,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Optical Vision Mag 3",
+      "Name": "+Optical Magnification 3 (military armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -1894,18 +1905,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Heads Up Display - 100 MPs",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Low-light Vision",
+      "Name": "+Low-light (military armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -1916,7 +1916,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Therm Vision",
+      "Name": "+Thermographic (military armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -1927,7 +1927,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Ultrasound Vision",
+      "Name": "+Ultrasound (military armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -1938,18 +1938,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Respirator",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "500",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Smart Goggles 1",
+      "Name": "+Smartgoggles (military armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -1960,18 +1949,18 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Smart Goggles 2",
+      "Name": "+Smart Goggles, Smartlink-2 (military armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
       "Weight": "0",
-      "Availability": "-",
+      "Availability": "4/36hrs",
       "Cost": "3500",
       "Street Index": "2",
       "BookPage": "mm.32"
     },
     {
-      "Name": "+Signal Locator 1",
+      "Name": "+Heads-Up Display (100 Mp) (military armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -1982,326 +1971,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Signal Locator 2",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "2000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Signal Locator 3",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "3000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Signal Locator 4",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "4000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Signal Locator 5",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "5000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Signal Locator 6",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "6000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Signal Locator 7",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "7000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Signal Locator 8",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "8000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Signal Locator 9",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "9000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Signal Locator 10",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "10000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 1",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "100",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 2",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "200",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 3",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "300",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 4",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "400",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 5",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "500",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 6",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "600",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 7",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "700",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 8",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "800",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 9",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "900",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 10",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Transceiver Rtg. 1",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "250",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Transceiver Rtg. 2",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "500",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Transceiver Rtg. 3",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "750",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Transceiver Rtg. 4",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Transceiver Rtg. 5",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1250",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Transceiver Rtg. 6",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1500",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Transceiver Rtg. 7",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1750",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Transceiver Rtg. 8",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "2000",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Transceiver Rtg. 9",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "2250",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Transceiver Rtg. 10",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "2500",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Chemseal",
+      "Name": "+Chemical Seal (military armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2312,51 +1982,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Tracking Signal 1",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "100",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 2",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "200",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 3",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "300",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 4",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "400",
-      "Street Index": "2",
-      "BookPage": "cc.51"
-    },
-    {
-      "Name": "+Tracking Signal 5",
+      "Name": "+Respirator (military armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2367,7 +1993,194 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Tracking Signal 6",
+      "Name": "+Vidcam (military armor)",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Hazmat Enviroseal (military armor)",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "15000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Helmet or Wrist Transceiver (military armor) [1]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "250",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Helmet or Wrist Transceiver (military armor) [2]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Helmet or Wrist Transceiver (military armor) [3]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "750",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Helmet or Wrist Transceiver (military armor) [4]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Helmet or Wrist Transceiver (military armor) [5]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "1250",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Helmet or Wrist Transceiver (military armor) [6]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "1500",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Helmet or Wrist Transceiver (military armor) [7]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "1750",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Helmet or Wrist Transceiver (military armor) [8]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "2000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Helmet or Wrist Transceiver (military armor) [9]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "2250",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Helmet or Wrist Transceiver (military armor) [10]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "2500",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Tracking Signal (military armor) [1]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Tracking Signal (military armor) [2]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Tracking Signal (military armor) [3]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Tracking Signal (military armor) [4]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Tracking Signal (military armor) [5]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Tracking Signal (military armor) [6]",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2378,7 +2191,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Tracking Signal 7",
+      "Name": "+Tracking Signal (military armor) [7]",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2389,7 +2202,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Tracking Signal 8",
+      "Name": "+Tracking Signal (military armor) [8]",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2400,7 +2213,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Tracking Signal 9",
+      "Name": "+Tracking Signal (military armor) [9]",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2411,13 +2224,233 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "+Tracking Signal 10",
+      "Name": "+Tracking Signal (military armor) [10]",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
       "Weight": "0",
       "Availability": "-",
       "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Signal Locator (military armor) [1]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Signal Locator (military armor) [2]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "2000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Signal Locator (military armor) [3]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Signal Locator (military armor) [4]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "4000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Signal Locator (military armor) [5]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "5000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Signal Locator (military armor) [6]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "6000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Signal Locator (military armor) [7]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "7000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Signal Locator (military armor) [8]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "8000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Signal Locator (military armor) [9]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "9000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Signal Locator (military armor) [10]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "10000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Vid Transmitter (military armor) [1]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Vid Transmitter (military armor) [2]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Vid Transmitter (military armor) [3]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "1500",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Vid Transmitter (military armor) [4]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "2000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Vid Transmitter (military armor) [5]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "2500",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Vid Transmitter (military armor) [6]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Vid Transmitter (military armor) [7]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "3500",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Vid Transmitter (military armor) [8]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "4000",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Vid Transmitter (military armor) [9]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "4500",
+      "Street Index": "2",
+      "BookPage": "cc.51"
+    },
+    {
+      "Name": "+Vid Transmitter (military armor) [10]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "5000",
       "Street Index": "2",
       "BookPage": "cc.51"
     },
@@ -2635,14 +2668,14 @@
       "Concealability": "-",
       "Ballistic": "+1",
       "Impact": "+2",
-      "Weight": "0",
+      "Weight": "-",
       "Availability": "12/14days",
       "Cost": "250",
       "Street Index": "2",
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Elec. Vis. Mag 38",
+      "Name": "+Electronic Magnification 3 (security armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2653,7 +2686,7 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Optical Vis. Mag 38",
+      "Name": "+Optical Magnification 3 (security armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2664,18 +2697,7 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Heads Up Disp/100MP",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Low-light Vision",
+      "Name": "+Thermographic (security armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2686,18 +2708,7 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Thermo Vision",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "700",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Ultrasound Vision",
+      "Name": "+Ultrasound (security armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2708,18 +2719,7 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Respirator",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "500",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Smart Goggles 1",
+      "Name": "+Smartgoggles (security armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -2730,337 +2730,29 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Smart Goggles 2",
+      "Name": "+Heads-Up Display (100 Mp) (security armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
       "Weight": "0",
       "Availability": "-",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Smart Goggles, Smartlink-2 (security armor)",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "4/36hrs",
       "Cost": "3500",
       "Street Index": "2",
       "BookPage": "mm.32"
     },
     {
-      "Name": "+Signal Locator 1",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Signal Locator 2",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "2000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Signal Locator 3",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "3000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Signal Locator 4",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "4000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Signal Locator 5",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "5000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Signal Locator 6",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "6000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Signal Locator 7",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "7000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Signal Locator 8",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "8000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Signal Locator 9",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "9000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Signal Locator 10",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "10000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 1",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "100",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 2",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "200",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 3",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "300",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 4",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "400",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 5",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "500",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 6",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "600",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 7",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "700",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 8",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "800",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 9",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "900",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 10",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Transceiver Rtg. 1",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "250",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Transceiver Rtg. 2",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "500",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Transceiver Rtg. 3",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "750",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Transceiver Rtg. 4",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Transceiver Rtg. 5",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1250",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Transceiver Rtg. 6",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1500",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Transceiver Rtg. 7",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "1750",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Transceiver Rtg. 8",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "2000",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Transceiver Rtg. 9",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "2250",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Transceiver Rtg. 10",
+      "Name": "+Helmet or Wrist Transceiver (security armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -3071,7 +2763,7 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Chemseal",
+      "Name": "+Chemical Seal (security armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -3082,51 +2774,7 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Tracking Signal 1",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "100",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 2",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "200",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 3",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "300",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 4",
-      "Concealability": "-",
-      "Ballistic": "0",
-      "Impact": "0",
-      "Weight": "0",
-      "Availability": "-",
-      "Cost": "400",
-      "Street Index": "2",
-      "BookPage": "sr3.284"
-    },
-    {
-      "Name": "+Tracking Signal 5",
+      "Name": "+Respirator (security armor)",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -3137,7 +2785,62 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Tracking Signal 6",
+      "Name": "+Tracking Signal (security armor) [1]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Tracking Signal (security armor) [2]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Tracking Signal (security armor) [3]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Tracking Signal (security armor) [4]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Tracking Signal (security armor) [5]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Tracking Signal (security armor) [6]",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -3148,7 +2851,7 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Tracking Signal 7",
+      "Name": "+Tracking Signal (security armor) [7]",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -3159,7 +2862,7 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Tracking Signal 8",
+      "Name": "+Tracking Signal (security armor) [8]",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -3170,7 +2873,7 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Tracking Signal 9",
+      "Name": "+Tracking Signal (security armor) [9]",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
@@ -3181,13 +2884,123 @@
       "BookPage": "sr3.284"
     },
     {
-      "Name": "+Tracking Signal 10",
+      "Name": "+Tracking Signal (security armor) [10]",
       "Concealability": "-",
       "Ballistic": "0",
       "Impact": "0",
       "Weight": "0",
       "Availability": "-",
       "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Signal Locator (security armor) [1]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Signal Locator (security armor) [2]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "2000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Signal Locator (security armor) [3]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Signal Locator (security armor) [4]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "4000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Signal Locator (security armor) [5]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "5000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Signal Locator (security armor) [6]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "6000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Signal Locator (security armor) [7]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "7000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Signal Locator (security armor) [8]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "8000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Signal Locator (security armor) [9]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "9000",
+      "Street Index": "2",
+      "BookPage": "sr3.284"
+    },
+    {
+      "Name": "+Signal Locator (security armor) [10]",
+      "Concealability": "-",
+      "Ballistic": "0",
+      "Impact": "0",
+      "Weight": "0",
+      "Availability": "-",
+      "Cost": "10000",
       "Street Index": "2",
       "BookPage": "sr3.284"
     },
@@ -3313,7 +3126,7 @@
       "BookPage": "cc.51"
     },
     {
-      "Name": "Geck Tape Gloves",
+      "Name": "Gecko Tape Gloves",
       "Concealability": "8",
       "Ballistic": "0",
       "Impact": "0",
@@ -3507,7 +3320,7 @@
       "Weight": "10",
       "Availability": "8/2wk",
       "Cost": "5000",
-      "Street Index": "1,50",
+      "Street Index": "1.5",
       "BookPage": "twl.113"
     },
     {
@@ -3540,6 +3353,17 @@
       "Weight": "2",
       "Availability": "6/1wk",
       "Cost": "1500",
+      "Street Index": "2",
+      "BookPage": "twl.122"
+    },
+    {
+      "Name": "Polar Survival Suit",
+      "Concealability": "-",
+      "Ballistic": "1",
+      "Impact": "3",
+      "Weight": "5",
+      "Availability": "8/1wk",
+      "Cost": "3000",
       "Street Index": "2",
       "BookPage": "twl.122"
     },

@@ -67,6 +67,26 @@ const nameTag = (name) => {
 };
 export const firearmClass = (item) => FIREARM_CLASS_BY_TAG[nameTag(item?.Name)] ?? 'Other firearms';
 
+// Rated electronics and tools ("Stuff With Ratings"), grouped the way the SR3 gear
+// tables head them (pp. 290-295) plus CC armor modifications. First match wins.
+const RATED_CLASSES = [
+  ['Armor modifications', /^(Chemical Seal|Fire Resistance|Gel Packs|Insulation|Nonconductive|Thermal Dampening)\b/i],
+  ['Survival and medical', /air filter|chemsuit|chemical analyzer|survival bubble|nanoscanner|medkit|savior/i],
+  ['Surveillance countermeasures', /bug scanner|line tap detector|data encryption system|dataline scanner|jammer|voice mask|white noise|headjammer/i],
+  ['Security devices and B&E tools', /id scanner|maglock|chem sniffer|cyberware scanner|gas detection|magnetic anomaly|keypad sequencer|glasscutter|badgemaker|ultrasound emitter|autopicker|cellular glove|print coater|credstick verification|print duplication|smart corrosive/i],
+  ['Surveillance', /recorder|codebreaker|dataline (xmt )?tap|microphone|signal locator|tracking signal|voice identifier|seismic|tripwire|motion sensor|heat sensor|sonar/i],
+  ['Communications', /encrypt|decrypt|simlink|transceiver|satellite link|vidlink|master unit|comm unit|eccm|scanner|signal amp|repeater|receiver|tracker/i],
+];
+export const RATED_CLASS_ORDER = [...RATED_CLASSES.map(([l]) => l), 'Other rated gear'];
+export const ratedClass = (item) => (RATED_CLASSES.find(([, re]) => re.test(String(item?.Name ?? ''))) ?? ['Other rated gear'])[0];
+
+// Categories whose rows are split into sub-groups in the browse tree.
+export const SUBCLASSES = {
+  Firearms: { order: FIREARM_CLASS_ORDER, of: firearmClass },
+  'Stuff With Ratings': { order: RATED_CLASS_ORDER, of: ratedClass },
+};
+export const subclassOf = (category, item) => SUBCLASSES[category]?.of(item) ?? null;
+
 // Name for display: drops the old skill/class tag ("(EDG)", "(HPist)") and extra spaces.
 // Ammunition tags such as "(Flechette)" or "(APDS)" are kept because they say which ammo it is.
 const SKILL_TAGS = new Set(['MPist', 'EDG', 'CLB', 'POL', 'WHP', 'UNA', 'Chainsaw', ...Object.keys(FIREARM_CLASS_BY_TAG), 'Bow', 'SH', 'LCB', 'MCB', 'HCB', 'CB', 'TK', 'SL', 'Ctrp', 'Net', 'NtGn', 'BlsTa', 'VJMP', 'BG']);

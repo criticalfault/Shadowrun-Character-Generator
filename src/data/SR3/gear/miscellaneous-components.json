@@ -11,10 +11,10 @@
     {
       "Name": "Audio Speakers",
       "Cost": "25-2500",
-      "Availability": "Always",
+      "Availability": "2/12 hrs",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Battery Pack",
@@ -22,7 +22,7 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Camera — Trideo",
@@ -30,7 +30,7 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Camera — Video",
@@ -38,7 +38,7 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Casing (Rating 3)",
@@ -46,15 +46,15 @@
       "Availability": "2/12 hrs",
       "Street Index": ".5",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Casing (Higher Barrier rating)",
       "Cost": "500 per point",
       "Availability": "Rating/(12×rating) hrs",
-      "Street Index": ".5",
+      "Street Index": "2",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Chip Reader",
@@ -62,7 +62,7 @@
       "Availability": "Always",
       "Street Index": ".75",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Credstick Reader Rating 1",
@@ -70,7 +70,7 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Credstick Reader Rating 2-3",
@@ -78,7 +78,7 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Credstick Reader Rating 4-5",
@@ -86,7 +86,7 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Credstick Reader Rating 6+",
@@ -94,7 +94,7 @@
       "Availability": "Restricted",
       "Street Index": "NA",
       "Legal": "Restricted",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Credstick Slot",
@@ -102,7 +102,7 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Disk Drive",
@@ -110,15 +110,15 @@
       "Availability": "Always",
       "Street Index": ".75",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Display Screen",
       "Cost": "100",
       "Availability": "2/24 hrs",
-      "Street Index": "2",
+      "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Fiberoptic Cable (per meter)",
@@ -126,7 +126,7 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Hitcher Jack",
@@ -134,7 +134,7 @@
       "Availability": "2/48 hrs",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Keyboard",
@@ -142,7 +142,15 @@
       "Availability": "Always",
       "Street Index": ".5",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
+    },
+    {
+      "Name": "Micro-Camcorder",
+      "Cost": "2500",
+      "Availability": "6/48 hrs",
+      "Street Index": "2",
+      "Legal": "8P-U",
+      "BookPage": "mat.169"
     },
     {
       "Name": "Microphone (basic)",
@@ -150,7 +158,7 @@
       "Availability": "Always",
       "Street Index": ".5",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Microwave Dish — Standard Portable",
@@ -158,7 +166,7 @@
       "Availability": "6/1 wk",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Microwave Dish — Large Portable",
@@ -166,7 +174,7 @@
       "Availability": "8/2 wks",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Microwave Dish — Fixed Base",
@@ -174,7 +182,7 @@
       "Availability": "8/1 mo",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Monitor",
@@ -182,31 +190,31 @@
       "Availability": "2/12 hrs",
       "Street Index": ".5",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Off-Line Storage (per Mp)",
       "Cost": "50+(5×Mp)",
       "Availability": "2/24 hrs",
-      "Street Index": "2",
-      "Legal": "9P-V",
-      "BookPage": "sr3.302"
+      "Street Index": "1",
+      "Legal": "Legal",
+      "BookPage": "mat.169"
     },
     {
       "Name": "Passkey Reader (Blank)",
       "Cost": "250",
       "Availability": "2/24 hrs",
       "Street Index": "2",
-      "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "Legal": "9P-V",
+      "BookPage": "mat.169"
     },
     {
       "Name": "Power Cord",
-      "Cost": "15",
+      "Cost": "150",
       "Availability": "4/48 hrs",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Printer",
@@ -214,7 +222,31 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
+    },
+    {
+      "Name": "Satellite Dish — Standard Portable",
+      "Cost": "800",
+      "Availability": "5/48 hrs",
+      "Street Index": "1",
+      "Legal": "Legal",
+      "BookPage": "mat.169"
+    },
+    {
+      "Name": "Satellite Dish — Large Portable",
+      "Cost": "1200",
+      "Availability": "6/48 hrs",
+      "Street Index": "1",
+      "Legal": "Legal",
+      "BookPage": "mat.169"
+    },
+    {
+      "Name": "Satellite Dish — Fixed Base",
+      "Cost": "900",
+      "Availability": "5/1 wk",
+      "Street Index": "1",
+      "Legal": "Legal",
+      "BookPage": "mat.169"
     },
     {
       "Name": "Scanner — Finger/Thumbprint (per Rating)",
@@ -222,7 +254,7 @@
       "Availability": "Rating/72 hrs",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Scanner — Palmprint (per Rating)",
@@ -230,15 +262,15 @@
       "Availability": "(Rating+1)/72 hrs",
       "Street Index": "2",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Scanner — Retinal (per Rating)",
       "Cost": "Rating×1000",
-      "Availability": "(Rating+1)/72 hrs",
-      "Street Index": "2",
+      "Availability": "(Rating+2)/72 hrs",
+      "Street Index": "3",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Scanner — Text/Picture",
@@ -246,15 +278,31 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
-      "Name": "Signal Locator — Simlink (per Rating)",
+      "Name": "Signal Locator — Standard (per Rating)",
+      "Cost": "Rating×200",
+      "Availability": "Rating/48 hrs",
+      "Street Index": "1.5",
+      "Legal": "8P-U",
+      "BookPage": "mat.169"
+    },
+    {
+      "Name": "Signal Locator — AOD (per Rating)",
+      "Cost": "Rating×500",
+      "Availability": "Rating/48 hrs",
+      "Street Index": "1.5",
+      "Legal": "8P-U",
+      "BookPage": "mat.169"
+    },
+    {
+      "Name": "Simlink (per Rating)",
       "Cost": "25000+(Rating×5000)",
       "Availability": "8/2 wks",
       "Street Index": "2",
-      "Legal": "8P-L",
-      "BookPage": "sr3.302"
+      "Legal": "8P-U",
+      "BookPage": "mat.169"
     },
     {
       "Name": "Temp. Satellite Dish — Electronics",
@@ -262,7 +310,7 @@
       "Availability": "4/24 hrs",
       "Street Index": ".5",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Temp. Satellite Dish — Plastic Webbing",
@@ -270,7 +318,7 @@
       "Availability": "4/24 hrs",
       "Street Index": ".5",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Temp. Satellite Dish — Spray Polymer (1 use)",
@@ -278,15 +326,15 @@
       "Availability": "4/24 hrs",
       "Street Index": ".5",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Touchpad",
       "Cost": "50",
       "Availability": "Always",
-      "Street Index": "1",
+      "Street Index": ".5",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Touchpad w/Mouse Adapter",
@@ -294,7 +342,7 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Touchpad w/Trackball Adapter",
@@ -302,7 +350,15 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
+    },
+    {
+      "Name": "Transceiver (per Rating)",
+      "Cost": "Rating×500",
+      "Availability": "Rating/48 hrs",
+      "Street Index": "2",
+      "Legal": "8P-U",
+      "BookPage": "mat.169"
     },
     {
       "Name": "Trode Jack",
@@ -310,15 +366,15 @@
       "Availability": "Always",
       "Street Index": "NA",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     },
     {
       "Name": "Vid-link Transmitter (per Rating)",
       "Cost": "Rating×2000",
       "Availability": "4/1 wk",
       "Street Index": "2",
-      "Legal": "8P-L",
-      "BookPage": "sr3.302"
+      "Legal": "8P-U",
+      "BookPage": "mat.169"
     },
     {
       "Name": "VR Kit",
@@ -326,7 +382,7 @@
       "Availability": "Always",
       "Street Index": "1",
       "Legal": "Legal",
-      "BookPage": "sr3.302"
+      "BookPage": "mat.169"
     }
   ]
 }

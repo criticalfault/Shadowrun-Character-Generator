@@ -112,8 +112,8 @@ test('two versions of one gun are labeled apart (Dean, 2026-12-18)', () => {
 describe('gear audit pass 2 data checks', () => {
   const data = loadSR3Gear();
   const all = (cat) => data[cat].entries;
-  test('one Smart Goggles II at 3,500¥ and one M&M splash grenade at 50¥ (M&M pp. 32, 117)', () => {
-    expect(all('Firearms Accessories').filter((e) => e.Name === 'Smart Goggles II').map((e) => e.Cost)).toEqual(['3500']);
+  test('one Smartlink-2 smart goggles at 3,500¥ and one M&M splash grenade at 50¥ (M&M pp. 32, 117)', () => {
+    expect(all('Firearms Accessories').filter((e) => e.Name === 'Smart Goggles, Smartlink-2').map((e) => e.Cost)).toEqual(['3500']);
     expect(all('Grenades').filter((e) => e.Name === 'Splash Grenade').map((e) => e.Cost)).toEqual(['50']);
   });
   test('ultrasound emitter/detector has ratings (SR3 p. 292: Rating x 400¥)', () => {
@@ -144,4 +144,71 @@ test('errata and rulings applied (2026-12-18)', () => {
   expect(g.Toxins.entries.find((e) => e.Name === 'Neuro-stun VIII')).toMatchObject({ Cost: '20', Availability: '4/24hrs' });
   Object.values(b).flat().filter((e) => e.Name.startsWith('Pathogenic Def.') && e.BookPage.startsWith('mm'))
     .forEach((e) => expect(e.Cost).toBe('24000'));
+});
+
+describe('gear audit pass 3 data checks', () => {
+  const data = loadSR3Gear();
+  const all = (cat) => data[cat].entries;
+  const one = (cat, name) => {
+    const m = all(cat).filter((e) => e.Name === name);
+    expect(m).toHaveLength(1);
+    return m[0];
+  };
+  test('CC p. 46 Armanté: Merlin and Professional rows are not swapped', () => {
+    expect(one('Clothing and Armor', 'Armante "London Fog" Merlin')).toMatchObject({ Concealability: '12', Cost: '1500' });
+    expect(one('Clothing and Armor', 'Armante "London Fog" Professional')).toMatchObject({ Concealability: '13', Cost: '1000' });
+  });
+  test('CC p. 49 Sleeping Tiger line has four pieces and the Grand Dame gown', () => {
+    expect(all('Clothing and Armor').filter((e) => e.Name.includes('Sleeping Tiger')).map((e) => e.Cost)).toEqual(['300', '1000', '400', '500']);
+    expect(one('Clothing and Armor', 'V-Island "Grand Dame" Gown').Cost).toBe('7500');
+  });
+  test('helmet options are listed once per armor type (SR3 p. 284, CC p. 51)', () => {
+    const tracking = (label) => all('Clothing and Armor').filter((e) => e.Name.startsWith(`+Tracking Signal (${label})`));
+    expect(tracking('security armor')).toHaveLength(10);
+    expect(tracking('military armor')).toHaveLength(10);
+    expect(one('Clothing and Armor', '+Helmet or Wrist Transceiver (security armor)').Cost).toBe('2500');
+    expect(all('Clothing and Armor').some((e) => e.Name === '+Low-light (security armor)')).toBe(false);
+  });
+  test('minigrenades follow SR3 p. 283: +2 availability, same time, double cost', () => {
+    expect(one('Grenades', 'Offensive HE Minigrenade')).toMatchObject({ Availability: '6/4days', Cost: '60' });
+    expect(one('Grenades', 'Concussion Minigrenade').Damage).toBe('12M Stun');
+    expect(one('Grenades', 'Gas Grenade')).toMatchObject({ Damage: 'Neuro-Stun VII', Weight: '.25' });
+  });
+  test('fetishes are flat-priced reusable items; ritual materials scale with Force (SR3 p. 305, MitS p. 170)', () => {
+    expect(one('Magical Equipment', 'Fetish, Combat').Cost).toBe('200');
+    expect(one('Ritual Sorcery Materials', 'Ritual Sorcery Materials, Combat [3]').Cost).toBe('3000');
+  });
+  test('accessories: no nameless imaging scopes or Gas Vent I (SR3 p. 282)', () => {
+    expect(all('Firearms Accessories').filter((e) => e.Name === 'Imaging Scope')).toHaveLength(0);
+    expect(all('Firearms Accessories').some((e) => e.Name === 'Gas Vent I')).toBe(false);
+    expect(one('Firearms Accessories', 'Imaging Scope, Thermographic').Cost).toBe('1500');
+  });
+  test('components cite Matrix p. 169 and the power cord costs 150¥', () => {
+    expect(all('Miscellaneous Components').every((e) => e.BookPage === 'mat.169')).toBe(true);
+    expect(one('Miscellaneous Components', 'Power Cord').Cost).toBe('150');
+  });
+});
+
+describe('gear audit pass 3 rulings (Dean, 2026-12-18)', () => {
+  const data = loadSR3Gear();
+  test('AP grenades use the flechette rules: +1 Damage Level and (f) (SR3 p. 116, CC p. 41)', () => {
+    const dmg = (n) => data.Grenades.entries.find((e) => e.Name === n).Damage;
+    expect(dmg('Offensive AP Grenade')).toBe('10D(f)');
+    expect(dmg('Defensive AP Minigrenade')).toBe('10D(f)');
+    expect(dmg('IPE Offensive AP Grenade (A)')).toBe('15D(f)');
+  });
+  test('CC firearm modifications are sold through the weapon mods editor, not the catalog', () => {
+    expect(data['Firearms Accessories'].entries.filter((e) => /^cc\.8[0-3]$/.test(e.BookPage))).toHaveLength(0);
+  });
+  test('smart shades double the cost after the low-light/infrared option (SR3 p. 281)', () => {
+    const cost = (n) => data['Firearms Accessories'].entries.find((e) => e.Name === n).Cost;
+    expect(cost('Smart Shades (low-light)')).toBe('8000');
+    expect(cost('Smart Shades, Smartlink-2 (infrared)')).toBe('9000');
+  });
+});
+
+test('credstick tiers are forged sticks at SR3 p. 239 forgery prices (Dean, 2026-12-18)', () => {
+  const sticks = loadSR3Gear().Credstick.entries;
+  expect(sticks.find((e) => e.Name === 'Forged Credstick (Gold) [5]').Cost).toBe('25000');
+  expect(sticks.some((e) => /^(Standard|Silver|Gold|Platinum|Ebony) Credstick/.test(e.Name))).toBe(false);
 });
