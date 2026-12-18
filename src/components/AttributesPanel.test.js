@@ -105,3 +105,67 @@ describe('AttributesPanel edge effects', () => {
     expect(ChangeAttributes).toHaveBeenLastCalledWith('Body', 6);
   });
 });
+
+describe('AttributesPanel SR3 creation and Karma rules', () => {
+  const chargen = (overrides = {}) => ({
+    ...mockCharacter,
+    maxAttributePoints: 10,
+    step: 'chargen',
+    edges: [],
+    ...overrides,
+  });
+
+  test('cannot spend more Attribute points than the priority gives (SR3 p. 55)', () => {
+    const ChangeAttributes = jest.fn();
+    const { container } = render(
+      <AttributesPanel currentCharacter={chargen()} ChangeAttributes={ChangeAttributes}
+        Edition="SR3" Log={[]} onChangeLog={jest.fn()} onSpendKarma={jest.fn()} />
+    );
+    // 6 points used of 10, 4 left: Body 1 -> 6 is capped at 5
+    fireEvent.change(container.querySelector('input[name="Body"]'), { target: { name: 'Body', value: 6 } });
+    expect(ChangeAttributes).toHaveBeenLastCalledWith('Body', 5);
+  });
+
+  test('no Attribute below 1 (SR3 p. 55)', () => {
+    const ChangeAttributes = jest.fn();
+    const { container } = render(
+      <AttributesPanel currentCharacter={chargen({ attributes: { ...mockCharacter.attributes, Body: 3 } })}
+        ChangeAttributes={ChangeAttributes} Edition="SR3" Log={[]} onChangeLog={jest.fn()} onSpendKarma={jest.fn()} />
+    );
+    fireEvent.change(container.querySelector('input[name="Body"]'), { target: { name: 'Body', value: 0 } });
+    expect(ChangeAttributes).toHaveBeenLastCalledWith('Body', 1);
+  });
+
+  const finalized = (attributes, overrides = {}) => ({
+    ...mockCharacter,
+    attributes: { ...mockCharacter.attributes, ...attributes },
+    step: 'finalized',
+    edges: [],
+    ...overrides,
+  });
+  const openIncrease = (character, attr) => {
+    const utils = render(
+      <AttributesPanel currentCharacter={character} ChangeAttributes={jest.fn()}
+        Edition="SR3" Log={[]} onChangeLog={jest.fn()} onSpendKarma={jest.fn()} />
+    );
+    fireEvent.click(utils.getByText(`Increase ${attr}`));
+    return utils;
+  };
+
+  test('raising above the Racial Modified Limit costs 3 x the new rating (SR3 p. 244)', () => {
+    const { getByText } = openIncrease(finalized({ Strength: 6 }), 'Strength');
+    expect(getByText('It will cost you 21 karma.')).toBeTruthy();
+  });
+
+  test('cannot raise an Attribute past its Attribute Maximum', () => {
+    const { getByText, queryByText } = openIncrease(finalized({ Strength: 9 }), 'Strength');
+    expect(getByText(/already at its Attribute Maximum \(9\)/)).toBeTruthy();
+    expect(queryByText('Are you sure?')).toBeNull();
+  });
+
+  test('metavariants use their own limits (Cyclops Strength limit 12)', () => {
+    const cyclops = finalized({ Strength: 11 }, { race: 'Troll', isMetaVariant: true, metaVariantType: 'Cyclops' });
+    const { getByText } = openIncrease(cyclops, 'Strength');
+    expect(getByText('It will cost you 24 karma.')).toBeTruthy();
+  });
+});

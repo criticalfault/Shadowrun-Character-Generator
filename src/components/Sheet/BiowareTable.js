@@ -8,7 +8,7 @@ import { getBiowareDrawbacks, effectiveStressLevel, stressTestDice, stressEffect
 const LEVEL_COLORS = { Light: '#b26a00', Moderate: '#d84315', Serious: '#b71c1c', Deadly: '#000' };
 
 // Bioware on the sheet, with per-implant Stress (Man & Machine pp. 124-128) when editable.
-const BiowareTable = ({ bioware, character, onChangeBioware }) => {
+const BiowareTable = ({ bioware, character, onChangeBioware, edition = 'SR3' }) => {
   if (!bioware || bioware.length === 0) return null;
 
   const { systemOverstress } = getBiowareDrawbacks({ ...character, bioware });
@@ -83,7 +83,8 @@ const BiowareTable = ({ bioware, character, onChangeBioware }) => {
             </TableBody>
           </Table>
         </TableContainer>
-        <BiowareEffects character={{ ...character, bioware }} compact />
+        {/* Stress and drawbacks follow Man & Machine (SR3). */}
+        {edition === 'SR3' && <BiowareEffects character={{ ...character, bioware }} compact />}
       </SRSection>
     </Grid>
   );

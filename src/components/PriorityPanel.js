@@ -7,6 +7,7 @@ import { Box, Select, Checkbox } from "@mui/material";
 import DraggableList from "./DraggableList";
 import Slider from '@mui/material/Slider';
 import "./PriorityPanel.css";
+import { sr3SpellPoints } from "../utils/sr3Chargen";
 export default function PriorityPanel(props) {
   const Priorities = ["A", "B", "C", "D", "E"];
   const prorityChart = {
@@ -252,6 +253,10 @@ export default function PriorityPanel(props) {
   const handleMagicChange = (magic) => {
     setMagic(magic.target.value);
     props.ChangeMagic(magic.target.value);
+    if (props.Edition === "SR3") {
+      const sp = sr3SpellPoints(magic.target.value);
+      if (sp > 0) props.ChangeMaxSpellPoints(sp);
+    }
   };
 
   const handleChangePriorityMagic = (newPriority) => {
@@ -266,12 +271,11 @@ export default function PriorityPanel(props) {
     setMagic(magicChoice);
     props.ChangeMagicChoices(magics);
     props.ChangeMagic(magicChoice);
+    // SR3: full magicians get 25 Spell Points, aspected magicians 35 (SR3 pp. 54-55).
+    // Set from the choice, not the priority, because Priority B holds both adepts and aspected.
     if (props.Edition === "SR3") {
-      if (newPriority === "A") {
-        props.ChangeMaxSpellPoints(25);
-      } else if (newPriority === "B") {
-        props.ChangeMaxSpellPoints(35);
-      }
+      const sp = sr3SpellPoints(magicChoice);
+      if (sp > 0) props.ChangeMaxSpellPoints(sp);
     }
   
   };

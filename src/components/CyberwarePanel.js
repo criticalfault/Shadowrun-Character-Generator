@@ -1,17 +1,14 @@
 ﻿import React, { useState, useEffect } from 'react';
 import { needsDescription, applyDescription, makeUid } from '../utils/chipware';
 import FilteredMenuItem from './FilteredMenuItem';
-import AllBooks from '../data/Books.json';
 
-const wrongEdition = (bookCode, edition) => {
-  if (!bookCode) return false;
-  const b = AllBooks[bookCode];
-  return b?.edition && b.edition !== edition;
-};
+import { isWrongEdition as wrongEdition } from '../utils/editions';
 import SearchableSelect from './SearchableSelect';
 import BiowareEffects from './BiowareEffects';
 import { MAX_BIO_INDEX } from '../utils/bioware';
-import { calcBioIndex } from '../utils/essence';
+import { calcBioIndex, calcEssenceSpent } from '../utils/essence';
+import { CYBERWARE_GRADES, usedAllowed, gradeCost, gradeEssence, gradeAvailability, cyberwareAddProblems, CHARGEN_MAX_AVAILABILITY } from '../utils/cyberware';
+import Checkbox from '@mui/material/Checkbox';
 import InputLabel from '@mui/material/InputLabel';
 import Select from '@mui/material/Select';
 import Button from '@mui/material/Button';
@@ -38,34 +35,10 @@ const allBioware = import.meta.glob('../data/*/Bioware.json', { eager: true });
 
 export default function CyberwarePanel(props) {
     
-  const CyberwareData = allCyberware[`../data/${props.Edition}/Cyberware.json`]?.default;
-  const BiowareData = allBioware[`../data/${props.Edition}/Bioware.json`]?.default;
-  const CalcEssenceSpent = () =>{
-    let EssenceSpent = 0;
-    let EyeEssenceSpent = 0;
-    let ReplacedCyberEyes = false;
-    props.Cyberware.forEach(function(cyber){
-
-      if(cyber.hasOwnProperty('Replacement') && cyber.Replacement === true){
-        ReplacedCyberEyes =true;
-      }
-      if(cyber.Type === 'EYES' && !cyber.hasOwnProperty('Replacement')){
-        EyeEssenceSpent += parseFloat(cyber.EssCost);
-      }else{
-        EssenceSpent += parseFloat(cyber.EssCost);
-      }
-      
-    });
-    if(ReplacedCyberEyes){
-      if(EyeEssenceSpent-.5 > 0){
-        EssenceSpent += (EyeEssenceSpent-.5);
-      }
-    }else{
-      EssenceSpent += EyeEssenceSpent;
-    }
-    
-    return EssenceSpent.toFixed(2);
-  }
+  const CyberwareData = allCyberware[`../data/${props.Edition}/Cyberware.json`]?.default ?? {};
+  const BiowareData = allBioware[`../data/${props.Edition}/Bioware.json`]?.default ?? {};
+  // Cybereyes and cyberears: .5 Essence of accessories free (SR3 p. 299).
+  const CalcEssenceSpent = () => calcEssenceSpent(props.Cyberware).toFixed(2);
   const CalcTotalNuyenSpent = () =>{
     let TotalNuyen = 0;
     props.Cyberware.forEach(function(cyber){
@@ -90,6 +63,14 @@ export default function CyberwarePanel(props) {
   const [NewCyberware, setNewCyberware]           = useState();
   const [NewCyberwareCost, setNewCyberwareCost]   = useState();
   const [NewCyberwareGrade, setNewCyberwareGrade]   = useState('standard');
+  const [NewCyberwareUsed, setNewCyberwareUsed]     = useState(false);
+  const [CyberwareError, setCyberwareError]         = useState('');
+  // SR3 character creation: only standard and alphaware (SR3 p. 61, M&M p. 45),
+  // and Availability no higher than 8 unless the GM has turned that off (SR3 p. 60).
+  const isSR3 = props.Edition === 'SR3';
+  const inChargen = props.step !== 'finalized';
+  const gradeAllowed = (grade) => !(isSR3 && inChargen && !CYBERWARE_GRADES[grade].chargen);
+  const enforceAvailability = props.EnforceAvailability !== false;
   const [NewCyberwareIndex, setNewCyberwareIndex] = useState(-1);
   const [NewCyberwareDesc, setNewCyberwareDesc]   = useState('');
   const [NewCyberwareCustomDesc, setNewCyberwareCustomDesc] = useState('');
@@ -105,7 +86,8 @@ export default function CyberwarePanel(props) {
       setNewCyberware(TempCyber);
       setNewCyberwareIndex(event.target.value)
       setNewCyberwareGrade('standard');
-      TempCyber.Cost *= CyberwareGrades['standard'].CostMod;
+      setNewCyberwareUsed(false);
+      setCyberwareError('');
       setNewCyberwareCost(TempCyber.Cost);
       setNewCyberwareDesc(TempCyber.Notes)
       setNewCyberwareCustomDesc('');
@@ -118,11 +100,25 @@ export default function CyberwarePanel(props) {
       if (NewCyberware) {
         if (needsDescription(NewCyberware.Name) && !NewCyberwareCustomDesc.trim()) return;
         const cyberToAdd = applyDescription(NewCyberware, NewCyberwareCustomDesc);
+        const used = NewCyberwareUsed && usedAllowed(NewCyberwareGrade);
         cyberToAdd.uid = makeUid();
-        cyberToAdd.Cost *= CyberwareGrades[NewCyberwareGrade].CostMod;
-        cyberToAdd.EssCost *= CyberwareGrades[NewCyberwareGrade].EssenceReduction;
+        cyberToAdd.Cost = gradeCost(NewCyberware.Cost, NewCyberwareGrade, used);
+        cyberToAdd.EssCost = gradeEssence(NewCyberware.EssCost, NewCyberwareGrade);
         cyberToAdd.Grade = NewCyberwareGrade;
+        if (used) cyberToAdd.Used = true;
         cyberToAdd.Type = SelectedCyberwareCategory;
+        const problems = cyberwareAddProblems(cyberToAdd, selectedCyberware, {
+          baseEssence: parseFloat(props.Essence) || 6,
+          chargen: inChargen,
+          enforceAvailability,
+          grade: NewCyberwareGrade,
+          edition: props.Edition,
+        });
+        if (problems.length) {
+          setCyberwareError(`Can't add ${cyberToAdd.Name}: ${problems.join(' ')}`);
+          return;
+        }
+        setCyberwareError('');
         setSelectedCyberware(prevCyberware => [...prevCyberware, cyberToAdd]);
         setNewCyberware('');
         setNewCyberwareIndex(-1);
@@ -178,7 +174,7 @@ export default function CyberwarePanel(props) {
     }
 
     return mods.map(mod => {
-        const matches = mod.match(/([+-])(\d)([A-Z]\w+)/);
+        const matches = mod.match(/([+-])(\d+)([A-Z]\w+)/);
         if (matches) {
             const [, sign, amount, modPart] = matches;
             const attribute = ModToAttributes[modPart] || modPart;
@@ -286,15 +282,11 @@ const handleCyberOrBioChange = (event) => {
       props.onChangeBioware([...editedBioware]);
   };
 
-  const CyberwareGrades   = { 'used':     {'EssenceReduction': 1, 'CostMod':.5, 'AvailabilityMod':1, 'AvailabilityTimeMod':1},
-                              'standard': {'EssenceReduction': 1, 'CostMod':1, 'AvailabilityMod':1, 'AvailabilityTimeMod':1},
-                              'alpha':    {'EssenceReduction':.8, 'CostMod':2 , 'AvailabilityMod':1, 'AvailabilityTimeMod':1},
-                              'beta':     {'EssenceReduction':.6, 'CostMod':4 , 'AvailabilityMod':3, 'AvailabilityTimeMod':1.5},
-                              'delta':    {'EssenceReduction':.5, 'CostMod':8 , 'AvailabilityMod':9, 'AvailabilityTimeMod':3}
-                            };
-
   const handleChangeGrade = (event) => {
-    setNewCyberwareGrade(event.target.value);
+    const grade = event.target.value;
+    setNewCyberwareGrade(grade);
+    if (!usedAllowed(grade)) setNewCyberwareUsed(false);
+    setCyberwareError('');
   };
 
   useEffect(function(){
@@ -330,7 +322,7 @@ const handleCyberOrBioChange = (event) => {
     {SelectedCyberwareCategory && (
       <>
         <SearchableSelect
-          items={CyberwareData[SelectedCyberwareCategory]}
+          items={CyberwareData[SelectedCyberwareCategory] ?? []}
           value={NewCyberwareIndex}
           onChange={handleCyberwareChange}
           label={SelectedCyberwareCategory}
@@ -357,12 +349,24 @@ const handleCyberOrBioChange = (event) => {
             defaultValue="standard"
             name="cyberware-grade-radio-buttons" row
           >
-            <FormControlLabel value="used" control={<Radio onChange={handleChangeGrade} checked={ NewCyberwareGrade === 'used' } />} label="Used" />
-            <FormControlLabel value="standard" control={<Radio onChange={handleChangeGrade} checked={ NewCyberwareGrade === 'standard' } />} label="Standard" />
-            <FormControlLabel value="alpha" control={<Radio onChange={handleChangeGrade} checked={ NewCyberwareGrade === 'alpha' } />} label="Alpha" />
-            <FormControlLabel value="beta" control={<Radio onChange={handleChangeGrade} checked={ NewCyberwareGrade === 'beta' } />} label="Beta" />
-            <FormControlLabel value="delta" control={<Radio onChange={handleChangeGrade} checked={ NewCyberwareGrade === 'delta' } />} label="Delta" />
+            {Object.entries(CYBERWARE_GRADES).map(([grade, g]) => (
+              <FormControlLabel key={grade} value={grade} label={g.label}
+                disabled={!gradeAllowed(grade)}
+                control={<Radio onChange={handleChangeGrade} checked={NewCyberwareGrade === grade} />} />
+            ))}
+            <FormControlLabel label="Used (cost x .5)"
+              disabled={!usedAllowed(NewCyberwareGrade)}
+              control={<Checkbox checked={NewCyberwareUsed && usedAllowed(NewCyberwareGrade)} onChange={(e) => setNewCyberwareUsed(e.target.checked)} />} />
           </RadioGroup>
+          {isSR3 && inChargen && (
+            <div style={{ fontSize: '0.85em', color: '#666' }}>
+              Beta- and deltaware aren't available at character creation (SR3 p. 61, M&M p. 45).
+              {' '}Used cyberware comes with 1D3 permanent Stress Points (M&M p. 45).
+              {enforceAvailability
+                ? ` Availability limit: ${CHARGEN_MAX_AVAILABILITY} (SR3 p. 60; change on the Identity tab).`
+                : ' Availability limit: off (Identity tab).'}
+            </div>
+          )}
         </FormControl>
         </>
         )}
@@ -373,7 +377,19 @@ const handleCyberOrBioChange = (event) => {
             disabled={true}
             label="Cost"
             type="number"
-            value={NewCyberwareCost * CyberwareGrades[NewCyberwareGrade].CostMod}
+            value={gradeCost(NewCyberwareCost, NewCyberwareGrade, NewCyberwareUsed)}
+            />
+            <TextField style={{'width':'110px', 'marginRight':'20px'}}
+            id="cyber-essence-display"
+            disabled={true}
+            label="Essence"
+            value={gradeEssence(NewCyberware.EssCost, NewCyberwareGrade).toFixed(2)}
+            />
+            <TextField style={{'width':'120px', 'marginRight':'20px'}}
+            id="cyber-availability-display"
+            disabled={true}
+            label="Availability"
+            value={gradeAvailability(NewCyberware.Availability, NewCyberwareGrade) ?? NewCyberware.Availability}
             />
             {needsDescription(NewCyberware.Name) && (
               <TextField style={{'width':'260px', 'marginRight':'20px'}}
@@ -393,6 +409,7 @@ const handleCyberOrBioChange = (event) => {
             <div>Notes:{NewCyberwareDesc}</div>
         </>
         )}
+        {CyberwareError && <Box sx={{ color: '#a00', fontWeight: 700, mt: 1 }}>{CyberwareError}</Box>}
         <br></br><br></br>
         <h4>Cyberware</h4>
         <TableContainer component={Paper}>
@@ -412,7 +429,7 @@ const handleCyberOrBioChange = (event) => {
               {props.Cyberware.map((cyberware, index) => (
                 <TableRow key={cyberware.Name+index}>
                   <TableCell component="th" scope="row">{cyberware.Name}</TableCell>
-                  <TableCell align="right">{cyberware.Grade}</TableCell>
+                  <TableCell align="right">{cyberware.Grade}{cyberware.Used ? ' (used)' : ''}</TableCell>
                   <TableCell align="right">{parseFloat(cyberware.EssCost).toFixed(2)}</TableCell>
                   <TableCell align="right">{new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(cyberware.Cost)}</TableCell>
                   <TableCell align="right">{cyberware.BookPage}</TableCell>
@@ -429,7 +446,10 @@ const handleCyberOrBioChange = (event) => {
     <hr></hr>
     <h3>Bioware</h3>
     <Box sx={{ width: '100%' }}>Body Index / Essence Index: {BodyIndexPointsSpent}/{parseFloat(props.Essence-EssencePointsSpent+3).toFixed(2)}</Box>
-    <BiowareEffects showIndex={false} character={{ bioware: SelectedBioware, cyberware: props.Cyberware, powers: props.Powers }} />
+    {/* Bioware stress and drawbacks follow Man & Machine (SR3). */}
+    {props.Edition === 'SR3' && (
+      <BiowareEffects showIndex={false} character={{ bioware: SelectedBioware, cyberware: props.Cyberware, powers: props.Powers }} />
+    )}
     {BiowareError && <Box sx={{ color: '#a00', fontWeight: 700 }}>{BiowareError}</Box>}
     <br></br>
     <FormControl style={{'width':'200px'}}>
@@ -447,7 +467,7 @@ const handleCyberOrBioChange = (event) => {
     <br></br>
 {BiowareSelectedCategory && (
     <SearchableSelect
-      items={BiowareData[BiowareSelectedCategory]}
+      items={BiowareData[BiowareSelectedCategory] ?? []}
       value={NewBiowareIndex}
       onChange={handleBiowareChange}
       label={BiowareSelectedCategory}

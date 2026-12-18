@@ -10,12 +10,17 @@ import AccordionSummary from '@mui/material/AccordionSummary';
 import AccordionDetails from '@mui/material/AccordionDetails';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import AllBooks from '../data/Books.json';
+import { editionPicks, SHARED_EDITION } from '../utils/editions';
 
 export default function IdentityPanel(props) {
     const label = { inputProps: { 'aria-label': 'Edition Switch' } };
     const label2 = { inputProps: { 'aria-label': 'Creation Method Switch' } };
     const [LocalEdition, setLocalEdition] = React.useState((props.Edition === 'SR3'?true:false));
+    // The edition is locked once the character has picks from its data.
+    const lockingPicks = editionPicks(props.currentCharacter);
+    const editionLocked = lockingPicks.length > 0;
     const handleSwitchEd = (event) => {
+        if (editionLocked) return;
         setLocalEdition(event.target.checked);
         if(event.target.checked){
             props.ChangeEdition('SR3');
@@ -64,7 +69,13 @@ export default function IdentityPanel(props) {
 
             <div style={{ marginBottom: 12 }}>
                 <strong>Edition:</strong>&nbsp;
-                SR2 <Switch checked={LocalEdition} onChange={handleSwitchEd} {...label} /> SR3
+                SR2 <Switch checked={LocalEdition} onChange={handleSwitchEd} disabled={editionLocked} {...label} /> SR3
+                {editionLocked && (
+                    <div style={{ fontSize: '0.85em', color: '#888', marginTop: 4 }}>
+                        Edition is locked because this character has {lockingPicks.map((p) => p.label).join(', ')}.
+                        SR2 and SR3 use different rules and data, so remove these to switch.
+                    </div>
+                )}
             </div>
 
             <div style={{ marginBottom: 12 }}>
@@ -72,33 +83,47 @@ export default function IdentityPanel(props) {
                 Priorities <Switch checked={LocalMethod} onChange={handleSwitchMethod} {...label2} /> Point Buy
             </div>
 
+            {props.Edition === 'SR3' && (
+            <div style={{ marginBottom: 12 }}>
+                <FormControlLabel
+                    control={<Switch checked={props.EnforceAvailability !== false} onChange={(e) => props.ChangeEnforceAvailability?.(e.target.checked)} inputProps={{ 'aria-label': 'Enforce Availability 8' }} />}
+                    label="Enforce Availability 8 at character creation"
+                />
+                <div style={{ fontSize: '0.85em', color: '#888' }}>
+                    SR3 p. 60: gear bought at character creation can't have an Availability higher than 8. Turn off if your GM allows it.
+                </div>
+            </div>
+            )}
+
             <FormControl component="fieldset" style={{ marginBottom: 12 }}>
                 <FormLabel component="legend">Optional Tabs</FormLabel>
                 <FormGroup aria-label="position" row>
                     <FormControlLabel
                         value="top"
-                        control={<Checkbox {...label} name="VehicleDesigner" color="default" onChange={handleChangeCharacterTabs} checked={Tabs.VehicleDesigner ?? false} />}
+                        control={<Checkbox name="VehicleDesigner" color="default" onChange={handleChangeCharacterTabs} checked={Tabs.VehicleDesigner ?? false} />}
                         label="Vehicle Designer Tab"
                         labelPlacement="end"
                         disabled={false}
                     />
+                    {props.Edition === 'SR3' && (
                     <FormControlLabel
                         value="top"
-                        control={<Checkbox {...label} name="WeaponDesigner" color="default" onChange={handleChangeCharacterTabs} checked={Tabs.WeaponDesigner ?? false} />}
-                        label="Weapon Designer Tab"
+                        control={<Checkbox name="WeaponDesigner" color="default" onChange={handleChangeCharacterTabs} checked={Tabs.WeaponDesigner ?? false} />}
+                        label="Weapon Designer Tab (Cannon Companion)"
                         labelPlacement="end"
                         disabled={false}
                     />
+                    )}
                     <FormControlLabel
                         value="top"
-                        control={<Checkbox {...label} name="CyberdeckDesigner" color="default" onChange={handleChangeCharacterTabs} checked={Tabs.CyberdeckDesigner ?? false} />}
+                        control={<Checkbox name="CyberdeckDesigner" color="default" onChange={handleChangeCharacterTabs} checked={Tabs.CyberdeckDesigner ?? false} />}
                         label="Cyberdeck Designer Tab"
                         labelPlacement="end"
                         disabled={false}
                     />
                     <FormControlLabel
                         value="top"
-                        control={<Checkbox {...label} name="ProgrammingCalculator" color="default" onChange={handleChangeCharacterTabs} checked={Tabs.ProgrammingCalculator ?? false} />}
+                        control={<Checkbox name="ProgrammingCalculator" color="default" onChange={handleChangeCharacterTabs} checked={Tabs.ProgrammingCalculator ?? false} />}
                         label="Programming Calculator Tab"
                         labelPlacement="end"
                         disabled={false}
@@ -140,7 +165,7 @@ export default function IdentityPanel(props) {
                     {showFanBooks && (
                         <FormGroup aria-label="fan books" row style={{ marginTop: 4 }}>
                             {Object.keys(AllBooks)
-                                .filter((book) => !AllBooks[book].edition)
+                                .filter((book) => AllBooks[book].edition === SHARED_EDITION)
                                 .map((book) => (
                                     <div key={book}>
                                     <FormControlLabel
