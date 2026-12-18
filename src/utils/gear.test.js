@@ -93,3 +93,13 @@ describe('SR3 Gear.json data checks (gear audit 2026-12-18)', () => {
     expect(find('Rockets and Missiles', 'MP Jabberwocky Missile').Cost).toBe('7000');
   });
 });
+
+test('two versions of one gun are labeled apart (Dean, 2026-12-18)', () => {
+  const fa = require('../data/SR3/Gear.json').Firearms.entries;
+  const named = (n) => fa.filter((e) => e.Name.replace(/\s+/g, ' ').trim() === n);
+  expect(named('Mossberg CMDT (ShtG)')).toHaveLength(1);
+  expect(named('Mossberg CMDT Sawed-Off (ShtG)')[0]).toMatchObject({ Concealability: '4', Damage: '8S' });
+  expect(named('Mossberg SM-CMDT Sawed-Off (ShtG)')[0]).toMatchObject({ Concealability: '4', Damage: '8S' });
+  expect(named('Ruger Thunderbolt, Laser Sight (HPist)')[0].Cost).toBe('1250');
+  expect(named('Ruger Thunderbolt, Smartgun (HPist)')[0].Cost).toBe('1400');
+});

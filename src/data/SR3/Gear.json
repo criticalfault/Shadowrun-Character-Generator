@@ -4339,7 +4339,7 @@
         "BookPage": "sr2.???"
       },
       {
-        "Name": "Ruger Thunderbolt",
+        "Name": "Ruger Thunderbolt, Laser Sight (HPist)",
         "Concealability": "4",
         "Ammunition": "12(c)",
         "Mode": "BF",
@@ -4349,10 +4349,11 @@
         "Cost": "1250",
         "Street Index": "6",
         "Accessories": "Laser, special recoil, damage code is for Burst",
-        "BookPage": "cc.19"
+        "BookPage": "cc.19",
+        "Notes": "Comes with a built-in underbarrel laser sight: 1,000¥ + 250¥ (CC p. 19)."
       },
       {
-        "Name": "Ruger Thunderbolt",
+        "Name": "Ruger Thunderbolt, Smartgun (HPist)",
         "Concealability": "4",
         "Ammunition": "12(c)",
         "Mode": "BF",
@@ -4362,7 +4363,8 @@
         "Cost": "1400",
         "Street Index": "6",
         "Accessories": "Smartlink, special recoil, damage code is for Burst",
-        "BookPage": "cc.19"
+        "BookPage": "cc.19",
+        "Notes": "Comes with an internal smartgun system: 1,000¥ + 400¥ (CC p. 19)."
       },
       {
         "Name": "Ruger Warhawk  (HPist)",
@@ -14325,7 +14327,7 @@
         "BookPage": "cc.23"
       },
       {
-        "Name": "Mossberg CMDT   (ShtG)",
+        "Name": "Mossberg CMDT Sawed-Off (ShtG)",
         "Concealability": "4",
         "Ammunition": "8(c)",
         "Mode": "SA/BF",
@@ -14335,7 +14337,8 @@
         "Cost": "1000",
         "Street Index": "1",
         "Accessories": "Laser sight, Heavy pistol ranges",
-        "BookPage": "cc.23"
+        "BookPage": "cc.23",
+        "Notes": "Sawed-off shotgun barrel (CC p. 83): Power -1, Concealability +2, heavy pistol ranges, choke no higher than 6."
       },
       {
         "Name": "Mossberg SM-CMDT(ShtG)",
@@ -14351,7 +14354,7 @@
         "BookPage": "cc.23"
       },
       {
-        "Name": "Mossberg SM-CMDT(ShtG)",
+        "Name": "Mossberg SM-CMDT Sawed-Off (ShtG)",
         "Concealability": "4",
         "Ammunition": "8(c)",
         "Mode": "SA/BF",
@@ -14361,7 +14364,8 @@
         "Cost": "1500",
         "Street Index": "2",
         "Accessories": "Smartlink, Heavy pistol ranges",
-        "BookPage": "cc.23"
+        "BookPage": "cc.23",
+        "Notes": "Sawed-off shotgun barrel (CC p. 83): Power -1, Concealability +2, heavy pistol ranges, choke no higher than 6."
       },
       {
         "Name": "Neostead Home Defense   (ShtG)",
