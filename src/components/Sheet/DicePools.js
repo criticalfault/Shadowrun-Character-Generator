@@ -1,11 +1,68 @@
-﻿import React from 'react';
-import { Grid } from '@mui/material';
+﻿import React, { useEffect, useRef } from 'react';
+import { Grid, Button } from '@mui/material';
+import { useDice } from '../../dice/DiceContext';
+import { dicePools } from '../../utils/initiative';
 import SRSection from './SRSection';
 import { getEdgeAttributeBonuses } from '../../utils/edgeAttributes';
 import { calcBioIndex, effectiveMagic, calcEssence } from '../../utils/essence';
 
 
-const DicePools = ({ character, edition, magicalChoice, drugBonuses = {} }) => {
+// SR3: pools from utils/initiative.js, tracked in the dice roller so pool dice count down as you
+// spend them; Refresh for a new Combat Turn, the Karma Pool for a new scene (SR3 pp. 43, 246).
+const SR3DicePools = ({ character, drugBonuses = {}, onBurnKarma }) => {
+  const dice = useDice();
+  const magicalChoice = character.magicalChoice;
+  const magicRating = effectiveMagic(character.attributes?.Magic, calcBioIndex(character.bioware), { essence: calcEssence(character.cyberware), edition: 'SR3' });
+  const pools = dicePools(character, { drugBonuses, magicalChoice, isOtaku: !!character.isOtaku, effectiveMagicRating: magicRating });
+  const key = JSON.stringify(pools);
+  const register = dice?.registerPools;
+  // The handler changes every render; keep it in a ref so pools only re-register when they change.
+  const burnRef = useRef(onBurnKarma);
+  burnRef.current = onBurnKarma;
+  useEffect(() => {
+    register?.(JSON.parse(key), { onBurnKarma: (count) => burnRef.current?.(count) });
+  }, [key, register]);
+  const tracked = Object.fromEntries((dice?.pools ?? []).map((p) => [p.label, p.remaining]));
+
+  return (
+    <Grid size={12}>
+      <SRSection keepTogether title="Dice Pools">
+        <table className="shadowrun-table" style={{ width: '100%' }}>
+          <thead>
+            <tr>
+              <th style={{ textAlign: 'left' }}>Pool</th>
+              <th style={{ textAlign: 'center' }}>Dice</th>
+              <th style={{ textAlign: 'center' }} className="no-print">Left</th>
+            </tr>
+          </thead>
+          <tbody>
+            {pools.map((pool) => (
+              <tr key={pool.label} title={pool.note}>
+                <td className="shadowrun-label">{pool.label}</td>
+                <td style={{ textAlign: 'center', fontWeight: 700, width: 48 }}>{pool.value}</td>
+                <td style={{ textAlign: 'center', width: 48 }} className="no-print">{tracked[pool.label] ?? pool.value}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <div className="no-print" style={{ display: 'flex', gap: 8, marginTop: 8, flexWrap: 'wrap' }}>
+          <Button size="small" variant="outlined" onClick={() => dice?.refreshPools('turn')}>New Combat Turn</Button>
+          {pools.some((p) => p.refresh === 'scene') && (
+            <Button size="small" variant="outlined" onClick={() => dice?.refreshPools('scene')}>New scene (Karma Pool)</Button>
+          )}
+        </div>
+        <div className="no-print" style={{ fontSize: '0.8em', color: '#666', marginTop: 6 }}>
+          Click an attribute or skill to roll; add pool dice in the roll window.
+        </div>
+      </SRSection>
+    </Grid>
+  );
+};
+
+const DicePools = (props) => (props.edition === 'SR3' ? <SR3DicePools {...props} /> : <LegacyDicePools {...props} />);
+
+// SR2 keeps its old pools until the SR2 pass.
+const LegacyDicePools = ({ character, edition, magicalChoice, drugBonuses = {} }) => {
   const cyber = character.cyberAttributeBonuses || {};
   const race  = character.raceBonuses || {};
   const magic = character.magicalAttributeBonuses || {};

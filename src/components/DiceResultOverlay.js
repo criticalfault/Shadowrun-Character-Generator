@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { Box, Typography, IconButton, Chip } from '@mui/material';
+import { Box, Typography, IconButton, Chip, Button } from '@mui/material';
 import CloseIcon from '@mui/icons-material/Close';
 
 const pipPositions = {
@@ -57,7 +57,7 @@ function DieFace({ initial, total, tn, allOne, size = 44 }) {
   );
 }
 
-export default function DiceResultOverlay({ result, rolling, onClose }) {
+export default function DiceResultOverlay({ result, rolling, karma, onClose }) {
   useEffect(() => {
     if (!result) return;
     const t = setTimeout(onClose, 15000);
@@ -66,7 +66,9 @@ export default function DiceResultOverlay({ result, rolling, onClose }) {
 
   if (!result && !rolling) return null;
 
-  const hasRule6 = result?.dice?.some((d) => d.total > d.initial);
+  const isInit = result?.mode === 'initiative';
+  const hasRule6 = !isInit && result?.dice?.some((d) => d.total > d.initial);
+  const stop = (fn) => (e) => { e.stopPropagation(); fn(); };
 
   return (
     <Box
@@ -93,7 +95,37 @@ export default function DiceResultOverlay({ result, rolling, onClose }) {
         </Typography>
       )}
 
-      {result && (
+      {result && isInit && (
+        <>
+          <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 1 }}>
+            <Typography variant="subtitle2" sx={{ color: '#aaa', fontWeight: 600, letterSpacing: 1 }}>
+              {result.label} — {result.reaction} + {result.dice}D6{result.modifier ? ` ${result.modifier}` : ''}
+            </Typography>
+            <IconButton size="small" onClick={stop(onClose)} sx={{ color: '#666', ml: 1 }}>
+              <CloseIcon fontSize="small" />
+            </IconButton>
+          </Box>
+          <Box sx={{ display: 'flex', flexWrap: 'wrap', mb: 1.5 }}>
+            {result.values.map((v, i) => (
+              <DieFace key={i} initial={v} total={v} tn={99} allOne={false} size={44} />
+            ))}
+          </Box>
+          <Box sx={{ display: 'flex', gap: 1, flexWrap: 'wrap', alignItems: 'center' }}>
+            <Chip label={`Initiative ${result.total}`} size="small" sx={{ background: '#1565c0', color: '#fff', fontWeight: 700 }} />
+            <Typography variant="caption" sx={{ color: '#ccc' }}>
+              {result.passes.length
+                ? `Acts on ${result.passes.join(', ')}`
+                : 'No actions this Combat Turn'}
+              {result.modifier ? ` (wounds ${result.modifier})` : ''}
+            </Typography>
+          </Box>
+          <Typography variant="caption" sx={{ color: '#666', display: 'block', mt: 1 }}>
+            No Rule of Six on Initiative; −10 each pass (SR3 p. 100). Click to dismiss.
+          </Typography>
+        </>
+      )}
+
+      {result && !isInit && (
         <>
           <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 1 }}>
             <Typography variant="subtitle2" sx={{ color: '#aaa', fontWeight: 600, letterSpacing: 1 }}>
@@ -127,7 +159,9 @@ export default function DiceResultOverlay({ result, rolling, onClose }) {
 
           {/* Summary */}
           <Box sx={{ display: 'flex', gap: 1, flexWrap: 'wrap', alignItems: 'center' }}>
-            {result.allOnes ? (
+            {result.allOnes && result.oopsAvoided ? (
+              <Chip label="Simple failure (Karma)" size="small" sx={{ background: '#555', color: '#fff' }} />
+            ) : result.allOnes ? (
               <Chip label="RULE OF ONES" size="small" sx={{ background: '#c62828', color: '#fff', fontWeight: 700 }} />
             ) : result.successes === 0 ? (
               <Chip label="No successes" size="small" sx={{ background: '#555', color: '#fff' }} />
@@ -145,6 +179,31 @@ export default function DiceResultOverlay({ result, rolling, onClose }) {
               click to dismiss
             </Typography>
           </Box>
+          {karma?.available && (
+            <Box sx={{ display: 'flex', gap: 1, flexWrap: 'wrap', mt: 1.5 }} onClick={(e) => e.stopPropagation()}>
+              {!result.allOnes && result.dice.some((d) => d.total < result.tn) && (
+                <Button size="small" variant="outlined" disabled={karma.karmaLeft < karma.rerollCost}
+                  onClick={stop(karma.reroll)} sx={{ color: '#90caf9', borderColor: '#90caf9' }}>
+                  Re-roll failures ({karma.rerollCost} Karma)
+                </Button>
+              )}
+              {result.allOnes && !result.oopsAvoided && (
+                <Button size="small" variant="outlined" disabled={karma.karmaLeft < 1}
+                  onClick={stop(karma.avoidOops)} sx={{ color: '#ef9a9a', borderColor: '#ef9a9a' }}>
+                  Avoid the oops (1 Karma)
+                </Button>
+              )}
+              {result.successes >= 1 && (
+                <Button size="small" variant="outlined" disabled={karma.karmaLeft < 1}
+                  onClick={stop(karma.buySuccess)} sx={{ color: '#a5d6a7', borderColor: '#a5d6a7' }}>
+                  Buy a success (burn 1 Karma)
+                </Button>
+              )}
+              <Typography variant="caption" sx={{ color: '#888', width: '100%' }}>
+                Karma Pool left: {karma.karmaLeft}{result.rerolls ? ` · re-rolled ${result.rerolls}×` : ''}{result.boughtSuccesses ? ` · bought ${result.boughtSuccesses}` : ''} (SR3 p. 246)
+              </Typography>
+            </Box>
+          )}
         </>
       )}
     </Box>

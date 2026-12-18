@@ -27,3 +27,19 @@ export function rollSimple(pool, tn) {
 export function extractValues(rollResults) {
   return rollResults.flatMap((g) => (g.rolls ?? [g])).map((d) => d.value);
 }
+
+// Karma Pool re-roll (SR3 p. 246): re-roll every die that failed; successes stay.
+export function rerollFailures(dice, tn) {
+  const next = dice.map((d) => (d.total >= tn ? d : { ...rollOneDieWithRule6(), rerolled: true }));
+  return { dice: next, successes: next.filter((d) => d.total >= tn).length, allOnes: false };
+}
+
+// Initiative (SR3 p. 100): Reaction + Initiative dice, summed; the Rule of Six doesn't apply.
+// Wound modifiers come off the score (p. 126). A character acts at the score, then every 10 lower.
+export function rollInitiative(reaction, diceCount, modifier = 0, rand = Math.random) {
+  const values = Array.from({ length: Math.max(0, diceCount) }, () => Math.ceil(rand() * 6));
+  const total = Math.max(0, reaction + values.reduce((a, b) => a + b, 0) + modifier);
+  const passes = [];
+  for (let s = total; s > 0; s -= 10) passes.push(s);
+  return { values, reaction, modifier, dice: diceCount, total, passes };
+}

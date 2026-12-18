@@ -4,20 +4,45 @@ import {
   Button, TextField, Typography, Box, Slider,
 } from '@mui/material';
 import CasinoIcon from '@mui/icons-material/Casino';
+import { totalIncrementalCost } from '../utils/initiative';
 
-export default function RollDialog({ open, label, defaultPool, defaultTN = 4, onRoll, onClose }) {
+const KARMA = 'Karma Pool';
+
+// pools: [{ label, value, remaining, note }] from the Sheet's dice pools (see DiceContext).
+export default function RollDialog({ open, label, defaultPool, defaultTN = 4, pools = [], onRoll, onClose }) {
   const [pool, setPool] = useState(defaultPool ?? 1);
   const [tn, setTN] = useState(defaultTN);
+  const [poolDice, setPoolDice] = useState({});
+  const [karmaDice, setKarmaDice] = useState(0);
 
   useEffect(() => {
     if (open) {
       setPool(defaultPool ?? 1);
       setTN(defaultTN);
+      setPoolDice({});
+      setKarmaDice(0);
     }
   }, [open, defaultPool, defaultTN]);
 
+  const base = Math.max(1, parseInt(pool) || 1);
+  const turnPools = pools.filter((p) => p.label !== KARMA && p.value > 0);
+  const karma = pools.find((p) => p.label === KARMA);
+  const fromPools = Object.values(poolDice).reduce((a, b) => a + (parseInt(b) || 0), 0);
+  // Karma dice: 1, then 2 more, then 3 more...; no more than the skill/Attribute dice (SR3 p. 246).
+  const karmaCost = totalIncrementalCost(karmaDice);
+  const maxKarmaDice = (() => {
+    let k = 0;
+    while (k < base && totalIncrementalCost(k + 1) <= (karma?.remaining ?? 0)) k += 1;
+    return k;
+  })();
+  const total = base + fromPools + karmaDice;
+
   const handleRoll = () => {
-    onRoll({ label, pool: parseInt(pool) || 1, tn: parseInt(tn) || 4 });
+    onRoll({
+      label, pool: total, baseDice: base, tn: Math.max(2, parseInt(tn) || 4),
+      poolDice: Object.fromEntries(Object.entries(poolDice).map(([k, v]) => [k, parseInt(v) || 0]).filter(([, v]) => v > 0)),
+      karmaCost,
+    });
     onClose();
   };
 
@@ -26,9 +51,9 @@ export default function RollDialog({ open, label, defaultPool, defaultTN = 4, on
       <DialogTitle sx={{ pb: 0 }}>{label}</DialogTitle>
       <DialogContent>
         <Box sx={{ mt: 2 }}>
-          <Typography gutterBottom>Dice Pool: <strong>{pool}</strong></Typography>
+          <Typography gutterBottom>Skill / Attribute dice: <strong>{base}</strong></Typography>
           <Slider
-            value={parseInt(pool) || 1}
+            value={base}
             min={1} max={20} step={1}
             onChange={(_, v) => setPool(v)}
             marks={[1,5,10,15,20].map(v=>({value:v,label:`${v}`}))}
@@ -45,7 +70,7 @@ export default function RollDialog({ open, label, defaultPool, defaultTN = 4, on
         </Box>
         <Box sx={{ mt: 2, display: 'flex', gap: 2 }}>
           <TextField
-            label="Pool" type="number" size="small"
+            label="Dice" type="number" size="small"
             value={pool} onChange={(e) => setPool(e.target.value)}
             inputProps={{ min: 1, max: 30 }} sx={{ width: 90 }}
           />
@@ -55,6 +80,43 @@ export default function RollDialog({ open, label, defaultPool, defaultTN = 4, on
             inputProps={{ min: 2, max: 20 }} sx={{ width: 90 }}
           />
         </Box>
+
+        {(turnPools.length > 0 || karma) && (
+          <Box sx={{ mt: 3 }}>
+            <Typography variant="subtitle2" gutterBottom>Add dice from pools</Typography>
+            {turnPools.map((p) => (
+              <Box key={p.label} sx={{ display: 'flex', alignItems: 'center', gap: 1.5, mb: 1 }}>
+                <TextField
+                  type="number" size="small" sx={{ width: 80 }}
+                  inputProps={{ min: 0, max: p.remaining, 'aria-label': `${p.label} dice` }}
+                  value={poolDice[p.label] ?? 0}
+                  disabled={p.remaining <= 0}
+                  onChange={(e) => {
+                    const v = Math.max(0, Math.min(p.remaining, parseInt(e.target.value) || 0));
+                    setPoolDice((prev) => ({ ...prev, [p.label]: v }));
+                  }}
+                />
+                <Typography variant="body2" title={p.note}>
+                  {p.label} <span style={{ color: '#777' }}>({p.remaining} of {p.value} left)</span>
+                </Typography>
+              </Box>
+            ))}
+            {karma && (
+              <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, mb: 1 }}>
+                <TextField
+                  type="number" size="small" sx={{ width: 80 }}
+                  inputProps={{ min: 0, max: maxKarmaDice, 'aria-label': 'Karma dice' }}
+                  value={karmaDice}
+                  disabled={maxKarmaDice <= 0}
+                  onChange={(e) => setKarmaDice(Math.max(0, Math.min(maxKarmaDice, parseInt(e.target.value) || 0)))}
+                />
+                <Typography variant="body2" title="Buying extra dice costs 1, then 2 more, then 3 more…; at most as many as your skill or Attribute dice (SR3 p. 246).">
+                  Karma dice <span style={{ color: '#777' }}>(costs {karmaCost} of {karma.remaining} Karma Pool)</span>
+                </Typography>
+              </Box>
+            )}
+          </Box>
+        )}
       </DialogContent>
       <DialogActions>
         <Button onClick={onClose}>Cancel</Button>
@@ -63,7 +125,7 @@ export default function RollDialog({ open, label, defaultPool, defaultTN = 4, on
           startIcon={<CasinoIcon />}
           onClick={handleRoll}
         >
-          Roll {pool}d6
+          Roll {total}d6
         </Button>
       </DialogActions>
     </Dialog>

@@ -1143,6 +1143,7 @@ export default function BasicTabs() {
             currentCharacter={Character}
             onChangeGear={(gear) => setCharacter({ ...Character, gear: gear })}
             onChangeDrugState={(drugState) => setCharacter({ ...Character, drugState })}
+            onBurnKarma={(count) => setCharacter((prev) => ({ ...prev, karmaPoolBurned: (prev.karmaPoolBurned ?? 0) + count }))}
             onChangeDeck={(decks) =>
               setCharacter({ ...Character, decks: decks })
             }

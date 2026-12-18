@@ -8,6 +8,7 @@ import { getEdgeAttributeBonuses } from '../utils/edgeAttributes';
 import { calcBioIndex } from '../utils/essence';
 import RunnerInfo from './Sheet/RunnerInfo';
 import DicePools from './Sheet/DicePools';
+import InitiativeBlock from './Sheet/InitiativeBlock';
 import SkillsBlock from './Sheet/SkillsBlock';
 import CyberwareTable from './Sheet/CyberwareTable';
 import BiowareTable from './Sheet/BiowareTable';
@@ -119,11 +120,13 @@ function SheetDisplay(props) {
             drugBonuses={drugs.bonuses}
             edition={props.Edition}
           />
+          {props.Edition === 'SR3' && <InitiativeBlock character={char} drugBonuses={drugs.bonuses} />}
           <DicePools
             character={char}
             edition={props.Edition}
             magicalChoice={props.magicalChoice}
             drugBonuses={drugs.bonuses}
+            onBurnKarma={props.onBurnKarma}
           />
           <GearTable gear={char.gear} />
           <LifestylesTable gear={char.gear} />
