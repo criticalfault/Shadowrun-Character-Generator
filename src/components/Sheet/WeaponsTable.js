@@ -13,7 +13,7 @@ const getRangesFromName = (name) => {
   return { short: 'N/A', medium: 'N/A', long: 'N/A', extreme: 'N/A' };
 };
 
-const WeaponsTable = ({ gear, onChangeGear }) => {
+const WeaponsTable = ({ gear, onChangeGear, edition = 'SR3' }) => {
   if (!gear || gear.length === 0) return null;
   // Keep each weapon's place in the gear list so the loaded ammo can be saved on it
   const weapons = gear.map((item, gearIndex) => ({ item, gearIndex })).filter(({ item }) => item.Damage);
@@ -49,7 +49,8 @@ const WeaponsTable = ({ gear, onChangeGear }) => {
                 const range    = getRangesFromName(item.Name);
                 const modified = applyWeaponMods(item, item.weaponMods ?? []);
                 const hasMods  = (item.weaponMods ?? []).length > 0;
-                const swappable = canSwapAmmo(item);
+                // Ammo swapping uses SR3 / Cannon Companion rules; SR2 gets its own pass later
+                const swappable = edition === 'SR3' && canSwapAmmo(item);
                 const loaded   = swappable ? (item.loadedAmmo ?? 'Regular') : 'Regular';
                 const withAmmo = ammoDamage(item, loaded, modified.damage);
                 return (

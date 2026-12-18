@@ -16,3 +16,8 @@ test('drug changes show on the attribute and flow into Reaction', () => {
   expect(row('Quickness').textContent).toMatch(/7\s*\(\+2 drug\)/);
   expect(row('Reaction').textContent).toMatch(/5\s*\(\+1 drug\)/);
 });
+
+test('SR2 keeps its old Reaction display until the SR2 pass', () => {
+  render(<AttributesBlock attributes={attrs()} edition="SR2" />);
+  expect(row('Reaction').textContent).toContain('5.5');
+});

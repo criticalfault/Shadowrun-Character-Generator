@@ -21,3 +21,8 @@ test('picking an ammo changes the Damage Code, shows the note and saves it on th
   expect(screen.getByText('9S(f)')).toBeTruthy();
   expect(screen.getByText(/against unarmored targets/)).toBeTruthy();
 });
+
+test('no ammo picker for SR2 characters yet', () => {
+  render(<WeaponsTable gear={gear} onChangeGear={() => {}} edition="SR2" />);
+  expect(screen.queryByLabelText('Ammo loaded in Ares Predator (HPist)')).toBeNull();
+});

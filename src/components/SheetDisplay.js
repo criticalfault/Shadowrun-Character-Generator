@@ -117,6 +117,7 @@ function SheetDisplay(props) {
             bioIndex={calcBioIndex(char.bioware)}
             Cyberware={char.cyberware}
             drugBonuses={drugs.bonuses}
+            edition={props.Edition}
           />
           <DicePools
             character={char}
@@ -147,7 +148,7 @@ function SheetDisplay(props) {
       <ContactsTable contacts={char.contacts} />
 
       {/* ── Weapons — full width ──────────────────────────────────────── */}
-      <WeaponsTable gear={char.gear} onChangeGear={props.onChangeGear} />
+      <WeaponsTable gear={char.gear} onChangeGear={props.onChangeGear} edition={props.Edition} />
       {props.Edition === 'SR3' && (
         <DrugsBlock gear={char.gear} drugState={char.drugState} race={char.race} onChangeDrugState={props.onChangeDrugState} />
       )}

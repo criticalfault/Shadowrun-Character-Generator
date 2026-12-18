@@ -76,9 +76,9 @@ describe('SR3 Gear.json data checks (gear audit 2026-12-18)', () => {
   test('the broken Vehicles category is gone (vehicles live on the Vehicles tab)', () => {
     expect(data.Vehicles).toBeUndefined();
   });
-  test('camo suit and jacket are not swapped (SR3 p. 284)', () => {
-    expect(find('Clothing and Armor', 'Camo Full Suit (Urban)')).toMatchObject({ Ballistic: '3', Impact: '1', Cost: '800' });
-    expect(find('Clothing and Armor', 'Camo Jacket (Urban)')).toMatchObject({ Ballistic: '5', Impact: '3', Cost: '1200' });
+  test('camo suit and jacket follow the SR3 errata (p. 284: the printed rows were swapped)', () => {
+    expect(find('Clothing and Armor', 'Camo Full Suit (Urban)')).toMatchObject({ Ballistic: '5', Impact: '3', Cost: '1200' });
+    expect(find('Clothing and Armor', 'Camo Jacket (Urban)')).toMatchObject({ Ballistic: '3', Impact: '1', Cost: '800' });
   });
   test('knowsofts cost Mp x 150 and optical chips Mp x .5 (SR3 p. 294)', () => {
     data.Chips.entries.filter((e) => /^knowsoft/i.test(e.Name) && /^sr3/.test(e.BookPage))
@@ -129,4 +129,14 @@ describe('gear audit pass 2 data checks', () => {
   test('Hi-C plastic rounds cite the Cannon Companion', () => {
     all('Ammunition').filter((e) => e.Name.includes('(Hi-C')).forEach((e) => expect(e.BookPage).toBe('cc.38'));
   });
+});
+
+test('errata and rulings applied (2026-12-18)', () => {
+  const g = require('../data/SR3/Gear.json');
+  const b = require('../data/SR3/Bioware.json');
+  expect(g['Melee weapons'].entries.find((e) => e.Name === 'Shock Glove(UNA)').Damage).toBe('(STR-1)M Stun + 7S Stun');
+  expect(g['Bow and crossbow'].entries.find((e) => e.Name.startsWith('Heavy Crossbow') && e.BookPage === 'sr3.276').Damage).toBe('6S');
+  expect(g.Toxins.entries.find((e) => e.Name === 'Neuro-stun VIII')).toMatchObject({ Cost: '20', Availability: '4/24hrs' });
+  Object.values(b).flat().filter((e) => e.Name.startsWith('Pathogenic Def.') && e.BookPage.startsWith('mm'))
+    .forEach((e) => expect(e.Cost).toBe('24000'));
 });

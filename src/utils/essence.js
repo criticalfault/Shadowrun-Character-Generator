@@ -50,5 +50,21 @@ export const isAwakened = (magicalChoice) =>
 export const calcBioIndex = (bioware = []) =>
   Number((bioware ?? []).reduce((sum, bio) => sum + (parseFloat(bio?.BioIndex) || 0), 0).toFixed(2));
 
-export const effectiveMagic = (magic, bioIndex = 0) =>
-  Math.max(0, Math.floor(Number(((parseFloat(magic) || 0) - (parseFloat(bioIndex) || 0)).toFixed(2))));
+// Magic lost to bioware. SR3 (M&M p. 78 as corrected by the M&M errata): Magic is reduced by Bio Index ÷ 2,
+// combined with Essence loss before rounding down, so the loss is floor(Essence) − floor(Essence − Bio Index ÷ 2).
+// Example from the errata: Essence 5.8, Bio Index 1 → Magic 5; Bio Index 2 → Magic 4.
+// Without an Essence value, it falls back to Bio Index ÷ 2, rounded down.
+export const bioMagicLoss = (bioIndex = 0, essence) => {
+  const half = (parseFloat(bioIndex) || 0) / 2;
+  if (!half) return 0;
+  const e = parseFloat(essence);
+  if (!Number.isFinite(e)) return Math.floor(half);
+  return Math.max(0, Math.floor(e) - Math.floor(Number((e - half).toFixed(2))));
+};
+
+// Magic Rating in play after bioware. SR2 keeps the old rule (Magic − Bio Index) until the SR2 pass.
+export const effectiveMagic = (magic, bioIndex = 0, { essence, edition = 'SR3' } = {}) => {
+  const m = parseFloat(magic) || 0;
+  if (edition !== 'SR3') return Math.max(0, Math.floor(Number((m - (parseFloat(bioIndex) || 0)).toFixed(2))));
+  return Math.max(0, Math.floor(m) - bioMagicLoss(bioIndex, essence));
+};

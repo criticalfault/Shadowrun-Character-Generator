@@ -71,11 +71,16 @@ describe('bioware impediment', () => {
   });
 
   test('effective Magic is Magic minus Bio Index, rounded down, never below 0', () => {
+    // SR3 with the M&M errata: Bio Index ÷ 2, combined with Essence before rounding
     expect(effectiveMagic(6, 0)).toBe(6);
-    expect(effectiveMagic(6, 1.3)).toBe(4);
-    expect(effectiveMagic(6, 1)).toBe(5);
-    expect(effectiveMagic(5, 0.2)).toBe(4);
-    expect(effectiveMagic(2, 3.5)).toBe(0);
+    expect(effectiveMagic(5, 1, { essence: 5.8 })).toBe(5);   // errata example
+    expect(effectiveMagic(5, 2, { essence: 5.8 })).toBe(4);   // errata example
+    expect(effectiveMagic(6, 1.3, { essence: 6 })).toBe(5);
+    expect(effectiveMagic(6, 1)).toBe(6);                     // no Essence given: floor(1 ÷ 2) = 0
+    expect(effectiveMagic(2, 6, { essence: 2 })).toBe(0);
+    // SR2 keeps the old rule
+    expect(effectiveMagic(6, 1.3, { edition: 'SR2' })).toBe(4);
+    expect(effectiveMagic(2, 3.5, { edition: 'SR2' })).toBe(0);
   });
 
   test('Attributes tab keeps Magic but shows the bioware-reduced total', () => {
@@ -89,13 +94,14 @@ describe('bioware impediment', () => {
     }));
     const row = [...container.querySelectorAll('tbody tr')].find((tr) => tr.cells[0].textContent === 'Magic');
     expect(row.cells[1].textContent).toBe('6');
-    expect(row.cells[row.cells.length - 1].textContent).toBe('4Bioware: Bio Index 1.3');
+    // M&M errata: Bio Index ÷ 2 combined with Essence 6 → 6 − 0.65 = 5.35 → 5
+    expect(row.cells[row.cells.length - 1].textContent).toBe('5Bioware: Bio Index 1.3');
   });
 
   test('sheet Attributes block shows effective Magic as the total', () => {
     const attributes = { Body: 3, Quickness: 3, Strength: 3, Charisma: 3, Intelligence: 3, Willpower: 3, Magic: 6 };
     const { container } = render(React.createElement(AttributesBlock, { attributes, bioIndex: 1.3 }));
     const row = [...container.querySelectorAll('tbody tr')].find((tr) => tr.cells[0].textContent === 'Magic');
-    expect([...row.cells].map((c) => c.textContent)).toEqual(['Magic', '6', '4']);
+    expect([...row.cells].map((c) => c.textContent)).toEqual(['Magic', '6', '5']);
   });
 });

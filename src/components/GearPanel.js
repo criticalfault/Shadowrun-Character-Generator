@@ -103,7 +103,7 @@ export default function GearPanel(props) {
     // Items already on the character from a book that is now turned off stay, with a tag.
     const offBookTag = (gear) => {
       const code = bookCodeOf(gear);
-      return code && !(props.BooksFilter ?? []).includes(code)
+      return props.Edition === 'SR3' && code && !(props.BooksFilter ?? []).includes(code)
         ? <Chip size="small" variant="outlined" label="book turned off" sx={{ ml: 1 }} title={`${code} isn't turned on for this character`} />
         : null;
     };
@@ -166,6 +166,8 @@ export default function GearPanel(props) {
     </Box>
     <br></br>
 
+    {props.Edition === 'SR3' ? (
+      <>
     <GearCatalog
       GearData={GearData}
       Edition={props.Edition}
@@ -175,6 +177,121 @@ export default function GearPanel(props) {
       onAdd={handleCatalogAdd}
       onBuyAmmo={(item) => setBuyAmmoTarget(item)}
     />
+      </>
+    ) : (
+      <>
+    <TextField
+      label="Search all gear"
+      placeholder="Type to search across all categories..."
+      value={globalSearch}
+      onChange={(e) => { setGlobalSearch(e.target.value); setNewGear(null); setNewGearIndex(0); }}
+      size="small"
+      style={{ width: '400px', marginBottom: '12px' }}
+    />
+
+    {globalSearch.length >= 2 ? (
+      <SearchableSelect
+        items={flatGearList}
+        value={NewGearIndex}
+        onChange={handleGearChange}
+        label="All Gear"
+        filterText={globalSearch}
+        getLabel={(item) => `${item.Name} (${item._category})`}
+        renderItem={(item, originalIndex) => {
+          const bookCode = item.BookPage?.split('.')[0];
+          if (wrongEdition(bookCode, props.Edition)) return null;
+          const suppressedByVr2 = deckCategories.includes(item._category) && vr2Active && bookCode === 'sr2';
+          const allowed = !suppressedByVr2 && (!item.BookPage || props.BooksFilter.includes(bookCode));
+          return (
+            <FilteredMenuItem allowed={allowed} bookCode={bookCode} key={originalIndex} value={originalIndex}>
+              {item.Name} <span style={{ opacity: 0.55, fontSize: '0.8em' }}>({item._category})</span>
+            </FilteredMenuItem>
+          );
+        }}
+        style={{ minWidth: 650 }}
+      />
+    ) : (
+      <>
+        <Box sx={{ width: '250px' }}>
+          <FormControl style={{ width: '200px' }}>
+            <InputLabel id="gear-label" shrink>Gear Categories</InputLabel>
+            <NativeSelect
+              id="gear-dropdown"
+              value={SelectedGearCategory}
+              onChange={handleGearCategoryChange}>
+              {GearCategories.map(catName => (
+                <option key={catName} value={catName}>{catName}</option>
+              ))}
+            </NativeSelect>
+          </FormControl>
+        </Box><br />
+        {SelectedGearCategory && (
+          <SearchableSelect
+            items={getSortedEntries()}
+            value={NewGearIndex}
+            onChange={handleGearChange}
+            label={SelectedGearCategory}
+            renderItem={renderGearItem}
+            style={{ minWidth: 650 }}
+          />
+        )}
+      </>
+    )}
+    {NewGear && (
+        <>
+            <TextField style={{'width':'100px', 'marginRight':'20px'}}
+            id="power-cost-input"
+            disabled={true}
+            label="Cost"
+            type="number"
+            value={NewGearCost}
+            />
+            <TextField style={{'width':'100px', 'marginRight':'20px'}}
+            id="power-cost-input"
+            label="Amount"
+            type="number"
+            value={NewGearAmount}
+            onChange={(event) => setNewGearAmount(event.target.value)}
+            />
+            {needsDescription(NewGear.Name) && (
+              <TextField style={{'width':'260px', 'marginRight':'20px'}}
+              id="gear-custom-desc-input"
+              label="Description (required)"
+              placeholder="e.g. Shotguns"
+              helperText="Added after the name, e.g. the skill this soft covers"
+              autoFocus
+              value={NewGearCustomDesc}
+              onChange={(event) => setNewGearCustomDesc(event.target.value)}
+              onKeyDown={(event) => { if (event.key === 'Enter') handleAddGear(); }}
+              />
+            )}
+            <Button variant="contained" color="primary" onClick={handleAddGear}
+              disabled={needsDescription(NewGear.Name) && !NewGearCustomDesc.trim()}>
+            Add Gear
+            </Button>
+            <div>Notes:{NewGearDesc}</div>
+            {NewGear.Ammunition !== undefined && (
+              <Box sx={{ mt: 1, p: 1, border: '1px solid #444', borderRadius: 1, maxWidth: 500, fontSize: '0.85em' }}>
+                <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 0.5 }}>
+                  <strong>Weapon Info</strong>
+                  <Button size="small" variant="outlined" onClick={() => setBuyAmmoTarget(NewGear)}>
+                    Buy Ammo
+                  </Button>
+                </Box>
+                <Box sx={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2px 16px' }}>
+                  {NewGear.Concealability && <span>Conceal: {NewGear.Concealability}</span>}
+                  {NewGear.Mode && <span>Mode: {NewGear.Mode}</span>}
+                  {NewGear.Damage && <span>Damage: {NewGear.Damage}</span>}
+                  <span>Ammunition: <strong>{NewGear.Ammunition}</strong></span>
+                  {NewGear.Accessories && NewGear.Accessories !== 'None' && <span>Accessories: {NewGear.Accessories}</span>}
+                  {NewGear.BookPage && <span>Source: {NewGear.BookPage}</span>}
+                </Box>
+              </Box>
+            )}
+        </>
+    )}
+      </>
+    )}
 
     {ssgEnabled && (
       <div style={{ margin: '12px 0' }}>

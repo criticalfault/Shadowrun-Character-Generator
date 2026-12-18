@@ -970,7 +970,8 @@ export default function BasicTabs() {
             magicRating={effectiveMagic(
               (parseInt(Character.attributes?.Magic) || 0) +
               (parseInt(Character.magicalAttributeBonuses?.Magic) || 0),
-              calcBioIndex(Character.bioware)
+              calcBioIndex(Character.bioware),
+              { essence: calcEssence(Character.cyberware), edition: Edition }
             )}
             onSpendKarma={(karma) => {
               let karmaSpentToSave = (Character.karmaSpent += karma);
@@ -1092,7 +1093,8 @@ export default function BasicTabs() {
             magicRating={effectiveMagic(
               (parseInt(Character.attributes?.Magic) || 0) +
               (parseInt(Character.magicalAttributeBonuses?.Magic) || 0),
-              calcBioIndex(Character.bioware)
+              calcBioIndex(Character.bioware),
+              { essence: calcEssence(Character.cyberware), edition: Edition }
             )}
             allowedBooks={Character.allowedBooks}
             Edition={Edition}

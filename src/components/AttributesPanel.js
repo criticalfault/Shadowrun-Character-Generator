@@ -634,7 +634,7 @@ export default function AttributesPanel(props) {
     const Magic = parseInt(props.currentCharacter.attributes?.Magic) || 0;
     // Bioware lowers the Magic Rating used in play (not Magic itself)
     const bioIndex = calcBioIndex(props.currentCharacter.bioware);
-    const EffectiveMagic = effectiveMagic(Magic, bioIndex);
+    const EffectiveMagic = effectiveMagic(Magic, bioIndex, { essence: Essence, edition: props.Edition });
 
     const displayChargenPointsLeft = () => {
 
