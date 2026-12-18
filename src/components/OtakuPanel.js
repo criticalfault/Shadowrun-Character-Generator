@@ -20,6 +20,7 @@ import Modal from "@mui/material/Modal";
 import Checkbox from "@mui/material/Checkbox";
 import FormControlLabel from "@mui/material/FormControlLabel";
 import TextField from "@mui/material/TextField";
+import { COMPLEX_FORM_KARMA } from '../utils/karma';
 
 const modalStyle = {
   position: "absolute",
@@ -163,6 +164,16 @@ export default function OtakuPanel(props) {
   }
 
   const handleCloseModal = () => setOpenModal(false);
+  // After creation each new complex form, or new version of one, costs 1 Good Karma (Matrix p. 139).
+  const finalized = props.currentCharacter?.step === 'finalized';
+  const karmaLeft = (props.currentCharacter?.karma ?? 0) - (props.currentCharacter?.karmaSpent ?? 0);
+  const chargeComplexForm = (note) => {
+    if (!finalized) return true;
+    if (karmaLeft < COMPLEX_FORM_KARMA) return false;
+    props.onSpendKarma?.(COMPLEX_FORM_KARMA);
+    props.onChangeLog?.([...(props.Log ?? []), { Type: 'ComplexForm', Date: Date.now(), Amount: -COMPLEX_FORM_KARMA, Notes: `${note} for ${COMPLEX_FORM_KARMA} Karma.` }]);
+    return true;
+  };
   const addComplexForm = () => {
     const ComplexForm = {
       Name: NewComplexForm.Name,
@@ -171,6 +182,7 @@ export default function OtakuPanel(props) {
       Size: NewComplexForm.Multiplyer,
     };
     setOpenModal(false);
+    if (!chargeComplexForm(`Created complex form ${ComplexForm.Name} (Rating 1)`)) return;
     props.onChangeComplexForm([...props.complexForms, ComplexForm]);
   };
 
@@ -188,6 +200,9 @@ export default function OtakuPanel(props) {
 
   const handleCFRatingChange = (event, index) => {
     const newRating = parseInt(event.target.value);
+    const old = props.complexForms[index];
+    if (finalized && old && newRating > old.Rating
+        && !chargeComplexForm(`New version of complex form ${old.Name} at Rating ${newRating}`)) return;
     const updated = props.complexForms.map((cf, i) => {
       if (i !== index) return cf;
       return { ...cf, Rating: newRating, Size: newRating * newRating * cf.Multiplyer };
@@ -581,7 +596,7 @@ export default function OtakuPanel(props) {
                       </TableCell>
                       <TableCell>{cForm.Multiplyer}</TableCell>
                       <TableCell>{cForm.Size}</TableCell>
-                      <TableCell>{cForm.Rating} Karma</TableCell>
+                      <TableCell>{finalized ? `${COMPLEX_FORM_KARMA} Karma` : 'Free (Mp budget)'}</TableCell>
                       <TableCell>
                         <button
                           edge="end"

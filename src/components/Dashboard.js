@@ -906,6 +906,8 @@ export default function BasicTabs() {
             complexForms={Character.complexForms}
             sprites={Character.sprites}
             onChangeComplexForm={handleComplexFormUpdate}
+            Log={Character.log ?? []}
+            onChangeLog={(log) => setCharacter((prev) => ({ ...prev, log }))}
             onChangeOtakuPath={onChangeOtakuPath}
             onChangeSprites={(sprites) => setCharacter({ ...Character, sprites })}
             submersionGrade={Character.submersionGrade}
