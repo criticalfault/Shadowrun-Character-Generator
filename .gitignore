@@ -162,5 +162,11 @@ add_r2_batch*.py
 em
 
 # Local-only docs and sourcebook PDFs (never commit)
+# docs/ holds every markdown except README.md: project notes, TODOs, AGENTS.md and audit reports
+docs/
+audits/
 AGENTS.md
+PROJECT_CONTEXT.md
+TODOS.md
+MATRIX_TODOS.md
 source_books/
