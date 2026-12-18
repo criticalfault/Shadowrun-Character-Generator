@@ -12,7 +12,8 @@ import AttributesPanel from "./AttributesPanel";
 import SR2SkillsPanel from "./SR2SkillsPanel";
 import SR3SkillsPanel from "./SR3SkillsPanel";
 import { gearLineCost } from "../utils/gear";
-import { knowledgeSkillPoints, languageSkillPoints, naturalAttribute } from "../utils/skills";
+import { knowledgeSkillPoints, languageSkillPoints, naturalAttribute, naturalReaction } from "../utils/skills";
+import { contactsTotalCost } from "../utils/contacts";
 import OtakuPanel from "./OtakuPanel";
 import MagicPanel from "./MagicPanel";
 import GearPanel from "./GearPanel";
@@ -368,26 +369,12 @@ export default function BasicTabs() {
       tempCashSpent += parseFloat(foci.Cost);
     });
 
+    if (Edition === "SR3") {
+      // Free contacts, Edges and earned contacts are worked out in utils/contacts.js (SR3 pp. 61-62).
+      tempCashSpent += contactsTotalCost(Character.contacts, Character.edges ?? []);
+    }
     Character.contacts.forEach(function (contact) {
-      if (Edition === "SR3") {
-        switch (contact.Level) {
-          case 1:
-            if (contact.Type === "free") {
-              tempCashSpent += 0;
-            } else {
-              tempCashSpent += 5000;
-            }
-            break;
-          case 2:
-            tempCashSpent += 10000;
-            break;
-          case 3:
-            tempCashSpent += 200000;
-            break;
-          default:
-            break;
-        }
-      } else if (Edition === "SR2") {
+      if (Edition === "SR2") {
         if (contact.Type !== "free") {
           switch (contact.Level) {
             case 1:
@@ -919,6 +906,8 @@ export default function BasicTabs() {
             complexForms={Character.complexForms}
             sprites={Character.sprites}
             onChangeComplexForm={handleComplexFormUpdate}
+            Log={Character.log ?? []}
+            onChangeLog={(log) => setCharacter((prev) => ({ ...prev, log }))}
             onChangeOtakuPath={onChangeOtakuPath}
             onChangeSprites={(sprites) => setCharacter({ ...Character, sprites })}
             submersionGrade={Character.submersionGrade}
@@ -1037,8 +1026,11 @@ export default function BasicTabs() {
             }
             Edition={Edition}
             BooksFilter={Character.allowedBooks}
-            intelligence={parseInt(Character.attributes?.Intelligence) || 0}
-            reaction={parseInt(Character.attributes?.Reaction) || 0}
+            // SR3: natural ratings incl. racial modifiers; physical Reaction boosts don't count in the Matrix (SR3 p. 223)
+            intelligence={Edition === 'SR3' ? naturalAttribute(Character, 'Intelligence') : (parseInt(Character.attributes?.Intelligence) || 0)}
+            reaction={Edition === 'SR3' ? naturalReaction(Character) : (parseInt(Character.attributes?.Reaction) || 0)}
+            step={Character.step}
+            EnforceAvailability={Character.enforceAvailability !== false}
           />
         </CustomTabPanel>
         <CustomTabPanel value={value} index={9}>
@@ -1058,6 +1050,8 @@ export default function BasicTabs() {
             rcd={Character.rcd}
             onChangeRCD={(rcd) => setCharacter({ ...Character, rcd })}
             BooksFilter={Character.allowedBooks}
+            step={Character.step}
+            EnforceAvailability={Character.enforceAvailability !== false}
           />
         </CustomTabPanel>
         <CustomTabPanel value={value} index={10}>
@@ -1065,6 +1059,16 @@ export default function BasicTabs() {
             onChangeCash={(cash) => setCharacter({ ...Character, cash: cash })}
             updateContacts={handleContactsUpdate}
             Contacts={Character.contacts}
+            Edition={Edition}
+            step={Character.step}
+            edges={Character.edges ?? []}
+            flaws={Character.flaws ?? []}
+            skills={Character.skills ?? []}
+            karma={Character.karma ?? 0}
+            karmaSpent={Character.karmaSpent ?? 0}
+            onSpendKarma={(karma) => setCharacter((prev) => ({ ...prev, karmaSpent: (prev.karmaSpent ?? 0) + karma }))}
+            Log={Character.log ?? []}
+            onChangeLog={(log) => setCharacter((prev) => ({ ...prev, log }))}
           />
         </CustomTabPanel>
         <CustomTabPanel value={value} index={11}>

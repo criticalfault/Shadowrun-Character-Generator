@@ -7,6 +7,11 @@ import {
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import SearchableSelect from './SearchableSelect';
 import { edgeAttributeBonus, exceptionalAttributeBonus } from '../utils/edgeAttributes';
+import {
+  sr3SkillCost, sr3SpecializationCost, maxSpecializationRating, SR3_NEW_SKILL_COST,
+  skillLinkedAttribute, SR3_RAISEABLE_ATTRIBUTES, sr3AttributeStep, attributeMaximum, POWER_POINT_KARMA,
+} from '../utils/karma';
+import { spellPointCost, canLimitCost } from '../utils/magic';
 
 // Pre-import skill and spell lists for both editions
 const allSkillsData   = import.meta.glob('../data/*/Skills.json',       { eager: true });
@@ -18,20 +23,14 @@ const ATTR_ACRONYM = {
   WIL: 'Willpower', INT: 'Intelligence', CHA: 'Charisma', RCT: 'Reaction',
 };
 
-// SR3 Skill Improvement Cost Table (multiplier × new rating, round up)
-// Base Skill:         ≤ attr → 1.5 / 1   |  ≤ 2×attr → 2 / 1.5   |  > 2×attr → 2.5 / 2
-// Specializations:   ≤ attr → 0.5 / 0.5  |  ≤ 2×attr → 1 / 1      |  > 2×attr → 1.5 / 1.5
-const sr3SkillMultiplier = (newRating, attrRating, isActive) => {
-  if (newRating <= attrRating)       return isActive ? 1.5 : 1;
-  if (newRating <= attrRating * 2)   return isActive ? 2   : 1.5;
-  return isActive ? 2.5 : 2;
-};
+// SR3 costs live in utils/karma.js (Skill Improvement Cost Table, SR3 p. 245).
 
 const skillKarmaCost = (currentRating, type, edition, attrRating) => {
   const newRating = currentRating + 1;
   const isActive = type === 'Active';
-  if (edition === 'SR3' && attrRating) {
-    return Math.ceil(newRating * sr3SkillMultiplier(newRating, attrRating, isActive));
+  if (edition === 'SR3') {
+    // SR3 p. 245: multiplier x new rating, fractions rounded down.
+    return sr3SkillCost(newRating, attrRating, isActive);
   }
   // SR2: flat 1.5 × new rating for active, 0.5 for knowledge/language (TODO: confirm from SR2 book)
   return Math.ceil(newRating * (isActive ? 1.5 : 0.5));
@@ -104,6 +103,9 @@ export default function KarmaSkillAdvancement({
   const [newSpellIndex, setNewSpellIndex] = useState(0);
   const [newSpellData, setNewSpellData]   = useState(null);
   const [spellForce, setSpellForce]       = useState(1);
+  const [spellFetish, setSpellFetish]     = useState(false);
+  const [spellExclusive, setSpellExclusive] = useState(false);
+  const [spellLimitOn, setSpellLimitOn]   = useState('drain');
   const [customType, setCustomType]       = useState('Quickening');
   const [customNote, setCustomNote]       = useState('');
   const [customAmount, setCustomAmount]   = useState(1);
@@ -136,13 +138,25 @@ export default function KarmaSkillAdvancement({
            edgeAttributeBonus({ edges }, name);
   };
 
+  // Linked natural Attribute; Knowledge/Language skills use Intelligence (SR3 p. 59).
+  const skillAttr = (skill) => getAttrRating(Edition === 'SR3' ? skillLinkedAttribute(skill) : skill.attribute);
+  // SR3 specializations have their own cost column and can't pass 2 x the base skill (SR3 p. 245).
+  const specCost = (skill, conc) => Edition === 'SR3'
+    ? sr3SpecializationCost(conc.rating + 1, skillAttr(skill))
+    : concentrationKarmaCost(conc.rating);
+  const specAtCap = (skill, conc) => Edition === 'SR3' && conc.rating + 1 > maxSpecializationRating(skill.rating);
+
+  // SR3 attributes (p. 244): cost from the natural rating (base + racial + Bonus Attribute Point).
+  const racialLimitOf = (attr) => 6 + (parseInt(raceBonuses?.[attr]) || 0) + exceptionalAttributeBonus({ edges }, attr);
+  const naturalOf = (attr) => (parseInt(characterAttributes?.[attr]) || 0) + (parseInt(raceBonuses?.[attr]) || 0) + edgeAttributeBonus({ edges }, attr);
+
   const existingSkillNames = new Set(skills.map((s) => s.name));
   const availableNewSkills = flatSkillList.filter(
     (s) => s && s.name && !existingSkillNames.has(s.name)
   );
 
-  // New skill costs 2 karma (ceil(1 × 1.5) = 2)
-  const newSkillCost = 2;
+  // SR3 p. 245: a new skill costs 1 Good Karma, whatever its type. SR2 keeps its old cost.
+  const newSkillCost = Edition === 'SR3' ? SR3_NEW_SKILL_COST : 2;
 
   // ── Spell data ──────────────────────────────────────────────────────
   const rawSpells = allSpellsData[`../data/${Edition}/Spells.json`]?.default ?? [];
@@ -150,7 +164,13 @@ export default function KarmaSkillAdvancement({
   const availableNewSpells = rawSpells.filter(
     (s) => s && s.Name && !existingSpellNames.has(s.Name.trim())
   );
-  const spellCost = spellKarmaCost(spellForce, Edition);
+  // SR3 p. 179: Good Karma equal to the Force; a fetish (-1) or exclusive (-2) limit can lower the
+  // Karma cost instead of the Drain Force (p. 180).
+  const sr3SpellDraft = { Rating: spellForce, Fetish: spellFetish, Exclusive: spellExclusive, LimitOn: spellLimitOn };
+  const limitCostAllowed = canLimitCost(spellForce, sr3SpellDraft);
+  const spellCost = Edition === 'SR3'
+    ? spellPointCost({ ...sr3SpellDraft, LimitOn: limitCostAllowed ? spellLimitOn : 'drain' })
+    : spellKarmaCost(spellForce, Edition);
 
   // ── Skill advancement confirm ────────────────────────────────────────
   const openConfirm = (skillIndex, concentrationIndex = null) => {
@@ -158,9 +178,9 @@ export default function KarmaSkillAdvancement({
     if (!skill) return;
     if (concentrationIndex !== null) {
       const conc = skill.selectedConcentrations[concentrationIndex];
-      setConfirm({ skillIndex, concentrationIndex, label: `${skill.name} / ${conc.name}`, currentRating: conc.rating, cost: concentrationKarmaCost(conc.rating) });
+      setConfirm({ skillIndex, concentrationIndex, label: `${skill.name} / ${conc.name}`, currentRating: conc.rating, cost: specCost(skill, conc) });
     } else {
-      setConfirm({ skillIndex, concentrationIndex: null, label: skill.name, currentRating: skill.rating, cost: skillKarmaCost(skill.rating, skill.type, Edition, getAttrRating(skill.attribute)) });
+      setConfirm({ skillIndex, concentrationIndex: null, label: skill.name, currentRating: skill.rating, cost: skillKarmaCost(skill.rating, skill.type, Edition, skillAttr(skill)) });
     }
   };
 
@@ -183,11 +203,13 @@ export default function KarmaSkillAdvancement({
   // ── Attribute advancement ────────────────────────────────────────────
   const openAttrConfirm = (attr) => {
     const current = parseInt(characterAttributes?.[attr]) || 0;
-    const cost = attrKarmaCost(current);
+    const sr3Step = Edition === 'SR3' ? sr3AttributeStep(naturalOf(attr), racialLimitOf(attr)) : null;
+    if (Edition === 'SR3' && !sr3Step) return;
+    const cost = sr3Step ? sr3Step.cost : attrKarmaCost(current);
     const racialMax = 6 + (parseInt(raceBonuses?.[attr]) || 0) + exceptionalAttributeBonus({ edges }, attr);
     const cyberBonus = parseInt(cyberAttributeBonuses?.[attr]) || 0;
     const magicBonus = parseInt(magicalAttributeBonuses?.[attr]) || 0;
-    setAttrConfirm({ attr, current, cost, racialMax, cyberBonus, magicBonus });
+    setAttrConfirm({ attr, current, cost, racialMax, cyberBonus, magicBonus, natural: Edition === 'SR3' ? naturalOf(attr) : current, aboveLimit: !!sr3Step?.aboveLimit });
   };
 
   const doAdvanceAttr = () => {
@@ -196,7 +218,8 @@ export default function KarmaSkillAdvancement({
     const updated = { ...characterAttributes, [attr]: current + 1 };
     onUpdateAttributes?.(updated);
     onSpendKarma(cost);
-    onChangeLog([...Log, { Type: 'IncreaseAttribute', Date: Date.now(), Amount: -cost, Notes: `Raised ${attr} from ${current} to ${current + 1} for ${cost} Karma.` }]);
+    const from = attrConfirm.natural ?? current;
+    onChangeLog([...Log, { Type: 'IncreaseAttribute', Date: Date.now(), Amount: -cost, Notes: `Raised ${attr} from ${from} to ${from + 1} for ${cost} Karma.` }]);
     setAttrConfirm(null);
   };
 
@@ -222,7 +245,10 @@ export default function KarmaSkillAdvancement({
   // ── New spell ────────────────────────────────────────────────────────
   const doLearnSpell = () => {
     if (!newSpellData) return;
-    const spell = { ...newSpellData, Rating: magicRating ?? 1, Fetish: false, Exclusive: false };
+    const spell = Edition === 'SR3'
+      ? { ...newSpellData, Rating: spellForce, Fetish: spellFetish, Exclusive: spellExclusive,
+          LimitOn: (spellFetish || spellExclusive) && limitCostAllowed ? spellLimitOn : 'drain' }
+      : { ...newSpellData, Rating: magicRating ?? 1, Fetish: false, Exclusive: false };
     onChangeSpells([...(spells ?? []), spell]);
     onSpendKarma(spellCost);
     onChangeLog([...Log, { Type: 'LearnSpell', Date: Date.now(), Amount: -spellCost, Notes: `Learned spell: ${newSpellData.Name?.trim()} at Force ${spellForce} for ${spellCost} Karma.` }]);
@@ -312,14 +338,18 @@ export default function KarmaSkillAdvancement({
       <Divider sx={{ my: 2 }} />
       <Typography variant="h6" sx={{ mb: 1 }}>Raise Attributes</Typography>
       <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
-        Cost: ceil(new rating × 1.5) karma. Racial max = 6 + racial bonus (+1 with Exceptional Attribute). Cyberware bonuses are not counted toward the base rating.
+        {Edition === 'SR3'
+          ? 'Cost: 2 × the new natural rating up to the Racial Modified Limit, 3 × above it, up to the Attribute Maximum (limit × 1.5). Reaction, Essence and Magic can\'t be raised with Karma; Reaction rises with Quickness and Intelligence (SR3 p. 244).'
+          : 'Cost: ceil(new rating × 1.5) karma. Racial max = 6 + racial bonus (+1 with Exceptional Attribute). Cyberware bonuses are not counted toward the base rating.'}
       </Typography>
       <List dense disablePadding>
-        {RAISEABLE_ATTRS.map((attr) => {
-          const base = parseInt(characterAttributes?.[attr]) || 0;
-          const racialMax = 6 + (parseInt(raceBonuses?.[attr]) || 0) + exceptionalAttributeBonus({ edges }, attr);
-          const cost = attrKarmaCost(base);
-          const atCap = base >= racialMax;
+        {(Edition === 'SR3' ? SR3_RAISEABLE_ATTRIBUTES : RAISEABLE_ATTRS).map((attr) => {
+          const sr3 = Edition === 'SR3';
+          const base = sr3 ? naturalOf(attr) : parseInt(characterAttributes?.[attr]) || 0;
+          const racialMax = racialLimitOf(attr);
+          const step = sr3 ? sr3AttributeStep(base, racialMax) : null;
+          const cost = sr3 ? step?.cost ?? 0 : attrKarmaCost(base);
+          const atCap = sr3 ? !step : base >= racialMax;
           return (
             <ListItem key={attr} secondaryAction={
               <Button
@@ -333,7 +363,9 @@ export default function KarmaSkillAdvancement({
             }>
               <ListItemText
                 primary={attr}
-                secondary={`${base} / ${racialMax}`}
+                secondary={sr3
+                  ? `${base} (limit ${racialMax}, maximum ${attributeMaximum(racialMax)})${step?.aboveLimit ? ' — above the limit: 3 × rating' : ''}`
+                  : `${base} / ${racialMax}`}
               />
             </ListItem>
           );
@@ -353,7 +385,7 @@ export default function KarmaSkillAdvancement({
             <AccordionDetails sx={{ pt: 0 }}>
               <List dense disablePadding>
                 {group.map((skill) => {
-                  const cost = skillKarmaCost(skill.rating, skill.type, Edition, getAttrRating(skill.attribute));
+                  const cost = skillKarmaCost(skill.rating, skill.type, Edition, skillAttr(skill));
                   return (
                     <React.Fragment key={skill._index}>
                       <ListItem secondaryAction={
@@ -364,11 +396,13 @@ export default function KarmaSkillAdvancement({
                         <ListItemText primary={skill.name} secondary={`Rating ${skill.rating}`} />
                       </ListItem>
                       {skill.selectedConcentrations?.map((conc, ci) => {
-                        const cc = concentrationKarmaCost(conc.rating);
+                        const cc = specCost(skill, conc);
+                        const capped = specAtCap(skill, conc);
                         return (
                           <ListItem key={ci} sx={{ pl: 4 }} secondaryAction={
-                            <Button size="small" variant="outlined" disabled={karmaAvailable < cc} onClick={() => openConfirm(skill._index, ci)}>
-                              +1 ({cc} karma)
+                            <Button size="small" variant="outlined" disabled={capped || karmaAvailable < cc} onClick={() => openConfirm(skill._index, ci)}
+                              title={capped ? 'Raise the base skill first: a specialization can\'t pass 2 × the base skill (SR3 p. 245)' : undefined}>
+                              {capped ? 'Raise base skill first' : `+1 (${cc} karma)`}
                             </Button>
                           }>
                             <ListItemText primary={`↳ ${conc.name}`} secondary={`Rating ${conc.rating}`} primaryTypographyProps={{ fontSize: '0.85rem' }} />
@@ -404,7 +438,9 @@ export default function KarmaSkillAdvancement({
           <Divider sx={{ my: 2 }} />
           <Typography variant="h6" sx={{ mb: 1 }}>Learn New Spell</Typography>
           <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
-            Cost: Force karma (SR2 p.132 / SR3 confirmed)
+            {Edition === 'SR3'
+              ? 'Cost: Good Karma equal to the Force, less any limit applied to the cost (SR3 pp. 179–180).'
+              : 'Cost: Force karma (SR2 p.132)'}
           </Typography>
           <Button
             variant="outlined"
@@ -472,15 +508,39 @@ export default function KarmaSkillAdvancement({
             <input
               type="number"
               min={1}
-              max={magicRating ?? 12}
+              max={Edition === 'SR3' ? undefined : magicRating ?? 12}
               value={spellForce}
               onChange={(e) => setSpellForce(Math.max(1, parseInt(e.target.value) || 1))}
               style={{ width: 56, padding: '4px 6px' }}
+              aria-label="Spell Force"
             />
             <Typography variant="body2" color="text.secondary">
-              (max Magic {magicRating ?? '?'})
+              {Edition === 'SR3'
+                ? `Magic ${magicRating ?? '?'}; a higher Force is allowed, but Drain is Physical when Force exceeds Magic (SR3 p. 180)`
+                : `(max Magic ${magicRating ?? '?'})`}
             </Typography>
           </Box>
+          {Edition === 'SR3' && (
+            <Box sx={{ mb: 1, fontSize: '0.9rem' }}>
+              <label style={{ marginRight: 12 }}>
+                <input type="checkbox" checked={spellFetish} onChange={(e) => setSpellFetish(e.target.checked)} /> Fetish (−1)
+              </label>
+              <label style={{ marginRight: 12 }}>
+                <input type="checkbox" checked={spellExclusive} onChange={(e) => setSpellExclusive(e.target.checked)} /> Exclusive (−2)
+              </label>
+              {(spellFetish || spellExclusive) && (
+                <div style={{ marginTop: 4 }}>
+                  Limit lowers:{' '}
+                  <label style={{ marginRight: 8 }}>
+                    <input type="radio" name="limitOn" checked={spellLimitOn === 'drain'} onChange={() => setSpellLimitOn('drain')} /> Drain Force
+                  </label>
+                  <label>
+                    <input type="radio" name="limitOn" checked={spellLimitOn === 'cost'} disabled={!limitCostAllowed} onChange={() => setSpellLimitOn('cost')} /> Karma cost
+                  </label>
+                </div>
+              )}
+            </Box>
+          )}
           <Typography sx={{ mb: 2 }}>
             Cost: <strong>{spellCost} Karma</strong>
           </Typography>
@@ -497,19 +557,19 @@ export default function KarmaSkillAdvancement({
           <Divider sx={{ my: 2 }} />
           <Typography variant="h6" sx={{ mb: 0.5 }}>Adept Power Points</Typography>
           <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
-            Purchase additional Power Points at 20 karma each. (MitS)
+            Purchase additional Power Points at {POWER_POINT_KARMA} Good Karma each (SR3 p. 168).
           </Typography>
           <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
             <Typography>Purchased via karma: <strong>{purchasedPowerPoints ?? 0}</strong></Typography>
             <Button
               variant="outlined"
               size="small"
-              disabled={karmaAvailable < 20}
+              disabled={karmaAvailable < POWER_POINT_KARMA}
               onClick={() => {
                 const next = (purchasedPowerPoints ?? 0) + 1;
                 onChangePurchasedPowerPoints?.(next);
-                onSpendKarma?.(20);
-                onChangeLog?.([...(Log ?? []), { type: 'Power Point', cost: 20, note: `Purchased Power Point #${next}` }]);
+                onSpendKarma?.(POWER_POINT_KARMA);
+                onChangeLog?.([...(Log ?? []), { Type: 'PowerPoint', Date: Date.now(), Amount: -POWER_POINT_KARMA, Notes: `Purchased Power Point #${next} for ${POWER_POINT_KARMA} Karma.` }]);
               }}
             >
               Buy Power Point (20 karma)
@@ -590,7 +650,12 @@ export default function KarmaSkillAdvancement({
         <Box sx={modalSx}>
           {attrConfirm && <>
             <Typography variant="h6" sx={{ mb: 1 }}>Raise Attribute</Typography>
-            <Typography>Increase <strong>{attrConfirm.attr}</strong> from <strong>{attrConfirm.current}</strong> to <strong>{attrConfirm.current + 1}</strong>?</Typography>
+            <Typography>Increase <strong>{attrConfirm.attr}</strong> from <strong>{attrConfirm.natural}</strong> to <strong>{attrConfirm.natural + 1}</strong>?</Typography>
+            {attrConfirm.aboveLimit && (
+              <Typography variant="body2" color="warning.main" sx={{ mt: 0.5 }}>
+                This goes above the Racial Modified Limit, so it costs 3 × the new rating. The book advises this should be rare (SR3 p. 244).
+              </Typography>
+            )}
             {(attrConfirm.cyberBonus > 0 || attrConfirm.magicBonus > 0) && (
               <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
                 Note: cyber/magic bonuses (+{attrConfirm.cyberBonus + attrConfirm.magicBonus}) are on top of this base rating.

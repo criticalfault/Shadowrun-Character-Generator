@@ -15,6 +15,7 @@ import SearchableSelect from "./SearchableSelect";
 import ProgramCalculatorModal from "./ProgramCalculatorModal";
 import ProgrammingCalculator from "./ProgrammingCalculator";
 import "./DeckingPanel.css";
+import { matrixStats, programCost, maxProgramRating, deckAddProblems, isCyberterminal } from "../utils/decking";
 
 // Pre-import all edition data so Vite can bundle them (no runtime require)
 const allCyberdecks = import.meta.glob('../data/*/Cyberdeck.json', { eager: true });
@@ -46,6 +47,9 @@ function calcMatrixStats(deck, intelligence, reaction) {
 export default function DeckingPanel(props) {
   const intelligence = props.intelligence ?? 0;
   const reaction = props.reaction ?? 0;
+  const isSR3 = props.Edition === 'SR3';
+  const chargen = isSR3 && props.step !== 'finalized';
+  const [deckError, setDeckError] = useState('');
   const rawCyberdecks = allCyberdecks[`../data/${props.Edition}/Cyberdeck.json`]?.default;
   const rawPrograms = allPrograms[`../data/${props.Edition}/Programs.json`]?.default;
   const [NewCyberdeck, setNewCyberdeck] = useState();
@@ -140,20 +144,6 @@ export default function DeckingPanel(props) {
     setModalCurrentTarget(index);
   };
   const handleCloseModal = () => setOpenModal(false);
-  const ProgramCosts = {
-    1: 100,
-    2: 100,
-    3: 100,
-    4: 200,
-    5: 200,
-    6: 200,
-    7: 500,
-    8: 500,
-    9: 500,
-    10: 1000,
-    11: 1000,
-    12: 1000,
-  };
 
   const handleCyberdeckChange = (event) => {
     const TempCyberdeck = rawCyberdecks[event.target.value];
@@ -172,11 +162,7 @@ export default function DeckingPanel(props) {
     props.Decks.forEach(function (deck) {
       TotalNuyen += parseInt(deck["Cost"]);
       deck.ProgramsInStorage.forEach(function (program) {
-        TotalNuyen +=
-          program.Rating *
-          program.Rating *
-          program.Multiplyer *
-          ProgramCosts[program.Rating];
+        TotalNuyen += programCost(program);
       });
     });
     return TotalNuyen;
@@ -191,11 +177,18 @@ export default function DeckingPanel(props) {
 
   const handleAddCyberdeck = () => {
     if (NewCyberdeck) {
+      const problems = deckAddProblems(NewCyberdeck, {
+        edition: props.Edition, chargen, enforceAvailability: props.EnforceAvailability !== false,
+      });
+      if (problems.length) { setDeckError(problems.join(' ')); return; }
+      setDeckError('');
       const cyberdeckToAdd = { ...NewCyberdeck };
-      cyberdeckToAdd.Bod = 1;
-      cyberdeckToAdd.Evasion = 1;
-      cyberdeckToAdd.Sensors = 1;
-      cyberdeckToAdd.Masking = 1;
+      // Cyberterminals come with default Bod/Sensor ratings (Matrix p. 167).
+      const [defBod, defSensor] = String(NewCyberdeck['Default Bod/Sensor'] ?? '').split('/').map((v) => parseInt(v, 10));
+      cyberdeckToAdd.Bod = defBod || 1;
+      cyberdeckToAdd.Evasion = isCyberterminal(NewCyberdeck) ? 0 : 1;
+      cyberdeckToAdd.Sensors = defSensor || 1;
+      cyberdeckToAdd.Masking = isCyberterminal(NewCyberdeck) ? 0 : 1;
       cyberdeckToAdd.ProgramsInStorage = [];
       cyberdeckToAdd.ProgramsActive = [];
       setSelectedCyberdecks((prevCyberdecks) => [
@@ -259,7 +252,8 @@ export default function DeckingPanel(props) {
   };
 
   const handleProgramRatingChange = (event, deckIndex, programIndex) => {
-    const newRating = parseInt(event.target.value);
+    const max = isSR3 ? maxProgramRating(SelectedCyberdecks[deckIndex], { chargen }) : 12;
+    const newRating = Math.max(1, Math.min(max, parseInt(event.target.value) || 1));
     const programs = SelectedCyberdecks[deckIndex].ProgramsInStorage.map((p, i) =>
       i === programIndex
         ? { ...p, Rating: newRating, Size: newRating * newRating * p.Multiplyer }
@@ -299,10 +293,34 @@ export default function DeckingPanel(props) {
         <div>
           {SelectedCyberdecks.map((cyberdeck, index) => {
             const ms = calcMatrixStats(cyberdeck, intelligence, reaction);
+            const sr3 = isSR3 ? matrixStats(cyberdeck, { intelligence, reaction }) : null;
             return (
             <Box className="cyberdeckCard" key={index}>
               <h3>{cyberdeck.Name}</h3>
               {/* Matrix derived stats chips */}
+              {sr3 ? (
+              <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mb: 1.5 }}>
+                <Tooltip title={sr3.hot ? "(MPCP + Intelligence) ÷ 3, round down (SR3 p. 207). Needs a hot ASIST (Matrix p. 18)." : "Cyberterminals run a cold ASIST: no Hacking Pool (Matrix p. 18)."}>
+                  <Chip size="small" color="primary" label={`Hacking Pool: ${sr3.hackingPool}`} />
+                </Tooltip>
+                <Tooltip title={sr3.hot ? "Pure DNI: Intelligence + 2 (hot ASIST) + 2 per Response Increase; 1D6 + 1D6 + 1D6 per Response Increase (Matrix pp. 18, 20, 24)" : "Pure DNI uses Intelligence; a cold ASIST gives no speed bonus (Matrix p. 18)"}>
+                  <Chip size="small" label={`Matrix Initiative (pure DNI): ${sr3.dniReaction} + ${sr3.dniDice}D6`} />
+                </Tooltip>
+                <Tooltip title="Using manual controls: natural Reaction + 2 per Response Increase. Wired reflexes and magic don't count in the Matrix (SR3 p. 223).">
+                  <Chip size="small" variant="outlined" label={`Matrix Initiative (manual): ${sr3.manualReaction} + ${sr3.manualDice}D6`} />
+                </Tooltip>
+                {isCyberterminal(cyberdeck) && (
+                  <Tooltip title="Programs on a cyberterminal run at 1 lower rating (SR3 p. 208).">
+                    <Chip size="small" color="warning" label="Cyberterminal: programs run at −1" />
+                  </Tooltip>
+                )}
+                {sr3.ri > sr3.riCap && (
+                  <Tooltip title={`Response Increase can't exceed MPCP ÷ 4 (max 3) = ${sr3.riCap} (SR3 p. 207)`}>
+                    <Chip size="small" color="error" label={`RI ${sr3.ri} exceeds cap (max ${sr3.riCap})`} />
+                  </Tooltip>
+                )}
+              </Box>
+              ) : (
               <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mb: 1.5 }}>
                 <Tooltip title="(MPCP + INT) ÷ 3, round down (Matrix p.26)">
                   <Chip size="small" color="primary" label={`Hacking Pool: ${ms.hackingPool}`} />
@@ -322,6 +340,7 @@ export default function DeckingPanel(props) {
                   </Tooltip>
                 )}
               </Box>
+              )}
               <Grid container spacing={2}>
                 <Grid size={{ xs: 5}} className="cyberDeckTable">
                   <div>
@@ -489,7 +508,7 @@ export default function DeckingPanel(props) {
                                 data-index={index}
                                 value={program.Rating}
                                 min={1}
-                                max={12}
+                                max={isSR3 ? maxProgramRating(cyberdeck, { chargen }) : 12}
                                 onChange={(event) =>
                                   handleProgramRatingChange(
                                     event,
@@ -506,10 +525,7 @@ export default function DeckingPanel(props) {
                                 style: "currency",
                                 currency: "JPY",
                               }).format(
-                                program.Rating *
-                                  program.Rating *
-                                  program.Multiplyer *
-                                  ProgramCosts[program.Rating]
+                                programCost(program)
                               )}
                             </TableCell>
                             <TableCell>
@@ -569,6 +585,9 @@ export default function DeckingPanel(props) {
         >
           Add Cyberdeck
         </Button>
+        {deckError && (
+          <Box role="alert" sx={{ color: 'error.main', mt: 1, fontSize: 14 }}>{deckError}</Box>
+        )}
       </Box>
     );
   };

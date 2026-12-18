@@ -70,7 +70,7 @@
       },
       "restrictions": "Each stat category raised separately",
       "notes": null,
-      "bookPage": "r3.109",
+      "bookPage": "r3.125",
       "vehicleCostFactor": 0.05
     },
     {
@@ -96,7 +96,7 @@
       "statMods": {},
       "restrictions": "Ground vehicles only; electrical engines only",
       "notes": null,
-      "bookPage": "r3.109"
+      "bookPage": "r3.126"
     },
     {
       "id": "nitrous-oxide-injectors",
@@ -123,7 +123,7 @@
       },
       "restrictions": "Diesel/gasoline engines only",
       "notes": null,
-      "bookPage": "r3.109",
+      "bookPage": "r3.126",
       "ratings": [
         {
           "rating": 1,
@@ -200,7 +200,7 @@
       "statMods": {},
       "restrictions": "Electric engines only; not motorcycles",
       "notes": null,
-      "bookPage": "r3.110"
+      "bookPage": "r3.126"
     },
     {
       "id": "turbocharging",
@@ -229,7 +229,7 @@
       },
       "restrictions": "Non-electric aircraft cannot be turbocharged",
       "notes": null,
-      "bookPage": "r3.110",
+      "bookPage": "r3.126",
       "vehicleCostFactor": 0.1
     },
     {
@@ -255,7 +255,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": "Wrong-sized controls impose +3 TN to all driving tests",
-      "bookPage": "r3.112"
+      "bookPage": "r3.127"
     },
     {
       "id": "advanced-drone-pilot",
@@ -282,7 +282,7 @@
       },
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.112",
+      "bookPage": "r3.127",
       "ratings": [
         {
           "rating": 1,
@@ -296,42 +296,42 @@
         },
         {
           "rating": 2,
-          "cfDesign": 1,
-          "cfCustom": 2,
+          "cfDesign": 0,
+          "cfCustom": 0,
           "dpCost": 50,
           "costNuyen": 5000,
           "weightKg": 0,
-          "availability": "4/48 hrs",
-          "streetIndex": "1.5"
+          "availability": "6/14 days",
+          "streetIndex": "2"
         },
         {
           "rating": 3,
-          "cfDesign": 3,
-          "cfCustom": 5,
+          "cfDesign": 0,
+          "cfCustom": 0,
           "dpCost": 250,
           "costNuyen": 25000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2.5"
+          "availability": "6/14 days",
+          "streetIndex": "2"
         },
         {
           "rating": 4,
-          "cfDesign": 5,
-          "cfCustom": 10,
+          "cfDesign": 0,
+          "cfCustom": 0,
           "dpCost": 1250,
           "costNuyen": 500000,
           "weightKg": 0,
-          "availability": "10/1 month",
+          "availability": "10/35 days",
           "streetIndex": "4"
         },
         {
           "rating": 5,
-          "cfDesign": 10,
-          "cfCustom": 20,
+          "cfDesign": 0,
+          "cfCustom": 0,
           "dpCost": 5000,
           "costNuyen": 2500000,
           "weightKg": 0,
-          "availability": "14/6 months",
+          "availability": "14/70 days",
           "streetIndex": "—"
         }
       ]
@@ -361,47 +361,47 @@
       },
       "restrictions": "R2 off-road doubles TNs without R3",
       "notes": null,
-      "bookPage": "r3.113",
+      "bookPage": "r3.128",
       "ratings": [
         {
           "rating": 1,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 5,
           "costNuyen": 500,
           "weightKg": 0,
-          "availability": "2/24 hrs",
+          "availability": "2/96 hrs",
           "streetIndex": "1"
         },
         {
           "rating": 2,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 10,
           "costNuyen": 1000,
           "weightKg": 0,
-          "availability": "3/24 hrs",
-          "streetIndex": "1.5"
+          "availability": "3/6 days",
+          "streetIndex": "1"
         },
         {
           "rating": 3,
-          "cfDesign": 1,
-          "cfCustom": 2,
+          "cfDesign": 0,
+          "cfCustom": 0,
           "dpCost": 50,
           "costNuyen": 5000,
           "weightKg": 0,
-          "availability": "5/48 hrs",
-          "streetIndex": "2"
+          "availability": "4/8 days",
+          "streetIndex": "1.5"
         },
         {
           "rating": 4,
-          "cfDesign": 2,
-          "cfCustom": 3,
+          "cfDesign": 0,
+          "cfCustom": 0,
           "dpCost": 150,
           "costNuyen": 15000,
           "weightKg": 0,
-          "availability": "8/1 week",
-          "streetIndex": "3"
+          "availability": "6/14 days",
+          "streetIndex": "2"
         }
       ]
     },
@@ -428,97 +428,97 @@
       "statMods": {},
       "restrictions": null,
       "notes": "Ignores damage modifiers for (rating) damage boxes",
-      "bookPage": "r3.114",
+      "bookPage": "r3.128",
       "ratings": [
         {
           "rating": 1,
-          "cfDesign": 1,
+          "cfDesign": 0,
           "cfCustom": 2,
           "dpCost": 35,
           "costNuyen": 2500,
-          "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "1.5"
+          "weightKg": 30,
+          "availability": "6/14 days",
+          "streetIndex": "2"
         },
         {
           "rating": 2,
-          "cfDesign": 1,
+          "cfDesign": 0,
           "cfCustom": 2,
           "dpCost": 70,
           "costNuyen": 5000,
-          "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "1.5"
+          "weightKg": 30,
+          "availability": "6/14 days",
+          "streetIndex": "2"
         },
         {
           "rating": 3,
-          "cfDesign": 1,
+          "cfDesign": 0,
           "cfCustom": 2,
           "dpCost": 105,
           "costNuyen": 7500,
-          "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "1.5"
+          "weightKg": 30,
+          "availability": "6/14 days",
+          "streetIndex": "2"
         },
         {
           "rating": 4,
-          "cfDesign": 2,
-          "cfCustom": 3,
+          "cfDesign": 0,
+          "cfCustom": 2,
           "dpCost": 300,
           "costNuyen": 20000,
-          "weightKg": 0,
-          "availability": "6/1 week",
+          "weightKg": 30,
+          "availability": "6/14 days",
           "streetIndex": "2"
         },
         {
           "rating": 5,
-          "cfDesign": 2,
-          "cfCustom": 3,
+          "cfDesign": 0,
+          "cfCustom": 2,
           "dpCost": 375,
           "costNuyen": 25000,
-          "weightKg": 0,
-          "availability": "6/1 week",
+          "weightKg": 30,
+          "availability": "6/14 days",
           "streetIndex": "2"
         },
         {
           "rating": 6,
-          "cfDesign": 2,
-          "cfCustom": 3,
+          "cfDesign": 0,
+          "cfCustom": 2,
           "dpCost": 450,
           "costNuyen": 30000,
-          "weightKg": 0,
-          "availability": "6/1 week",
+          "weightKg": 30,
+          "availability": "6/14 days",
           "streetIndex": "2"
         },
         {
           "rating": 7,
-          "cfDesign": 4,
-          "cfCustom": 6,
+          "cfDesign": 0,
+          "cfCustom": 2,
           "dpCost": 1050,
           "costNuyen": 70000,
-          "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "3"
+          "weightKg": 30,
+          "availability": "6/14 days",
+          "streetIndex": "2"
         },
         {
           "rating": 8,
-          "cfDesign": 4,
-          "cfCustom": 6,
+          "cfDesign": 0,
+          "cfCustom": 2,
           "dpCost": 1200,
           "costNuyen": 80000,
-          "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "3"
+          "weightKg": 30,
+          "availability": "6/14 days",
+          "streetIndex": "2"
         },
         {
           "rating": 9,
-          "cfDesign": 4,
-          "cfCustom": 6,
+          "cfDesign": 0,
+          "cfCustom": 2,
           "dpCost": 1350,
           "costNuyen": 90000,
-          "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "3"
+          "weightKg": 30,
+          "availability": "6/14 days",
+          "streetIndex": "2"
         }
       ]
     },
@@ -545,7 +545,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.114"
+      "bookPage": "r3.128"
     },
     {
       "id": "drive-by-wire",
@@ -558,8 +558,8 @@
       "cfCustom": 0,
       "loadReductionKgDesign": null,
       "loadReductionKgCustom": null,
-      "dpCost": "Chassis DP cost × 1.75 per level",
-      "costNuyen": "Vehicle original cost × 1.25 per level",
+      "dpCost": "Chassis DP cost × 0.75 per level",
+      "costNuyen": "Vehicle original cost × 0.25 per level",
       "availability": "8/16 days",
       "streetIndex": "2.5",
       "equipment": "Vehicle facility",
@@ -572,7 +572,7 @@
       },
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.115",
+      "bookPage": "r3.129",
       "vehicleCostFactor": 1.25
     },
     {
@@ -586,8 +586,8 @@
       "cfCustom": 0,
       "loadReductionKgDesign": null,
       "loadReductionKgCustom": null,
-      "dpCost": "Chassis DP cost × 1.4 per increment",
-      "costNuyen": "Vehicle original cost × 1.15 per increment",
+      "dpCost": "Chassis DP cost × 0.4 per increment",
+      "costNuyen": "Vehicle original cost × 0.15 per increment",
       "availability": "6/12 days",
       "streetIndex": "2",
       "equipment": "Vehicle facility",
@@ -600,7 +600,7 @@
       },
       "restrictions": "Watercraft only; not compatible with drive-by-wire",
       "notes": null,
-      "bookPage": "r3.116",
+      "bookPage": "r3.129",
       "vehicleCostFactor": 1.15
     },
     {
@@ -614,8 +614,8 @@
       "cfCustom": 0,
       "loadReductionKgDesign": null,
       "loadReductionKgCustom": null,
-      "dpCost": "Chassis DP cost × 1.25 per level",
-      "costNuyen": "Vehicle original cost × 1.1 per level",
+      "dpCost": "Chassis DP cost × 0.25 per level",
+      "costNuyen": "Vehicle original cost × 0.1 per level",
       "availability": "6/12 days",
       "streetIndex": "2",
       "equipment": "Vehicle facility",
@@ -628,7 +628,7 @@
       },
       "restrictions": "Ground vehicles only; not compatible with drive-by-wire",
       "notes": null,
-      "bookPage": "r3.116",
+      "bookPage": "r3.129",
       "vehicleCostFactor": 1.1
     },
     {
@@ -642,8 +642,8 @@
       "cfCustom": 0,
       "loadReductionKgDesign": 5,
       "loadReductionKgCustom": 5,
-      "dpCost": "Chassis DP cost × 1.25",
-      "costNuyen": "Vehicle original cost × 1.25",
+      "dpCost": "Chassis DP cost × 0.25",
+      "costNuyen": "Vehicle original cost × 0.25",
       "availability": "6/10 days",
       "streetIndex": "1.5",
       "equipment": "Vehicle facility",
@@ -654,7 +654,7 @@
       "statMods": {},
       "restrictions": "Motorcycles only",
       "notes": null,
-      "bookPage": "r3.116"
+      "bookPage": "r3.129"
     },
     {
       "id": "off-road-suspension",
@@ -667,7 +667,7 @@
       "cfCustom": 0,
       "loadReductionKgDesign": null,
       "loadReductionKgCustom": null,
-      "dpCost": "Chassis DP cost × 1.5 per 1-point Handling change",
+      "dpCost": "Chassis DP cost × 0.5 per 1-point Handling change",
       "costNuyen": "Cars: orig cost × 0.35/pt; Bikes: × 0.2/pt; Heavy transports/tractors: × 1.5/pt",
       "availability": "6/12 days",
       "streetIndex": "2",
@@ -682,7 +682,7 @@
       },
       "restrictions": "Wheels only",
       "notes": null,
-      "bookPage": "r3.116"
+      "bookPage": "r3.130"
     },
     {
       "id": "remote-control-interface",
@@ -697,7 +697,7 @@
       "loadReductionKgCustom": 0,
       "dpCost": "25 × Body",
       "costNuyen": "2,500¥ × Body",
-      "availability": "4/72 days",
+      "availability": "4/7 days",
       "streetIndex": "2",
       "equipment": "Vehicle facility",
       "baseTimeHours": 16,
@@ -709,7 +709,7 @@
       },
       "restrictions": "Requires Sensor 1+",
       "notes": null,
-      "bookPage": "r3.117"
+      "bookPage": "r3.130"
     },
     {
       "id": "rigger-adaptation",
@@ -734,7 +734,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": "Includes datajack port; required for VCR use",
-      "bookPage": "r3.117"
+      "bookPage": "r3.130"
     },
     {
       "id": "secondary-controls",
@@ -744,7 +744,7 @@
       "designOnly": false,
       "rated": false,
       "cfDesign": 1,
-      "cfCustom": 1,
+      "cfCustom": 2,
       "loadReductionKgDesign": 0,
       "loadReductionKgCustom": 0,
       "dpCost": 5,
@@ -759,7 +759,7 @@
       "statMods": {},
       "restrictions": "Not for motorcycles",
       "notes": null,
-      "bookPage": "r3.118"
+      "bookPage": "r3.131"
     },
     {
       "id": "ablative-armor",
@@ -773,9 +773,9 @@
       "loadReductionKgDesign": null,
       "loadReductionKgCustom": "Body × 100 kg",
       "dpCost": "N/A",
-      "costNuyen": "Contact supplier",
-      "availability": "—",
-      "streetIndex": "—",
+      "costNuyen": "L1: 700¥; L2: 1,600¥; L3: 2,500¥",
+      "availability": "L1: 8/14 days; L2: 12/14 days; L3: 14/21 days",
+      "streetIndex": "2",
       "equipment": "N/A",
       "baseTimeHours": 6,
       "skill": "No test required",
@@ -786,7 +786,39 @@
       },
       "restrictions": "Not for aircraft; not concealable; vehicle becomes security/military grade",
       "notes": "Not available as a design option. No Skill Test to install/replace.",
-      "bookPage": "r3.120"
+      "bookPage": "r3.131",
+      "ratings": [
+        {
+          "rating": 1,
+          "cfDesign": 0,
+          "cfCustom": 0,
+          "dpCost": 0,
+          "costNuyen": 700,
+          "weightKg": 0,
+          "availability": "8/14 days",
+          "streetIndex": "2"
+        },
+        {
+          "rating": 2,
+          "cfDesign": 0,
+          "cfCustom": 0,
+          "dpCost": 0,
+          "costNuyen": 1600,
+          "weightKg": 0,
+          "availability": "12/14 days",
+          "streetIndex": "2"
+        },
+        {
+          "rating": 3,
+          "cfDesign": 0,
+          "cfCustom": 0,
+          "dpCost": 0,
+          "costNuyen": 2500,
+          "weightKg": 0,
+          "availability": "14/21 days",
+          "streetIndex": "2"
+        }
+      ]
     },
     {
       "id": "apps",
@@ -811,7 +843,7 @@
       "statMods": {},
       "restrictions": "Not for motorcycles",
       "notes": null,
-      "bookPage": "r3.120"
+      "bookPage": "r3.131"
     },
     {
       "id": "vehicle-armor",
@@ -822,7 +854,7 @@
       "rated": true,
       "cfDesign": 0,
       "cfCustom": 0,
-      "loadReductionKgDesign": "Body × 3 kg per Armor Point",
+      "loadReductionKgDesign": "Body² × 5 kg per Armor Point",
       "loadReductionKgCustom": "Body² × 5 kg per Armor Point",
       "dpCost": "50 per Armor Point",
       "costNuyen": 1250,
@@ -839,7 +871,7 @@
       },
       "restrictions": "Not for Body 0 vehicles",
       "notes": null,
-      "bookPage": "r3.120"
+      "bookPage": "r3.131"
     },
     {
       "id": "personal-armor",
@@ -866,7 +898,7 @@
       },
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.121"
+      "bookPage": "r3.131"
     },
     {
       "id": "concealed-armor",
@@ -881,8 +913,8 @@
       "loadReductionKgCustom": "Body² × 5 kg per Armor Point",
       "dpCost": "50 per level",
       "costNuyen": 2000,
-      "availability": "6/12 days",
-      "streetIndex": "2.5",
+      "availability": "8/21 days",
+      "streetIndex": "3.5",
       "equipment": "Vehicle facility",
       "baseTimeHours": "Armor value × 8",
       "skill": "Appropriate Vehicle B/R",
@@ -893,7 +925,7 @@
       },
       "restrictions": "Not compatible with standard vehicle armor",
       "notes": "Detection TN = 9 − (Armor rating + 3, round down)",
-      "bookPage": "r3.121"
+      "bookPage": "r3.132"
     },
     {
       "id": "crash-cages",
@@ -918,7 +950,7 @@
       "statMods": {},
       "restrictions": "Not for motorcycles",
       "notes": null,
-      "bookPage": "r3.121"
+      "bookPage": "r3.132"
     },
     {
       "id": "enviroseal",
@@ -943,7 +975,7 @@
       "statMods": {},
       "restrictions": "Not for motorcycles or vehicles with open entry points",
       "notes": "Light damage breaches seal (5¥ slap-patches). Moderate+ requires vehicle work to re-seal.",
-      "bookPage": "r3.121"
+      "bookPage": "r3.133"
     },
     {
       "id": "life-support",
@@ -954,7 +986,7 @@
       "rated": true,
       "cfDesign": "1 CF per 10 man-hours",
       "cfCustom": "1 CF per 10 man-hours",
-      "loadReductionKgDesign": "75 kg per 10 man-hours",
+      "loadReductionKgDesign": "25 kg per 10 man-hours",
       "loadReductionKgCustom": "25 kg per 10 man-hours",
       "dpCost": "5 + 1 per man-hour",
       "costNuyen": "500¥ + 100¥ per man-hour",
@@ -968,7 +1000,7 @@
       "statMods": {},
       "restrictions": "Requires EnviroSeal",
       "notes": null,
-      "bookPage": "r3.122"
+      "bookPage": "r3.133"
     },
     {
       "id": "roll-bars",
@@ -982,7 +1014,7 @@
       "loadReductionKgDesign": 0,
       "loadReductionKgCustom": 0,
       "dpCost": 0,
-      "costNuyen": 7000,
+      "costNuyen": 2000,
       "availability": "3/72 hrs",
       "streetIndex": "1",
       "equipment": "Vehicle shop",
@@ -993,7 +1025,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": "Required for ring mounts and certain civilian weapon mounts",
-      "bookPage": "r3.122"
+      "bookPage": "r3.133"
     },
     {
       "id": "smart-armor-systems",
@@ -1004,8 +1036,8 @@
       "rated": false,
       "cfDesign": 2,
       "cfCustom": "3 per Armor Point",
-      "loadReductionKgDesign": "Body × 50 per Armor Point",
-      "loadReductionKgCustom": "Body × 50 per Armor Point",
+      "loadReductionKgDesign": "Body × 50 kg",
+      "loadReductionKgCustom": "Body × 50 kg",
       "dpCost": 250,
       "costNuyen": "20,000¥ (install); Body × 500¥ (cell replacement)",
       "availability": "10/28 days",
@@ -1018,7 +1050,7 @@
       "statMods": {},
       "restrictions": "Requires Armor 1+; not for Body < 4 vehicles; military-grade",
       "notes": "Cells replaceable (8 hrs, Vehicle B/R TN 2). Replacement: Body × 500¥",
-      "bookPage": "r3.122"
+      "bookPage": "r3.134"
     },
     {
       "id": "active-thermal-masking",
@@ -1046,7 +1078,7 @@
       },
       "restrictions": "Requires Engine Customization; gas/methane/diesel/jet engines only",
       "notes": null,
-      "bookPage": "r3.124"
+      "bookPage": "r3.134"
     },
     {
       "id": "radar-absorbent-materials",
@@ -1059,7 +1091,7 @@
       "cfCustom": 0,
       "loadReductionKgDesign": 0,
       "loadReductionKgCustom": 0,
-      "dpCost": "Levels² × 50",
+      "dpCost": "Levels³ × 50",
       "costNuyen": "Levels³ × 25,000¥",
       "availability": "18/30 days",
       "streetIndex": "—",
@@ -1073,37 +1105,37 @@
       },
       "restrictions": "Military-grade",
       "notes": null,
-      "bookPage": "r3.124",
+      "bookPage": "r3.135",
       "ratings": [
         {
           "rating": 1,
-          "cfDesign": 1,
-          "cfCustom": 2,
+          "cfDesign": 0,
+          "cfCustom": 0,
           "dpCost": 50,
           "costNuyen": 25000,
           "weightKg": 0,
-          "availability": "8/2 weeks",
-          "streetIndex": "3"
+          "availability": "18/30 days",
+          "streetIndex": "NA"
         },
         {
           "rating": 2,
-          "cfDesign": 3,
-          "cfCustom": 5,
-          "dpCost": 200,
+          "cfDesign": 0,
+          "cfCustom": 0,
+          "dpCost": 400,
           "costNuyen": 200000,
           "weightKg": 0,
-          "availability": "10/1 month",
-          "streetIndex": "4"
+          "availability": "18/30 days",
+          "streetIndex": "NA"
         },
         {
           "rating": 3,
-          "cfDesign": 6,
-          "cfCustom": 9,
-          "dpCost": 450,
+          "cfDesign": 0,
+          "cfCustom": 0,
+          "dpCost": 1350,
           "costNuyen": 675000,
           "weightKg": 0,
-          "availability": "14/3 months",
-          "streetIndex": "—"
+          "availability": "18/30 days",
+          "streetIndex": "NA"
         }
       ]
     },
@@ -1132,7 +1164,7 @@
       },
       "restrictions": "Gasoline/methane/diesel/jet engines only",
       "notes": null,
-      "bookPage": "r3.124"
+      "bookPage": "r3.135"
     },
     {
       "id": "ammo-bins",
@@ -1157,7 +1189,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.126"
+      "bookPage": "r3.135"
     },
     {
       "id": "fixed-mount-ext-hardpoint",
@@ -1171,7 +1203,7 @@
       "loadReductionKgDesign": "10 + weapon weight",
       "loadReductionKgCustom": "10 + weapon weight",
       "dpCost": 25,
-      "costNuyen": 7000,
+      "costNuyen": 2000,
       "availability": "6/7 days",
       "streetIndex": "2",
       "equipment": "Vehicle facility",
@@ -1184,7 +1216,7 @@
       },
       "restrictions": "Security/military-grade; hardpoint = 2 pts; MMG and larger only",
       "notes": "Total hardpoints+firmpoints ≤ vehicle Body",
-      "bookPage": "r3.126"
+      "bookPage": "r3.136"
     },
     {
       "id": "fixed-mount-ext-firmpoint",
@@ -1211,7 +1243,7 @@
       },
       "restrictions": "Security/military-grade; firmpoint = 1 pt; LMG and smaller",
       "notes": null,
-      "bookPage": "r3.126"
+      "bookPage": "r3.136"
     },
     {
       "id": "fixed-mount-int-hardpoint",
@@ -1236,7 +1268,7 @@
       "statMods": {},
       "restrictions": "Security/military-grade",
       "notes": "Hidden while stowed (Perception TN 4). −1 Sig while armed/extended.",
-      "bookPage": "r3.127"
+      "bookPage": "r3.136"
     },
     {
       "id": "fixed-mount-int-firmpoint",
@@ -1261,7 +1293,7 @@
       "statMods": {},
       "restrictions": "Security/military-grade; LMG and smaller",
       "notes": null,
-      "bookPage": "r3.127"
+      "bookPage": "r3.136"
     },
     {
       "id": "gunnery-recoil-adjusters",
@@ -1286,127 +1318,127 @@
       "statMods": {},
       "restrictions": "Fixed mounts and turrets only; incompatible with vehicle gyro-stabilization",
       "notes": null,
-      "bookPage": "r3.127",
+      "bookPage": "r3.137",
       "ratings": [
         {
           "rating": 1,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 10,
           "costNuyen": 500,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 25,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 2,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 20,
           "costNuyen": 1000,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 26,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 3,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 30,
           "costNuyen": 1500,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 27,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 4,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 40,
           "costNuyen": 2000,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 28,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 5,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 50,
           "costNuyen": 2500,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 29,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 6,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 60,
           "costNuyen": 3000,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 30,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 7,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 70,
           "costNuyen": 3500,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 31,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 8,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 80,
           "costNuyen": 4000,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 32,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 9,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 90,
           "costNuyen": 4500,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 33,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 10,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 100,
           "costNuyen": 5000,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 34,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 11,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 110,
           "costNuyen": 5500,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 35,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 12,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 120,
           "costNuyen": 6000,
-          "weightKg": 0,
-          "availability": "3/48 hrs",
-          "streetIndex": "1"
+          "weightKg": 36,
+          "availability": "6/48 hrs",
+          "streetIndex": "1.5"
         }
       ]
     },
@@ -1433,7 +1465,7 @@
       "statMods": {},
       "restrictions": "Consumes 1 firmpoint",
       "notes": null,
-      "bookPage": "r3.128"
+      "bookPage": "r3.137"
     },
     {
       "id": "launch-control-heavy",
@@ -1458,7 +1490,7 @@
       "statMods": {},
       "restrictions": "Consumes 1 hardpoint",
       "notes": null,
-      "bookPage": "r3.128"
+      "bookPage": "r3.137"
     },
     {
       "id": "pintle-mount",
@@ -1483,7 +1515,7 @@
       "statMods": {},
       "restrictions": "Firmpoint weapons only; cannot be remotely controlled",
       "notes": "2 points recoil compensation. Mount/dismount: Complex Action.",
-      "bookPage": "r3.129"
+      "bookPage": "r3.138"
     },
     {
       "id": "ring-mount",
@@ -1508,7 +1540,7 @@
       "statMods": {},
       "restrictions": "Hardtop only (or roll bars); cannot be remotely controlled; man-portable heavy or LMG only",
       "notes": "6 points recoil compensation. Mount/dismount: Complex Action + Quickness (4) if moving.",
-      "bookPage": "r3.129"
+      "bookPage": "r3.139"
     },
     {
       "id": "smartlink-integration-kit",
@@ -1521,7 +1553,7 @@
       "cfCustom": 1,
       "loadReductionKgDesign": 0,
       "loadReductionKgCustom": 0,
-      "dpCost": "250 (Level I); 350 (Level II)",
+      "dpCost": "25 (Level I); 35 (Level II)",
       "costNuyen": "650¥ (Level I); 900¥ (Level II)",
       "availability": "Level I: 4/48 hrs; Level II: 6/48 hrs",
       "streetIndex": "Level I: 1; Level II: 2",
@@ -1533,26 +1565,26 @@
       "statMods": {},
       "restrictions": "Not needed for pintle/ring mounts; no effect on Sensor-Enhanced Gunnery or Missile Attack Tests",
       "notes": null,
-      "bookPage": "r3.130",
+      "bookPage": "r3.139",
       "ratings": [
         {
           "rating": 1,
-          "cfDesign": 1,
+          "cfDesign": 0,
           "cfCustom": 1,
-          "dpCost": 250,
+          "dpCost": 25,
           "costNuyen": 650,
           "weightKg": 0,
           "availability": "4/48 hrs",
-          "streetIndex": "1.5"
+          "streetIndex": "1"
         },
         {
           "rating": 2,
-          "cfDesign": 2,
-          "cfCustom": 2,
-          "dpCost": 350,
+          "cfDesign": 0,
+          "cfCustom": 1,
+          "dpCost": 35,
           "costNuyen": 900,
           "weightKg": 0,
-          "availability": "5/1 week",
+          "availability": "6/48 hrs",
           "streetIndex": "2"
         }
       ]
@@ -1570,7 +1602,7 @@
       "loadReductionKgCustom": 25,
       "dpCost": 125,
       "costNuyen": 5000,
-      "availability": "TN: vehicle cost ÷ 25 + 6; Days: (cost ÷ 25) × 14",
+      "availability": "TN: turret cost ÷ 400; Days: turret cost ÷ 180",
       "streetIndex": "2",
       "equipment": "Vehicle facility",
       "baseTimeHours": 72,
@@ -1582,7 +1614,7 @@
       },
       "restrictions": "Requires roll bars on civilian vehicles",
       "notes": "Anti-aircraft option: ×1.5 cost, +1 CF. Pop-up: doubled CF, −1 WV concealed, Complex Action to deploy.",
-      "bookPage": "r3.131"
+      "bookPage": "r3.141"
     },
     {
       "id": "turret-gunner-small",
@@ -1597,7 +1629,7 @@
       "loadReductionKgCustom": 100,
       "dpCost": 250,
       "costNuyen": 7500,
-      "availability": "TN: vehicle cost ÷ 25 + 6; Days: (cost ÷ 25) × 14",
+      "availability": "TN: turret cost ÷ 400; Days: turret cost ÷ 180",
       "streetIndex": "3",
       "equipment": "Vehicle facility",
       "baseTimeHours": 72,
@@ -1609,7 +1641,7 @@
       },
       "restrictions": "Security/military-grade",
       "notes": "Includes 2 CF internal ammo space.",
-      "bookPage": "r3.131"
+      "bookPage": "r3.141"
     },
     {
       "id": "turret-gunner-medium",
@@ -1636,7 +1668,7 @@
       },
       "restrictions": "Military-grade only",
       "notes": "Includes 2 CF internal space.",
-      "bookPage": "r3.131"
+      "bookPage": "r3.141"
     },
     {
       "id": "turret-gunner-large",
@@ -1645,8 +1677,8 @@
       "description": "Heavy armored gun turret with gunner. −1 Sig. 2 CF internal. 4 Hardpoints. Weapon Value 8. Military-grade.",
       "designOnly": false,
       "rated": false,
-      "cfDesign": 32,
-      "cfCustom": 36,
+      "cfDesign": 60,
+      "cfCustom": 72,
       "loadReductionKgDesign": 6000,
       "loadReductionKgCustom": 6000,
       "dpCost": 1500,
@@ -1663,7 +1695,7 @@
       },
       "restrictions": "Military-grade only; no pop-up option",
       "notes": null,
-      "bookPage": "r3.131"
+      "bookPage": "r3.141"
     },
     {
       "id": "turret-remote-micro",
@@ -1676,8 +1708,8 @@
       "cfCustom": 1,
       "loadReductionKgDesign": 10,
       "loadReductionKgCustom": 10,
-      "dpCost": 1000,
-      "costNuyen": 7500,
+      "dpCost": 100,
+      "costNuyen": 2500,
       "availability": "6/48 hrs",
       "streetIndex": "2",
       "equipment": "Vehicle facility",
@@ -1690,7 +1722,7 @@
       },
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.131"
+      "bookPage": "r3.141"
     },
     {
       "id": "turret-remote-mini",
@@ -1705,7 +1737,7 @@
       "loadReductionKgCustom": 25,
       "dpCost": 175,
       "costNuyen": 6000,
-      "availability": "TN: vehicle cost ÷ 25 + 6; Days: (cost ÷ 25) × 14",
+      "availability": "TN: turret cost ÷ 400; Days: turret cost ÷ 180",
       "streetIndex": "2",
       "equipment": "Vehicle facility",
       "baseTimeHours": 72,
@@ -1717,7 +1749,7 @@
       },
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.131"
+      "bookPage": "r3.141"
     },
     {
       "id": "turret-remote-small",
@@ -1732,7 +1764,7 @@
       "loadReductionKgCustom": 100,
       "dpCost": 350,
       "costNuyen": 9000,
-      "availability": "TN: vehicle cost ÷ 25 + 6; Days: (cost ÷ 25) × 14",
+      "availability": "TN: turret cost ÷ 400; Days: turret cost ÷ 180",
       "streetIndex": "3",
       "equipment": "Vehicle facility",
       "baseTimeHours": 72,
@@ -1744,7 +1776,7 @@
       },
       "restrictions": "Security/military-grade",
       "notes": null,
-      "bookPage": "r3.131"
+      "bookPage": "r3.141"
     },
     {
       "id": "turret-remote-medium",
@@ -1771,7 +1803,7 @@
       },
       "restrictions": "Military-grade only",
       "notes": null,
-      "bookPage": "r3.131"
+      "bookPage": "r3.141"
     },
     {
       "id": "vehicle-gyro-stabilizers",
@@ -1796,206 +1828,206 @@
       "statMods": {},
       "restrictions": "Incompatible with gunnery recoil adjusters",
       "notes": "If gyro rating > Body: +1 Handling penalty per point over Body",
-      "bookPage": "r3.130",
+      "bookPage": "r3.142",
       "ratings": [
         {
           "rating": 1,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 15,
           "costNuyen": 1000,
-          "weightKg": 2,
-          "availability": "4/48 hrs",
+          "weightKg": 25,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 2,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 30,
           "costNuyen": 2000,
-          "weightKg": 4,
-          "availability": "4/48 hrs",
+          "weightKg": 26,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 3,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 45,
           "costNuyen": 3000,
-          "weightKg": 6,
-          "availability": "4/48 hrs",
+          "weightKg": 27,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 4,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 60,
           "costNuyen": 4000,
-          "weightKg": 8,
-          "availability": "4/48 hrs",
+          "weightKg": 28,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 5,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 75,
           "costNuyen": 5000,
-          "weightKg": 10,
-          "availability": "4/48 hrs",
+          "weightKg": 29,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 6,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 90,
           "costNuyen": 6000,
-          "weightKg": 12,
-          "availability": "4/48 hrs",
+          "weightKg": 30,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 7,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 105,
           "costNuyen": 7000,
-          "weightKg": 14,
-          "availability": "4/48 hrs",
+          "weightKg": 31,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 8,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 120,
           "costNuyen": 8000,
-          "weightKg": 16,
-          "availability": "4/48 hrs",
+          "weightKg": 32,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 9,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 135,
           "costNuyen": 9000,
-          "weightKg": 18,
-          "availability": "4/48 hrs",
+          "weightKg": 33,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 10,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 150,
           "costNuyen": 10000,
-          "weightKg": 20,
-          "availability": "4/48 hrs",
+          "weightKg": 34,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 11,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 165,
           "costNuyen": 11000,
-          "weightKg": 22,
-          "availability": "4/48 hrs",
+          "weightKg": 35,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 12,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 180,
           "costNuyen": 12000,
-          "weightKg": 24,
-          "availability": "4/48 hrs",
+          "weightKg": 36,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 13,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 195,
           "costNuyen": 13000,
-          "weightKg": 26,
-          "availability": "4/48 hrs",
+          "weightKg": 37,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 14,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 210,
           "costNuyen": 14000,
-          "weightKg": 28,
-          "availability": "4/48 hrs",
+          "weightKg": 38,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 15,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 225,
           "costNuyen": 15000,
-          "weightKg": 30,
-          "availability": "4/48 hrs",
+          "weightKg": 39,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 16,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 240,
           "costNuyen": 16000,
-          "weightKg": 32,
-          "availability": "4/48 hrs",
+          "weightKg": 40,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 17,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 255,
           "costNuyen": 17000,
-          "weightKg": 34,
-          "availability": "4/48 hrs",
+          "weightKg": 41,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 18,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 270,
           "costNuyen": 18000,
-          "weightKg": 36,
-          "availability": "4/48 hrs",
+          "weightKg": 42,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 19,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 285,
           "costNuyen": 19000,
-          "weightKg": 38,
-          "availability": "4/48 hrs",
+          "weightKg": 43,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         },
         {
           "rating": 20,
-          "cfDesign": 0,
+          "cfDesign": 1,
           "cfCustom": 1,
           "dpCost": 300,
           "costNuyen": 20000,
-          "weightKg": 40,
-          "availability": "4/48 hrs",
+          "weightKg": 44,
+          "availability": "8/72 hrs",
           "streetIndex": "1.5"
         }
       ]
@@ -2016,7 +2048,7 @@
           "costNuyen": 10000,
           "weightKg": 5,
           "availability": "5/7 days",
-          "streetIndex": "2.2"
+          "streetIndex": "2.5"
         },
         {
           "rating": 2,
@@ -2150,8 +2182,8 @@
         },
         {
           "rating": 3,
-          "cfDesign": 0,
-          "cfCustom": 2,
+          "cfDesign": 2,
+          "cfCustom": 3,
           "dpCost": 300,
           "costNuyen": 30000,
           "weightKg": 8,
@@ -2300,7 +2332,7 @@
         },
         {
           "rating": 6,
-          "cfDesign": 6,
+          "cfDesign": 8,
           "cfCustom": 9,
           "dpCost": 2500,
           "costNuyen": 250000,
@@ -2437,7 +2469,7 @@
       },
       "restrictions": "Rating 5+ restricted to security/military",
       "notes": "See Sensor Systems Table. Sets the vehicle's Sensor rating to the chosen rating.",
-      "bookPage": "r3.148"
+      "bookPage": "r3.147"
     },
     {
       "id": "electronics-port",
@@ -2492,102 +2524,102 @@
         {
           "rating": 1,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 5,
           "costNuyen": 250,
-          "weightKg": 0,
-          "availability": "2/24 hrs",
-          "streetIndex": "1"
+          "weightKg": 1,
+          "availability": "1/12 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 2,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 1,
           "dpCost": 10,
           "costNuyen": 500,
-          "weightKg": 0,
+          "weightKg": 2,
           "availability": "2/24 hrs",
-          "streetIndex": "1"
+          "streetIndex": "1.5"
         },
         {
           "rating": 3,
           "cfDesign": 0,
-          "cfCustom": 0,
+          "cfCustom": 2,
           "dpCost": 15,
           "costNuyen": 750,
-          "weightKg": 0,
-          "availability": "2/24 hrs",
-          "streetIndex": "1"
+          "weightKg": 3,
+          "availability": "3/36 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 4,
-          "cfDesign": 0,
-          "cfCustom": 0,
+          "cfDesign": 1,
+          "cfCustom": 2,
           "dpCost": 20,
           "costNuyen": 1000,
-          "weightKg": 0,
-          "availability": "2/24 hrs",
-          "streetIndex": "1"
+          "weightKg": 4,
+          "availability": "4/48 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 5,
-          "cfDesign": 0,
-          "cfCustom": 0,
+          "cfDesign": 1,
+          "cfCustom": 3,
           "dpCost": 25,
           "costNuyen": 1250,
-          "weightKg": 0,
-          "availability": "2/24 hrs",
-          "streetIndex": "1"
+          "weightKg": 5,
+          "availability": "5/60 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 6,
-          "cfDesign": 0,
-          "cfCustom": 0,
+          "cfDesign": 1,
+          "cfCustom": 3,
           "dpCost": 30,
           "costNuyen": 1500,
-          "weightKg": 0,
-          "availability": "2/24 hrs",
-          "streetIndex": "1"
+          "weightKg": 6,
+          "availability": "6/72 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 7,
-          "cfDesign": 0,
-          "cfCustom": 0,
+          "cfDesign": 1,
+          "cfCustom": 4,
           "dpCost": 35,
           "costNuyen": 1750,
-          "weightKg": 0,
-          "availability": "2/24 hrs",
-          "streetIndex": "1"
+          "weightKg": 7,
+          "availability": "7/84 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 8,
-          "cfDesign": 0,
-          "cfCustom": 0,
+          "cfDesign": 2,
+          "cfCustom": 4,
           "dpCost": 40,
           "costNuyen": 2000,
-          "weightKg": 0,
-          "availability": "2/24 hrs",
-          "streetIndex": "1"
+          "weightKg": 8,
+          "availability": "8/96 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 9,
-          "cfDesign": 0,
-          "cfCustom": 0,
+          "cfDesign": 2,
+          "cfCustom": 5,
           "dpCost": 45,
           "costNuyen": 2250,
-          "weightKg": 0,
-          "availability": "2/24 hrs",
-          "streetIndex": "1"
+          "weightKg": 9,
+          "availability": "9/108 hrs",
+          "streetIndex": "1.5"
         },
         {
           "rating": 10,
-          "cfDesign": 0,
-          "cfCustom": 0,
+          "cfDesign": 2,
+          "cfCustom": 5,
           "dpCost": 50,
           "costNuyen": 2500,
-          "weightKg": 0,
-          "availability": "2/24 hrs",
-          "streetIndex": "1"
+          "weightKg": 10,
+          "availability": "10/120 hrs",
+          "streetIndex": "1.5"
         }
       ]
     },
@@ -2619,102 +2651,102 @@
         {
           "rating": 1,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 50,
           "costNuyen": 5000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "1/1 days",
+          "streetIndex": "3"
         },
         {
           "rating": 2,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 100,
           "costNuyen": 10000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "2/2 days",
+          "streetIndex": "3"
         },
         {
           "rating": 3,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 150,
           "costNuyen": 15000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "3/3 days",
+          "streetIndex": "3"
         },
         {
           "rating": 4,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 200,
           "costNuyen": 20000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "4/4 days",
+          "streetIndex": "3"
         },
         {
           "rating": 5,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 250,
           "costNuyen": 25000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "5/5 days",
+          "streetIndex": "3"
         },
         {
           "rating": 6,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 300,
           "costNuyen": 30000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "6/6 days",
+          "streetIndex": "3"
         },
         {
           "rating": 7,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 350,
           "costNuyen": 35000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "7/7 days",
+          "streetIndex": "3"
         },
         {
           "rating": 8,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 400,
           "costNuyen": 40000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "8/8 days",
+          "streetIndex": "3"
         },
         {
           "rating": 9,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 450,
           "costNuyen": 45000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "9/9 days",
+          "streetIndex": "3"
         },
         {
           "rating": 10,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 500,
           "costNuyen": 50000,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "10/10 days",
+          "streetIndex": "3"
         }
       ]
     },
@@ -2741,7 +2773,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.148"
+      "bookPage": "r3.147"
     },
     {
       "id": "autosoft-interpretation-system",
@@ -2766,7 +2798,7 @@
       "statMods": {},
       "restrictions": "Drones only",
       "notes": null,
-      "bookPage": "r3.140"
+      "bookPage": "r3.142"
     },
     {
       "id": "anti-theft-system",
@@ -2791,87 +2823,87 @@
       "statMods": {},
       "restrictions": "Explosion option not street-legal",
       "notes": "Default vehicle maglock is Rating 2. Explosion: −1 Power per meter from vehicle.",
-      "bookPage": "r3.151",
+      "bookPage": "r3.150",
       "ratings": [
         {
           "rating": 3,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 12,
           "costNuyen": 1200,
           "weightKg": 0,
-          "availability": "5/1 week",
-          "streetIndex": "1.5"
+          "availability": "4/7 days",
+          "streetIndex": "1.25"
         },
         {
           "rating": 4,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 16,
           "costNuyen": 1600,
           "weightKg": 0,
-          "availability": "5/1 week",
-          "streetIndex": "1.5"
+          "availability": "4/7 days",
+          "streetIndex": "1.25"
         },
         {
           "rating": 5,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 20,
           "costNuyen": 2000,
           "weightKg": 0,
-          "availability": "5/1 week",
-          "streetIndex": "1.5"
+          "availability": "4/7 days",
+          "streetIndex": "1.25"
         },
         {
           "rating": 6,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 24,
           "costNuyen": 2400,
           "weightKg": 0,
-          "availability": "5/1 week",
-          "streetIndex": "1.5"
+          "availability": "4/7 days",
+          "streetIndex": "1.25"
         },
         {
           "rating": 7,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 70,
           "costNuyen": 7000,
           "weightKg": 0,
-          "availability": "5/1 week",
-          "streetIndex": "2.5"
+          "availability": "5/10 days",
+          "streetIndex": "1.5"
         },
         {
           "rating": 8,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 80,
           "costNuyen": 8000,
           "weightKg": 0,
-          "availability": "5/1 week",
-          "streetIndex": "2.5"
+          "availability": "5/10 days",
+          "streetIndex": "1.5"
         },
         {
           "rating": 9,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 90,
           "costNuyen": 9000,
           "weightKg": 0,
-          "availability": "5/1 week",
-          "streetIndex": "2.5"
+          "availability": "5/10 days",
+          "streetIndex": "1.5"
         },
         {
           "rating": 10,
           "cfDesign": 0,
-          "cfCustom": 1,
+          "cfCustom": 0,
           "dpCost": 500,
           "costNuyen": 50000,
           "weightKg": 0,
-          "availability": "5/1 week",
-          "streetIndex": "2.5"
+          "availability": "6/14 days",
+          "streetIndex": "2"
         }
       ]
     },
@@ -2887,7 +2919,7 @@
       "loadReductionKgDesign": 0,
       "loadReductionKgCustom": 0,
       "dpCost": "L1: 25; L2: 80; L3: 200",
-      "costNuyen": "L1: 7,500¥; L2: 7,500¥; L3: 15,000¥",
+      "costNuyen": "L1: 2,500¥; L2: 7,500¥; L3: 15,000¥",
       "availability": "L1: 3/6 days; L2: 5/10 days; L3: 6/12 days",
       "streetIndex": "L1: 1; L2: 1.25; L3: 1.5",
       "equipment": "Vehicle facility",
@@ -2898,37 +2930,37 @@
       "statMods": {},
       "restrictions": "Ground vehicles only",
       "notes": null,
-      "bookPage": "r3.152",
+      "bookPage": "r3.149",
       "ratings": [
         {
           "rating": 1,
-          "cfDesign": 2,
-          "cfCustom": 4,
+          "cfDesign": 0,
+          "cfCustom": 0,
           "dpCost": 25,
-          "costNuyen": 7500,
+          "costNuyen": 2500,
           "weightKg": 0,
-          "availability": "6/1 week",
-          "streetIndex": "2"
+          "availability": "3/6 days",
+          "streetIndex": "1"
         },
         {
           "rating": 2,
-          "cfDesign": 4,
-          "cfCustom": 8,
+          "cfDesign": 0,
+          "cfCustom": 2,
           "dpCost": 80,
           "costNuyen": 7500,
           "weightKg": 0,
-          "availability": "8/2 weeks",
-          "streetIndex": "2.5"
+          "availability": "5/10 days",
+          "streetIndex": "1.25"
         },
         {
           "rating": 3,
-          "cfDesign": 8,
-          "cfCustom": 12,
+          "cfDesign": 2,
+          "cfCustom": 4,
           "dpCost": 200,
           "costNuyen": 15000,
           "weightKg": 0,
-          "availability": "10/1 month",
-          "streetIndex": "3"
+          "availability": "6/12 days",
+          "streetIndex": "1.5"
         }
       ]
     },
@@ -2955,7 +2987,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": "Recovery requires simultaneous Handling Tests by driver and drone controller.",
-      "bookPage": "r3.153"
+      "bookPage": "r3.151"
     },
     {
       "id": "ejection-seat",
@@ -2980,7 +3012,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.152"
+      "bookPage": "r3.150"
     },
     {
       "id": "external-cargo-mounts",
@@ -3007,7 +3039,7 @@
       },
       "restrictions": "Customization only",
       "notes": null,
-      "bookPage": "r3.153"
+      "bookPage": "r3.151"
     },
     {
       "id": "mechanical-arm",
@@ -3016,7 +3048,7 @@
       "description": "Articulated arm with superior dexterity vs cranes. Strength = vehicle Body (lifts Str × 20 kg). Max Str = 10 × vehicle Body. Can take any cyberarm accessory at half cost. Not for Body 0 vehicles.",
       "designOnly": false,
       "rated": false,
-      "cfDesign": 7,
+      "cfDesign": 2,
       "cfCustom": 4,
       "loadReductionKgDesign": "Strength × 10",
       "loadReductionKgCustom": "Strength × 10",
@@ -3032,7 +3064,7 @@
       "statMods": {},
       "restrictions": "Not for Body 0 vehicles",
       "notes": "Cyberarm accessories at half cost (same Avail/SI)",
-      "bookPage": "r3.154"
+      "bookPage": "r3.152"
     },
     {
       "id": "medical-clinic",
@@ -3057,7 +3089,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.154",
+      "bookPage": "r3.153",
       "ratings": [
         {
           "rating": 1,
@@ -3066,7 +3098,7 @@
           "dpCost": 75,
           "costNuyen": 100000,
           "weightKg": 0,
-          "availability": "8/2 weeks",
+          "availability": "4/2 days",
           "streetIndex": "3"
         },
         {
@@ -3076,7 +3108,7 @@
           "dpCost": 108,
           "costNuyen": 172800,
           "weightKg": 0,
-          "availability": "8/2 weeks",
+          "availability": "5/4 days",
           "streetIndex": "3"
         },
         {
@@ -3086,7 +3118,7 @@
           "dpCost": 147,
           "costNuyen": 274400,
           "weightKg": 0,
-          "availability": "8/2 weeks",
+          "availability": "6/6 days",
           "streetIndex": "3"
         },
         {
@@ -3096,7 +3128,7 @@
           "dpCost": 192,
           "costNuyen": 409600,
           "weightKg": 0,
-          "availability": "8/2 weeks",
+          "availability": "7/8 days",
           "streetIndex": "3"
         },
         {
@@ -3106,7 +3138,7 @@
           "dpCost": 243,
           "costNuyen": 583200,
           "weightKg": 0,
-          "availability": "8/2 weeks",
+          "availability": "8/10 days",
           "streetIndex": "3"
         },
         {
@@ -3116,7 +3148,7 @@
           "dpCost": 300,
           "costNuyen": 800000,
           "weightKg": 0,
-          "availability": "8/2 weeks",
+          "availability": "9/12 days",
           "streetIndex": "3"
         }
       ]
@@ -3144,7 +3176,7 @@
       "statMods": {},
       "restrictions": "Incompatible with ruthenium polymers, smart armor, ablative armor, RAM",
       "notes": null,
-      "bookPage": "r3.155"
+      "bookPage": "r3.153"
     },
     {
       "id": "seat-standard-bench",
@@ -3169,7 +3201,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.155"
+      "bookPage": "r3.154"
     },
     {
       "id": "seat-folding-bench",
@@ -3194,7 +3226,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.155"
+      "bookPage": "r3.154"
     },
     {
       "id": "seat-standard-bucket",
@@ -3205,7 +3237,7 @@
       "rated": false,
       "cfDesign": 6,
       "cfCustom": 6,
-      "loadReductionKgDesign": 150,
+      "loadReductionKgDesign": 100,
       "loadReductionKgCustom": 100,
       "dpCost": 0,
       "costNuyen": 700,
@@ -3219,7 +3251,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.155"
+      "bookPage": "r3.154"
     },
     {
       "id": "seat-reinforced-bench",
@@ -3244,7 +3276,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.155"
+      "bookPage": "r3.154"
     },
     {
       "id": "spotlight",
@@ -3269,7 +3301,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.156"
+      "bookPage": "r3.154"
     },
     {
       "id": "valkyrie-module",
@@ -3283,7 +3315,7 @@
       "loadReductionKgDesign": 400,
       "loadReductionKgCustom": 500,
       "dpCost": 3000,
-      "costNuyen": 100000,
+      "costNuyen": 1000000,
       "availability": "10/2 weeks",
       "streetIndex": "3",
       "equipment": "Vehicle shop, Electronics shop",
@@ -3294,7 +3326,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.156"
+      "bookPage": "r3.155"
     },
     {
       "id": "winch",
@@ -3307,8 +3339,8 @@
       "cfCustom": 1,
       "loadReductionKgDesign": "Body × 2.5",
       "loadReductionKgCustom": "Body × 2.5",
-      "dpCost": "Winch Load rating + 100",
-      "costNuyen": "Winch Load rating + 2¥",
+      "dpCost": "Winch Load rating ÷ 100",
+      "costNuyen": "Winch Load rating ÷ 2 ¥",
       "availability": "6/14 days",
       "streetIndex": "2",
       "equipment": "Vehicle facility",
@@ -3319,7 +3351,7 @@
       "statMods": {},
       "restrictions": null,
       "notes": null,
-      "bookPage": "r3.156"
+      "bookPage": "r3.155"
     },
     {
       "designOnly": false,
