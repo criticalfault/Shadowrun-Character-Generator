@@ -1,0 +1,95 @@
+import { parseGearCost, gearUnitCost, itemRating, gearAddProblems, costNumber, gearLineCost } from './gear';
+
+describe('parseGearCost', () => {
+  test('plain, add-on and range prices', () => {
+    expect(parseGearCost('1500')).toMatchObject({ kind: 'fixed', value: 1500 });
+    expect(parseGearCost('+50')).toMatchObject({ kind: 'addon', value: 50 });
+    expect(parseGearCost('100-1000')).toMatchObject({ kind: 'range', min: 100, max: 1000 });
+  });
+  test('rating formulas from the data', () => {
+    const at = (text, r) => parseGearCost(text).fn(r);
+    expect(at('Rating x 1000', 3)).toBe(3000);
+    expect(at('200 x Rating', 2)).toBe(400);
+    expect(at('RatingX1000', 4)).toBe(4000);
+    expect(at('Rating×300', 2)).toBe(600);
+    expect(at('25000+(Rating×5000)', 2)).toBe(35000);
+    expect(at('50+(5×Mp)', 100)).toBe(550);
+    expect(at('500 per point', 3)).toBe(1500);
+    expect(at('500 x Toxin', 6)).toBe(3000);
+    expect(parseGearCost('50+(5×Mp)').label).toBe('Mp');
+  });
+  test('no price', () => {
+    ['-', 'NA', 'varies', 'Restricted', '(As arrow)', 'As grenade x 10', 'x5', ''].forEach((t) =>
+      expect(parseGearCost(t).kind).toBe('manual'));
+  });
+});
+
+describe('gearUnitCost', () => {
+  test('formula needs a rating; range and manual need a typed price', () => {
+    expect(gearUnitCost({ Cost: 'Rating×2000' })).toBeNull();
+    expect(gearUnitCost({ Cost: 'Rating×2000' }, { rating: 3 })).toBe(6000);
+    expect(gearUnitCost({ Cost: '100-1000' }, { manualCost: 50 })).toBeNull();
+    expect(gearUnitCost({ Cost: '100-1000' }, { manualCost: 500 })).toBe(500);
+    expect(gearUnitCost({ Cost: '-' }, { manualCost: 250 })).toBe(250);
+    expect(gearUnitCost({ $Cost: '12000' })).toBe(12000);
+  });
+});
+
+test('totals never become NaN', () => {
+  expect(costNumber('-')).toBe(0);
+  expect(gearLineCost({ Cost: 'NA', Amount: 2 })).toBe(0);
+  expect(gearLineCost({ Cost: '300', Amount: '3' })).toBe(900);
+});
+
+describe('character creation limits (SR3 p. 60)', () => {
+  test('rating over 6', () => {
+    expect(itemRating({ Name: 'Zetatech Radar Detector [7]' })).toBe(7);
+    expect(itemRating({ Name: 'SIN CredStick Checker Rating 2-3' })).toBe(2);
+    expect(gearAddProblems({ Name: 'Zetatech Radar Detector [7]', Availability: '4/48hrs', Cost: '100' }, { chargen: true }).join(' ')).toMatch(/Rating 7/);
+    expect(gearAddProblems({ Name: 'X', Cost: 'Rating x 100', Availability: '3/24hrs' }, { chargen: true, rating: 8, unitCost: 800 }).join(' ')).toMatch(/Rating 8/);
+  });
+  test('availability over 8, with the switch', () => {
+    const item = { Name: 'Assault Cannon', Availability: '16/14 days', Cost: '6500' };
+    expect(gearAddProblems(item, { chargen: true }).join(' ')).toMatch(/Availability 16/);
+    expect(gearAddProblems(item, { chargen: true, enforceAvailability: false })).toEqual([]);
+    expect(gearAddProblems(item, { chargen: false })).toEqual([]);
+    expect(gearAddProblems({ Name: 'Seal', Availability: '+1/+12hrs', Cost: '250' }, { chargen: true })).toEqual([]);
+  });
+  test('SR2 skips SR3 creation limits', () => {
+    expect(gearAddProblems({ Name: 'A [9]', Availability: '20/1 mo', Cost: '1' }, { chargen: true, edition: 'SR2' })).toEqual([]);
+  });
+  test('missing price blocks the add', () => {
+    expect(gearAddProblems({ Name: 'Witch', Cost: '-' }, { unitCost: null }).join(' ')).toMatch(/no fixed price/);
+  });
+});
+
+describe('SR3 Gear.json data checks (gear audit 2026-12-18)', () => {
+  const data = require('../data/SR3/Gear.json');
+  const books = require('../data/Books.json');
+  const all = Object.entries(data).flatMap(([cat, v]) => v.entries.map((e) => ({ ...e, _cat: cat })));
+  const find = (cat, name) => data[cat].entries.find((e) => e.Name === name && /^(sr3|cc)\./.test(e.BookPage));
+
+  test('every book code is in Books.json (sta2 was renamed sota2)', () => {
+    const unknown = all.map((e) => String(e.BookPage ?? '').split('.')[0]).filter((c) => c && !books[c]);
+    expect([...new Set(unknown)]).toEqual([]);
+  });
+  test('the broken Vehicles category is gone (vehicles live on the Vehicles tab)', () => {
+    expect(data.Vehicles).toBeUndefined();
+  });
+  test('camo suit and jacket are not swapped (SR3 p. 284)', () => {
+    expect(find('Clothing and Armor', 'Camo Full Suit (Urban)')).toMatchObject({ Ballistic: '3', Impact: '1', Cost: '800' });
+    expect(find('Clothing and Armor', 'Camo Jacket (Urban)')).toMatchObject({ Ballistic: '5', Impact: '3', Cost: '1200' });
+  });
+  test('knowsofts cost Mp x 150 and optical chips Mp x .5 (SR3 p. 294)', () => {
+    data.Chips.entries.filter((e) => /^knowsoft/i.test(e.Name) && /^sr3/.test(e.BookPage))
+      .forEach((e) => expect(Number(e.Cost)).toBe(Number(e.Memory) * 150));
+    expect(find('Chips', 'Optical Memory Chip 100MP').Cost).toBe('50');
+  });
+  test('spot fixes', () => {
+    expect(find('Melee weapons', 'Sap(CLB)').Damage).toBe('(STR+2)M Stun');
+    expect(find('Melee weapons', 'Monofilament Whip(WHP)').Reach).toBe('2');
+    expect(find('Ammunition', 'Spare Clip').Availability).toBe('2/24hrs');
+    expect(find('Rockets and Missiles', 'MP Jabberwocky Rocket').Cost).toBe('6000');
+    expect(find('Rockets and Missiles', 'MP Jabberwocky Missile').Cost).toBe('7000');
+  });
+});

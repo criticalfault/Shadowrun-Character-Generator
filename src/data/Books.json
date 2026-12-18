@@ -160,6 +160,11 @@
         "loadByDefault":true,
         "edition":"SR3"
     },
+    "tsh":{
+        "name":"Target: Smuggler Havens",
+        "loadByDefault":true,
+        "edition":"SR3"
+    },
     "gm2":{
         "name":"The Grimoire 2nd ed",
         "loadByDefault":false,
