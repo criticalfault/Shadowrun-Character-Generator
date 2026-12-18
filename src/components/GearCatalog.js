@@ -158,9 +158,10 @@ export default function GearCatalog({
                         <ListItemButton
                           selected={!searching && selection.category === cat && !selection.subclass}
                           onClick={() => choose({ category: cat, subclass: null })}
-                          sx={{ pl: 2 }}
+                          sx={{ pl: 2, py: 0.25 }}
                         >
-                          <ListItemText primary={categoryLabel(cat)} secondary={countFor(cat)} secondaryTypographyProps={{ component: 'span', sx: { float: 'right' } }} />
+                          <ListItemText primary={categoryLabel(cat)} />
+                          <Typography variant="caption" sx={{ color: 'text.secondary', ml: 1 }}>{countFor(cat)}</Typography>
                         </ListItemButton>
                         {cat === 'Firearms' && selection.category === 'Firearms' && FIREARM_CLASS_ORDER.map((sub) => {
                           const n = countFor('Firearms', sub);
@@ -170,9 +171,10 @@ export default function GearCatalog({
                               key={sub}
                               selected={!searching && selection.subclass === sub}
                               onClick={() => choose({ category: 'Firearms', subclass: sub })}
-                              sx={{ pl: 4 }}
+                              sx={{ pl: 4, py: 0.25 }}
                             >
-                              <ListItemText primary={sub} secondary={n} secondaryTypographyProps={{ component: 'span', sx: { float: 'right' } }} />
+                              <ListItemText primary={sub} />
+                              <Typography variant="caption" sx={{ color: 'text.secondary', ml: 1 }}>{n}</Typography>
                             </ListItemButton>
                           );
                         })}
@@ -187,7 +189,7 @@ export default function GearCatalog({
 
         <Box sx={{ minWidth: 0 }}>
           <Typography variant="body2" sx={{ mb: 0.5, color: 'text.secondary' }}>
-            {searching ? `${sortedRows.length} results for “${query.trim()}”` : `${selection.subclass ?? categoryLabel(selection.category)}: ${sortedRows.length} items`}
+            {searching ? `${sortedRows.length} ${sortedRows.length === 1 ? 'result' : 'results'} for “${query.trim()}”` : `${selection.subclass ?? categoryLabel(selection.category)}: ${sortedRows.length} items`}
           </Typography>
           <TableContainer component={Paper} variant="outlined" sx={{ maxHeight: 420 }}>
             <Table size="small" stickyHeader aria-label="Gear items">

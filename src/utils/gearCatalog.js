@@ -28,6 +28,17 @@ const CATEGORY_LABELS = {
   'Miscellaneous Weapons': 'Other weapons',
   'Miscellaneous Components': 'Electronics components',
   'SOTA Gear': 'State of the Art gear',
+  'Rockets and Missiles': 'Rockets and missiles',
+  'Surveillance and Security': 'Surveillance and security',
+  'Lifestyle Extras': 'Lifestyle extras',
+  'Magical Equipment': 'Magical equipment',
+  'Ritual Sorcery Materials': 'Ritual sorcery materials',
+  'Vehicle Gear': 'Vehicle gear',
+  'Vehicle Weapons': 'Vehicle weapons',
+  'Rigger Gear': 'Rigger gear',
+  'Pocket Secretaries': 'Pocket secretaries',
+  'Credstick': 'Credsticks',
+  'OCC Encoders': 'OCC encoders',
 };
 export const categoryLabel = (cat) => CATEGORY_LABELS[cat] ?? cat;
 
@@ -35,7 +46,8 @@ export const categoryLabel = (cat) => CATEGORY_LABELS[cat] ?? cat;
 const FIREARM_CLASSES = [
   ['Hold-out pistols', ['HOPist', 'LHOP', 'LHop']],
   ['Light pistols', ['LPist']],
-  ['Heavy pistols', ['HPist', 'VHP', 'MPist', 'MaPist', 'GJPist']],
+  ['Machine pistols', ['MaPist']],
+  ['Heavy pistols', ['HPist', 'VHP', 'GJPist']],
   ['Tasers', ['Tasr']],
   ['Submachine guns', ['SMG']],
   ['Carbines and sport rifles', ['Carb', 'carb', 'LCarb', 'Lcarb', 'SptR']],
@@ -57,7 +69,7 @@ export const firearmClass = (item) => FIREARM_CLASS_BY_TAG[nameTag(item?.Name)] 
 
 // Name for display: drops the old skill/class tag ("(EDG)", "(HPist)") and extra spaces.
 // Ammunition tags such as "(Flechette)" or "(APDS)" are kept because they say which ammo it is.
-const SKILL_TAGS = new Set(['EDG', 'CLB', 'POL', 'WHP', 'UNA', 'Chainsaw', ...Object.keys(FIREARM_CLASS_BY_TAG), 'Bow', 'SH', 'LCB', 'MCB', 'HCB', 'CB', 'TK', 'SL', 'Ctrp', 'Net', 'NtGn', 'BlsTa', 'VJMP', 'BG']);
+const SKILL_TAGS = new Set(['MPist', 'EDG', 'CLB', 'POL', 'WHP', 'UNA', 'Chainsaw', ...Object.keys(FIREARM_CLASS_BY_TAG), 'Bow', 'SH', 'LCB', 'MCB', 'HCB', 'CB', 'TK', 'SL', 'Ctrp', 'Net', 'NtGn', 'BlsTa', 'VJMP', 'BG']);
 export const displayName = (item) => {
   let n = String(item?.Name ?? '').replace(/\s+/g, ' ').trim();
   const tag = nameTag(n);
@@ -128,7 +140,8 @@ export const MIXED_COLUMNS = ['Category', 'Availability', 'Cost'];
 export const sortValue = (v) => {
   const s = String(v ?? '').trim();
   const m = s.match(/^-?\d+(\.\d+)?/);
-  return m ? parseFloat(m[0]) : s.toLowerCase();
+  // "+Chemseal" (an add-on) sorts with C, not ahead of everything
+  return m ? parseFloat(m[0]) : s.replace(/^[^a-z0-9]+/i, '').toLowerCase();
 };
 
 // ── Search ─────────────────────────────────────────────────────────────

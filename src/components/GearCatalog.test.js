@@ -45,7 +45,7 @@ test('turning a book on shows its items', () => {
 test('search looks across categories', () => {
   setup();
   fireEvent.change(screen.getByLabelText('Search all gear'), { target: { value: 'radar' } });
-  expect(screen.getByText(/results for/)).toBeTruthy();
+  expect(screen.getByText(/results? for/)).toBeTruthy();
   expect(screen.getByText('Zetatech Radar Detector')).toBeTruthy();
 });
 
