@@ -925,6 +925,9 @@ export default function BasicTabs() {
           : 
           <MagicPanel
             spells={Character.spells}
+            cyberware={Character.cyberware}
+            bioware={Character.bioware}
+            edges={Character.edges}
             powers={Character.powers}
             foci={Character.foci}
             onChangePowers={(powers) => setCharacter({ ...Character, powers })}

@@ -1,6 +1,7 @@
 // Cyberware rules: grades, availability, compatibility and the limits checked when adding an implant.
 // Sources: Shadowrun, Third Edition (SR3) and Man & Machine: Cyberware (M&M).
 import { calcEssence } from './essence';
+import { hasImprovedReflexes, IMPROVED_REFLEXES_MSG } from './magic';
 
 // Cyberware Grades Table (M&M p. 45). Essence and cost multipliers; Availability is "+rating / x time".
 // Only standard and alphaware can be bought at character creation (SR3 p. 61; betaware is ruled out
@@ -109,6 +110,7 @@ export const cyberwareAddProblems = (item, cyberware = [], {
   enforceAvailability = true,
   grade = 'standard',
   edition = 'SR3',
+  powers = [],
 } = {}) => {
   const problems = [];
   const after = [...(cyberware ?? []), item];
@@ -130,6 +132,10 @@ export const cyberwareAddProblems = (item, cyberware = [], {
       }
     }
     problems.push(...cyberwareConflicts(item, cyberware));
+    // Adept Improved Reflexes can't be combined with technological Reaction/Initiative boosts (SR3 p. 169).
+    if (/[+-]\d+(RCT|INI)\b/.test(String(item?.Mods ?? '')) && hasImprovedReflexes(powers)) {
+      problems.push(IMPROVED_REFLEXES_MSG);
+    }
     if (isEyeAccessory(item) && hasCybereyes(after)) {
       const total = cybereyeAccessoryEssence(after);
       if (total > MAX_CYBEREYE_ACCESSORY_ESSENCE) {
