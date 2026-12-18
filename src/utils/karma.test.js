@@ -40,7 +40,7 @@ describe('SR3 attribute costs (SR3 p. 244)', () => {
 });
 
 describe('initiation and submersion', () => {
-  it('follows the MitS p. 64 examples', () => {
+  it('follows the MitS p. 58 examples', () => {
     expect(initiationCost(1)).toBe(18);
     expect(initiationCost(1, { ordeal: true })).toBe(15);
     expect(initiationCost(2, { ordeal: true })).toBe(17);

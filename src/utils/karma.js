@@ -43,7 +43,7 @@ export function sr3AttributeStep(currentNatural, racialLimit) {
   return null;
 }
 
-// Initiation (MitS p. 64): (5 + new grade) x 3 alone, x 2.5 with an ordeal, x 2 in a group, x 1.5 both.
+// Initiation (MitS p. 58): (5 + new grade) x 3 alone, x 2.5 with an ordeal, x 2 in a group, x 1.5 both.
 export function initiationCost(grade, { group = false, ordeal = false } = {}) {
   const mult = group ? (ordeal ? 1.5 : 2) : ordeal ? 2.5 : 3;
   return Math.floor((5 + grade) * mult);
