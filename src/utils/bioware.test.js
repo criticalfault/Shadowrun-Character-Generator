@@ -189,3 +189,76 @@ describe('cosmetic bioware stress', () => {
     expect(stressEffectsFor({ Name: 'Made-up Gland', Category: 'STANDARD' }, 'Light')).toEqual([]);
   });
 });
+
+describe('biowareAddProblems (M&M pp. 64-79)', () => {
+  const { biowareAddProblems, biowareAvailability, culturedAllowed, usedBiowareAllowed } = require('./bioware');
+  const pump = { Name: 'Adrenal Pump [1](trig)', Availability: '10/16 days' };
+  const cats = { Name: "Cat's Eyes", Availability: '4/6 days' };
+
+  test('an implant can only be installed once, whatever the level', () => {
+    const p = biowareAddProblems({ Name: 'Muscle Toner[2]', Availability: '6/6 days' }, { bioware: [{ Name: 'Muscle Toner[1]' }] });
+    expect(p.join(' ')).toMatch(/only be installed once/);
+  });
+
+  test('reflex recorders can be bought for more than one skill', () => {
+    const rr = { Name: 'Reflex Rec. (base skill)', Availability: '8/6 days' };
+    expect(biowareAddProblems(rr, { bioware: [rr] })).toEqual([]);
+  });
+
+  test('bioware vs cyberware compatibility blocks the add', () => {
+    expect(biowareAddProblems(cats, { cyberware: [{ Name: 'Cybereyes', Type: 'EYES' }] }).join(' ')).toMatch(/not compatible with cybereyes/);
+    expect(biowareAddProblems(pump, { cyberware: [{ Name: 'Move-by-Wire 1' }] }).join(' ')).toMatch(/move-by-wire/);
+  });
+
+  test('bioware vs bioware: suprathyroid and metabolic arrester', () => {
+    const p = biowareAddProblems({ Name: 'Suprathyroid Gland', Availability: '8/12 days' }, { bioware: [{ Name: 'Metabolic Arrestor' }] });
+    expect(p.join(' ')).toMatch(/not compatible with Metabolic Arrestor/);
+  });
+
+  test('pathogenic defense and tracheal filter are capped at half unaugmented Body', () => {
+    const pd = { Name: 'Pathogenic Def.[3]', Availability: '4/4 days' };
+    expect(biowareAddProblems(pd, { unaugmentedBody: 5 }).join(' ')).toMatch(/\(2\)/);
+    expect(biowareAddProblems(pd, { unaugmentedBody: 6 })).toEqual([]);
+    expect(biowareAddProblems({ Name: 'Tracheal Filter[4]', Availability: '4/4 days' }, { unaugmentedBody: 7 }).length).toBe(1);
+  });
+
+  test('availability 8 at character creation, with cultured +2', () => {
+    expect(biowareAddProblems(pump, { chargen: true }).join(' ')).toMatch(/Availability 10/);
+    expect(biowareAddProblems(pump, { chargen: true, enforceAvailability: false })).toEqual([]);
+    expect(biowareAddProblems(pump, { chargen: false })).toEqual([]);
+    const toner = { Name: 'Muscle Toner[1]', Availability: '6/6 days' };
+    expect(biowareAddProblems(toner, { chargen: true })).toEqual([]);
+    expect(biowareAddProblems(toner, { chargen: true, grade: 'cultured' })).toEqual([]);
+    expect(biowareAddProblems({ Name: 'Orthoskin[1]', Availability: '8/8 days' }, { chargen: true, grade: 'cultured' }).join(' ')).toMatch(/Availability 10/);
+    expect(biowareAvailability('6/6 days', 'cultured')).toBe(8);
+  });
+
+  test('grades: cultured and used eligibility', () => {
+    expect(culturedAllowed({ Name: 'Muscle Toner[1]' }, 'STANDARD')).toBe(true);
+    expect(culturedAllowed({ Name: 'Cerebral Booster[1]' }, 'CULTURED')).toBe(false);
+    expect(culturedAllowed({ Name: 'Tailored Pherom.[1](NotCult.)  1' }, 'STANDARD')).toBe(false);
+    expect(usedBiowareAllowed('STANDARD')).toBe(true);
+    expect(usedBiowareAllowed('STANDARD', 'cultured')).toBe(false);
+    expect(usedBiowareAllowed('CULTURED')).toBe(false);
+  });
+
+  test('SR2 only gets the once-per-implant check', () => {
+    expect(biowareAddProblems(cats, { cyberware: [{ Name: 'Cybereyes', Type: 'EYES' }], edition: 'SR2', chargen: true })).toEqual([]);
+  });
+});
+
+describe('Bioware.json M&M corrections', () => {
+  const data = require('../data/SR3/Bioware.json');
+  const find = (cat, name) => data[cat].find((x) => x.Name === name);
+  test('bioware regenerator: availability 10/2 weeks, numeric cost (M&M p. 92)', () => {
+    const r = find('NANOWARE', 'Nano Bioware Regenerator->');
+    expect(r.Availability).toBe('10/2 weeks');
+    expect(Number.isNaN(parseFloat(r.Cost))).toBe(false);
+  });
+  test('tailored pheromones add dice, not Charisma (M&M p. 70)', () => {
+    Object.values(data).flat().filter((x) => /Tailored Pherom/.test(x.Name)).forEach((x) => expect(x.Mods).toBe(''));
+  });
+  test('every bioware cost is a number', () => {
+    Object.values(data).flat().forEach((x) => expect(Number.isNaN(parseFloat(x.Cost))).toBe(false));
+  });
+});

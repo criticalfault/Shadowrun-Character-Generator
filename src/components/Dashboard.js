@@ -11,7 +11,7 @@ import { hasEditionPicks } from "../utils/editions";
 import AttributesPanel from "./AttributesPanel";
 import SR2SkillsPanel from "./SR2SkillsPanel";
 import SR3SkillsPanel from "./SR3SkillsPanel";
-import { knowledgeSkillPoints, languageSkillPoints } from "../utils/skills";
+import { knowledgeSkillPoints, languageSkillPoints, naturalAttribute } from "../utils/skills";
 import OtakuPanel from "./OtakuPanel";
 import MagicPanel from "./MagicPanel";
 import GearPanel from "./GearPanel";
@@ -983,6 +983,7 @@ export default function BasicTabs() {
             Powers={Character.powers}
             Edition={Edition}
             Essence={Character.attributes.Essence}
+            UnaugmentedBody={naturalAttribute(Character, "Body")}
             onChangeCash={(cash) => setCharacter({ ...Character, cash: cash })}
             onChangeCyberware={(cyberware) =>
               setCharacter({ ...Character, cyberware: cyberware })
