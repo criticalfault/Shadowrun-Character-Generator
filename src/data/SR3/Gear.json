@@ -18365,7 +18365,7 @@
         "Mode": "SA",
         "Damage": "(As toxin)",
         "Weight": "3.25",
-        "Availability": "8/7days",
+        "Availability": "8/2days",
         "Cost": "1700",
         "Street Index": "2",
         "Accessories": "None",
@@ -18417,11 +18417,11 @@
         "Mode": "SS",
         "Damage": "(As chemical)",
         "Weight": "5",
-        "Availability": "3/12days",
+        "Availability": "3/12hrs",
         "Cost": "100",
         "Street Index": "1",
         "Accessories": "None",
-        "BookPage": "mm.116"
+        "BookPage": "mm.117"
       },
       {
         "Name": "Arasaka Restraint Caster (Net)",
@@ -21694,7 +21694,7 @@
         "Availability": "6/1wk",
         "Cost": "65",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "5-Rnd Clip (Hi-C)",
@@ -21704,7 +21704,7 @@
         "Availability": "6/1wk",
         "Cost": "80",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "6-Rnd Clip (Hi-C)",
@@ -21714,7 +21714,7 @@
         "Availability": "6/1wk",
         "Cost": "95",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "7-Rnd Clip (Hi-C)",
@@ -21724,7 +21724,7 @@
         "Availability": "6/1wk",
         "Cost": "110",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "8-Rnd Clip (Hi-C)",
@@ -21734,7 +21734,7 @@
         "Availability": "6/1wk",
         "Cost": "125",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "10-Rnd Clip (Hi-C)",
@@ -21744,7 +21744,7 @@
         "Availability": "6/1wk",
         "Cost": "155",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "11-Rnd Clip (Hi-C)",
@@ -21754,7 +21754,7 @@
         "Availability": "6/1wk",
         "Cost": "170",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "12-Rnd Clip (Hi-C)",
@@ -21764,7 +21764,7 @@
         "Availability": "6/1wk",
         "Cost": "185",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "14-Rnd Clip (Hi-C)",
@@ -21774,7 +21774,7 @@
         "Availability": "6/1wk",
         "Cost": "215",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "15-Rnd Clip (Hi-C)",
@@ -21784,7 +21784,7 @@
         "Availability": "6/1wk",
         "Cost": "230",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "16-Rnd Clip (Hi-C)",
@@ -21794,7 +21794,7 @@
         "Availability": "6/1wk",
         "Cost": "245",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "18-Rnd Clip (Hi-C)",
@@ -21804,7 +21804,7 @@
         "Availability": "6/1wk",
         "Cost": "275",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "20-Rnd Clip (Hi-C)",
@@ -21814,7 +21814,7 @@
         "Availability": "6/1wk",
         "Cost": "305",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "24-Rnd Clip (Hi-C)",
@@ -21824,7 +21824,7 @@
         "Availability": "6/1wk",
         "Cost": "365",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "25-Rnd Clip (Hi-C)",
@@ -21834,7 +21834,7 @@
         "Availability": "6/1wk",
         "Cost": "380",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "28-Rnd Clip (Hi-C)",
@@ -21844,7 +21844,7 @@
         "Availability": "6/1wk",
         "Cost": "425",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "30-Rnd Clip (Hi-C)",
@@ -21854,7 +21854,7 @@
         "Availability": "6/1wk",
         "Cost": "455",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "32-Rnd Clip (Hi-C)",
@@ -21864,7 +21864,7 @@
         "Availability": "6/1wk",
         "Cost": "485",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "35-Rnd Clip (Hi-C)",
@@ -21874,7 +21874,7 @@
         "Availability": "6/1wk",
         "Cost": "530",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "38-Rnd Clip (Hi-C)",
@@ -21884,7 +21884,7 @@
         "Availability": "6/1wk",
         "Cost": "575",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "40-Rnd Clip (Hi-C)",
@@ -21894,7 +21894,7 @@
         "Availability": "6/1wk",
         "Cost": "605",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "42-Rnd Clip (Hi-C)",
@@ -21904,7 +21904,7 @@
         "Availability": "6/1wk",
         "Cost": "635",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "50-Rnd Clip (Hi-C)",
@@ -21914,7 +21914,7 @@
         "Availability": "6/1wk",
         "Cost": "755",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "60-Rnd Clip (Hi-C)",
@@ -21924,7 +21924,7 @@
         "Availability": "6/1wk",
         "Cost": "905",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "4-Rnd Clip (Hollow Point)",
@@ -25734,7 +25734,7 @@
         "Availability": "14/2wks",
         "Cost": "25000",
         "Street Index": "-",
-        "BookPage": "sota.74"
+        "BookPage": "sota.75"
       },
       {
         "Name": "Cratering Charge",
@@ -28085,7 +28085,7 @@
         "Cost": "1000",
         "Street Index": "1.5",
         "Notes": "Legal",
-        "BookPage": "mm.33"
+        "BookPage": "mm.32"
       },
       {
         "Name": "Rangefinder",
@@ -28172,28 +28172,6 @@
         "Weight": ".1",
         "Availability": "4/36hrs",
         "Cost": "3500",
-        "Street Index": "2",
-        "BookPage": "mm.32"
-      },
-      {
-        "Name": "Smart Goggles II",
-        "Mount": "-",
-        "Concealability": "-",
-        "Rating": "-",
-        "Weight": ".1",
-        "Availability": "4/36hrs",
-        "Cost": "4500",
-        "Street Index": "2",
-        "BookPage": "mm.32"
-      },
-      {
-        "Name": "Smart Goggles II",
-        "Mount": "-",
-        "Concealability": "-",
-        "Rating": "-",
-        "Weight": ".1",
-        "Availability": "4/36hrs",
-        "Cost": "4500",
         "Street Index": "2",
         "BookPage": "mm.32"
       },
@@ -34420,7 +34398,7 @@
         "Availability": "10/21days",
         "Cost": "3500",
         "Street Index": "2",
-        "BookPage": "sota.28"
+        "BookPage": "sota.29"
       },
       {
         "Name": "Cross Biomedical Ident Deluxe",
@@ -35329,7 +35307,7 @@
         "Availability": "24/14days",
         "Cost": "2000",
         "Street Index": "3",
-        "BookPage": "mm.95"
+        "BookPage": "mm.96"
       }
     ]
   },
@@ -41545,7 +41523,7 @@
         "Cost": "500",
         "Street Index": "2",
         "Legal": "4-U",
-        "BookPage": "r3.100"
+        "BookPage": "r3.99"
       },
       {
         "Name": "Zapper Strip",
@@ -41554,7 +41532,7 @@
         "Cost": "5000",
         "Street Index": "3",
         "Legal": "5-V",
-        "BookPage": "r3.100"
+        "BookPage": "r3.99"
       },
       {
         "Name": "Oil Tank Refill (Oil-Slick Sprayer)",
@@ -41580,7 +41558,7 @@
         "Cost": "500",
         "Street Index": "2",
         "Legal": "8P-S",
-        "BookPage": "r3.100"
+        "BookPage": "r3.99"
       }
     ]
   },
@@ -48034,7 +48012,7 @@
         "Concealability": "-",
         "Rating": "1",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "2000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -48044,7 +48022,7 @@
         "Concealability": "-",
         "Rating": "2",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "4000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -48054,7 +48032,7 @@
         "Concealability": "-",
         "Rating": "3",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "6000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -48064,7 +48042,7 @@
         "Concealability": "-",
         "Rating": "4",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "8000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -48074,7 +48052,7 @@
         "Concealability": "-",
         "Rating": "5",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "20000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -48084,7 +48062,7 @@
         "Concealability": "-",
         "Rating": "6",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "24000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -48094,7 +48072,7 @@
         "Concealability": "-",
         "Rating": "7",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "28000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -48104,7 +48082,7 @@
         "Concealability": "-",
         "Rating": "8",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "40000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -50783,7 +50761,7 @@
         "Name": "Data Encryption System Lv [1]",
         "Concealability": "2",
         "Rating": "1",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "1/14days",
         "Cost": "1000",
         "Street Index": "2",
@@ -50793,7 +50771,7 @@
         "Name": "Data Encryption System Lv [2]",
         "Concealability": "2",
         "Rating": "2",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "2/14days",
         "Cost": "2000",
         "Street Index": "2",
@@ -50803,7 +50781,7 @@
         "Name": "Data Encryption System Lv [3]",
         "Concealability": "2",
         "Rating": "3",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "3/14days",
         "Cost": "3000",
         "Street Index": "2",
@@ -50813,7 +50791,7 @@
         "Name": "Data Encryption System Lv [4]",
         "Concealability": "2",
         "Rating": "4",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "4/14days",
         "Cost": "4000",
         "Street Index": "2",
@@ -50823,7 +50801,7 @@
         "Name": "Data Encryption System Lv [5]",
         "Concealability": "2",
         "Rating": "5",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "5/14days",
         "Cost": "5000",
         "Street Index": "2",
@@ -50833,7 +50811,7 @@
         "Name": "Data Encryption System Lv [6]",
         "Concealability": "2",
         "Rating": "6",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "6/14days",
         "Cost": "6000",
         "Street Index": "2",
@@ -50843,7 +50821,7 @@
         "Name": "Data Encryption System Lv [7]",
         "Concealability": "2",
         "Rating": "7",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "7/14days",
         "Cost": "7000",
         "Street Index": "2",
@@ -50853,7 +50831,7 @@
         "Name": "Data Encryption System Lv [8]",
         "Concealability": "2",
         "Rating": "8",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "8/14days",
         "Cost": "8000",
         "Street Index": "2",
@@ -50863,7 +50841,7 @@
         "Name": "Data Encryption System Lv [9]",
         "Concealability": "2",
         "Rating": "9",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "9/14days",
         "Cost": "9000",
         "Street Index": "2",
@@ -50873,7 +50851,7 @@
         "Name": "Data Encryption System Lv [10]",
         "Concealability": "2",
         "Rating": "10",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "10/14days",
         "Cost": "10000",
         "Street Index": "2",
@@ -50983,7 +50961,7 @@
         "Name": "Dataline Scanner Lv [1]",
         "Concealability": "2",
         "Rating": "1",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "1/14days",
         "Cost": "100",
         "Street Index": "2",
@@ -50993,7 +50971,7 @@
         "Name": "Dataline Scanner Lv [2]",
         "Concealability": "2",
         "Rating": "2",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "2/14days",
         "Cost": "200",
         "Street Index": "2",
@@ -51003,7 +50981,7 @@
         "Name": "Dataline Scanner Lv [3]",
         "Concealability": "2",
         "Rating": "3",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "3/14days",
         "Cost": "300",
         "Street Index": "2",
@@ -51013,7 +50991,7 @@
         "Name": "Dataline Scanner Lv [4]",
         "Concealability": "2",
         "Rating": "4",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "4/14days",
         "Cost": "400",
         "Street Index": "2",
@@ -51023,7 +51001,7 @@
         "Name": "Dataline Scanner Lv [5]",
         "Concealability": "2",
         "Rating": "5",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "5/14days",
         "Cost": "500",
         "Street Index": "2",
@@ -51033,7 +51011,7 @@
         "Name": "Dataline Scanner Lv [6]",
         "Concealability": "2",
         "Rating": "6",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "6/14days",
         "Cost": "600",
         "Street Index": "2",
@@ -51043,7 +51021,7 @@
         "Name": "Dataline Scanner Lv [7]",
         "Concealability": "2",
         "Rating": "7",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "7/14days",
         "Cost": "700",
         "Street Index": "2",
@@ -51053,7 +51031,7 @@
         "Name": "Dataline Scanner Lv [8]",
         "Concealability": "2",
         "Rating": "8",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "8/14days",
         "Cost": "800",
         "Street Index": "2",
@@ -51063,7 +51041,7 @@
         "Name": "Dataline Scanner Lv [9]",
         "Concealability": "2",
         "Rating": "9",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "9/14days",
         "Cost": "900",
         "Street Index": "2",
@@ -51073,7 +51051,7 @@
         "Name": "Dataline Scanner Lv [10]",
         "Concealability": "2",
         "Rating": "10",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "10/14days",
         "Cost": "1000",
         "Street Index": "2",
@@ -52515,7 +52493,7 @@
         "Rating": "4",
         "Weight": "-",
         "Availability": "4/2wks",
-        "Cost": "2000",
+        "Cost": "20000",
         "Street Index": "3",
         "BookPage": "sr3.294"
       },
@@ -53400,7 +53378,7 @@
         "BookPage": "sr2.???"
       },
       {
-        "Name": "Ultrasound Emtr",
+        "Name": "Ultrasound Emitter/Detector [1]",
         "Concealability": "8",
         "Rating": "1",
         "Weight": ".5",
@@ -53410,7 +53388,7 @@
         "BookPage": "sr3.294"
       },
       {
-        "Name": "Ultrasound Emtr",
+        "Name": "Ultrasound Emitter/Detector [2]",
         "Concealability": "8",
         "Rating": "2",
         "Weight": ".5",
@@ -53420,7 +53398,7 @@
         "BookPage": "sr3.294"
       },
       {
-        "Name": "Ultrasound Emtr",
+        "Name": "Ultrasound Emitter/Detector [3]",
         "Concealability": "8",
         "Rating": "3",
         "Weight": ".5",
@@ -53430,7 +53408,7 @@
         "BookPage": "sr3.294"
       },
       {
-        "Name": "Ultrasound Emtr",
+        "Name": "Ultrasound Emitter/Detector [4]",
         "Concealability": "8",
         "Rating": "4",
         "Weight": ".5",
@@ -53440,7 +53418,7 @@
         "BookPage": "sr3.294"
       },
       {
-        "Name": "Ultrasound Emtr",
+        "Name": "Ultrasound Emitter/Detector [5]",
         "Concealability": "8",
         "Rating": "5",
         "Weight": ".5",
@@ -53687,7 +53665,7 @@
         "Availability": "1/2wks",
         "Cost": "1000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Polymer Print Coater [2]",
@@ -53697,7 +53675,7 @@
         "Availability": "2/2wks",
         "Cost": "2000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Polymer Print Coater [3]",
@@ -53707,7 +53685,7 @@
         "Availability": "3/2wks",
         "Cost": "3000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Polymer Print Coater [4]",
@@ -53717,7 +53695,7 @@
         "Availability": "4/2wks",
         "Cost": "4000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Polymer Print Coater [5]",
@@ -53727,7 +53705,7 @@
         "Availability": "5/2wks",
         "Cost": "5000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Polymer Print Coater [6]",
@@ -53737,7 +53715,7 @@
         "Availability": "6/2wks",
         "Cost": "6000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Audio Recorder [1]",
@@ -54592,7 +54570,7 @@
         "Availability": "2/30min",
         "Cost": "5",
         "Street Index": "1",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Butaqualide",
@@ -54839,10 +54817,10 @@
         "Addiction": "3M",
         "Tolerance": "2",
         "Edge": "5/50",
-        "Availability": "3/36hrs",
+        "Availability": "3/6hrs",
         "Cost": "5",
         "Street Index": "1",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Altyerre",
@@ -54872,7 +54850,7 @@
         "Availability": "-",
         "Cost": "0",
         "Street Index": "-",
-        "BookPage": "mm.123"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Kuman-Nhepa",
@@ -54949,10 +54927,10 @@
         "Addiction": "5M/5P",
         "Tolerance": "2",
         "Edge": "2/30",
-        "Availability": "2/30min",
+        "Availability": "5/48hrs",
         "Cost": "15",
         "Street Index": "2",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Heroin",
@@ -55032,7 +55010,7 @@
         "Availability": "5/12hrs",
         "Cost": "100",
         "Street Index": "1",
-        "BookPage": "mm.117"
+        "BookPage": "mm.118"
       },
       {
         "Name": "Amphetamines (50 tablets)",
@@ -55082,7 +55060,7 @@
         "Availability": "4/12hrs",
         "Cost": "20",
         "Street Index": "1",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Cocaine",
@@ -55162,7 +55140,7 @@
         "Availability": "6/48hrs",
         "Cost": "100",
         "Street Index": "1",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Novocoke",
@@ -55426,7 +55404,7 @@
         "Rating": "-",
         "Speed": "Instant",
         "Vector": "Inhalation",
-        "Availability": "14/21 days",
+        "Availability": "5/12hrs",
         "Cost": "100",
         "Street Index": "1",
         "BookPage": "mm.118"
@@ -55599,7 +55577,7 @@
         "Rating": "-",
         "Speed": "1 Combat Turn",
         "Vector": "Contact or Inhalation",
-        "Availability": "6/36 hrs",
+        "Availability": "8/48hrs",
         "Cost": "30",
         "Street Index": "2",
         "BookPage": "mm.121"
@@ -55610,7 +55588,7 @@
         "Rating": "-",
         "Speed": "1 Combat Turn",
         "Vector": "Contact or Inhalation",
-        "Availability": "8/48 hrs",
+        "Availability": "2/4hrs",
         "Cost": "5",
         "Street Index": "1",
         "BookPage": "mm.121"
@@ -58881,37 +58859,8 @@
         "Availability": "8/4days",
         "Cost": "50",
         "Street Index": "2",
-        "BookPage": "mm.119"
-      },
-      {
-        "Name": "Splash Grenade",
-        "Concealability": "5",
-        "Damage": "-",
-        "Weight": "1",
-        "Availability": "8/4days",
-        "Cost": "3100",
-        "Street Index": "2",
-        "BookPage": "sr3.250"
-      },
-      {
-        "Name": "Splash Grenade",
-        "Concealability": "5",
-        "Damage": "-",
-        "Weight": "1",
-        "Availability": "8/4days",
-        "Cost": "60",
-        "Street Index": "2",
-        "BookPage": "mm.119"
-      },
-      {
-        "Name": "Splash Grenade",
-        "Concealability": "5",
-        "Damage": "-",
-        "Weight": "1",
-        "Availability": "8/4days",
-        "Cost": "150",
-        "Street Index": "2",
-        "BookPage": "mm.119"
+        "BookPage": "mm.117",
+        "Notes": "Cost does not include the chemical (about 1 liter, 10 doses); buy the compound separately (M&M p. 117)."
       },
       {
         "Name": "Anti-Armor Minigrenade",

@@ -1126,6 +1126,7 @@ export default function BasicTabs() {
             }
             Edition={Edition}
             currentCharacter={Character}
+            onChangeGear={(gear) => setCharacter({ ...Character, gear: gear })}
             onChangeDeck={(decks) =>
               setCharacter({ ...Character, decks: decks })
             }

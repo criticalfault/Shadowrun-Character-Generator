@@ -103,3 +103,30 @@ test('two versions of one gun are labeled apart (Dean, 2026-12-18)', () => {
   expect(named('Ruger Thunderbolt, Laser Sight (HPist)')[0].Cost).toBe('1250');
   expect(named('Ruger Thunderbolt, Smartgun (HPist)')[0].Cost).toBe('1400');
 });
+
+describe('gear audit pass 2 data checks', () => {
+  const data = require('../data/SR3/Gear.json');
+  const all = (cat) => data[cat].entries;
+  test('one Smart Goggles II at 3,500¥ and one M&M splash grenade at 50¥ (M&M pp. 32, 117)', () => {
+    expect(all('Firearms Accessories').filter((e) => e.Name === 'Smart Goggles II').map((e) => e.Cost)).toEqual(['3500']);
+    expect(all('Grenades').filter((e) => e.Name === 'Splash Grenade').map((e) => e.Cost)).toEqual(['50']);
+  });
+  test('ultrasound emitter/detector has ratings (SR3 p. 292: Rating x 400¥)', () => {
+    const u = all('Stuff With Ratings').filter((e) => e.Name.startsWith('Ultrasound Emitter/Detector'));
+    expect(u).toHaveLength(5);
+    u.forEach((e) => expect(Number(e.Cost)).toBe(400 * Number(e.Rating)));
+  });
+  test('magnetic anomaly detector doorway is 5,000¥ x Rating (SR3 p. 292)', () => {
+    all('Stuff With Ratings').filter((e) => e.Name.startsWith('Magnetic Anomaly Detector - Doorway'))
+      .forEach((e) => expect(Number(e.Cost)).toBe(5000 * Number(e.Name.match(/\[(\d+)\]/)[1])));
+  });
+  test('M&M availability fixes', () => {
+    const get = (cat, n) => all(cat).find((e) => e.Name === n && e.BookPage.startsWith('mm.'));
+    expect(get('Drugs', 'Bliss').Availability).toBe('5/48hrs');
+    expect(get('Firearms', 'Spray Tank').Availability).toBe('3/12hrs');
+    expect(get('Chemicals', 'ACTH').Availability).toBe('5/12hrs');
+  });
+  test('Hi-C plastic rounds cite the Cannon Companion', () => {
+    all('Ammunition').filter((e) => e.Name.includes('(Hi-C')).forEach((e) => expect(e.BookPage).toBe('cc.38'));
+  });
+});

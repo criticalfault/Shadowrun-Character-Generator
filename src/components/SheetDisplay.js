@@ -134,7 +134,7 @@ function SheetDisplay(props) {
       <ContactsTable contacts={char.contacts} />
 
       {/* ── Weapons — full width ──────────────────────────────────────── */}
-      <WeaponsTable gear={char.gear} />
+      <WeaponsTable gear={char.gear} onChangeGear={props.onChangeGear} />
       <CustomWeaponsTable customWeapons={char.customWeapons} />
       <CustomVehiclesTable customVehicles={char.customVehicles} />
       <CustomDecksTable customDecks={char.customDecks} />
