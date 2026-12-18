@@ -14,8 +14,11 @@ describe('vehicleAddProblems', () => {
     expect(vehicleAddProblems({ Availability: 'n/a' }, opts)).toHaveLength(1);
     expect(vehicleAddProblems({ Availability: 'NA' }, { ...opts, chargen: false })).toEqual([]);
   });
-  it('does not check "-"', () => {
-    expect(vehicleAddProblems({ Availability: '-' }, opts)).toEqual([]);
+  it('blocks "-" only when the vehicle costs over 1,000,000', () => {
+    expect(vehicleAddProblems({ Availability: '-', $Cost: '1262000' }, opts)).toHaveLength(1);
+    expect(vehicleAddProblems({ Availability: '-', $Cost: '1000000' }, opts)).toEqual([]);
+    expect(vehicleAddProblems({ Availability: '-', $Cost: '650000' }, opts)).toEqual([]);
+    expect(vehicleAddProblems({ Availability: '-', $Cost: '9000000000' }, { ...opts, chargen: false })).toEqual([]);
   });
   it('is off after chargen, with the toggle off, and for SR2', () => {
     const v = { Availability: '15/15 days' };
