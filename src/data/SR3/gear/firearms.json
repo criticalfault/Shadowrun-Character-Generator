@@ -8396,19 +8396,6 @@
       "BookPage": "cb1.6"
     },
     {
-      "Name": "Jupiter Taser Club(Tasr)",
-      "Concealability": "4",
-      "Ammunition": "-/1",
-      "Mode": "-/SS",
-      "Damage": "10S stun/8S stun",
-      "Weight": "3",
-      "Availability": "12/14days",
-      "Cost": "1800",
-      "Street Index": "3",
-      "Accessories": "None",
-      "BookPage": "sota2.98"
-    },
-    {
       "Name": "Militech Electronics(Tasr)",
       "Concealability": "6",
       "Ammunition": "10(m)",
@@ -15607,7 +15594,7 @@
       "Concealability": "6",
       "Ammunition": "1",
       "Mode": "SS",
-      "Damage": "(As Briefcase Rocket)",
+      "Damage": "12D(HE)",
       "Weight": "2.5",
       "Availability": "8/96hrs",
       "Cost": "1400",
@@ -16240,7 +16227,7 @@
       "BookPage": "cc.31"
     },
     {
-      "Name": "Ares Sonic Beam Rifle(LAS)",
+      "Name": "Ares \"Screech\" Sonic Rifle(LAS)",
       "Concealability": "3",
       "Ammunition": "15",
       "Mode": "SS",

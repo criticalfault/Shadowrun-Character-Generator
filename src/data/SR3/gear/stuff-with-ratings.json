@@ -2602,7 +2602,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "Tracker [1]",
+      "Name": "RF Tracker [1]",
       "Concealability": "8",
       "Rating": "1",
       "Weight": "1",
@@ -2612,7 +2612,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [2]",
+      "Name": "RF Tracker [2]",
       "Concealability": "8",
       "Rating": "2",
       "Weight": "1",
@@ -2622,7 +2622,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [3]",
+      "Name": "RF Tracker [3]",
       "Concealability": "8",
       "Rating": "3",
       "Weight": "1",
@@ -2632,7 +2632,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [4]",
+      "Name": "RF Tracker [4]",
       "Concealability": "8",
       "Rating": "4",
       "Weight": "1",
@@ -2642,7 +2642,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [5]",
+      "Name": "RF Tracker [5]",
       "Concealability": "8",
       "Rating": "5",
       "Weight": "1",
@@ -2652,7 +2652,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [6]",
+      "Name": "RF Tracker [6]",
       "Concealability": "8",
       "Rating": "6",
       "Weight": "1",
@@ -2662,7 +2662,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [7]",
+      "Name": "RF Tracker [7]",
       "Concealability": "8",
       "Rating": "7",
       "Weight": "1",
@@ -2672,7 +2672,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [8]",
+      "Name": "RF Tracker [8]",
       "Concealability": "8",
       "Rating": "8",
       "Weight": "1",
@@ -2682,7 +2682,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [9]",
+      "Name": "RF Tracker [9]",
       "Concealability": "8",
       "Rating": "9",
       "Weight": "1",
@@ -2692,17 +2692,17 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [10]",
+      "Name": "RF Tracker [10]",
       "Concealability": "8",
       "Rating": "10",
       "Weight": "1",
       "Availability": "12/48hrs",
-      "Cost": "200",
+      "Cost": "2000",
       "Street Index": "2",
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [1]",
+      "Name": "RF Tracker, Extra Sensitive (2x) [1]",
       "Concealability": "4",
       "Rating": "1",
       "Weight": "5",
@@ -2712,7 +2712,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [2]",
+      "Name": "RF Tracker, Extra Sensitive (2x) [2]",
       "Concealability": "4",
       "Rating": "2",
       "Weight": "5",
@@ -2722,7 +2722,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [3]",
+      "Name": "RF Tracker, Extra Sensitive (2x) [3]",
       "Concealability": "4",
       "Rating": "3",
       "Weight": "5",
@@ -2732,7 +2732,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [4]",
+      "Name": "RF Tracker, Extra Sensitive (2x) [4]",
       "Concealability": "4",
       "Rating": "4",
       "Weight": "5",
@@ -2742,7 +2742,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [5]",
+      "Name": "RF Tracker, Extra Sensitive (2x) [5]",
       "Concealability": "4",
       "Rating": "5",
       "Weight": "5",
@@ -2752,7 +2752,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [6]",
+      "Name": "RF Tracker, Extra Sensitive (2x) [6]",
       "Concealability": "4",
       "Rating": "6",
       "Weight": "5",
@@ -2762,7 +2762,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [7]",
+      "Name": "RF Tracker, Extra Sensitive (2x) [7]",
       "Concealability": "4",
       "Rating": "7",
       "Weight": "5",
@@ -2772,7 +2772,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [8]",
+      "Name": "RF Tracker, Extra Sensitive (2x) [8]",
       "Concealability": "4",
       "Rating": "8",
       "Weight": "5",
@@ -2782,7 +2782,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [9]",
+      "Name": "RF Tracker, Extra Sensitive (2x) [9]",
       "Concealability": "4",
       "Rating": "9",
       "Weight": "5",
@@ -2792,7 +2792,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [10]",
+      "Name": "RF Tracker, Extra Sensitive (2x) [10]",
       "Concealability": "4",
       "Rating": "10",
       "Weight": "5",
@@ -2802,7 +2802,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [1]",
+      "Name": "RF Tracker, Extra Sensitive (5x) [1]",
       "Concealability": "2",
       "Rating": "1",
       "Weight": "10",
@@ -2812,7 +2812,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [2]",
+      "Name": "RF Tracker, Extra Sensitive (5x) [2]",
       "Concealability": "2",
       "Rating": "2",
       "Weight": "10",
@@ -2822,7 +2822,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [3]",
+      "Name": "RF Tracker, Extra Sensitive (5x) [3]",
       "Concealability": "2",
       "Rating": "3",
       "Weight": "10",
@@ -2832,7 +2832,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [4]",
+      "Name": "RF Tracker, Extra Sensitive (5x) [4]",
       "Concealability": "2",
       "Rating": "4",
       "Weight": "10",
@@ -2842,7 +2842,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [5]",
+      "Name": "RF Tracker, Extra Sensitive (5x) [5]",
       "Concealability": "2",
       "Rating": "5",
       "Weight": "10",
@@ -2852,7 +2852,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [6]",
+      "Name": "RF Tracker, Extra Sensitive (5x) [6]",
       "Concealability": "2",
       "Rating": "6",
       "Weight": "10",
@@ -2862,7 +2862,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [7]",
+      "Name": "RF Tracker, Extra Sensitive (5x) [7]",
       "Concealability": "2",
       "Rating": "7",
       "Weight": "10",
@@ -2872,7 +2872,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [8]",
+      "Name": "RF Tracker, Extra Sensitive (5x) [8]",
       "Concealability": "2",
       "Rating": "8",
       "Weight": "10",
@@ -2882,7 +2882,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [9]",
+      "Name": "RF Tracker, Extra Sensitive (5x) [9]",
       "Concealability": "2",
       "Rating": "9",
       "Weight": "10",
@@ -2892,7 +2892,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [10]",
+      "Name": "RF Tracker, Extra Sensitive (5x) [10]",
       "Concealability": "2",
       "Rating": "10",
       "Weight": "10",
@@ -2902,7 +2902,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [1]",
+      "Name": "RF Tracker, Extra Sensitive (10x) [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "25",
@@ -2912,7 +2912,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [2]",
+      "Name": "RF Tracker, Extra Sensitive (10x) [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "25",
@@ -2922,17 +2922,17 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [3]",
+      "Name": "RF Tracker, Extra Sensitive (10x) [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "25",
       "Availability": "8/8days",
-      "Cost": "300",
+      "Cost": "3000",
       "Street Index": "4",
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [4]",
+      "Name": "RF Tracker, Extra Sensitive (10x) [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "25",
@@ -2942,7 +2942,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [5]",
+      "Name": "RF Tracker, Extra Sensitive (10x) [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "25",
@@ -2952,7 +2952,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [6]",
+      "Name": "RF Tracker, Extra Sensitive (10x) [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "25",
@@ -2962,7 +2962,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [7]",
+      "Name": "RF Tracker, Extra Sensitive (10x) [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "25",
@@ -2972,7 +2972,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [8]",
+      "Name": "RF Tracker, Extra Sensitive (10x) [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "25",
@@ -2982,7 +2982,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [9]",
+      "Name": "RF Tracker, Extra Sensitive (10x) [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "25",
@@ -2992,7 +2992,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [10]",
+      "Name": "RF Tracker, Extra Sensitive (10x) [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "25",
@@ -3402,7 +3402,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "Receiver [1]",
+      "Name": "Universal Receiver [1]",
       "Concealability": "10",
       "Rating": "1",
       "Weight": "-",
@@ -3412,92 +3412,92 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [2]",
+      "Name": "Universal Receiver [2]",
       "Concealability": "10",
       "Rating": "2",
       "Weight": "-",
       "Availability": "6/96hrs",
-      "Cost": "250",
+      "Cost": "500",
       "Street Index": "2.5",
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [3]",
+      "Name": "Universal Receiver [3]",
       "Concealability": "10",
       "Rating": "3",
       "Weight": "-",
       "Availability": "7/96hrs",
-      "Cost": "250",
+      "Cost": "750",
       "Street Index": "2.5",
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [4]",
+      "Name": "Universal Receiver [4]",
       "Concealability": "10",
       "Rating": "4",
       "Weight": "-",
       "Availability": "8/96hrs",
-      "Cost": "250",
+      "Cost": "1000",
       "Street Index": "2.5",
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [5]",
+      "Name": "Universal Receiver [5]",
       "Concealability": "10",
       "Rating": "5",
       "Weight": "-",
       "Availability": "9/96hrs",
-      "Cost": "250",
+      "Cost": "1250",
       "Street Index": "2.5",
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [6]",
+      "Name": "Universal Receiver [6]",
       "Concealability": "10",
       "Rating": "6",
       "Weight": "-",
       "Availability": "10/96hrs",
-      "Cost": "250",
+      "Cost": "1500",
       "Street Index": "2.5",
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [7]",
+      "Name": "Universal Receiver [7]",
       "Concealability": "10",
       "Rating": "7",
       "Weight": "-",
       "Availability": "11/96hrs",
-      "Cost": "250",
+      "Cost": "1750",
       "Street Index": "2.5",
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [8]",
+      "Name": "Universal Receiver [8]",
       "Concealability": "10",
       "Rating": "8",
       "Weight": "-",
       "Availability": "12/96hrs",
-      "Cost": "250",
+      "Cost": "2000",
       "Street Index": "2.5",
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [9]",
+      "Name": "Universal Receiver [9]",
       "Concealability": "10",
       "Rating": "9",
       "Weight": "-",
       "Availability": "13/96hrs",
-      "Cost": "250",
+      "Cost": "2250",
       "Street Index": "2.5",
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [10]",
+      "Name": "Universal Receiver [10]",
       "Concealability": "10",
       "Rating": "10",
       "Weight": "-",
       "Availability": "14/96hrs",
-      "Cost": "250",
+      "Cost": "2500",
       "Street Index": "2.5",
       "BookPage": "sota2.37"
     },
@@ -7852,7 +7852,7 @@
       "BookPage": "sota.100"
     },
     {
-      "Name": "Cellular Glove Mold [1]",
+      "Name": "Cellular Glove Molder [1]",
       "Concealability": "4",
       "Rating": "1",
       "Weight": "5",
@@ -7862,7 +7862,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove Mold [2]",
+      "Name": "Cellular Glove Molder [2]",
       "Concealability": "4",
       "Rating": "2",
       "Weight": "5",
@@ -7872,7 +7872,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove Mold [3]",
+      "Name": "Cellular Glove Molder [3]",
       "Concealability": "4",
       "Rating": "3",
       "Weight": "5",
@@ -7882,7 +7882,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove Mold [4]",
+      "Name": "Cellular Glove Molder [4]",
       "Concealability": "4",
       "Rating": "4",
       "Weight": "5",
@@ -7892,7 +7892,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove Mold [5]",
+      "Name": "Cellular Glove Molder [5]",
       "Concealability": "4",
       "Rating": "5",
       "Weight": "5",
@@ -7902,7 +7902,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove Mold [6]",
+      "Name": "Cellular Glove Molder [6]",
       "Concealability": "4",
       "Rating": "6",
       "Weight": "5",
@@ -7912,7 +7912,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove [1]",
+      "Name": "Cellular Glove, blank [1]",
       "Concealability": "8",
       "Rating": "1",
       "Weight": "-",
@@ -7922,7 +7922,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove [2]",
+      "Name": "Cellular Glove, blank [2]",
       "Concealability": "8",
       "Rating": "2",
       "Weight": "-",
@@ -7932,7 +7932,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove [3]",
+      "Name": "Cellular Glove, blank [3]",
       "Concealability": "8",
       "Rating": "3",
       "Weight": "-",
@@ -7942,7 +7942,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove [4]",
+      "Name": "Cellular Glove, blank [4]",
       "Concealability": "8",
       "Rating": "4",
       "Weight": "-",
@@ -7952,7 +7952,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove [5]",
+      "Name": "Cellular Glove, blank [5]",
       "Concealability": "8",
       "Rating": "5",
       "Weight": "-",
@@ -7962,7 +7962,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Cellular Glove [6]",
+      "Name": "Cellular Glove, blank [6]",
       "Concealability": "8",
       "Rating": "6",
       "Weight": "-",
@@ -7979,7 +7979,7 @@
       "Availability": "1/2wks",
       "Cost": "1000",
       "Street Index": "2",
-      "BookPage": "sota.103"
+      "BookPage": "sota.102"
     },
     {
       "Name": "Polymer Print Coater [2]",
@@ -7989,7 +7989,7 @@
       "Availability": "2/2wks",
       "Cost": "2000",
       "Street Index": "2",
-      "BookPage": "sota.103"
+      "BookPage": "sota.102"
     },
     {
       "Name": "Polymer Print Coater [3]",
@@ -7999,7 +7999,7 @@
       "Availability": "3/2wks",
       "Cost": "3000",
       "Street Index": "2",
-      "BookPage": "sota.103"
+      "BookPage": "sota.102"
     },
     {
       "Name": "Polymer Print Coater [4]",
@@ -8009,7 +8009,7 @@
       "Availability": "4/2wks",
       "Cost": "4000",
       "Street Index": "2",
-      "BookPage": "sota.103"
+      "BookPage": "sota.102"
     },
     {
       "Name": "Polymer Print Coater [5]",
@@ -8019,7 +8019,7 @@
       "Availability": "5/2wks",
       "Cost": "5000",
       "Street Index": "2",
-      "BookPage": "sota.103"
+      "BookPage": "sota.102"
     },
     {
       "Name": "Polymer Print Coater [6]",
@@ -8029,10 +8029,10 @@
       "Availability": "6/2wks",
       "Cost": "6000",
       "Street Index": "2",
-      "BookPage": "sota.103"
+      "BookPage": "sota.102"
     },
     {
-      "Name": "Audio Recorder [1]",
+      "Name": "Professional Audio Recorder [1]",
       "Concealability": "5",
       "Rating": "1",
       "Weight": "2",
@@ -8042,7 +8042,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Audio Recorder [2]",
+      "Name": "Professional Audio Recorder [2]",
       "Concealability": "5",
       "Rating": "2",
       "Weight": "2",
@@ -8052,7 +8052,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Audio Recorder [3]",
+      "Name": "Professional Audio Recorder [3]",
       "Concealability": "5",
       "Rating": "3",
       "Weight": "2",
@@ -8062,7 +8062,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Audio Recorder [4]",
+      "Name": "Professional Audio Recorder [4]",
       "Concealability": "5",
       "Rating": "4",
       "Weight": "2",
@@ -8072,7 +8072,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Audio Recorder [5]",
+      "Name": "Professional Audio Recorder [5]",
       "Concealability": "5",
       "Rating": "5",
       "Weight": "2",
@@ -8082,7 +8082,7 @@
       "BookPage": "sota.102"
     },
     {
-      "Name": "Audio Recorder [6]",
+      "Name": "Professional Audio Recorder [6]",
       "Concealability": "5",
       "Rating": "6",
       "Weight": "2",

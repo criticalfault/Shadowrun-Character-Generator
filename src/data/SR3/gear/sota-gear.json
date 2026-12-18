@@ -11,58 +11,58 @@
   ],
   "entries": [
     {
-      "Name": "Mine Detection Rating 1",
+      "Name": "Mine Detection Gear [1]",
       "Concealability": "-",
       "Weight": "1.5",
       "Cost": "12500",
       "Street Index": "2",
       "Availability": "1/72hrs",
-      "BookPage": "sota.75"
+      "BookPage": "sota.74"
     },
     {
-      "Name": "Mine Detection Rating 2",
+      "Name": "Mine Detection Gear [2]",
       "Concealability": "-",
       "Weight": "1.5",
       "Cost": "25000",
       "Street Index": "2",
       "Availability": "2/72hrs",
-      "BookPage": "sota.75"
+      "BookPage": "sota.74"
     },
     {
-      "Name": "Mine Detection Rating 3",
+      "Name": "Mine Detection Gear [3]",
       "Concealability": "-",
       "Weight": "1.5",
       "Cost": "37500",
       "Street Index": "2",
       "Availability": "3/72hrs",
-      "BookPage": "sota.75"
+      "BookPage": "sota.74"
     },
     {
-      "Name": "Mine Detection Rating 4",
+      "Name": "Mine Detection Gear [4]",
       "Concealability": "-",
       "Weight": "1.5",
       "Cost": "50000",
       "Street Index": "2",
       "Availability": "4/72hrs",
-      "BookPage": "sota.75"
+      "BookPage": "sota.74"
     },
     {
-      "Name": "Mine Detection Rating 5",
+      "Name": "Mine Detection Gear [5]",
       "Concealability": "-",
       "Weight": "1.5",
       "Cost": "62500",
       "Street Index": "2",
       "Availability": "5/72hrs",
-      "BookPage": "sota.75"
+      "BookPage": "sota.74"
     },
     {
-      "Name": "Mine Detection Rating 6",
+      "Name": "Mine Detection Gear [6]",
       "Concealability": "-",
       "Weight": "1.5",
       "Cost": "75000",
       "Street Index": "2",
       "Availability": "6/72hrs",
-      "BookPage": "sota.75"
+      "BookPage": "sota.74"
     },
     {
       "Name": "Ares Light Rope (standard)",
@@ -110,20 +110,20 @@
       "BookPage": "tss.6"
     },
     {
-      "Name": "Hardcover Book (100ecu",
+      "Name": "Hollowed Hardcover Book (100 ECU / 0.04 CF)",
       "Concealability": "7",
       "Weight": ".5",
       "Cost": "60",
-      "Street Index": "2",
+      "Street Index": "-",
       "Availability": "8/96hrs",
       "BookPage": "sota2.35"
     },
     {
-      "Name": "False-Bottom suitcase (.2CF)",
+      "Name": "False-Bottomed Suitcase (0.2 CF)",
       "Concealability": "4",
       "Weight": "1",
       "Cost": "330",
-      "Street Index": "2",
+      "Street Index": "-",
       "Availability": "8/96hrs",
       "BookPage": "sota2.35"
     },
@@ -160,49 +160,49 @@
       "BookPage": "tss.5"
     },
     {
-      "Name": "Makeup Compact (3chem",
+      "Name": "Makeup Compact (3 chemicals, 10 doses each)",
       "Concealability": "9",
       "Weight": "-",
       "Cost": "300",
-      "Street Index": "2",
+      "Street Index": "-",
       "Availability": "8/96hrs",
-      "BookPage": "sota2.035"
+      "BookPage": "sota2.35"
     },
     {
-      "Name": "Lipstick (1 chem",
+      "Name": "Lipstick (1 chemical, 100 doses)",
       "Concealability": "10",
       "Weight": "-",
       "Cost": "1500",
-      "Street Index": "2",
+      "Street Index": "-",
       "Availability": "8/96hrs",
-      "BookPage": "sota2.035"
+      "BookPage": "sota2.35"
     },
     {
-      "Name": "Cologne (1 chem",
+      "Name": "Cologne (1 chemical, 100 doses)",
       "Concealability": "9",
       "Weight": "-",
       "Cost": "1000",
-      "Street Index": "2",
+      "Street Index": "-",
       "Availability": "8/96hrs",
-      "BookPage": "sota2.035"
+      "BookPage": "sota2.35"
     },
     {
-      "Name": "Deodorant",
+      "Name": "Deodorant, roll-on (1 chemical, 100 doses)",
       "Concealability": "9",
       "Weight": "-",
       "Cost": "1000",
-      "Street Index": "2",
+      "Street Index": "-",
       "Availability": "8/96hrs",
-      "BookPage": "sota2.035"
+      "BookPage": "sota2.35"
     },
     {
-      "Name": "Aerosol (1 chem",
+      "Name": "Aerosol (1 chemical, 200 doses)",
       "Concealability": "9",
       "Weight": "-",
       "Cost": "2000",
-      "Street Index": "2",
+      "Street Index": "-",
       "Availability": "8/96hrs",
-      "BookPage": "sota2.035"
+      "BookPage": "sota2.35"
     },
     {
       "Name": "Electronic Paper (Standard, 20 Mp)",
