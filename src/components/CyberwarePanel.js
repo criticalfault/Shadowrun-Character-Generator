@@ -7,7 +7,7 @@ import SearchableSelect from './SearchableSelect';
 import BiowareEffects from './BiowareEffects';
 import { MAX_BIO_INDEX } from '../utils/bioware';
 import { calcBioIndex, calcEssenceSpent } from '../utils/essence';
-import { culturedAllowed, usedBiowareAllowed, biowareAvailability, biowareAddProblems, CULTURED_COST_MULTIPLIER, CULTURED_INDEX_MULTIPLIER, USED_BIOWARE_COST_MULTIPLIER, USED_BIOWARE_STRESS } from '../utils/bioware';
+import { culturedAllowed, usedBiowareAllowed, biowareAvailability, biowareAvailabilityText, biowareAddProblems, CULTURED_COST_MULTIPLIER, CULTURED_INDEX_MULTIPLIER, USED_BIOWARE_COST_MULTIPLIER, USED_BIOWARE_STRESS } from '../utils/bioware';
 import { CYBERWARE_GRADES, usedAllowed, gradeCost, gradeEssence, gradeAvailability, cyberwareAddProblems, CHARGEN_MAX_AVAILABILITY } from '../utils/cyberware';
 import Checkbox from '@mui/material/Checkbox';
 import InputLabel from '@mui/material/InputLabel';
@@ -264,10 +264,7 @@ const handleCyberOrBioChange = (event) => {
   const biowareDisplayAvailability = () => {
     if (!NewBioware) return '';
     const grade = biowareCulturedEligible ? NewBiowareGrade : 'standard';
-    const n = biowareAvailability(NewBioware.Availability, grade);
-    if (n === null) return NewBioware.Availability ?? '';
-    const time = String(NewBioware.Availability ?? '').split('/').slice(1).join('/');
-    return time ? `${n}/${time}` : String(n);
+    return biowareAvailabilityText(NewBioware.Availability, grade);
   };
 
   const [BiowareError, setBiowareError] = useState('');
@@ -536,7 +533,7 @@ const handleCyberOrBioChange = (event) => {
             <FormLabel component="legend" style={{ fontSize: '0.85em', marginBottom: 4 }}>Grade</FormLabel>
             <RadioGroup row value={NewBiowareGrade} onChange={(e) => { setNewBiowareGrade(e.target.value); if (e.target.value === 'cultured') setNewBiowareUsed(false); setBiowareError(''); }}>
               <FormControlLabel value="standard" control={<Radio />} label="Basic" />
-              <FormControlLabel value="cultured" control={<Radio />} label={`Cultured (BioIndex ×0.75, Cost ×4, Availability +2)`} />
+              <FormControlLabel value="cultured" control={<Radio />} label={`Cultured (BioIndex ×0.75, Cost ×4, Availability +2/×5)`} />
             </RadioGroup>
           </div>
         )}

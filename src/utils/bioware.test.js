@@ -262,3 +262,17 @@ describe('Bioware.json M&M corrections', () => {
     Object.values(data).flat().forEach((x) => expect(Number.isNaN(parseFloat(x.Cost))).toBe(false));
   });
 });
+
+describe('cultured availability time (M&M p. 77: +2/x5)', () => {
+  const { biowareAvailabilityText } = require('./bioware');
+  test('rating +2, time x5', () => {
+    expect(biowareAvailabilityText('6/6 days', 'cultured')).toBe('8/30 days');
+    expect(biowareAvailabilityText('10/16 days', 'cultured')).toBe('12/80 days');
+    expect(biowareAvailabilityText('10/2 weeks', 'cultured')).toBe('12/10 weeks');
+    expect(biowareAvailabilityText('4/48hrs', 'cultured')).toBe('6/240hrs');
+  });
+  test('basic grade is unchanged', () => {
+    expect(biowareAvailabilityText('6/6 days')).toBe('6/6 days');
+    expect(biowareAvailabilityText('Always')).toBe('Always');
+  });
+});

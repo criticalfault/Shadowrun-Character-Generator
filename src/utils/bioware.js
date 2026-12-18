@@ -140,10 +140,11 @@ export const getBiowareWarnings = (character = {}) => {
 
 // ── Checks when adding an implant ──────────────────────────────────────
 // Acquiring basic bioware as cultured (M&M p. 77 box): Cost x4, Bio Index x.75,
-// Availability +2. Items in the Cultured Bioware section already include this.
+// Availability +2 / time x5. Items in the Cultured Bioware section already include this.
 export const CULTURED_COST_MULTIPLIER = 4;
 export const CULTURED_INDEX_MULTIPLIER = 0.75;
 export const CULTURED_AVAILABILITY_MOD = 2;
+export const CULTURED_TIME_MULTIPLIER = 5; // "+2/x5" (M&M p. 77 box; ruling: Dean, 2026-12-18)
 // Used bioware (M&M p. 77): 60% of the cost, 1 permanent Stress point, basic only.
 export const USED_BIOWARE_COST_MULTIPLIER = 0.6;
 export const USED_BIOWARE_STRESS = 1;
@@ -162,6 +163,18 @@ export const biowareAvailability = (availability, grade = 'standard') => {
   const n = parseAvailability(availability);
   if (n === null) return null;
   return grade === 'cultured' ? n + CULTURED_AVAILABILITY_MOD : n;
+};
+
+// Full availability text for a grade, e.g. "6/6 days" as cultured -> "8/30 days".
+// Cloning time is extra (M&M p. 77).
+export const biowareAvailabilityText = (availability, grade = 'standard') => {
+  const text = String(availability ?? '');
+  if (grade !== 'cultured') return text;
+  const m = text.match(/^\s*(\d+)\s*\/\s*(\d+(?:\.\d+)?)(\s*)(.*)$/);
+  if (!m) return text;
+  const rating = parseInt(m[1], 10) + CULTURED_AVAILABILITY_MOD;
+  const time = Math.round(parseFloat(m[2]) * CULTURED_TIME_MULTIPLIER * 100) / 100;
+  return `${rating}/${time}${m[3]}${m[4]}`;
 };
 
 // Bioware that clashes with other bioware (M&M pp. 69, 76).
