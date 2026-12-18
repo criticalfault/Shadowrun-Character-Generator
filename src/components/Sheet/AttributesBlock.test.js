@@ -1,0 +1,18 @@
+import React from 'react';
+import { render, screen } from '@testing-library/react';
+import AttributesBlock from './AttributesBlock';
+
+const attrs = () => ({ Body: 4, Quickness: 5, Strength: 4, Charisma: 3, Intelligence: 4, Willpower: 6, Essence: 6, Magic: 0 });
+const row = (name) => screen.getByText(name).closest('tr');
+
+test('Reaction is (Quickness + Intelligence) / 2, round down — not Willpower (SR3 pp. 41, 56)', () => {
+  render(<AttributesBlock attributes={attrs()} />);
+  expect(row('Reaction').textContent).toContain('4');
+  expect(row('Reaction').textContent).not.toContain('5.5');
+});
+
+test('drug changes show on the attribute and flow into Reaction', () => {
+  render(<AttributesBlock attributes={attrs()} drugBonuses={{ Quickness: 2 }} />);
+  expect(row('Quickness').textContent).toMatch(/7\s*\(\+2 drug\)/);
+  expect(row('Reaction').textContent).toMatch(/5\s*\(\+1 drug\)/);
+});

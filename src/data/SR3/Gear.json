@@ -55104,20 +55104,20 @@
       },
       {
         "Name": "Kamikaze",
-        "Addiction": "4P",
+        "Addiction": "5P",
         "Tolerance": "2",
         "Edge": "2/10",
         "Availability": "5/4days",
         "Cost": "50",
         "Street Index": "5",
-        "BookPage": "mm.???"
+        "BookPage": "mm.120"
       },
       {
         "Name": "Long Haul",
         "Addiction": "2M",
         "Tolerance": "2",
         "Edge": "10/10",
-        "Availability": "6/600",
+        "Availability": "6/6days",
         "Cost": "500",
         "Street Index": "2",
         "BookPage": "mm.120"
@@ -55143,14 +55143,14 @@
         "BookPage": "mm.122"
       },
       {
-        "Name": "Novocoke",
+        "Name": "Novacoke",
         "Addiction": "6M/5P",
         "Tolerance": "2",
         "Edge": "3/50",
         "Availability": "3/12hrs",
         "Cost": "20",
         "Street Index": "1",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Phenmetrazine (10 tablets)",

@@ -5,7 +5,7 @@ import { getEdgeAttributeBonuses } from '../../utils/edgeAttributes';
 import { calcBioIndex, effectiveMagic } from '../../utils/essence';
 
 
-const DicePools = ({ character, edition, magicalChoice }) => {
+const DicePools = ({ character, edition, magicalChoice, drugBonuses = {} }) => {
   const cyber = character.cyberAttributeBonuses || {};
   const race  = character.raceBonuses || {};
   const magic = character.magicalAttributeBonuses || {};
@@ -16,7 +16,8 @@ const DicePools = ({ character, edition, magicalChoice }) => {
     parseInt(race[name]  ?? 0) +
     parseInt(cyber[name] ?? 0) +
     parseInt(magic[name] ?? 0) +
-    parseInt(edge[name]  ?? 0);
+    parseInt(edge[name]  ?? 0) +
+    parseInt(drugBonuses[name] ?? 0);
 
   const pools = [];
 
