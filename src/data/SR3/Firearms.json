@@ -8408,7 +8408,7 @@
     "Cost": "1800",
     "StreetIndex": "3",
     "Accessories": "None",
-    "BookPage": "sta2.98"
+    "BookPage": "sota2.98"
   },
   {
     "Name": "Militech Electronics (Tasr)",
@@ -15636,7 +15636,7 @@
     "Cost": "1400",
     "StreetIndex": "2",
     "Accessories": "half ranges, resembles ordinary briefcase",
-    "BookPage": "sta2.35"
+    "BookPage": "sota2.35"
   },
   {
     "Name": "Great Dragon ATGM (GATGM)",
@@ -16273,7 +16273,7 @@
     "Cost": "120000",
     "StreetIndex": "3",
     "Accessories": "use battery back from MP Laser III, shotgun ranges - single target /choke 2-10, stun wears off @1 box/combat turn",
-    "BookPage": "sta2.35"
+    "BookPage": "sota2.35"
   },
   {
     "Name": "APEX Mobile Point Defense Sys. 27",
@@ -16349,7 +16349,7 @@
     "Cost": "1800",
     "StreetIndex": "3",
     "Accessories": "None",
-    "BookPage": "sta2.98"
+    "BookPage": "sota2.98"
   },
   {
     "Name": "Nelspot \"Wombat\" Airpistol",

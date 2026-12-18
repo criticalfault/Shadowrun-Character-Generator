@@ -11,6 +11,7 @@ import { hasEditionPicks } from "../utils/editions";
 import AttributesPanel from "./AttributesPanel";
 import SR2SkillsPanel from "./SR2SkillsPanel";
 import SR3SkillsPanel from "./SR3SkillsPanel";
+import { gearLineCost } from "../utils/gear";
 import { knowledgeSkillPoints, languageSkillPoints, naturalAttribute } from "../utils/skills";
 import OtakuPanel from "./OtakuPanel";
 import MagicPanel from "./MagicPanel";
@@ -320,7 +321,7 @@ export default function BasicTabs() {
 
     Character.gear.forEach(function (gear) {
       let amount = gear.Amount ?? 1;
-      tempCashSpent += parseFloat(gear.Cost * amount);
+      tempCashSpent += gearLineCost({ ...gear, Amount: amount });
       // Firearm modifications (CC p. 80): DP × 8 nuyen
       if (gear.weaponMods?.length) tempCashSpent += applyWeaponMods(gear, gear.weaponMods).cost;
     });
@@ -969,7 +970,8 @@ export default function BasicTabs() {
             magicRating={effectiveMagic(
               (parseInt(Character.attributes?.Magic) || 0) +
               (parseInt(Character.magicalAttributeBonuses?.Magic) || 0),
-              calcBioIndex(Character.bioware)
+              calcBioIndex(Character.bioware),
+              { essence: calcEssence(Character.cyberware), edition: Edition }
             )}
             onSpendKarma={(karma) => {
               let karmaSpentToSave = (Character.karmaSpent += karma);
@@ -1009,6 +1011,8 @@ export default function BasicTabs() {
             onChangeCash={(cash) => setCharacter({ ...Character, cash: cash })}
             onChangeGear={(gear) => setCharacter({ ...Character, gear: gear })}
             BooksFilter={Character.allowedBooks}
+            step={Character.step}
+            EnforceAvailability={Character.enforceAvailability !== false}
           />
         </CustomTabPanel>
         <CustomTabPanel value={value} index={8}>
@@ -1089,7 +1093,8 @@ export default function BasicTabs() {
             magicRating={effectiveMagic(
               (parseInt(Character.attributes?.Magic) || 0) +
               (parseInt(Character.magicalAttributeBonuses?.Magic) || 0),
-              calcBioIndex(Character.bioware)
+              calcBioIndex(Character.bioware),
+              { essence: calcEssence(Character.cyberware), edition: Edition }
             )}
             allowedBooks={Character.allowedBooks}
             Edition={Edition}
@@ -1123,6 +1128,8 @@ export default function BasicTabs() {
             }
             Edition={Edition}
             currentCharacter={Character}
+            onChangeGear={(gear) => setCharacter({ ...Character, gear: gear })}
+            onChangeDrugState={(drugState) => setCharacter({ ...Character, drugState })}
             onChangeDeck={(decks) =>
               setCharacter({ ...Character, decks: decks })
             }

@@ -834,7 +834,7 @@
         "Name": "Sap(CLB)",
         "Concealability": "8",
         "Reach": "-",
-        "Damage": "(STR+1)M Stun",
+        "Damage": "(STR+2)M Stun",
         "Weight": "0",
         "Availability": "2/6hrs",
         "Cost": "10",
@@ -1031,7 +1031,7 @@
       {
         "Name": "Monofilament Whip(WHP)",
         "Concealability": "10",
-        "Reach": "1",
+        "Reach": "2",
         "Damage": "10S",
         "Weight": "0",
         "Availability": "24/14days",
@@ -1088,8 +1088,8 @@
         "Concealability": "5",
         "Reach": "2",
         "Damage": "(STR)L",
-        "Weight": ".5",
-        "Availability": "5/24hrs",
+        "Weight": "1",
+        "Availability": "4/48hrs",
         "Cost": "300",
         "Street Index": "2",
         "BookPage": "sr3.275"
@@ -1219,7 +1219,7 @@
         "Name": "Shock Glove(UNA)",
         "Concealability": "9",
         "Reach": "-",
-        "Damage": "7S Stun",
+        "Damage": "(STR-1)M Stun + 7S Stun",
         "Weight": ".5",
         "Availability": "5/48hrs",
         "Cost": "950",
@@ -2236,7 +2236,7 @@
         "Name": "Heavy Crossbow   (HCB)",
         "Concealability": "-",
         "Str.Min.": "5",
-        "Damage": "8S",
+        "Damage": "6S",
         "Weight": "4",
         "Availability": "6/36hrs",
         "Cost": "750",
@@ -4339,7 +4339,7 @@
         "BookPage": "sr2.???"
       },
       {
-        "Name": "Ruger Thunderbolt",
+        "Name": "Ruger Thunderbolt, Laser Sight (HPist)",
         "Concealability": "4",
         "Ammunition": "12(c)",
         "Mode": "BF",
@@ -4349,10 +4349,11 @@
         "Cost": "1250",
         "Street Index": "6",
         "Accessories": "Laser, special recoil, damage code is for Burst",
-        "BookPage": "cc.19"
+        "BookPage": "cc.19",
+        "Notes": "Comes with a built-in underbarrel laser sight: 1,000¥ + 250¥ (CC p. 19)."
       },
       {
-        "Name": "Ruger Thunderbolt",
+        "Name": "Ruger Thunderbolt, Smartgun (HPist)",
         "Concealability": "4",
         "Ammunition": "12(c)",
         "Mode": "BF",
@@ -4362,7 +4363,8 @@
         "Cost": "1400",
         "Street Index": "6",
         "Accessories": "Smartlink, special recoil, damage code is for Burst",
-        "BookPage": "cc.19"
+        "BookPage": "cc.19",
+        "Notes": "Comes with an internal smartgun system: 1,000¥ + 400¥ (CC p. 19)."
       },
       {
         "Name": "Ruger Warhawk  (HPist)",
@@ -10952,7 +10954,7 @@
         "Cost": "1800",
         "Street Index": "3",
         "Accessories": "None",
-        "BookPage": "sta2.98"
+        "BookPage": "sota2.98"
       },
       {
         "Name": "Militech Electronics(Tasr)",
@@ -14325,7 +14327,7 @@
         "BookPage": "cc.23"
       },
       {
-        "Name": "Mossberg CMDT   (ShtG)",
+        "Name": "Mossberg CMDT Sawed-Off (ShtG)",
         "Concealability": "4",
         "Ammunition": "8(c)",
         "Mode": "SA/BF",
@@ -14335,7 +14337,8 @@
         "Cost": "1000",
         "Street Index": "1",
         "Accessories": "Laser sight, Heavy pistol ranges",
-        "BookPage": "cc.23"
+        "BookPage": "cc.23",
+        "Notes": "Sawed-off shotgun barrel (CC p. 83): Power -1, Concealability +2, heavy pistol ranges, choke no higher than 6."
       },
       {
         "Name": "Mossberg SM-CMDT(ShtG)",
@@ -14351,7 +14354,7 @@
         "BookPage": "cc.23"
       },
       {
-        "Name": "Mossberg SM-CMDT(ShtG)",
+        "Name": "Mossberg SM-CMDT Sawed-Off (ShtG)",
         "Concealability": "4",
         "Ammunition": "8(c)",
         "Mode": "SA/BF",
@@ -14361,7 +14364,8 @@
         "Cost": "1500",
         "Street Index": "2",
         "Accessories": "Smartlink, Heavy pistol ranges",
-        "BookPage": "cc.23"
+        "BookPage": "cc.23",
+        "Notes": "Sawed-off shotgun barrel (CC p. 83): Power -1, Concealability +2, heavy pistol ranges, choke no higher than 6."
       },
       {
         "Name": "Neostead Home Defense   (ShtG)",
@@ -18157,7 +18161,7 @@
         "Cost": "1400",
         "Street Index": "2",
         "Accessories": "half ranges, resembles ordinary briefcase",
-        "BookPage": "sta2.35"
+        "BookPage": "sota2.35"
       },
       {
         "Name": "Great Dragon ATGM(GATGM)",
@@ -18361,7 +18365,7 @@
         "Mode": "SA",
         "Damage": "(As toxin)",
         "Weight": "3.25",
-        "Availability": "8/7days",
+        "Availability": "8/2days",
         "Cost": "1700",
         "Street Index": "2",
         "Accessories": "None",
@@ -18413,11 +18417,11 @@
         "Mode": "SS",
         "Damage": "(As chemical)",
         "Weight": "5",
-        "Availability": "3/12days",
+        "Availability": "3/12hrs",
         "Cost": "100",
         "Street Index": "1",
         "Accessories": "None",
-        "BookPage": "mm.116"
+        "BookPage": "mm.117"
       },
       {
         "Name": "Arasaka Restraint Caster (Net)",
@@ -18642,13 +18646,13 @@
       },
       {
         "Name": "Battery Clip 3",
-        "Concealability": "4",
+        "Concealability": "6",
         "Ammunition": "-",
         "Mode": "-",
         "Damage": "-",
         "Weight": "1",
         "Availability": "10/2wks",
-        "Cost": "200",
+        "Cost": "250",
         "Street Index": "2",
         "Accessories": "Accessory",
         "BookPage": "cc.30"
@@ -18794,7 +18798,7 @@
         "Cost": "120000",
         "Street Index": "3",
         "Accessories": "use battery back from MP Laser III, shotgun ranges - single target /choke 2-10, stun wears off @1 box/combat turn",
-        "BookPage": "sta2.35"
+        "BookPage": "sota2.35"
       },
       {
         "Name": "Avante P-1135 Needlegun(HPist)",
@@ -18846,7 +18850,7 @@
         "Cost": "1800",
         "Street Index": "3",
         "Accessories": "None",
-        "BookPage": "sta2.98"
+        "BookPage": "sota2.98"
       },
       {
         "Name": "Nelspot",
@@ -19093,7 +19097,7 @@
         "Cost": "120",
         "Street Index": "3",
         "Accessories": "delayed shot",
-        "BookPage": "sta2.35"
+        "BookPage": "sota2.35"
       },
       {
         "Name": "(12pk)AP rocket (cig)",
@@ -19106,7 +19110,7 @@
         "Cost": "1440",
         "Street Index": "3",
         "Accessories": "delayed shot",
-        "BookPage": "sta2.35"
+        "BookPage": "sota2.35"
       },
       {
         "Name": "High-Explosive rocket (cig)",
@@ -19119,7 +19123,7 @@
         "Cost": "120",
         "Street Index": "3",
         "Accessories": "delayed shot",
-        "BookPage": "sta2.35"
+        "BookPage": "sota2.35"
       },
       {
         "Name": "(12pk)HE rocket (cig)",
@@ -19132,7 +19136,7 @@
         "Cost": "1440",
         "Street Index": "3",
         "Accessories": "delayed shot",
-        "BookPage": "sta2.35"
+        "BookPage": "sota2.35"
       },
       {
         "Name": "Micro Flare Launcher",
@@ -19145,7 +19149,7 @@
         "Cost": "50",
         "Street Index": "1",
         "Accessories": "None",
-        "BookPage": "sr3.295"
+        "BookPage": "sr3.293"
       },
       {
         "Name": "CyGun Dartgun(CYB)",
@@ -19272,103 +19276,103 @@
     "entries": [
       {
         "Name": "Remote Control Deck Rating [1]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "1",
-        "Weight": "4",
+        "Weight": "3",
         "Availability": "4/72hrs",
         "Cost": "5000",
         "Street Index": "2",
-        "BookPage": "sr3.306"
+        "BookPage": "sr3.304"
       },
       {
         "Name": "Remote Control Deck Rating [2]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "2",
-        "Weight": "4",
+        "Weight": "3",
         "Availability": "4/72hrs",
         "Cost": "10000",
         "Street Index": "2",
-        "BookPage": "sr3.306"
+        "BookPage": "sr3.304"
       },
       {
         "Name": "Remote Control Deck Rating [3]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "3",
-        "Weight": "4",
+        "Weight": "3",
         "Availability": "4/72hrs",
         "Cost": "15000",
         "Street Index": "2",
-        "BookPage": "sr3.306"
+        "BookPage": "sr3.304"
       },
       {
         "Name": "Remote Control Deck Rating [4]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "4",
-        "Weight": "4",
+        "Weight": "3",
         "Availability": "4/72hrs",
         "Cost": "20000",
         "Street Index": "2",
-        "BookPage": "sr3.306"
+        "BookPage": "sr3.304"
       },
       {
         "Name": "Remote Control Deck Rating [5]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "5",
-        "Weight": "4",
+        "Weight": "3",
         "Availability": "4/72hrs",
         "Cost": "25000",
         "Street Index": "2",
-        "BookPage": "sr3.306"
+        "BookPage": "sr3.304"
       },
       {
         "Name": "Remote Control Deck Rating [6]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "6",
-        "Weight": "4",
+        "Weight": "3",
         "Availability": "4/72hrs",
         "Cost": "30000",
         "Street Index": "2",
-        "BookPage": "sr3.306"
+        "BookPage": "sr3.304"
       },
       {
         "Name": "Remote Control Deck Rating [7]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "7",
-        "Weight": "4",
+        "Weight": "3",
         "Availability": "4/72hrs",
         "Cost": "35000",
         "Street Index": "2",
-        "BookPage": "sr3.306"
+        "BookPage": "sr3.304"
       },
       {
         "Name": "Remote Control Deck Rating [8]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "8",
-        "Weight": "4",
+        "Weight": "3",
         "Availability": "4/72hrs",
         "Cost": "40000",
         "Street Index": "2",
-        "BookPage": "sr3.306"
+        "BookPage": "sr3.304"
       },
       {
         "Name": "Remote Control Deck Rating [9]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "9",
-        "Weight": "4",
+        "Weight": "3",
         "Availability": "4/72hrs",
         "Cost": "45000",
         "Street Index": "2",
-        "BookPage": "sr3.306"
+        "BookPage": "sr3.304"
       },
       {
         "Name": "Remote Control Deck Rating [10]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "10",
-        "Weight": "4",
+        "Weight": "3",
         "Availability": "4/72hrs",
         "Cost": "50000",
         "Street Index": "2",
-        "BookPage": "sr3.306"
+        "BookPage": "sr3.304"
       }
     ]
   },
@@ -19467,7 +19471,7 @@
         "Scatter": "2D6",
         "Weight": "20",
         "Availability": "12/3wks",
-        "Cost": "7000",
+        "Cost": "6000",
         "Street Index": "5",
         "BookPage": "cc.44"
       },
@@ -19544,14 +19548,14 @@
         "BookPage": "sr3.281"
       },
       {
-        "Name": "MP Jabberwocky Missle",
+        "Name": "MP Jabberwocky Missile",
         "Intelligence": "NA",
         "Damage": "(Special)",
         "Blast": "(Special)",
         "Scatter": "2D6",
         "Weight": "20",
         "Availability": "12/3wks",
-        "Cost": "6000",
+        "Cost": "7000",
         "Street Index": "5",
         "BookPage": "cc.44"
       },
@@ -21690,7 +21694,7 @@
         "Availability": "6/1wk",
         "Cost": "65",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "5-Rnd Clip (Hi-C)",
@@ -21700,7 +21704,7 @@
         "Availability": "6/1wk",
         "Cost": "80",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "6-Rnd Clip (Hi-C)",
@@ -21710,7 +21714,7 @@
         "Availability": "6/1wk",
         "Cost": "95",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "7-Rnd Clip (Hi-C)",
@@ -21720,7 +21724,7 @@
         "Availability": "6/1wk",
         "Cost": "110",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "8-Rnd Clip (Hi-C)",
@@ -21730,7 +21734,7 @@
         "Availability": "6/1wk",
         "Cost": "125",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "10-Rnd Clip (Hi-C)",
@@ -21740,7 +21744,7 @@
         "Availability": "6/1wk",
         "Cost": "155",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "11-Rnd Clip (Hi-C)",
@@ -21750,7 +21754,7 @@
         "Availability": "6/1wk",
         "Cost": "170",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "12-Rnd Clip (Hi-C)",
@@ -21760,7 +21764,7 @@
         "Availability": "6/1wk",
         "Cost": "185",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "14-Rnd Clip (Hi-C)",
@@ -21770,7 +21774,7 @@
         "Availability": "6/1wk",
         "Cost": "215",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "15-Rnd Clip (Hi-C)",
@@ -21780,7 +21784,7 @@
         "Availability": "6/1wk",
         "Cost": "230",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "16-Rnd Clip (Hi-C)",
@@ -21790,7 +21794,7 @@
         "Availability": "6/1wk",
         "Cost": "245",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "18-Rnd Clip (Hi-C)",
@@ -21800,7 +21804,7 @@
         "Availability": "6/1wk",
         "Cost": "275",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "20-Rnd Clip (Hi-C)",
@@ -21810,7 +21814,7 @@
         "Availability": "6/1wk",
         "Cost": "305",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "24-Rnd Clip (Hi-C)",
@@ -21820,7 +21824,7 @@
         "Availability": "6/1wk",
         "Cost": "365",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "25-Rnd Clip (Hi-C)",
@@ -21830,7 +21834,7 @@
         "Availability": "6/1wk",
         "Cost": "380",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "28-Rnd Clip (Hi-C)",
@@ -21840,7 +21844,7 @@
         "Availability": "6/1wk",
         "Cost": "425",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "30-Rnd Clip (Hi-C)",
@@ -21850,7 +21854,7 @@
         "Availability": "6/1wk",
         "Cost": "455",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "32-Rnd Clip (Hi-C)",
@@ -21860,7 +21864,7 @@
         "Availability": "6/1wk",
         "Cost": "485",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "35-Rnd Clip (Hi-C)",
@@ -21870,7 +21874,7 @@
         "Availability": "6/1wk",
         "Cost": "530",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "38-Rnd Clip (Hi-C)",
@@ -21880,7 +21884,7 @@
         "Availability": "6/1wk",
         "Cost": "575",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "40-Rnd Clip (Hi-C)",
@@ -21890,7 +21894,7 @@
         "Availability": "6/1wk",
         "Cost": "605",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "42-Rnd Clip (Hi-C)",
@@ -21900,7 +21904,7 @@
         "Availability": "6/1wk",
         "Cost": "635",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "50-Rnd Clip (Hi-C)",
@@ -21910,7 +21914,7 @@
         "Availability": "6/1wk",
         "Cost": "755",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "60-Rnd Clip (Hi-C)",
@@ -21920,7 +21924,7 @@
         "Availability": "6/1wk",
         "Cost": "905",
         "Street Index": "3",
-        "BookPage": "sr3.281"
+        "BookPage": "cc.38"
       },
       {
         "Name": "4-Rnd Clip (Hollow Point)",
@@ -22946,8 +22950,8 @@
         "Name": "Spare Clip",
         "Concealability": "-",
         "Damage": "-",
-        "Weight": "-",
-        "Availability": ".75",
+        "Weight": ".75",
+        "Availability": "2/24hrs",
         "Cost": "5",
         "Street Index": ".75",
         "BookPage": "sr3.282"
@@ -25730,7 +25734,7 @@
         "Availability": "14/2wks",
         "Cost": "25000",
         "Street Index": "-",
-        "BookPage": "sota.74"
+        "BookPage": "sota.75"
       },
       {
         "Name": "Cratering Charge",
@@ -25760,7 +25764,7 @@
         "Availability": "Always",
         "Cost": "75",
         "Street Index": "1",
-        "BookPage": "sr3.295"
+        "BookPage": "sr3.293"
       }
     ]
   },
@@ -28081,7 +28085,7 @@
         "Cost": "1000",
         "Street Index": "1.5",
         "Notes": "Legal",
-        "BookPage": "mm.33"
+        "BookPage": "mm.32"
       },
       {
         "Name": "Rangefinder",
@@ -28168,28 +28172,6 @@
         "Weight": ".1",
         "Availability": "4/36hrs",
         "Cost": "3500",
-        "Street Index": "2",
-        "BookPage": "mm.32"
-      },
-      {
-        "Name": "Smart Goggles II",
-        "Mount": "-",
-        "Concealability": "-",
-        "Rating": "-",
-        "Weight": ".1",
-        "Availability": "4/36hrs",
-        "Cost": "4500",
-        "Street Index": "2",
-        "BookPage": "mm.32"
-      },
-      {
-        "Name": "Smart Goggles II",
-        "Mount": "-",
-        "Concealability": "-",
-        "Rating": "-",
-        "Weight": ".1",
-        "Availability": "4/36hrs",
-        "Cost": "4500",
         "Street Index": "2",
         "BookPage": "mm.32"
       },
@@ -30037,7 +30019,7 @@
         "Ballistic": "1",
         "Impact": "2",
         "Weight": "2",
-        "Availability": "8/14hrs",
+        "Availability": "8/14days",
         "Cost": "1500",
         "Street Index": "2",
         "BookPage": "sr3.284"
@@ -30073,7 +30055,7 @@
         "Availability": "12/14days",
         "Cost": "2200",
         "Street Index": "3",
-        "BookPage": "sta2.98"
+        "BookPage": "sota2.98"
       },
       {
         "Name": "Heavy Leather Jacket",
@@ -31401,7 +31383,7 @@
         "Ballistic": "-",
         "Impact": "-",
         "Weight": "+.5",
-        "Availability": "+1/+1wk",
+        "Availability": "+2/+1wk",
         "Cost": "+1000",
         "Street Index": "+1",
         "BookPage": "cc.49"
@@ -33307,7 +33289,7 @@
         "Availability": "6/72hrs",
         "Cost": "250",
         "Street Index": "1.5",
-        "BookPage": "sta2.36"
+        "BookPage": "sota2.36"
       },
       {
         "Name": "Ghostsuit",
@@ -33428,7 +33410,7 @@
         "Availability": "16/14days",
         "Cost": "15000",
         "Street Index": "3",
-        "BookPage": "sta2.36"
+        "BookPage": "sota2.36"
       },
       {
         "Name": "Olfactory Camouflage",
@@ -33684,7 +33666,7 @@
         "Availability": "6/48hrs",
         "Cost": "300",
         "Street Index": "2",
-        "BookPage": "sta2.36"
+        "BookPage": "sota2.36"
       },
       {
         "Name": "Shades",
@@ -33783,10 +33765,10 @@
         "Name": "Master Component",
         "Concealability": "3",
         "Weight": "2.5",
-        "Availability": "1/1mth",
+        "Availability": "12/1mth",
         "Cost": "30000",
         "Street Index": "3",
-        "BookPage": "cc.55"
+        "BookPage": "cc.54"
       },
       {
         "Name": "Receiver Component",
@@ -33795,7 +33777,7 @@
         "Availability": "12/3wks",
         "Cost": "10000",
         "Street Index": "2",
-        "BookPage": "cc.55"
+        "BookPage": "cc.54"
       },
       {
         "Name": "Remote Trigger System (Weapon)",
@@ -33804,7 +33786,7 @@
         "Availability": "12/1mth",
         "Cost": "2500",
         "Street Index": "2",
-        "BookPage": "cc.55"
+        "BookPage": "cc.54"
       },
       {
         "Name": "Ballpoint Pen Micro-tranceiver",
@@ -33813,7 +33795,7 @@
         "Availability": "8/96hrs",
         "Cost": "4500",
         "Street Index": "2",
-        "BookPage": "sta2.34"
+        "BookPage": "sota2.34"
       },
       {
         "Name": "Cellular Trigger",
@@ -33822,7 +33804,7 @@
         "Availability": "4/48hrs",
         "Cost": "100",
         "Street Index": "1.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Laser Link",
@@ -33939,7 +33921,7 @@
         "Availability": "4/24hrs",
         "Cost": "250",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Profesional Grade",
@@ -33948,7 +33930,7 @@
         "Availability": "6/48hrs",
         "Cost": "2500",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Mana-sensitive",
@@ -33957,7 +33939,7 @@
         "Availability": "6/8days",
         "Cost": "5000",
         "Street Index": "2",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Color",
@@ -33966,7 +33948,7 @@
         "Availability": "4/24hrs",
         "Cost": "1",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Infrared (per 25 shots)",
@@ -33975,7 +33957,7 @@
         "Availability": "6/48hrs",
         "Cost": "10",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Mana-sensitive Film (1 plate)",
@@ -33984,7 +33966,7 @@
         "Availability": "6/8days",
         "Cost": "50",
         "Street Index": "2",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Micro-Camcorder",
@@ -34146,7 +34128,7 @@
         "Availability": "Call Lone Star",
         "Cost": "1000",
         "Street Index": "1",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "PANICBUTTON Shortcut",
@@ -34168,12 +34150,12 @@
       },
       {
         "Name": "Containment Manacles",
-        "Concealability": "5",
-        "Weight": "-",
+        "Concealability": "-",
+        "Weight": "5",
         "Availability": "8/1week",
         "Cost": "2500",
         "Street Index": "2",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "Restraints",
@@ -34200,7 +34182,7 @@
         "Availability": "4/48hrs",
         "Cost": "100",
         "Street Index": "2",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "Skilltwitchers",
@@ -34209,7 +34191,7 @@
         "Availability": "6/72hrs",
         "Cost": "200",
         "Street Index": "2",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "Squealer",
@@ -34218,7 +34200,7 @@
         "Availability": "6/72hrs",
         "Cost": "100",
         "Street Index": "2",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "Nav-Dat GPS",
@@ -34227,7 +34209,7 @@
         "Availability": "6/48hrs",
         "Cost": "700",
         "Street Index": "1",
-        "BookPage": "sr3.295,cc.122"
+        "BookPage": "sr3.293"
       },
       {
         "Name": "Suction Cup",
@@ -34335,7 +34317,7 @@
         "Availability": "6/72hrs",
         "Cost": "40",
         "Street Index": "3",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "Ultrasound Detector",
@@ -34416,7 +34398,7 @@
         "Availability": "10/21days",
         "Cost": "3500",
         "Street Index": "2",
-        "BookPage": "sota.28"
+        "BookPage": "sota.29"
       },
       {
         "Name": "Cross Biomedical Ident Deluxe",
@@ -34452,7 +34434,7 @@
         "Availability": "2/48hrs",
         "Cost": "30",
         "Street Index": "1",
-        "BookPage": "sr3.295"
+        "BookPage": "sr3.293"
       },
       {
         "Name": "Respirator",
@@ -34461,7 +34443,7 @@
         "Availability": "4/48hrs",
         "Cost": "500",
         "Street Index": "2",
-        "BookPage": "sr3.295"
+        "BookPage": "sr3.293"
       },
       {
         "Name": "Pressure Reg. for Respirator",
@@ -34479,7 +34461,7 @@
         "Availability": "2/48hrs",
         "Cost": "100",
         "Street Index": "1",
-        "BookPage": "sr3.295"
+        "BookPage": "sr3.293"
       },
       {
         "Name": "Camoflauge Netting (per 10m^2)",
@@ -34677,7 +34659,7 @@
         "Availability": "4/36hrs",
         "Cost": "450",
         "Street Index": "2",
-        "BookPage": "sr3.295"
+        "BookPage": "sr3.293"
       },
       {
         "Name": "Grapple Line (100 meters)",
@@ -34713,7 +34695,7 @@
         "Availability": "always",
         "Cost": "70",
         "Street Index": "1",
-        "BookPage": "sr3.295,fof.56"
+        "BookPage": "sr3.293"
       },
       {
         "Name": "Rope (50 meters)",
@@ -35325,7 +35307,7 @@
         "Availability": "24/14days",
         "Cost": "2000",
         "Street Index": "3",
-        "BookPage": "mm.95"
+        "BookPage": "mm.96"
       }
     ]
   },
@@ -35447,7 +35429,7 @@
         "Cost": "60",
         "Street Index": "2",
         "Availability": "8/96hrs",
-        "BookPage": "sta2.35"
+        "BookPage": "sota2.35"
       },
       {
         "Name": "False-Bottom suitcase (.2CF)",
@@ -35456,7 +35438,7 @@
         "Cost": "330",
         "Street Index": "2",
         "Availability": "8/96hrs",
-        "BookPage": "sta2.35"
+        "BookPage": "sota2.35"
       },
       {
         "Name": "Sample Collector-Designer Ring",
@@ -35497,7 +35479,7 @@
         "Cost": "300",
         "Street Index": "2",
         "Availability": "8/96hrs",
-        "BookPage": "sta2.035"
+        "BookPage": "sota2.035"
       },
       {
         "Name": "Lipstick (1 chem",
@@ -35506,7 +35488,7 @@
         "Cost": "1500",
         "Street Index": "2",
         "Availability": "8/96hrs",
-        "BookPage": "sta2.035"
+        "BookPage": "sota2.035"
       },
       {
         "Name": "Cologne (1 chem",
@@ -35515,7 +35497,7 @@
         "Cost": "1000",
         "Street Index": "2",
         "Availability": "8/96hrs",
-        "BookPage": "sta2.035"
+        "BookPage": "sota2.035"
       },
       {
         "Name": "Deodorant",
@@ -35524,7 +35506,7 @@
         "Cost": "1000",
         "Street Index": "2",
         "Availability": "8/96hrs",
-        "BookPage": "sta2.035"
+        "BookPage": "sota2.035"
       },
       {
         "Name": "Aerosol (1 chem",
@@ -35533,7 +35515,7 @@
         "Cost": "2000",
         "Street Index": "2",
         "Availability": "8/96hrs",
-        "BookPage": "sta2.035"
+        "BookPage": "sota2.035"
       },
       {
         "Name": "Electronic Paper (Standard, 20 Mp)",
@@ -35592,7 +35574,7 @@
         "Weight": "1",
         "Cost": "1000",
         "Street Index": "2",
-        "BookPage": "sr3.304"
+        "BookPage": "sr3.302"
       },
       {
         "Name": "Cybercast",
@@ -35628,7 +35610,7 @@
         "Weight": "30",
         "Cost": "10000",
         "Street Index": "3",
-        "BookPage": "sr3.304"
+        "BookPage": "sr3.302"
       },
       {
         "Name": "Stabilization Unit Deluxe",
@@ -35745,7 +35727,7 @@
         "Weight": "-",
         "Cost": "50",
         "Street Index": "1.5",
-        "BookPage": "sr3.304"
+        "BookPage": "sr3.302"
       },
       {
         "Name": "Medical Clinic Rating 1",
@@ -36726,7 +36708,7 @@
         "Weight": "-",
         "Cost": "500",
         "Street Index": "4",
-        "BookPage": "sr3.304"
+        "BookPage": "sr3.302"
       },
       {
         "Name": "Antibac Level [1]",
@@ -41466,2363 +41448,6 @@
       }
     ]
   },
-  "Vehicles": {
-    "Name": "Vehicles",
-    "attributes": [
-      "10",
-      "Handling",
-      "Speed",
-      "Body",
-      "Armor",
-      "Sig",
-      "Apilot",
-      "Availability",
-      "$Cost",
-      "Street Index",
-      "Book.Page"
-    ],
-    "entries": [
-      {
-        "10": "3/4",
-        "Name": "BMW Blitzen 2025",
-        "Handling": "70/210",
-        "Speed": "3",
-        "Body": "6",
-        "Armor": "1",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "15-20000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/6",
-        "Name": "BMW R60 Euro",
-        "Handling": "35/130",
-        "Speed": "2",
-        "Body": "3",
-        "Armor": "3",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "11000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/3",
-        "Name": "BMW RG75 III",
-        "Handling": "35/100",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "14000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/4",
-        "Name": "Darkwing",
-        "Handling": "40/135",
-        "Speed": "2",
-        "Body": "1",
-        "Armor": "3",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "9000",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5/7",
-        "Name": "Harley-Davidson Brawler",
-        "Handling": "64/192",
-        "Speed": "4",
-        "Body": "6",
-        "Armor": "1",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "26000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/5",
-        "Name": "Harley-Davidson Thundergod",
-        "Handling": "50/150",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "15000",
-        "$Cost": "1",
-        "Street Index": "cb1.20"
-      },
-      {
-        "10": "2/10",
-        "Name": "Messerschmitt A200",
-        "Handling": "50/220",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "0",
-        "Apilot": "3/1day",
-        "Availability": "29000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Nissan Stallion",
-        "Handling": "80/200",
-        "Speed": "4",
-        "Body": "2",
-        "Armor": "2(5)",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "25000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "All-Terrain Bike (bicycle)",
-        "Handling": "special",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "6",
-        "Sig": "-",
-        "Apilot": "2/1day",
-        "Availability": "650",
-        "$Cost": ".75",
-        "Street Index": "cp.34"
-      },
-      {
-        "10": "4/3",
-        "Name": "Scion Technologies Dunemaster",
-        "Handling": "45/135",
-        "Speed": "2",
-        "Body": "1",
-        "Armor": "1",
-        "Sig": "1",
-        "Apilot": "4/2days",
-        "Availability": "40000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5/4",
-        "Name": "Scion Technologies Dust Devil",
-        "Handling": "35/105",
-        "Speed": "2",
-        "Body": "2",
-        "Armor": "1",
-        "Sig": "1",
-        "Apilot": "4/2days",
-        "Availability": "46000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/5",
-        "Name": "Honda Nata450",
-        "Handling": "200/9",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "15000",
-        "$Cost": "1",
-        "Street Index": "tss.6"
-      },
-      {
-        "10": "2/10",
-        "Name": "Honda Vector (Racing)",
-        "Handling": "300/25",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "1",
-        "Sig": "4",
-        "Apilot": "2/1day",
-        "Availability": "80000",
-        "$Cost": "1",
-        "Street Index": "tss.6"
-      },
-      {
-        "10": "3/8",
-        "Name": "Honda Vector (Gasoline)",
-        "Handling": "210/15",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "20000",
-        "$Cost": "1",
-        "Street Index": "tss.6"
-      },
-      {
-        "10": "3/6",
-        "Name": "Honda Vector (Police",
-        "Handling": "240/18",
-        "Speed": "2",
-        "Body": "3",
-        "Armor": "3",
-        "Sig": "4",
-        "Apilot": "2/1day",
-        "Availability": "50000",
-        "$Cost": "1",
-        "Street Index": "tss.6"
-      },
-      {
-        "10": "3/6",
-        "Name": "Honda Vector (Sports)",
-        "Handling": "240/16",
-        "Speed": "2",
-        "Body": "6",
-        "Armor": "1",
-        "Sig": "3",
-        "Apilot": "2/1day",
-        "Availability": "25000",
-        "$Cost": "1",
-        "Street Index": "tss.6"
-      },
-      {
-        "10": "3/6",
-        "Name": "Suzuki 500ET",
-        "Handling": "90/270",
-        "Speed": "1",
-        "Body": "2",
-        "Armor": "2",
-        "Sig": "3",
-        "Apilot": "2/1day",
-        "Availability": "25000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/6",
-        "Name": "Hyundai Cityroller",
-        "Handling": "75/3",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "5",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "5000",
-        "$Cost": "1",
-        "Street Index": "tss.6"
-      },
-      {
-        "10": "4/6",
-        "Name": "Messerschmitt-Kawasaki 2050",
-        "Handling": "60/4",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "5",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "9000",
-        "$Cost": "1",
-        "Street Index": "tss.6"
-      },
-      {
-        "10": "3/9",
-        "Name": "Mitsubishi Portabike",
-        "Handling": "10/35",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "7",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "250",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/12",
-        "Name": "Sport Eurasia",
-        "Handling": "35/105",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "5",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "1000",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/9",
-        "Name": "VW City Scooter",
-        "Handling": "25/50",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "6500",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/8",
-        "Name": "Ashigaru",
-        "Handling": "40/95",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "6",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "3500",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/5",
-        "Name": "Bermuda",
-        "Handling": "60/205",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "15000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/7",
-        "Name": "Brennan Cycles",
-        "Handling": "40/125",
-        "Speed": "1",
-        "Body": "1",
-        "Armor": "1",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "21000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/6",
-        "Name": "Brennan",
-        "Handling": "30/95",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "12500",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/2",
-        "Name": "Hyundai Offroader",
-        "Handling": "60/180",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "12500",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8(3/6)",
-        "Name": "Kundalina Roadworks",
-        "Handling": "55/160",
-        "Speed": "1",
-        "Body": "1",
-        "Armor": "3",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "10000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "2/6",
-        "Name": "Kundalina Roadworks Shiva",
-        "Handling": "70/210",
-        "Speed": "1",
-        "Body": "1",
-        "Armor": "2",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "12000",
-        "$Cost": "1",
-        "Street Index": "cb1.21"
-      },
-      {
-        "10": "4/6(3/5)",
-        "Name": "Kundalina",
-        "Handling": "65/190",
-        "Speed": "1",
-        "Body": "2",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "3/1day",
-        "Availability": "36000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/6",
-        "Name": "MZ E250CM",
-        "Handling": "35/100",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "4200",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/7",
-        "Name": "Pedicab (bicycle)",
-        "Handling": "10/30",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "10",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "1200",
-        "$Cost": ".75",
-        "Street Index": "cb1.21"
-      },
-      {
-        "10": "3",
-        "Name": "Blohm",
-        "Handling": "20/50",
-        "Speed": "3",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "3/1day",
-        "Availability": "32000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Zemlya-Poltava Swordsman",
-        "Handling": "25/75",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "5",
-        "Sig": "0",
-        "Apilot": "3/1day",
-        "Availability": "30000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Dornier-Zeppelin Hecht",
-        "Handling": "15/40",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "4",
-        "Sig": "`",
-        "Apilot": "2/1day",
-        "Availability": "18000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Marine Tech Dolphine II",
-        "Handling": "15/45",
-        "Speed": "3",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "5/2days",
-        "Availability": "50000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Harland",
-        "Handling": "15/45",
-        "Speed": "6",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "4",
-        "Apilot": "35/17days",
-        "Availability": "3500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Blohm",
-        "Handling": "25/75",
-        "Speed": "6",
-        "Body": "9",
-        "Armor": "3",
-        "Sig": "3",
-        "Apilot": "30/15days",
-        "Availability": "300000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Blohm",
-        "Handling": "40/100",
-        "Speed": "7",
-        "Body": "12",
-        "Armor": "3",
-        "Sig": "4",
-        "Apilot": "1500/750days",
-        "Availability": "15000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "GMC Riverine Assault Model",
-        "Handling": "30/90",
-        "Speed": "4",
-        "Body": "6",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "12/6days",
-        "Availability": "125000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "GMC Riverine Police Model",
-        "Handling": "30/90",
-        "Speed": "4",
-        "Body": "6",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "12/6days",
-        "Availability": "150000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "GMC Riverine Security Model",
-        "Handling": "30/90",
-        "Speed": "4",
-        "Body": "6",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "12/6days",
-        "Availability": "200000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Surfstar Marine Seacop",
-        "Handling": "30/90",
-        "Speed": "3",
-        "Body": "6",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "5/2days",
-        "Availability": "50000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Vulkan Typ 224 Jagd-U-Boot",
-        "Handling": "30/70",
-        "Speed": "7",
-        "Body": "12",
-        "Armor": "6",
-        "Sig": "2",
-        "Apilot": "1600/800days",
-        "Availability": "16000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8",
-        "Name": "BMW i985",
-        "Handling": "80/220",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "1",
-        "Apilot": "12/6days",
-        "Availability": "125000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/10",
-        "Name": "BMW Burowagen HSR",
-        "Handling": "50/145",
-        "Speed": "3",
-        "Body": "1",
-        "Armor": "2",
-        "Sig": "4",
-        "Apilot": "90/45days",
-        "Availability": "900000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "6/10",
-        "Name": "Cadence Industries Wanderer",
-        "Handling": "35/105",
-        "Speed": "2",
-        "Body": "2",
-        "Armor": "3",
-        "Sig": "3",
-        "Apilot": "5/2days",
-        "Availability": "50000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/8",
-        "Name": "Chrysler-Nissan Python Turbo",
-        "Handling": "65/195",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "8/4days",
-        "Availability": "85000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5/10",
-        "Name": "Crowder",
-        "Handling": "25/55",
-        "Speed": "1",
-        "Body": "1",
-        "Armor": "6",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "9000",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5/4",
-        "Name": "Dune Buggy",
-        "Handling": "40/120",
-        "Speed": "3",
-        "Body": "0",
-        "Armor": "1",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "15000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/8",
-        "Name": "EMC Carrona",
-        "Handling": "35/105",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "15000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "2/6",
-        "Name": "EMC Intracity E",
-        "Handling": "35/50",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "3/6",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "8500",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8",
-        "Name": "EMC Serena",
-        "Handling": "35/90",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "19500",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/8",
-        "Name": "Eurocar 3000",
-        "Handling": "60/180",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "3",
-        "Apilot": "7/3days",
-        "Availability": "75000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/10",
-        "Name": "Honda Metrocar",
-        "Handling": "20/60",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "5",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "7000",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/8",
-        "Name": "Max Interceptor",
-        "Handling": "65/240",
-        "Speed": "2",
-        "Body": "2",
-        "Armor": "2",
-        "Sig": "2",
-        "Apilot": "14/7days",
-        "Availability": "140000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8",
-        "Name": "Mercedes E160",
-        "Handling": "50/120",
-        "Speed": "2",
-        "Body": "3",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "3/1day",
-        "Availability": "26000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/8",
-        "Name": "Mercedes ER350",
-        "Handling": "80/210",
-        "Speed": "2",
-        "Body": "3",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "14/7days",
-        "Availability": "140000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/8",
-        "Name": "Mercedes L800",
-        "Handling": "70/170",
-        "Speed": "5",
-        "Body": "9",
-        "Armor": "3",
-        "Sig": "4",
-        "Apilot": "45/22days",
-        "Availability": "450000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8",
-        "Name": "New American Autoworks Roadcar",
-        "Handling": "35/105",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "11000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8",
-        "Name": "New American Motor",
-        "Handling": "35/105",
-        "Speed": "3",
-        "Body": "1",
-        "Armor": "2",
-        "Sig": "2",
-        "Apilot": "9/4days",
-        "Availability": "90000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "6/10",
-        "Name": "New American Motors Armadillo",
-        "Handling": "35/105",
-        "Speed": "4",
-        "Body": "3",
-        "Armor": "1",
-        "Sig": "1",
-        "Apilot": "8/4days",
-        "Availability": "85000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "6/10",
-        "Name": "New American Motors Nautilus",
-        "Handling": "35/105",
-        "Speed": "2",
-        "Body": "1",
-        "Armor": "1",
-        "Sig": "0",
-        "Apilot": "3/1day",
-        "Availability": "32000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8",
-        "Name": "Porsche 996",
-        "Handling": "80/260",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "1",
-        "Apilot": "20/10days",
-        "Availability": "200000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8",
-        "Name": "Saab Dynamite 778TDI",
-        "Handling": "80/250",
-        "Speed": "2",
-        "Body": "3",
-        "Armor": "1",
-        "Sig": "3",
-        "Apilot": "25/12days",
-        "Availability": "250000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/8",
-        "Name": "Takaya Daimyo",
-        "Handling": "65/200",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "4",
-        "Sig": "3",
-        "Apilot": "4/2days",
-        "Availability": "44000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/7",
-        "Name": "Toyo-Chevrolet",
-        "Handling": "40/120",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "5",
-        "Sig": "1",
-        "Apilot": "3/1day",
-        "Availability": "35000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8",
-        "Name": "Toyo-Chrysler Omega",
-        "Handling": "50/150",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "20000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/8",
-        "Name": "Toyota Avante",
-        "Handling": "95/285",
-        "Speed": "2",
-        "Body": "1",
-        "Armor": "1",
-        "Sig": "3",
-        "Apilot": "48/24days",
-        "Availability": "480000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/6",
-        "Name": "Volkswagon Electra",
-        "Handling": "20/60",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "5",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "8000",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/8",
-        "Name": "VW Impuls",
-        "Handling": "35/90",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "5",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "12000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8",
-        "Name": "VW Integra",
-        "Handling": "50/100",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "14000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/8",
-        "Name": "Ambunaught",
-        "Handling": "30/95",
-        "Speed": "5",
-        "Body": "4",
-        "Armor": "1",
-        "Sig": "2",
-        "Apilot": "20/10days",
-        "Availability": "200000",
-        "$Cost": "2",
-        "Street Index": "cb1.21"
-      },
-      {
-        "10": "4/8",
-        "Name": "Conestoga Trailblazer",
-        "Handling": "30/90",
-        "Speed": "5",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "2",
-        "Apilot": "15/7days",
-        "Availability": "150000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/9",
-        "Name": "Eurocar Blitz II",
-        "Handling": "35/100",
-        "Speed": "3",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "3/1day",
-        "Availability": "32000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/10",
-        "Name": "GM",
-        "Handling": "10/30",
-        "Speed": "2",
-        "Body": "2",
-        "Armor": "1",
-        "Sig": "3",
-        "Apilot": "15/7days",
-        "Availability": "150000",
-        "$Cost": "2",
-        "Street Index": "cb1.22"
-      },
-      {
-        "10": "6/11",
-        "Name": "New American Motors",
-        "Handling": "35/105",
-        "Speed": "5",
-        "Body": "4",
-        "Armor": "2",
-        "Sig": "0",
-        "Apilot": "21/10days",
-        "Availability": "215000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/3",
-        "Name": "Nissan-Holden Brumbry",
-        "Handling": "30/90",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "25000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/6",
-        "Name": "Nordkapp-Conestoga (Command)",
-        "Handling": "30/90",
-        "Speed": "6",
-        "Body": "6",
-        "Armor": "2",
-        "Sig": "4",
-        "Apilot": "60/30days",
-        "Availability": "600000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/6",
-        "Name": "Nordkapp-Conestoga (Cargo)",
-        "Handling": "30/90",
-        "Speed": "5",
-        "Body": "3",
-        "Armor": "2",
-        "Sig": "0",
-        "Apilot": "20/10days",
-        "Availability": "200000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/2",
-        "Name": "Spinelli Autotech",
-        "Handling": "45/135",
-        "Speed": "2",
-        "Body": "1",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "5/2days",
-        "Availability": "55000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/3",
-        "Name": "VW TT50 ATV",
-        "Handling": "40/100",
-        "Speed": "3",
-        "Body": "3",
-        "Armor": "2",
-        "Sig": "2",
-        "Apilot": "3/1days",
-        "Availability": "39000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/6",
-        "Name": "Yakurichi-Ural BR70",
-        "Handling": "50/150",
-        "Speed": "4",
-        "Body": "4",
-        "Armor": "2",
-        "Sig": "4",
-        "Apilot": "12/6days",
-        "Availability": "120000",
-        "$Cost": "2",
-        "Street Index": "cp.20"
-      },
-      {
-        "10": "4/9",
-        "Name": "Arasaka Riot-VIII",
-        "Handling": "55/160",
-        "Speed": "8",
-        "Body": "3",
-        "Armor": "1",
-        "Sig": "3",
-        "Apilot": "250/125days",
-        "Availability": "250000",
-        "$Cost": "2",
-        "Street Index": "cb1.22"
-      },
-      {
-        "10": "4/10",
-        "Name": "Ares Mobmaster",
-        "Handling": "30/120",
-        "Speed": "5",
-        "Body": "15",
-        "Armor": "2",
-        "Sig": "5",
-        "Apilot": "365/182days",
-        "Availability": "3650000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "2/3",
-        "Name": "Ferrari Appaloosa Light Scout",
-        "Handling": "100/200",
-        "Speed": "3",
-        "Body": "9",
-        "Armor": "5",
-        "Sig": "2",
-        "Apilot": "100/50days",
-        "Availability": "1000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/9",
-        "Name": "General Products COP",
-        "Handling": "30/90",
-        "Speed": "1",
-        "Body": "3",
-        "Armor": "4",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "25000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5/3",
-        "Name": "GMC MPUV",
-        "Handling": "40/120",
-        "Speed": "2",
-        "Body": "9",
-        "Armor": "4",
-        "Sig": "0",
-        "Apilot": "2/1day",
-        "Availability": "22000",
-        "$Cost": "1",
-        "Street Index": "fof.63"
-      },
-      {
-        "10": "3/4",
-        "Name": "Harley Electraglide-1000",
-        "Handling": "95/285",
-        "Speed": "3",
-        "Body": "6",
-        "Armor": "2",
-        "Sig": "1",
-        "Apilot": "7/3days",
-        "Availability": "75000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5/3",
-        "Name": "LAV-98",
-        "Handling": "25/75",
-        "Speed": "3",
-        "Body": "12",
-        "Armor": "6",
-        "Sig": "2",
-        "Apilot": "25/12days",
-        "Availability": "250000",
-        "$Cost": "2",
-        "Street Index": "fof.64"
-      },
-      {
-        "10": "6/4",
-        "Name": "LAV-103",
-        "Handling": "25/75",
-        "Speed": "5",
-        "Body": "15",
-        "Armor": "6",
-        "Sig": "2",
-        "Apilot": "48/24days",
-        "Availability": "480000",
-        "$Cost": "2",
-        "Street Index": "fof.65"
-      },
-      {
-        "10": "4/6",
-        "Name": "MAN BGS-TF3",
-        "Handling": "35/140",
-        "Speed": "4",
-        "Body": "12",
-        "Armor": "2",
-        "Sig": "3",
-        "Apilot": "40/20days",
-        "Availability": "400000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/4",
-        "Name": "M-62",
-        "Handling": "20/55",
-        "Speed": "6",
-        "Body": "4",
-        "Armor": "5",
-        "Sig": "2",
-        "Apilot": "950/475days",
-        "Availability": "9500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/6",
-        "Name": "Mercedes PE Kommando",
-        "Handling": "40/200",
-        "Speed": "3",
-        "Body": "6",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "35/17days",
-        "Availability": "350000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3/4",
-        "Name": "Ruhrmetall Wolf II AFV",
-        "Handling": "90/180",
-        "Speed": "4",
-        "Body": "9",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "60/30days",
-        "Availability": "600000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Airbus A110",
-        "Handling": "420/550",
-        "Speed": "6",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "3",
-        "Apilot": "90/45days",
-        "Availability": "900000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Dornier Europa",
-        "Handling": "380/580",
-        "Speed": "4",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "3",
-        "Apilot": "33/16days",
-        "Availability": "330000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Dornier K2",
-        "Handling": "120/300",
-        "Speed": "3",
-        "Body": "3",
-        "Armor": "6",
-        "Sig": "1",
-        "Apilot": "17/8days",
-        "Availability": "170000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Dornier Wal II",
-        "Handling": "320/480",
-        "Speed": "7",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "85/42days",
-        "Availability": "850000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Embraer-Dessault Mistral",
-        "Handling": "300/450",
-        "Speed": "4",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "37/18days",
-        "Availability": "375000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Federated Boeing Eagle",
-        "Handling": "900/1800",
-        "Speed": "5",
-        "Body": "12",
-        "Armor": "5",
-        "Sig": "3",
-        "Apilot": "500/250days",
-        "Availability": "50000000",
-        "$Cost": "-",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Hawker-Ridley HS-895",
-        "Handling": "400/600",
-        "Speed": "5",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "250/125days",
-        "Availability": "2500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "2",
-        "Name": "Piper Montebank",
-        "Handling": "300/500",
-        "Speed": "3",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "5/2days",
-        "Availability": "50000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "ATF-37B Thunderhawk",
-        "Handling": "600/1385",
-        "Speed": "8",
-        "Body": "2",
-        "Armor": "5",
-        "Sig": "5",
-        "Apilot": "1250/625days",
-        "Availability": "12500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "BAC-Dassault-MBB EFA Variants",
-        "Handling": "950/1900",
-        "Speed": "4",
-        "Body": "6",
-        "Armor": "4",
-        "Sig": "3",
-        "Apilot": "500/250days",
-        "Availability": "5000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "7",
-        "Name": "C-60 Titan Medium Transport",
-        "Handling": "150/350",
-        "Speed": "5",
-        "Body": "12",
-        "Armor": "4",
-        "Sig": "3",
-        "Apilot": "70/35days",
-        "Availability": "700000",
-        "$Cost": "2",
-        "Street Index": "fof.66"
-      },
-      {
-        "10": "3",
-        "Name": "CASA J-239 Raven",
-        "Handling": "200/400",
-        "Speed": "3",
-        "Body": "0",
-        "Armor": "4",
-        "Sig": "1",
-        "Apilot": "17/8days",
-        "Availability": "175000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "EFA 50",
-        "Handling": "1000/2000",
-        "Speed": "4",
-        "Body": "9",
-        "Armor": "6",
-        "Sig": "3",
-        "Apilot": "1200/600days",
-        "Availability": "12000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Federated Boeing Eagle",
-        "Handling": "900/1800",
-        "Speed": "5",
-        "Body": "12",
-        "Armor": "5",
-        "Sig": "3",
-        "Apilot": "5000/2500days",
-        "Availability": "50000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Fed-Boeing Falcon",
-        "Handling": "135/400",
-        "Speed": "4",
-        "Body": "1",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "250/125days",
-        "Availability": "2500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "GD Hummingbird",
-        "Handling": "400/800",
-        "Speed": "4",
-        "Body": "2",
-        "Armor": "2",
-        "Sig": "3",
-        "Apilot": "150/75days",
-        "Availability": "1500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "1",
-        "Name": "GF F-36 Comet",
-        "Handling": "830/1860",
-        "Speed": "7",
-        "Body": "2",
-        "Armor": "5",
-        "Sig": "3",
-        "Apilot": "450/225days",
-        "Availability": "4500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Lockheed-Cessna Pinto",
-        "Handling": "265/600",
-        "Speed": "6",
-        "Body": "2",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "1050/525days",
-        "Availability": "10500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "McDonnell Douglas C111",
-        "Handling": "120/275",
-        "Speed": "3",
-        "Body": "4",
-        "Armor": "3",
-        "Sig": "3",
-        "Apilot": "75/37days",
-        "Availability": "750000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "2",
-        "Name": "MDD F-33 Wasp",
-        "Handling": "730/1660",
-        "Speed": "8",
-        "Body": "2",
-        "Armor": "3",
-        "Sig": "3",
-        "Apilot": "350/175days",
-        "Availability": "3500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Moonlight Aerospace Avenger",
-        "Handling": "100/200",
-        "Speed": "3",
-        "Body": "9",
-        "Armor": "8",
-        "Sig": "2",
-        "Apilot": "25/12days",
-        "Availability": "250000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Night Glider",
-        "Handling": "15/60",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "12",
-        "Sig": "1",
-        "Apilot": "4/2days",
-        "Availability": "45000",
-        "$Cost": "1",
-        "Street Index": "fof.62"
-      },
-      {
-        "10": "3",
-        "Name": "TYPHON Hunter",
-        "Handling": "1000/2000*",
-        "Speed": "5",
-        "Body": "8",
-        "Armor": "6",
-        "Sig": "3",
-        "Apilot": "NA",
-        "Availability": "8000000",
-        "$Cost": "NA",
-        "Street Index": "fra.142"
-      },
-      {
-        "10": "4",
-        "Name": "GMC-Nissan Hovertruck",
-        "Handling": "40/120",
-        "Speed": "4",
-        "Body": "0",
-        "Armor": "5",
-        "Sig": "1",
-        "Apilot": "10/5days",
-        "Availability": "100000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "7",
-        "Name": "Bensen Cascade",
-        "Handling": "115/350",
-        "Speed": "2",
-        "Body": "1",
-        "Armor": "2",
-        "Sig": "2",
-        "Apilot": "20/10days",
-        "Availability": "200000",
-        "$Cost": "2",
-        "Street Index": "cb1.19"
-      },
-      {
-        "10": "4",
-        "Name": "Bensen Violator",
-        "Handling": "65/200",
-        "Speed": "1",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "2",
-        "Apilot": "10/5days",
-        "Availability": "100000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Dornier Manta",
-        "Handling": "60/150",
-        "Speed": "4",
-        "Body": "0",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "8/4days",
-        "Availability": "80000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "MAN Titan",
-        "Handling": "40/120",
-        "Speed": "5",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "1",
-        "Apilot": "14/7days",
-        "Availability": "140000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "MK QuietGlide",
-        "Handling": "40/110",
-        "Speed": "4",
-        "Body": "0",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "10/5ays",
-        "Availability": "100000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "MosTrans KVT-2",
-        "Handling": "35/105",
-        "Speed": "14",
-        "Body": "30",
-        "Armor": "3",
-        "Sig": "4",
-        "Apilot": "9000/3000days",
-        "Availability": "90000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5(6)",
-        "Name": "Nissan Ford FanMaster",
-        "Handling": "35/135(3/7)",
-        "Speed": "3",
-        "Body": "2",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "20/10days",
-        "Availability": "200000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "GMC-Beachcraft Striker",
-        "Handling": "80/200",
-        "Speed": "4",
-        "Body": "6",
-        "Armor": "5",
-        "Sig": "2",
-        "Apilot": "500/250days",
-        "Availability": "500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "GMI HovTransport",
-        "Handling": "65/200",
-        "Speed": "4",
-        "Body": "4",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "720/360days",
-        "Availability": "720000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Ruhrmetall Orkan LK",
-        "Handling": "60/140",
-        "Speed": "4",
-        "Body": "12",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "80/40days",
-        "Availability": "800000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4/6(3/5)",
-        "Name": "Sikorsky-Bell",
-        "Handling": "150/450(30/90)",
-        "Speed": "2",
-        "Body": "6",
-        "Armor": "3(8)",
-        "Sig": "3",
-        "Apilot": "25/12days",
-        "Availability": "250000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Aztechnology Aguilar-EX",
-        "Handling": "280/560",
-        "Speed": "3",
-        "Body": "6",
-        "Armor": "4(8)",
-        "Sig": "4",
-        "Apilot": "260/130days",
-        "Availability": "2600000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Aztechnology Aguilar-EX",
-        "Handling": "280/560",
-        "Speed": "3",
-        "Body": "6",
-        "Armor": "4(8)",
-        "Sig": "4",
-        "Apilot": "260/130days",
-        "Availability": "2600000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Bell UH-10 PAPC",
-        "Handling": "90/180",
-        "Speed": "8",
-        "Body": "4",
-        "Armor": "5",
-        "Sig": "4",
-        "Apilot": "185/92days",
-        "Availability": "1850000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "2",
-        "Name": "COUGAR",
-        "Handling": "360/720",
-        "Speed": "2",
-        "Body": "4",
-        "Armor": "5",
-        "Sig": "3",
-        "Apilot": "NA",
-        "Availability": "5400000",
-        "$Cost": "NA",
-        "Street Index": "fra.143"
-      },
-      {
-        "10": "4",
-        "Name": "Mil-62",
-        "Handling": "240/480",
-        "Speed": "4",
-        "Body": "8",
-        "Armor": "4",
-        "Sig": "3",
-        "Apilot": "190/95days",
-        "Availability": "1900000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "MK Sperber",
-        "Handling": "240/430",
-        "Speed": "4",
-        "Body": "9",
-        "Armor": "4",
-        "Sig": "3",
-        "Apilot": "300/150days",
-        "Availability": "3000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "2",
-        "Name": "PRC-42F Wasp",
-        "Handling": "65/100",
-        "Speed": "2",
-        "Body": "6",
-        "Armor": "7",
-        "Sig": "0",
-        "Apilot": "27/13days",
-        "Availability": "274000",
-        "$Cost": "2",
-        "Street Index": "fof.70"
-      },
-      {
-        "10": "3",
-        "Name": "PRC-44F Yellowjacket",
-        "Handling": "65/100",
-        "Speed": "3",
-        "Body": "9",
-        "Armor": "7",
-        "Sig": "0",
-        "Apilot": "39/19days",
-        "Availability": "390000",
-        "$Cost": "2",
-        "Street Index": "fof.70"
-      },
-      {
-        "10": "4",
-        "Name": "Sikorsky-Mitsubishi Dragon",
-        "Handling": "280/560",
-        "Speed": "8",
-        "Body": "9",
-        "Armor": "2",
-        "Sig": "4",
-        "Apilot": "500/250days",
-        "Availability": "5000000",
-        "$Cost": "2",
-        "Street Index": "cb1.23"
-      },
-      {
-        "10": "4",
-        "Name": "UH-90 Utility",
-        "Handling": "230/270",
-        "Speed": "4",
-        "Body": "3",
-        "Armor": "3",
-        "Sig": "3",
-        "Apilot": "100/50days",
-        "Availability": "1000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Aztechnology Aguilar-EX",
-        "Handling": "280/560",
-        "Speed": "3",
-        "Body": "6",
-        "Armor": "4(8)",
-        "Sig": "4",
-        "Apilot": "260/130days",
-        "Availability": "2600000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "2",
-        "Name": "COUGAR",
-        "Handling": "360/720",
-        "Speed": "2",
-        "Body": "4",
-        "Armor": "5",
-        "Sig": "3",
-        "Apilot": "NA",
-        "Availability": "5400000",
-        "$Cost": "NA",
-        "Street Index": "fra.143"
-      },
-      {
-        "10": "4",
-        "Name": "MK Sperber",
-        "Handling": "240/430",
-        "Speed": "4",
-        "Body": "9",
-        "Armor": "4",
-        "Sig": "3",
-        "Apilot": "300/150days",
-        "Availability": "3000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Marine Tech Dolphine II",
-        "Handling": "15/45",
-        "Speed": "3",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "5/2days",
-        "Availability": "50000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Harland",
-        "Handling": "15/45",
-        "Speed": "6",
-        "Body": "0",
-        "Armor": "2",
-        "Sig": "4",
-        "Apilot": "35/17days",
-        "Availability": "3500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Family Flier",
-        "Handling": "100/200",
-        "Speed": "3",
-        "Body": "1",
-        "Armor": "0",
-        "Sig": "2",
-        "Apilot": "50/25days",
-        "Availability": "500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "(4)/(4/8)/(4)",
-        "Name": "Ford Aerodyne Jayhawk",
-        "Handling": "(140/300)/(30/90)/40/120)",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "2/4/3",
-        "Sig": "3",
-        "Apilot": "24/18days",
-        "Availability": "400000",
-        "$Cost": "4",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "(4)/(4/10)/(3)",
-        "Name": "Ford LAVT Enforcer",
-        "Handling": "(160/320)/(30/90)/60/180)",
-        "Speed": "2",
-        "Body": "3",
-        "Armor": "3/4/4",
-        "Sig": "3",
-        "Apilot": "-",
-        "Availability": "800000",
-        "$Cost": "-",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Mach",
-        "Handling": "265/665",
-        "Speed": "2",
-        "Body": "1",
-        "Armor": "2",
-        "Sig": "3",
-        "Apilot": "130/65days",
-        "Availability": "1300000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "(3)/(4/10)/(3)",
-        "Name": "Mitsubishi Vector",
-        "Handling": "(160/320)/(30/90)/(60/180)",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "2/4/4",
-        "Sig": "4",
-        "Apilot": "26/20days",
-        "Availability": "600000",
-        "$Cost": "4",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Swan",
-        "Handling": "135/265",
-        "Speed": "3",
-        "Body": "2",
-        "Armor": "4",
-        "Sig": "3",
-        "Apilot": "80/40days",
-        "Availability": "800000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Tetracorp Fei Lien 100",
-        "Handling": "300/600",
-        "Speed": "2",
-        "Body": "3",
-        "Armor": "1",
-        "Sig": "3",
-        "Apilot": "129/64days",
-        "Availability": "1290000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Airbus AL800",
-        "Handling": "80/200",
-        "Speed": "10",
-        "Armor": "5",
-        "Sig": "4",
-        "Apilot": "200/100days",
-        "Availability": "2000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Airship Industries Skyswimmer",
-        "Handling": "90/180",
-        "Speed": "6",
-        "Body": "3",
-        "Armor": "8",
-        "Sig": "2",
-        "Apilot": "10/5days",
-        "Availability": "100000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Goodyear Commuter-47",
-        "Handling": "150/300",
-        "Speed": "8",
-        "Body": "3",
-        "Armor": "8",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "225000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "6",
-        "Name": "India Sky-Barge",
-        "Handling": "40/80",
-        "Speed": "6",
-        "Body": "6",
-        "Armor": "7",
-        "Sig": "2",
-        "Apilot": "1000/500days",
-        "Availability": "10000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Luftschiffbau Zeppelin LZ-2049",
-        "Handling": "100/250",
-        "Speed": "12",
-        "Body": "6",
-        "Armor": "8",
-        "Sig": "2",
-        "Apilot": "9/4days",
-        "Availability": "900000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "6",
-        "Name": "Avenue",
-        "Handling": "20/45",
-        "Speed": "5",
-        "Body": "1",
-        "Armor": "9",
-        "Sig": "3",
-        "Apilot": "250/125days",
-        "Availability": "2500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Sky Queen",
-        "Handling": "55/135",
-        "Speed": "10",
-        "Body": "9",
-        "Armor": "7",
-        "Sig": "4",
-        "Apilot": "2000/1000days",
-        "Availability": "20000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Zeppelin LZ-51",
-        "Handling": "120/280",
-        "Speed": "6",
-        "Body": "3",
-        "Armor": "8",
-        "Sig": "2",
-        "Apilot": "14/7days",
-        "Availability": "140000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "Zeppeling LZ-2040",
-        "Handling": "100/200",
-        "Speed": "13",
-        "Body": "3",
-        "Armor": "6",
-        "Sig": "2",
-        "Apilot": "150/75days",
-        "Availability": "1500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Arrow HSCT",
-        "Handling": "1500/2900",
-        "Speed": "4",
-        "Body": "3",
-        "Armor": "2",
-        "Sig": "4",
-        "Apilot": "1000/500days",
-        "Availability": "10000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "China Clipper Suborbital",
-        "Handling": "10k/24k",
-        "Speed": "5",
-        "Body": "6",
-        "Armor": "1",
-        "Sig": "3",
-        "Apilot": "1000/500days",
-        "Availability": "100000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "AV-3",
-        "Handling": "330/465",
-        "Speed": "4",
-        "Body": "2",
-        "Armor": "4",
-        "Sig": "3",
-        "Apilot": "150/75days",
-        "Availability": "1500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "AV-4",
-        "Handling": "150/450",
-        "Speed": "5",
-        "Body": "6",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "150/75days",
-        "Availability": "1500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5(4/8)",
-        "Name": "AV-6",
-        "Handling": "210/630(80/200)",
-        "Speed": "6",
-        "Body": "9",
-        "Armor": "3(7)",
-        "Sig": "3",
-        "Apilot": "350/175days",
-        "Availability": "3500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "AV-9",
-        "Handling": "270/530",
-        "Speed": "7",
-        "Body": "5",
-        "Armor": "2",
-        "Sig": "4",
-        "Apilot": "3000/1500days",
-        "Availability": "30000000",
-        "$Cost": "2",
-        "Street Index": "cb1.24"
-      },
-      {
-        "10": "3",
-        "Name": "Fledermaus PKF-40 Ausf. B",
-        "Handling": "440/880",
-        "Speed": "3",
-        "Body": "1",
-        "Armor": "4",
-        "Sig": "4",
-        "Apilot": "250/125days",
-        "Availability": "2500000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "3",
-        "Name": "LAFAYETTE VBA",
-        "Handling": "700/14000",
-        "Speed": "5",
-        "Body": "15",
-        "Armor": "6",
-        "Sig": "3",
-        "Apilot": "NA",
-        "Availability": "16000000",
-        "$Cost": "NA",
-        "Street Index": "fra.142"
-      },
-      {
-        "10": "5",
-        "Name": "Ruhrmetall Behemoth C",
-        "Handling": "60/320",
-        "Speed": "9",
-        "Body": "24",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "800/400days",
-        "Availability": "8000000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Arasaka RDAK",
-        "Handling": "12/36",
-        "Speed": "1",
-        "Body": "1",
-        "Armor": "18",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "12000",
-        "$Cost": "1",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "6/9",
-        "Name": "Mitsubishi",
-        "Handling": "20/60",
-        "Speed": "2",
-        "Body": "2",
-        "Armor": "3",
-        "Sig": "1",
-        "Apilot": "2/1day",
-        "Availability": "9000",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Ares Sentinel",
-        "Handling": "N/A",
-        "Speed": "4",
-        "Body": "12",
-        "Armor": "8",
-        "Sig": "3",
-        "Apilot": "-",
-        "Availability": "40000",
-        "$Cost": "-",
-        "Street Index": "cs.89"
-      },
-      {
-        "10": "5",
-        "Name": "Ares Sentinel P",
-        "Handling": "10",
-        "Speed": "4",
-        "Body": "12",
-        "Armor": "6",
-        "Sig": "3",
-        "Apilot": "-",
-        "Availability": "60000",
-        "$Cost": "-",
-        "Street Index": "cs.90"
-      },
-      {
-        "10": "4/6",
-        "Name": "Ares Guardian",
-        "Handling": "30/60",
-        "Speed": "4",
-        "Body": "12",
-        "Armor": "6",
-        "Sig": "3",
-        "Apilot": "8hours/8days",
-        "Availability": "75000",
-        "$Cost": "2",
-        "Street Index": "cs.91"
-      },
-      {
-        "10": "4",
-        "Name": "Cyclop",
-        "Handling": "8",
-        "Speed": "3",
-        "Body": "6",
-        "Armor": "6",
-        "Sig": "3",
-        "Apilot": "-",
-        "Availability": "40000",
-        "$Cost": "NA",
-        "Street Index": "fra.143"
-      },
-      {
-        "10": "4/5",
-        "Name": "Ares Guardian",
-        "Handling": "30/60",
-        "Speed": "4",
-        "Body": "12",
-        "Armor": "6",
-        "Sig": "3",
-        "Apilot": "8/8days",
-        "Availability": "75000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "5",
-        "Name": "Bell",
-        "Handling": "80/160",
-        "Speed": "1",
-        "Body": "1",
-        "Armor": "4",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "8000",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "GM-Nissan Rotordrone",
-        "Handling": "35/70",
-        "Speed": "2",
-        "Body": "0",
-        "Armor": "3",
-        "Sig": "2",
-        "Apilot": "2/1day",
-        "Availability": "7500",
-        "$Cost": ".75",
-        "Street Index": "sr2.???"
-      },
-      {
-        "10": "4",
-        "Name": "Militech RPV-400 Tiltrotor",
-        "Handling": "140/280",
-        "Speed": "3",
-        "Body": "3",
-        "Armor": "4",
-        "Sig": "4",
-        "Apilot": "15/7days",
-        "Availability": "150000",
-        "$Cost": "2",
-        "Street Index": "sr2.???"
-      }
-    ]
-  },
   "Vehicle Gear": {
     "Name": "Vehiclegear",
     "attributes": [
@@ -43898,7 +41523,7 @@
         "Cost": "500",
         "Street Index": "2",
         "Legal": "4-U",
-        "BookPage": "r3.100"
+        "BookPage": "r3.99"
       },
       {
         "Name": "Zapper Strip",
@@ -43907,7 +41532,7 @@
         "Cost": "5000",
         "Street Index": "3",
         "Legal": "5-V",
-        "BookPage": "r3.100"
+        "BookPage": "r3.99"
       },
       {
         "Name": "Oil Tank Refill (Oil-Slick Sprayer)",
@@ -43933,7 +41558,7 @@
         "Cost": "500",
         "Street Index": "2",
         "Legal": "8P-S",
-        "BookPage": "r3.100"
+        "BookPage": "r3.99"
       }
     ]
   },
@@ -44463,7 +42088,7 @@
         "Rating": "1",
         "Memory": "50",
         "Availability": "Always",
-        "Cost": "250",
+        "Cost": "25",
         "Street Index": "1",
         "BookPage": "sr3.296"
       },
@@ -44473,7 +42098,7 @@
         "Rating": "1",
         "Memory": "100",
         "Availability": "Always",
-        "Cost": "500",
+        "Cost": "50",
         "Street Index": "1",
         "BookPage": "sr3.296"
       },
@@ -44505,7 +42130,7 @@
         "Availability": "3/12hrs",
         "Cost": "250",
         "Street Index": "1",
-        "BookPage": "sr3.296"
+        "BookPage": "sr3.294"
       },
       {
         "Name": "SkillSoft Jukebox 3MP 2 ports",
@@ -46603,7 +44228,7 @@
         "Rating": "1",
         "Memory": "3",
         "Availability": "4/4days",
-        "Cost": "300",
+        "Cost": "450",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46613,7 +44238,7 @@
         "Rating": "2",
         "Memory": "12",
         "Availability": "4/4days",
-        "Cost": "1200",
+        "Cost": "1800",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46623,7 +44248,7 @@
         "Rating": "3",
         "Memory": "27",
         "Availability": "4/4days",
-        "Cost": "2700",
+        "Cost": "4050",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46633,7 +44258,7 @@
         "Rating": "4",
         "Memory": "48",
         "Availability": "4/4days",
-        "Cost": "4800",
+        "Cost": "7200",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46643,7 +44268,7 @@
         "Rating": "5",
         "Memory": "75",
         "Availability": "4/4days",
-        "Cost": "7500",
+        "Cost": "11250",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46653,7 +44278,7 @@
         "Rating": "6",
         "Memory": "108",
         "Availability": "4/4days",
-        "Cost": "10800",
+        "Cost": "16200",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46663,7 +44288,7 @@
         "Rating": "7",
         "Memory": "147",
         "Availability": "4/4days",
-        "Cost": "14700",
+        "Cost": "22050",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46673,7 +44298,7 @@
         "Rating": "8",
         "Memory": "192",
         "Availability": "4/4days",
-        "Cost": "19200",
+        "Cost": "28800",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46683,7 +44308,7 @@
         "Rating": "9",
         "Memory": "243",
         "Availability": "4/4days",
-        "Cost": "24300",
+        "Cost": "36450",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46693,7 +44318,7 @@
         "Rating": "10",
         "Memory": "300",
         "Availability": "4/4days",
-        "Cost": "30000",
+        "Cost": "45000",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46703,7 +44328,7 @@
         "Rating": "1",
         "Memory": "2",
         "Availability": "4/4days",
-        "Cost": "200",
+        "Cost": "300",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46713,7 +44338,7 @@
         "Rating": "2",
         "Memory": "8",
         "Availability": "4/4days",
-        "Cost": "800",
+        "Cost": "1200",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46723,7 +44348,7 @@
         "Rating": "3",
         "Memory": "18",
         "Availability": "4/4days",
-        "Cost": "1800",
+        "Cost": "2700",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46733,7 +44358,7 @@
         "Rating": "4",
         "Memory": "32",
         "Availability": "4/4days",
-        "Cost": "3200",
+        "Cost": "4800",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46743,7 +44368,7 @@
         "Rating": "5",
         "Memory": "50",
         "Availability": "4/4days",
-        "Cost": "5000",
+        "Cost": "7500",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46753,7 +44378,7 @@
         "Rating": "6",
         "Memory": "72",
         "Availability": "4/4days",
-        "Cost": "7200",
+        "Cost": "10800",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46763,7 +44388,7 @@
         "Rating": "7",
         "Memory": "98",
         "Availability": "4/4days",
-        "Cost": "9800",
+        "Cost": "14700",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46773,7 +44398,7 @@
         "Rating": "8",
         "Memory": "128",
         "Availability": "4/4days",
-        "Cost": "12800",
+        "Cost": "19200",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46783,7 +44408,7 @@
         "Rating": "9",
         "Memory": "162",
         "Availability": "4/4days",
-        "Cost": "16200",
+        "Cost": "24300",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -46793,7 +44418,7 @@
         "Rating": "10",
         "Memory": "200",
         "Availability": "4/4days",
-        "Cost": "20000",
+        "Cost": "30000",
         "Street Index": "1.25",
         "BookPage": "sr3.296"
       },
@@ -47975,7 +45600,7 @@
         "Availability": "6/24hrs",
         "Cost": "75",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Aliaschip [2]",
@@ -47985,7 +45610,7 @@
         "Availability": "6/24hrs",
         "Cost": "150",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Aliaschip [3]",
@@ -47995,7 +45620,7 @@
         "Availability": "6/24hrs",
         "Cost": "225",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Aliaschip [4]",
@@ -48005,7 +45630,7 @@
         "Availability": "6/24hrs",
         "Cost": "300",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Aliaschip [5]",
@@ -48015,7 +45640,7 @@
         "Availability": "6/24hrs",
         "Cost": "375",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Aliaschip [6]",
@@ -48025,7 +45650,7 @@
         "Availability": "6/24hrs",
         "Cost": "450",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Aliaschip [7]",
@@ -48035,7 +45660,7 @@
         "Availability": "6/24hrs",
         "Cost": "525",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Aliaschip [8]",
@@ -48045,7 +45670,7 @@
         "Availability": "6/24hrs",
         "Cost": "600",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Aliaschip [9]",
@@ -48055,7 +45680,7 @@
         "Availability": "6/24hrs",
         "Cost": "675",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       },
       {
         "Name": "Aliaschip [10]",
@@ -48065,7 +45690,7 @@
         "Availability": "6/24hrs",
         "Cost": "750",
         "Street Index": "1",
-        "BookPage": "sta2.38"
+        "BookPage": "sota2.38"
       }
     ]
   },
@@ -49986,7 +47611,7 @@
         "Name": "Vidlink Transmitter[1]",
         "Concealability": "9",
         "Rating": "1",
-        "Weight": "1",
+        "Weight": ".5",
         "Availability": "4/1week",
         "Cost": "2000",
         "Street Index": "2",
@@ -49996,7 +47621,7 @@
         "Name": "Vidlink Transmitter[2]",
         "Concealability": "9",
         "Rating": "2",
-        "Weight": "1",
+        "Weight": ".5",
         "Availability": "4/1week",
         "Cost": "4000",
         "Street Index": "2",
@@ -50006,7 +47631,7 @@
         "Name": "Vidlink Transmitter[3]",
         "Concealability": "9",
         "Rating": "3",
-        "Weight": "1",
+        "Weight": ".5",
         "Availability": "4/1week",
         "Cost": "6000",
         "Street Index": "2",
@@ -50016,7 +47641,7 @@
         "Name": "Vidlink Transmitter[4]",
         "Concealability": "9",
         "Rating": "4",
-        "Weight": "1",
+        "Weight": ".5",
         "Availability": "4/1week",
         "Cost": "8000",
         "Street Index": "2",
@@ -50026,7 +47651,7 @@
         "Name": "Vidlink Transmitter[5]",
         "Concealability": "9",
         "Rating": "5",
-        "Weight": "1",
+        "Weight": ".5",
         "Availability": "4/1week",
         "Cost": "10000",
         "Street Index": "2",
@@ -50036,7 +47661,7 @@
         "Name": "Vidlink Transmitter[6]",
         "Concealability": "9",
         "Rating": "6",
-        "Weight": "1",
+        "Weight": ".5",
         "Availability": "4/1week",
         "Cost": "12000",
         "Street Index": "2",
@@ -50046,7 +47671,7 @@
         "Name": "Vidlink Transmitter[7]",
         "Concealability": "9",
         "Rating": "7",
-        "Weight": "1",
+        "Weight": ".5",
         "Availability": "4/1week",
         "Cost": "14000",
         "Street Index": "2",
@@ -50056,7 +47681,7 @@
         "Name": "Vidlink Transmitter[8]",
         "Concealability": "9",
         "Rating": "8",
-        "Weight": "1",
+        "Weight": ".5",
         "Availability": "4/1week",
         "Cost": "16000",
         "Street Index": "2",
@@ -50066,7 +47691,7 @@
         "Name": "Vidlink Transmitter[9]",
         "Concealability": "9",
         "Rating": "9",
-        "Weight": "1",
+        "Weight": ".5",
         "Availability": "4/1week",
         "Cost": "18000",
         "Street Index": "2",
@@ -50076,7 +47701,7 @@
         "Name": "Vidlink Transmitter[10]",
         "Concealability": "9",
         "Rating": "10",
-        "Weight": "1",
+        "Weight": ".5",
         "Availability": "4/1week",
         "Cost": "20000",
         "Street Index": "2",
@@ -50387,7 +48012,7 @@
         "Concealability": "-",
         "Rating": "1",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "2000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -50397,7 +48022,7 @@
         "Concealability": "-",
         "Rating": "2",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "4000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -50407,7 +48032,7 @@
         "Concealability": "-",
         "Rating": "3",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "6000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -50417,7 +48042,7 @@
         "Concealability": "-",
         "Rating": "4",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "8000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -50427,7 +48052,7 @@
         "Concealability": "-",
         "Rating": "5",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "20000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -50437,7 +48062,7 @@
         "Concealability": "-",
         "Rating": "6",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "24000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -50447,7 +48072,7 @@
         "Concealability": "-",
         "Rating": "7",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "28000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -50457,7 +48082,7 @@
         "Concealability": "-",
         "Rating": "8",
         "Weight": "-",
-        "Availability": "1",
+        "Availability": "-",
         "Cost": "40000",
         "Street Index": "1",
         "BookPage": "sr3.290"
@@ -50670,7 +48295,7 @@
         "Availability": "3/48hrs",
         "Cost": "200",
         "Street Index": "2",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker [2]21",
@@ -50680,7 +48305,7 @@
         "Availability": "4/48hrs",
         "Cost": "400",
         "Street Index": "2",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker [3]21",
@@ -50690,7 +48315,7 @@
         "Availability": "5/48hrs",
         "Cost": "600",
         "Street Index": "2",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker [4]21",
@@ -50700,7 +48325,7 @@
         "Availability": "6/48hrs",
         "Cost": "800",
         "Street Index": "2",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker [5]21",
@@ -50710,7 +48335,7 @@
         "Availability": "7/48hrs",
         "Cost": "1000",
         "Street Index": "2",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker [6]21",
@@ -50720,7 +48345,7 @@
         "Availability": "8/48hrs",
         "Cost": "1200",
         "Street Index": "2",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker [7]21",
@@ -50730,7 +48355,7 @@
         "Availability": "9/48hrs",
         "Cost": "1400",
         "Street Index": "2",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker [8]21",
@@ -50740,7 +48365,7 @@
         "Availability": "10/48hrs",
         "Cost": "1600",
         "Street Index": "2",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker [9]21",
@@ -50750,7 +48375,7 @@
         "Availability": "11/48hrs",
         "Cost": "1800",
         "Street Index": "2",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker [10]   21",
@@ -50760,7 +48385,7 @@
         "Availability": "12/48hrs",
         "Cost": "200",
         "Street Index": "2",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (2x) [1]21",
@@ -50770,7 +48395,7 @@
         "Availability": "4/72hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (2x) [2]21",
@@ -50780,7 +48405,7 @@
         "Availability": "5/72hrs",
         "Cost": "500",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (2x) [3]21",
@@ -50790,7 +48415,7 @@
         "Availability": "6/72hrs",
         "Cost": "750",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (2x) [4]21",
@@ -50800,7 +48425,7 @@
         "Availability": "7/72hrs",
         "Cost": "1000",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (2x) [5]21",
@@ -50810,7 +48435,7 @@
         "Availability": "8/72hrs",
         "Cost": "1250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (2x) [6]21",
@@ -50820,7 +48445,7 @@
         "Availability": "9/72hrs",
         "Cost": "1500",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (2x) [7]21",
@@ -50830,7 +48455,7 @@
         "Availability": "10/72hrs",
         "Cost": "1750",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (2x) [8]21",
@@ -50840,7 +48465,7 @@
         "Availability": "11/72hrs",
         "Cost": "2000",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (2x) [9]21",
@@ -50850,7 +48475,7 @@
         "Availability": "12/72hrs",
         "Cost": "2250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (2x) [10] 21",
@@ -50860,7 +48485,7 @@
         "Availability": "13/72hrs",
         "Cost": "2500",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (5x) [1]21",
@@ -50870,7 +48495,7 @@
         "Availability": "5/96hrs",
         "Cost": "500",
         "Street Index": "3",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (5x) [2]21",
@@ -50880,7 +48505,7 @@
         "Availability": "6/96hrs",
         "Cost": "1000",
         "Street Index": "3",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (5x) [3]21",
@@ -50890,7 +48515,7 @@
         "Availability": "7/96hrs",
         "Cost": "1500",
         "Street Index": "3",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (5x) [4]21",
@@ -50900,7 +48525,7 @@
         "Availability": "8/96hrs",
         "Cost": "2000",
         "Street Index": "3",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (5x) [5]21",
@@ -50910,7 +48535,7 @@
         "Availability": "9/96hrs",
         "Cost": "2500",
         "Street Index": "3",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (5x) [6]21",
@@ -50920,7 +48545,7 @@
         "Availability": "10/96hrs",
         "Cost": "3000",
         "Street Index": "3",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (5x) [7]21",
@@ -50930,7 +48555,7 @@
         "Availability": "11/96hrs",
         "Cost": "3500",
         "Street Index": "3",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (5x) [8]21",
@@ -50940,7 +48565,7 @@
         "Availability": "12/96hrs",
         "Cost": "4000",
         "Street Index": "3",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (5x) [9]21",
@@ -50950,7 +48575,7 @@
         "Availability": "13/96hrs",
         "Cost": "4500",
         "Street Index": "3",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (5x) [10] 21",
@@ -50960,7 +48585,7 @@
         "Availability": "14/96hrs",
         "Cost": "5000",
         "Street Index": "3",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (10x) [1]21",
@@ -50970,7 +48595,7 @@
         "Availability": "6/8days",
         "Cost": "1000",
         "Street Index": "4",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (10x) [2]21",
@@ -50980,7 +48605,7 @@
         "Availability": "7/8days",
         "Cost": "2000",
         "Street Index": "4",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (10x) [3]21",
@@ -50990,7 +48615,7 @@
         "Availability": "8/8days",
         "Cost": "300",
         "Street Index": "4",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (10x) [4]21",
@@ -51000,7 +48625,7 @@
         "Availability": "9/8days",
         "Cost": "4000",
         "Street Index": "4",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (10x) [5]21",
@@ -51010,7 +48635,7 @@
         "Availability": "10/8days",
         "Cost": "5000",
         "Street Index": "4",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (10x) [6]21",
@@ -51020,7 +48645,7 @@
         "Availability": "11/8days",
         "Cost": "6000",
         "Street Index": "4",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (10x) [7]21",
@@ -51030,7 +48655,7 @@
         "Availability": "12/8days",
         "Cost": "7000",
         "Street Index": "4",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (10x) [8]21",
@@ -51040,7 +48665,7 @@
         "Availability": "13/8days",
         "Cost": "8000",
         "Street Index": "4",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (10x) [9]21",
@@ -51050,7 +48675,7 @@
         "Availability": "14/8days",
         "Cost": "9000",
         "Street Index": "4",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Tracker (10x) [10] 21",
@@ -51060,7 +48685,7 @@
         "Availability": "15/8days",
         "Cost": "10000",
         "Street Index": "4",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Scanner [1]",
@@ -51264,7 +48889,7 @@
       },
       {
         "Name": "Signal Repeater [1]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "1",
         "Weight": "2",
         "Availability": "2/48hrs",
@@ -51274,7 +48899,7 @@
       },
       {
         "Name": "Signal Repeater [2]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "2",
         "Weight": "4",
         "Availability": "4/48hrs",
@@ -51284,7 +48909,7 @@
       },
       {
         "Name": "Signal Repeater [3]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "3",
         "Weight": "6",
         "Availability": "6/48hrs",
@@ -51294,7 +48919,7 @@
       },
       {
         "Name": "Signal Repeater [4]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "4",
         "Weight": "8",
         "Availability": "8/48hrs",
@@ -51304,7 +48929,7 @@
       },
       {
         "Name": "Signal Repeater [5]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "5",
         "Weight": "10",
         "Availability": "10/48hrs",
@@ -51314,7 +48939,7 @@
       },
       {
         "Name": "Signal Repeater [6]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "6",
         "Weight": "12",
         "Availability": "12/48hrs",
@@ -51324,7 +48949,7 @@
       },
       {
         "Name": "Signal Repeater [7]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "7",
         "Weight": "14",
         "Availability": "14/48hrs",
@@ -51334,7 +48959,7 @@
       },
       {
         "Name": "Signal Repeater [8]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "8",
         "Weight": "16",
         "Availability": "16/48hrs",
@@ -51344,7 +48969,7 @@
       },
       {
         "Name": "Signal Repeater [9]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "9",
         "Weight": "18",
         "Availability": "18/48hrs",
@@ -51354,7 +48979,7 @@
       },
       {
         "Name": "Signal Repeater [10]",
-        "Concealability": "3",
+        "Concealability": "-",
         "Rating": "10",
         "Weight": "20",
         "Availability": "20/48hrs",
@@ -51470,7 +49095,7 @@
         "Availability": "5/96hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Receiver [2]  21",
@@ -51480,7 +49105,7 @@
         "Availability": "6/96hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Receiver [3]  21",
@@ -51490,7 +49115,7 @@
         "Availability": "7/96hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Receiver [4]  21",
@@ -51500,7 +49125,7 @@
         "Availability": "8/96hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Receiver [5]  21",
@@ -51510,7 +49135,7 @@
         "Availability": "9/96hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Receiver [6]  21",
@@ -51520,7 +49145,7 @@
         "Availability": "10/96hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Receiver [7]  21",
@@ -51530,7 +49155,7 @@
         "Availability": "11/96hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Receiver [8]  21",
@@ -51540,7 +49165,7 @@
         "Availability": "12/96hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Receiver [9]  21",
@@ -51550,7 +49175,7 @@
         "Availability": "13/96hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Receiver [10] 21",
@@ -51560,7 +49185,7 @@
         "Availability": "14/96hrs",
         "Cost": "250",
         "Street Index": "2.5",
-        "BookPage": "sta2.37"
+        "BookPage": "sota2.37"
       },
       {
         "Name": "Micro-Recorder [1]",
@@ -53136,7 +50761,7 @@
         "Name": "Data Encryption System Lv [1]",
         "Concealability": "2",
         "Rating": "1",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "1/14days",
         "Cost": "1000",
         "Street Index": "2",
@@ -53146,7 +50771,7 @@
         "Name": "Data Encryption System Lv [2]",
         "Concealability": "2",
         "Rating": "2",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "2/14days",
         "Cost": "2000",
         "Street Index": "2",
@@ -53156,7 +50781,7 @@
         "Name": "Data Encryption System Lv [3]",
         "Concealability": "2",
         "Rating": "3",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "3/14days",
         "Cost": "3000",
         "Street Index": "2",
@@ -53166,7 +50791,7 @@
         "Name": "Data Encryption System Lv [4]",
         "Concealability": "2",
         "Rating": "4",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "4/14days",
         "Cost": "4000",
         "Street Index": "2",
@@ -53176,7 +50801,7 @@
         "Name": "Data Encryption System Lv [5]",
         "Concealability": "2",
         "Rating": "5",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "5/14days",
         "Cost": "5000",
         "Street Index": "2",
@@ -53186,7 +50811,7 @@
         "Name": "Data Encryption System Lv [6]",
         "Concealability": "2",
         "Rating": "6",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "6/14days",
         "Cost": "6000",
         "Street Index": "2",
@@ -53196,7 +50821,7 @@
         "Name": "Data Encryption System Lv [7]",
         "Concealability": "2",
         "Rating": "7",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "7/14days",
         "Cost": "7000",
         "Street Index": "2",
@@ -53206,7 +50831,7 @@
         "Name": "Data Encryption System Lv [8]",
         "Concealability": "2",
         "Rating": "8",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "8/14days",
         "Cost": "8000",
         "Street Index": "2",
@@ -53216,7 +50841,7 @@
         "Name": "Data Encryption System Lv [9]",
         "Concealability": "2",
         "Rating": "9",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "9/14days",
         "Cost": "9000",
         "Street Index": "2",
@@ -53226,7 +50851,7 @@
         "Name": "Data Encryption System Lv [10]",
         "Concealability": "2",
         "Rating": "10",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "10/14days",
         "Cost": "10000",
         "Street Index": "2",
@@ -53336,7 +50961,7 @@
         "Name": "Dataline Scanner Lv [1]",
         "Concealability": "2",
         "Rating": "1",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "1/14days",
         "Cost": "100",
         "Street Index": "2",
@@ -53346,7 +50971,7 @@
         "Name": "Dataline Scanner Lv [2]",
         "Concealability": "2",
         "Rating": "2",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "2/14days",
         "Cost": "200",
         "Street Index": "2",
@@ -53356,7 +50981,7 @@
         "Name": "Dataline Scanner Lv [3]",
         "Concealability": "2",
         "Rating": "3",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "3/14days",
         "Cost": "300",
         "Street Index": "2",
@@ -53366,7 +50991,7 @@
         "Name": "Dataline Scanner Lv [4]",
         "Concealability": "2",
         "Rating": "4",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "4/14days",
         "Cost": "400",
         "Street Index": "2",
@@ -53376,7 +51001,7 @@
         "Name": "Dataline Scanner Lv [5]",
         "Concealability": "2",
         "Rating": "5",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "5/14days",
         "Cost": "500",
         "Street Index": "2",
@@ -53386,7 +51011,7 @@
         "Name": "Dataline Scanner Lv [6]",
         "Concealability": "2",
         "Rating": "6",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "6/14days",
         "Cost": "600",
         "Street Index": "2",
@@ -53396,7 +51021,7 @@
         "Name": "Dataline Scanner Lv [7]",
         "Concealability": "2",
         "Rating": "7",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "7/14days",
         "Cost": "700",
         "Street Index": "2",
@@ -53406,7 +51031,7 @@
         "Name": "Dataline Scanner Lv [8]",
         "Concealability": "2",
         "Rating": "8",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "8/14days",
         "Cost": "800",
         "Street Index": "2",
@@ -53416,7 +51041,7 @@
         "Name": "Dataline Scanner Lv [9]",
         "Concealability": "2",
         "Rating": "9",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "9/14days",
         "Cost": "900",
         "Street Index": "2",
@@ -53426,7 +51051,7 @@
         "Name": "Dataline Scanner Lv [10]",
         "Concealability": "2",
         "Rating": "10",
-        "Weight": "6",
+        "Weight": "1",
         "Availability": "10/14days",
         "Cost": "1000",
         "Street Index": "2",
@@ -54730,7 +52355,7 @@
         "Availability": "3/7days",
         "Cost": "1000",
         "Street Index": "2",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "Gas Detection System [2]",
@@ -54740,7 +52365,7 @@
         "Availability": "6/7days",
         "Cost": "2000",
         "Street Index": "2",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "Gas Detection System [3]",
@@ -54750,7 +52375,7 @@
         "Availability": "9/7days",
         "Cost": "3000",
         "Street Index": "2",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "Gas Detection System [4]",
@@ -54760,7 +52385,7 @@
         "Availability": "12/7days",
         "Cost": "4000",
         "Street Index": "2",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "Gas Detection System [5]",
@@ -54770,7 +52395,7 @@
         "Availability": "15/7days",
         "Cost": "5000",
         "Street Index": "2",
-        "BookPage": "sr3.294"
+        "BookPage": "sr3.292"
       },
       {
         "Name": "Scanway Weapon Detector",
@@ -54868,7 +52493,7 @@
         "Rating": "4",
         "Weight": "-",
         "Availability": "4/2wks",
-        "Cost": "2000",
+        "Cost": "20000",
         "Street Index": "3",
         "BookPage": "sr3.294"
       },
@@ -55753,7 +53378,7 @@
         "BookPage": "sr2.???"
       },
       {
-        "Name": "Ultrasound Emtr",
+        "Name": "Ultrasound Emitter/Detector [1]",
         "Concealability": "8",
         "Rating": "1",
         "Weight": ".5",
@@ -55763,7 +53388,7 @@
         "BookPage": "sr3.294"
       },
       {
-        "Name": "Ultrasound Emtr",
+        "Name": "Ultrasound Emitter/Detector [2]",
         "Concealability": "8",
         "Rating": "2",
         "Weight": ".5",
@@ -55773,7 +53398,7 @@
         "BookPage": "sr3.294"
       },
       {
-        "Name": "Ultrasound Emtr",
+        "Name": "Ultrasound Emitter/Detector [3]",
         "Concealability": "8",
         "Rating": "3",
         "Weight": ".5",
@@ -55783,7 +53408,7 @@
         "BookPage": "sr3.294"
       },
       {
-        "Name": "Ultrasound Emtr",
+        "Name": "Ultrasound Emitter/Detector [4]",
         "Concealability": "8",
         "Rating": "4",
         "Weight": ".5",
@@ -55793,7 +53418,7 @@
         "BookPage": "sr3.294"
       },
       {
-        "Name": "Ultrasound Emtr",
+        "Name": "Ultrasound Emitter/Detector [5]",
         "Concealability": "8",
         "Rating": "5",
         "Weight": ".5",
@@ -56040,7 +53665,7 @@
         "Availability": "1/2wks",
         "Cost": "1000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Polymer Print Coater [2]",
@@ -56050,7 +53675,7 @@
         "Availability": "2/2wks",
         "Cost": "2000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Polymer Print Coater [3]",
@@ -56060,7 +53685,7 @@
         "Availability": "3/2wks",
         "Cost": "3000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Polymer Print Coater [4]",
@@ -56070,7 +53695,7 @@
         "Availability": "4/2wks",
         "Cost": "4000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Polymer Print Coater [5]",
@@ -56080,7 +53705,7 @@
         "Availability": "5/2wks",
         "Cost": "5000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Polymer Print Coater [6]",
@@ -56090,7 +53715,7 @@
         "Availability": "6/2wks",
         "Cost": "6000",
         "Street Index": "2",
-        "BookPage": "sota.102"
+        "BookPage": "sota.103"
       },
       {
         "Name": "Audio Recorder [1]",
@@ -56945,7 +54570,7 @@
         "Availability": "2/30min",
         "Cost": "5",
         "Street Index": "1",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Butaqualide",
@@ -57192,10 +54817,10 @@
         "Addiction": "3M",
         "Tolerance": "2",
         "Edge": "5/50",
-        "Availability": "3/36hrs",
+        "Availability": "3/6hrs",
         "Cost": "5",
         "Street Index": "1",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Altyerre",
@@ -57225,7 +54850,7 @@
         "Availability": "-",
         "Cost": "0",
         "Street Index": "-",
-        "BookPage": "mm.123"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Kuman-Nhepa",
@@ -57302,10 +54927,10 @@
         "Addiction": "5M/5P",
         "Tolerance": "2",
         "Edge": "2/30",
-        "Availability": "2/30min",
+        "Availability": "5/48hrs",
         "Cost": "15",
         "Street Index": "2",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Heroin",
@@ -57385,7 +55010,7 @@
         "Availability": "5/12hrs",
         "Cost": "100",
         "Street Index": "1",
-        "BookPage": "mm.117"
+        "BookPage": "mm.118"
       },
       {
         "Name": "Amphetamines (50 tablets)",
@@ -57435,7 +55060,7 @@
         "Availability": "4/12hrs",
         "Cost": "20",
         "Street Index": "1",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Cocaine",
@@ -57479,20 +55104,20 @@
       },
       {
         "Name": "Kamikaze",
-        "Addiction": "4P",
+        "Addiction": "5P",
         "Tolerance": "2",
         "Edge": "2/10",
         "Availability": "5/4days",
         "Cost": "50",
         "Street Index": "5",
-        "BookPage": "mm.???"
+        "BookPage": "mm.120"
       },
       {
         "Name": "Long Haul",
         "Addiction": "2M",
         "Tolerance": "2",
         "Edge": "10/10",
-        "Availability": "6/600",
+        "Availability": "6/6days",
         "Cost": "500",
         "Street Index": "2",
         "BookPage": "mm.120"
@@ -57515,17 +55140,17 @@
         "Availability": "6/48hrs",
         "Cost": "100",
         "Street Index": "1",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
-        "Name": "Novocoke",
+        "Name": "Novacoke",
         "Addiction": "6M/5P",
         "Tolerance": "2",
         "Edge": "3/50",
         "Availability": "3/12hrs",
         "Cost": "20",
         "Street Index": "1",
-        "BookPage": "mm.121"
+        "BookPage": "mm.122"
       },
       {
         "Name": "Phenmetrazine (10 tablets)",
@@ -57779,7 +55404,7 @@
         "Rating": "-",
         "Speed": "Instant",
         "Vector": "Inhalation",
-        "Availability": "14/21 days",
+        "Availability": "5/12hrs",
         "Cost": "100",
         "Street Index": "1",
         "BookPage": "mm.118"
@@ -57952,7 +55577,7 @@
         "Rating": "-",
         "Speed": "1 Combat Turn",
         "Vector": "Contact or Inhalation",
-        "Availability": "6/36 hrs",
+        "Availability": "8/48hrs",
         "Cost": "30",
         "Street Index": "2",
         "BookPage": "mm.121"
@@ -57963,7 +55588,7 @@
         "Rating": "-",
         "Speed": "1 Combat Turn",
         "Vector": "Contact or Inhalation",
-        "Availability": "8/48 hrs",
+        "Availability": "2/4hrs",
         "Cost": "5",
         "Street Index": "1",
         "BookPage": "mm.121"
@@ -58747,6 +56372,17 @@
         "Cost": "1000",
         "Street Index": "5",
         "BookPage": "mm.121"
+      },
+      {
+        "Name": "Neuro-stun VIII",
+        "Damage": "6S Stun",
+        "Vector": "Contact/Inhalation",
+        "Speed": "1 Combat Turn",
+        "Availability": "4/24hrs",
+        "Cost": "20",
+        "Street Index": "1.5",
+        "BookPage": "sr3.249",
+        "Notes": "Even if resisted, +2 to all target numbers for about an hour (SR3 p. 249). Price from the M&M errata (p. 158)."
       }
     ]
   },
@@ -61234,37 +58870,8 @@
         "Availability": "8/4days",
         "Cost": "50",
         "Street Index": "2",
-        "BookPage": "mm.119"
-      },
-      {
-        "Name": "Splash Grenade",
-        "Concealability": "5",
-        "Damage": "-",
-        "Weight": "1",
-        "Availability": "8/4days",
-        "Cost": "3100",
-        "Street Index": "2",
-        "BookPage": "sr3.250"
-      },
-      {
-        "Name": "Splash Grenade",
-        "Concealability": "5",
-        "Damage": "-",
-        "Weight": "1",
-        "Availability": "8/4days",
-        "Cost": "60",
-        "Street Index": "2",
-        "BookPage": "mm.119"
-      },
-      {
-        "Name": "Splash Grenade",
-        "Concealability": "5",
-        "Damage": "-",
-        "Weight": "1",
-        "Availability": "8/4days",
-        "Cost": "150",
-        "Street Index": "2",
-        "BookPage": "mm.119"
+        "BookPage": "mm.117",
+        "Notes": "Cost does not include the chemical (about 1 liter, 10 doses); buy the compound separately (M&M p. 117)."
       },
       {
         "Name": "Anti-Armor Minigrenade",

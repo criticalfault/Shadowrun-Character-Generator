@@ -29,6 +29,8 @@ import CustomVehiclesTable from './Sheet/CustomVehiclesTable';
 import CustomDecksTable from './Sheet/CustomDecksTable';
 import ContactsTable from './Sheet/ContactsTable';
 import ChipSlotsBlock from './Sheet/ChipSlotsBlock';
+import DrugsBlock from './Sheet/DrugsBlock';
+import { drugBonuses } from '../utils/drugs';
 
 import rangesData from "../data/ranges.json";
 
@@ -52,6 +54,15 @@ function SheetDisplay(props) {
                         && typeof v !== 'object');
 
   const handleConditionSelect = () => {};
+  // Attribute totals before drugs, then the changes from any drug that is high or crashing
+  const preDrugTotals = {};
+  const edgeB = getEdgeAttributeBonuses(char);
+  Object.keys(char.attributes ?? {}).forEach((a) => {
+    preDrugTotals[a] = [char.attributes[a], char.raceBonuses?.[a], char.cyberAttributeBonuses?.[a], char.magicalAttributeBonuses?.[a], edgeB?.[a]]
+      .reduce((sum, v) => sum + (parseInt(v ?? 0, 10) || 0), 0);
+  });
+  const drugs = props.Edition === 'SR3' ? drugBonuses(char.drugState, preDrugTotals) : { bonuses: {} };
+
   const handleChangeStun     = (val) => props.onChangeConditionMonitor?.({ stunDamage: val, physicalDamage: char.physicalDamage ?? 0 });
   const handleChangePhysical = (val) => props.onChangeConditionMonitor?.({ stunDamage: char.stunDamage ?? 0, physicalDamage: val });
 
@@ -105,11 +116,14 @@ function SheetDisplay(props) {
             edgeBonuses={getEdgeAttributeBonuses(char)}
             bioIndex={calcBioIndex(char.bioware)}
             Cyberware={char.cyberware}
+            drugBonuses={drugs.bonuses}
+            edition={props.Edition}
           />
           <DicePools
             character={char}
             edition={props.Edition}
             magicalChoice={props.magicalChoice}
+            drugBonuses={drugs.bonuses}
           />
           <GearTable gear={char.gear} />
           <LifestylesTable gear={char.gear} />
@@ -134,7 +148,10 @@ function SheetDisplay(props) {
       <ContactsTable contacts={char.contacts} />
 
       {/* ── Weapons — full width ──────────────────────────────────────── */}
-      <WeaponsTable gear={char.gear} />
+      <WeaponsTable gear={char.gear} onChangeGear={props.onChangeGear} edition={props.Edition} />
+      {props.Edition === 'SR3' && (
+        <DrugsBlock gear={char.gear} drugState={char.drugState} race={char.race} onChangeDrugState={props.onChangeDrugState} />
+      )}
       <CustomWeaponsTable customWeapons={char.customWeapons} />
       <CustomVehiclesTable customVehicles={char.customVehicles} />
       <CustomDecksTable customDecks={char.customDecks} />

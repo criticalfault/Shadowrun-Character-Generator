@@ -25,7 +25,7 @@
   },
   {
     "Name": "Aid Spell*",
-    "BookPage": "sta2.64",
+    "BookPage": "sota2.64",
     "HasLevels":true,
     "Cost": "0.50",
     "Mods": "",
@@ -33,7 +33,7 @@
   },
   {
     "Name": "Animal Empathy*",
-    "BookPage": "sta2.64",
+    "BookPage": "sota2.64",
     "HasLevels":true,
     "Cost": "0.25",
     "Mods": "",
@@ -121,7 +121,7 @@
   },
   {
     "Name": "Commanding Voice",
-    "BookPage": "sta2.64",
+    "BookPage": "sota2.64",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -129,7 +129,7 @@
   },
   {
     "Name": "Cool Resolve*",
-    "BookPage": "sta2.65",
+    "BookPage": "sota2.65",
     "HasLevels":true,
     "Cost": "0.50",
     "Mods": "",
@@ -146,7 +146,7 @@
   {
     "Name": "Deep Rooting",
     "HasLevels":false,
-    "BookPage": "sta2.65",
+    "BookPage": "sota2.65",
     "Cost": "0.50",
     "Mods": "",
     "Notes": "Same Effect as level 1 Rooting; Recoil penalties halved. Movement is limited"
@@ -177,7 +177,7 @@
   },
   {
     "Name": "Eidetic Sense Memory",
-    "BookPage": "sta2.65",
+    "BookPage": "sota2.65",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -185,7 +185,7 @@
   },
   {
     "Name": "Elemental Strike",
-    "BookPage": "sta2.65",
+    "BookPage": "sota2.65",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -193,7 +193,7 @@
   },
   {
     "Name": "Empathic Healing",
-    "BookPage": "sta2.65",
+    "BookPage": "sota2.65",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -201,7 +201,7 @@
   },
   {
     "Name": "Empathic Reading*",
-    "BookPage": "sta2.65",
+    "BookPage": "sota2.65",
     "HasLevels":true,
     "Cost": "0.25",
     "Mods": "",
@@ -217,7 +217,7 @@
   },
   {
     "Name": "Enhanced Balance 1",
-    "BookPage": "sta2.65",
+    "BookPage": "sota2.65",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -225,7 +225,7 @@
   },
   {
     "Name": "Enhanced Balance 2",
-    "BookPage": "sta2.65",
+    "BookPage": "sota2.65",
     "HasLevels":false,
     "Cost": "1.00",
     "Mods": "",
@@ -249,7 +249,7 @@
   },
   {
     "Name": "Enthralling Performance",
-    "BookPage": "sta2.65",
+    "BookPage": "sota2.65",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -257,7 +257,7 @@
   },
   {
     "Name": "Facial Sculpt",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":false,
     "Cost": "1.00",
     "Mods": "",
@@ -305,7 +305,7 @@
   },
   {
     "Name": "Imp Abl Artistic Skl*->",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":true,
     "Cost": "0.25",
     "Mods": "",
@@ -313,7 +313,7 @@
   },
   {
     "Name": "Imp Abl B/R Skl*->",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":true,
     "Cost": "0.50",
     "Mods": "",
@@ -337,7 +337,7 @@
   },
   {
     "Name": "Imp Abl Social Skl*->",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":true,
     "Cost": "0.50",
     "Mods": "",
@@ -345,7 +345,7 @@
   },
   {
     "Name": "Imp Abl Vehicle Skl*->",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":true,
     "Cost": "0.50",
     "Mods": "",
@@ -529,7 +529,7 @@
   },
   {
     "Name": "Inertia Strike",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -537,7 +537,7 @@
   },
   {
     "Name": "Iron Gut",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -545,7 +545,7 @@
   },
   {
     "Name": "Iron Lungs",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":false,
     "Cost": "0.25",
     "Mods": "",
@@ -593,7 +593,7 @@
   },
   {
     "Name": "Kinesics Level 1",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":false,
     "Cost": "1.00",
     "Mods": "",
@@ -601,7 +601,7 @@
   },
   {
     "Name": "Kinesics Level 2",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":false,
     "Cost": "2.00",
     "Mods": "",
@@ -609,7 +609,7 @@
   },
   {
     "Name": "Kinesics Level 3",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":false,
     "Cost": "3.00",
     "Mods": "",
@@ -617,7 +617,7 @@
   },
   {
     "Name": "Linguistics",
-    "BookPage": "sta2.66",
+    "BookPage": "sota2.66",
     "HasLevels":false,
     "Cost": "0.25",
     "Mods": "",
@@ -625,7 +625,7 @@
   },
   {
     "Name": "Living Focus",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":false,
     "Cost": "1.00",
     "Mods": "",
@@ -665,7 +665,7 @@
   },
   {
     "Name": "Melanin Control",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":false,
     "Cost": "1.00",
     "Mods": "",
@@ -697,7 +697,7 @@
   },
   {
     "Name": "Motion Sense",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -705,7 +705,7 @@
   },
   {
     "Name": "Multi-Tasking",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -729,7 +729,7 @@
   },
   {
     "Name": "Nimble Fingers",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -737,7 +737,7 @@
   },
   {
     "Name": "Pain Relief",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":false,
     "Cost": "1.00",
     "Mods": "",
@@ -753,7 +753,7 @@
   },
   {
     "Name": "Penetrating Strike Level 1",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":false,
     "Cost": "0.75",
     "Mods": "",
@@ -761,7 +761,7 @@
   },
   {
     "Name": "Penetrating Strike Level 2",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":false,
     "Cost": "1.50",
     "Mods": "",
@@ -769,7 +769,7 @@
   },
   {
     "Name": "Penetrating Strike Level 3",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":false,
     "Cost": "2.25",
     "Mods": "",
@@ -809,7 +809,7 @@
   },
   {
     "Name": "Resilience*",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":true,
     "Cost": "0.25",
     "Mods": "",
@@ -833,7 +833,7 @@
   },
   {
     "Name": "Side Step*",
-    "BookPage": "sta2.67",
+    "BookPage": "sota2.67",
     "HasLevels":true,
     "Cost": "0.50",
     "Mods": "",
@@ -849,7 +849,7 @@
   },
   {
     "Name": "Sprint*",
-    "BookPage": "sta2.68",
+    "BookPage": "sota2.68",
     "HasLevels":true,
     "Cost": "0.25",
     "Mods": "",
@@ -889,7 +889,7 @@
   },
   {
     "Name": "Sustenance",
-    "BookPage": "sta2.68",
+    "BookPage": "sota2.68",
     "HasLevels":false,
     "Cost": "0.25",
     "Mods": "",
@@ -913,7 +913,7 @@
   },
   {
     "Name": "Three Dimensional Memory",
-    "BookPage": "sta2.68",
+    "BookPage": "sota2.68",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -953,7 +953,7 @@
   },
   {
     "Name": "Voice Control",
-    "BookPage": "sta2.68",
+    "BookPage": "sota2.68",
     "HasLevels":false,
     "Cost": "0.50",
     "Mods": "",
@@ -961,7 +961,7 @@
   },
   {
     "Name": "Wall Running",
-    "BookPage": "sta2.68",
+    "BookPage": "sota2.68",
     "HasLevels":false,
     "Cost": "1.00",
     "Mods": "",

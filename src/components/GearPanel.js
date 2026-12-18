@@ -22,6 +22,9 @@ import WeaponModsModal, { applyWeaponMods } from './WeaponModsModal';
 import LifestyleBuilderModal from './LifestyleBuilderModal';
 import BuyAmmoModal from './BuyAmmoModal';
 import { needsDescription, applyDescription, makeUid } from '../utils/chipware';
+import GearCatalog from './GearCatalog';
+import { gearLineCost, costNumber } from '../utils/gear';
+import { bookCodeOf } from '../utils/gearCatalog';
 
 // Pre-import all edition data so Vite can bundle them (no runtime require)
 const allGear = import.meta.glob('../data/*/Gear.json', { eager: true });
@@ -33,7 +36,7 @@ export default function GearPanel(props) {
   const CalcTotalNuyenSpent = () =>{
       let TotalNuyen = 0;
       props.Gear.forEach(function(gear){
-          TotalNuyen += parseInt(gear.Cost)*parseInt(gear.Amount);
+          TotalNuyen += gearLineCost(gear);
           // Firearm modifications (CC p. 80): DP × 8 nuyen
           if (gear.weaponMods?.length) TotalNuyen += applyWeaponMods(gear, gear.weaponMods).cost;
       });
@@ -97,6 +100,22 @@ export default function GearPanel(props) {
       }
     }
   
+    // Items already on the character from a book that is now turned off stay, with a tag.
+    const offBookTag = (gear) => {
+      const code = bookCodeOf(gear);
+      return props.Edition === 'SR3' && code && !(props.BooksFilter ?? []).includes(code)
+        ? <Chip size="small" variant="outlined" label="book turned off" sx={{ ml: 1 }} title={`${code} isn't turned on for this character`} />
+        : null;
+    };
+
+    // Add from the catalog. "Add and modify" opens the firearm modifications for the new item.
+    const handleCatalogAdd = (gearToAdd, { modify } = {}) => {
+      const updated = [...SelectedGear, gearToAdd];
+      setSelectedGear(updated);
+      props.onChangeGear(updated);
+      if (modify) setModifyingWeaponIndex(updated.length - 1);
+    };
+
     const handleRemoveGear = (index) => {
       const editedGear = [...SelectedGear];
       editedGear.splice(index, 1);
@@ -147,6 +166,20 @@ export default function GearPanel(props) {
     </Box>
     <br></br>
 
+    {props.Edition === 'SR3' ? (
+      <>
+    <GearCatalog
+      GearData={GearData}
+      Edition={props.Edition}
+      BooksFilter={props.BooksFilter}
+      chargen={props.step !== 'finalized'}
+      enforceAvailability={props.EnforceAvailability !== false}
+      onAdd={handleCatalogAdd}
+      onBuyAmmo={(item) => setBuyAmmoTarget(item)}
+    />
+      </>
+    ) : (
+      <>
     <TextField
       label="Search all gear"
       placeholder="Type to search across all categories..."
@@ -257,6 +290,8 @@ export default function GearPanel(props) {
             )}
         </>
     )}
+      </>
+    )}
 
     {ssgEnabled && (
       <div style={{ margin: '12px 0' }}>
@@ -306,13 +341,13 @@ export default function GearPanel(props) {
                   <TableRow key={index}>
                     <TableCell component="th" scope="row">
                       {gear.Name}
-                      {gear.Amount !== 0?`  x${gear.Amount}`:''}
+                      {gear.Amount !== 0?`  x${gear.Amount}`:''}{offBookTag(gear)}
                     </TableCell>
                     <TableCell align="right">{gear.Ballistic}</TableCell>
                     <TableCell align="right">{gear.Impact}</TableCell>
                     <TableCell align="right">
-                      {new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(gear.Cost)}
-                      {gear.Amount !== 0 && gear.Amount !== 1 ?`  [${new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(gear.Cost*gear.Amount)}]`:''}
+                      {new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(costNumber(gear.Cost))}
+                      {gear.Amount !== 0 && gear.Amount !== 1 ?`  [${new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(gearLineCost(gear))}]`:''}
                     </TableCell>
                     <TableCell align="right">{gear.BookPage}</TableCell>
                     <TableCell align="right">{gear.Availability}</TableCell>
@@ -356,7 +391,7 @@ export default function GearPanel(props) {
               return(
               <TableRow key={index}>
                 <TableCell component="th" scope="row">
-                  {gear.Name}{gear.Amount !== 0 ? `  x${gear.Amount}` : ''}
+                  {gear.Name}{gear.Amount !== 0 ? `  x${gear.Amount}` : ''}{offBookTag(gear)}
                   {hasMods && (
                     <Chip label={`${weaponMods.length} mod${weaponMods.length > 1 ? 's' : ''}`}
                       size="small" color="primary" sx={{ ml: 1, fontSize: '0.7rem' }} />
@@ -385,7 +420,7 @@ export default function GearPanel(props) {
                 <TableCell align="right">{gear.Ammunition||'N/A'}</TableCell>
                 <TableCell align="right">{gear.Availability}</TableCell>
                 <TableCell align="right">
-                    {new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(gear.Cost)}
+                    {new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(costNumber(gear.Cost))}
                 </TableCell>
                 <TableCell align="right" sx={{ whiteSpace: 'nowrap' }}>
                     {props.Edition === 'SR3' && (
@@ -447,11 +482,11 @@ export default function GearPanel(props) {
               return (
               <TableRow key={index}>
                 <TableCell component="th" scope="row"> {gear.Name}
-                      {gear.Amount !== 0?`  x${gear.Amount}`:''}</TableCell>
+                      {gear.Amount !== 0?`  x${gear.Amount}`:''}{offBookTag(gear)}</TableCell>
                 <TableCell align="right">{gear.Rating??'N/A'}</TableCell>
                 <TableCell align="right"> 
-                    {new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(gear.Cost)}
-                    {gear.Amount !== 0 && gear.Amount !== 1 ?`  [${new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(gear.Cost*gear.Amount)}]`:''}
+                    {new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(costNumber(gear.Cost))}
+                    {gear.Amount !== 0 && gear.Amount !== 1 ?`  [${new Intl.NumberFormat('ja-JP', { style: 'currency', currency: 'JPY' }).format(gearLineCost(gear))}]`:''}
                 </TableCell>
                 <TableCell align="right">{gear.BookPage}</TableCell>
                 <TableCell align="right">{gear.Availability}</TableCell>

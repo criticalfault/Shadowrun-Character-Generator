@@ -3,17 +3,31 @@ import { Grid } from '@mui/material';
 import SRSection from './SRSection';
 import { useDice } from '../../dice/DiceContext';
 import { effectiveMagic, calcEssence } from '../../utils/essence';
+import { reactionExcludedQuickness } from '../../utils/cyberware';
 
 const rollableTr = { cursor: 'pointer', transition: 'background 0.15s' };
 const onEnter = (e) => { e.currentTarget.style.background = 'rgba(25,118,210,0.08)'; };
 const onLeave = (e) => { e.currentTarget.style.background = ''; };
 
-const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magicBonuses = {}, edgeBonuses = {}, bioIndex = 0, Cyberware = [] }) => {
+const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magicBonuses = {}, edgeBonuses = {}, drugBonuses = {}, bioIndex = 0, Cyberware = [], edition = 'SR3' }) => {
   const dice = useDice();
   // Same Essence rules as the Cyberware tab (cybereyes and cyberears hold .5 Essence of accessories free).
   const CalcEssenceSpent = () => calcEssence(Cyberware).toFixed(2);
 
-  attributes['Reaction'] = (attributes['Quickness'] + attributes['Willpower']) / 2;
+  const n = (v) => parseInt(v ?? 0, 10) || 0;
+  const bonusSum = (attr) => n(raceBonuses[attr]) + n(cyberBonuses[attr]) + n(magicBonuses[attr]) + n(edgeBonuses[attr]);
+  const totalOf = (attr) => n(attributes[attr]) + bonusSum(attr) + n(drugBonuses[attr]);
+  // Reaction = (Quickness + Intelligence) / 2, round down (SR3 pp. 41, 56), plus any direct Reaction bonus.
+  // Muscle replacement / move-by-wire Quickness doesn't count toward it (SR3 p. 301, M&M p. 30).
+  // SR3 only for now; SR2 keeps its old display until the SR2 pass
+  const isSR3 = edition === 'SR3';
+  const legacyReaction = (n(attributes.Quickness) + n(attributes.Willpower)) / 2;
+  const baseReaction = isSR3 ? Math.floor((n(attributes.Quickness) + n(attributes.Intelligence)) / 2) : legacyReaction;
+  const totalReaction = isSR3
+    ? Math.floor((totalOf('Quickness') - reactionExcludedQuickness(Cyberware) + totalOf('Intelligence')) / 2) + bonusSum('Reaction') + n(drugBonuses.Reaction)
+    : legacyReaction + bonusSum('Reaction');
+  const rows = Object.keys(attributes).filter((a) => a !== 'Reaction');
+  rows.push('Reaction');
 
   return (
     <Grid size={{ xs: 12, md: 6 }}>
@@ -27,17 +41,15 @@ const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magi
             </tr>
           </thead>
           <tbody>
-            {Object.keys(attributes).map((attr) => {
+            {rows.map((attr) => {
               if (attr === 'Essence') return null;
-              if (attr === 'Magic' && attributes[attr] === 0) return null;
-              const base  = parseInt(attributes[attr]);
-              const race  = parseInt(raceBonuses[attr]  ?? 0);
-              const cyber = parseInt(cyberBonuses[attr] ?? 0);
-              const magic = parseInt(magicBonuses[attr] ?? 0);
-              const edge  = parseInt(edgeBonuses[attr]  ?? 0);
-              const sum   = base + race + cyber + magic + edge;
+              if (attr === 'Magic' && !n(attributes[attr])) return null;
+              const isReaction = attr === 'Reaction';
+              const base  = isReaction ? baseReaction : n(attributes[attr]);
+              const sum   = isReaction ? totalReaction : totalOf(attr);
+              const drug  = isReaction && !isSR3 ? 0 : isReaction ? totalReaction - Math.floor((totalOf('Quickness') - n(drugBonuses.Quickness) - reactionExcludedQuickness(Cyberware) + totalOf('Intelligence') - n(drugBonuses.Intelligence)) / 2) - bonusSum('Reaction') : n(drugBonuses[attr]);
               // Bioware impedes Magic: Magic Rating in play is Magic - Bio Index, rounded down
-              const total = attr === 'Magic' ? effectiveMagic(sum, bioIndex) : sum;
+              const total = attr === 'Magic' ? effectiveMagic(sum, bioIndex, { essence: calcEssence(Cyberware), edition }) : sum;
               return (
                 <tr key={attr} style={rollableTr}
                   onMouseEnter={onEnter} onMouseLeave={onLeave}
@@ -46,7 +58,10 @@ const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magi
                 >
                   <td className="shadowrun-label">{attr}</td>
                   <td style={{ textAlign: 'center' }}>{base}</td>
-                  <td style={{ textAlign: 'center', fontWeight: 700 }}>{total}</td>
+                  <td style={{ textAlign: 'center', fontWeight: 700 }}>
+                    {total}
+                    {drug !== 0 && <span title="Changed by a drug" style={{ fontSize: '0.75em', fontWeight: 400, marginLeft: 4 }}>({drug > 0 ? '+' : ''}{drug} drug)</span>}
+                  </td>
                 </tr>
               );
             })}
