@@ -9,7 +9,7 @@
   ],
   "entries": [
     {
-      "Name": "Ritual Sorcery Materials - Combat Force 1",
+      "Name": "Ritual Sorcery Materials, Combat [1]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "1000",
@@ -17,7 +17,7 @@
       "BookPage": "mits.170"
     },
     {
-      "Name": "Ritual Sorcery Materials - Combat Force 2",
+      "Name": "Ritual Sorcery Materials, Combat [2]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "2000",
@@ -25,7 +25,7 @@
       "BookPage": "mits.170"
     },
     {
-      "Name": "Ritual Sorcery Materials - Combat Force 3",
+      "Name": "Ritual Sorcery Materials, Combat [3]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "3000",
@@ -33,7 +33,7 @@
       "BookPage": "mits.170"
     },
     {
-      "Name": "Ritual Sorcery Materials - Combat Force 4",
+      "Name": "Ritual Sorcery Materials, Combat [4]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "4000",
@@ -41,7 +41,7 @@
       "BookPage": "mits.170"
     },
     {
-      "Name": "Ritual Sorcery Materials - Combat Force 5",
+      "Name": "Ritual Sorcery Materials, Combat [5]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "5000",
@@ -49,7 +49,7 @@
       "BookPage": "mits.170"
     },
     {
-      "Name": "Ritual Sorcery Materials - Combat Force 6",
+      "Name": "Ritual Sorcery Materials, Combat [6]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "6000",
@@ -57,7 +57,7 @@
       "BookPage": "mits.170"
     },
     {
-      "Name": "Ritual Sorcery Materials - Combat Force 7",
+      "Name": "Ritual Sorcery Materials, Combat [7]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "7000",
@@ -65,7 +65,7 @@
       "BookPage": "mits.170"
     },
     {
-      "Name": "Ritual Sorcery Materials - Combat Force 8",
+      "Name": "Ritual Sorcery Materials, Combat [8]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "8000",
@@ -73,7 +73,7 @@
       "BookPage": "mits.170"
     },
     {
-      "Name": "Ritual Sorcery Materials - Combat Force 9",
+      "Name": "Ritual Sorcery Materials, Combat [9]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "9000",
@@ -81,7 +81,327 @@
       "BookPage": "mits.170"
     },
     {
-      "Name": "Ritual Sorcery Materials - Combat Force 10",
+      "Name": "Ritual Sorcery Materials, Combat [10]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "10000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Detection [1]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Detection [2]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Detection [3]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Detection [4]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "400",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Detection [5]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Detection [6]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Detection [7]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "700",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Detection [8]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "800",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Detection [9]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "900",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Detection [10]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Healing [1]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Healing [2]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Healing [3]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "1500",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Healing [4]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "2000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Healing [5]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Healing [6]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Healing [7]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "3500",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Healing [8]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "4000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Healing [9]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "4500",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Healing [10]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Illusion [1]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Illusion [2]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Illusion [3]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Illusion [4]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "400",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Illusion [5]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Illusion [6]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Illusion [7]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "700",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Illusion [8]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "800",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Illusion [9]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "900",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Illusion [10]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Manipulation [1]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Manipulation [2]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "2000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Manipulation [3]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Manipulation [4]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "4000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Manipulation [5]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Manipulation [6]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "6000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Manipulation [7]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "7000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Manipulation [8]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "8000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Manipulation [9]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "9000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials, Manipulation [10]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "10000",

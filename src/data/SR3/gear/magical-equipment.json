@@ -9,63 +9,63 @@
   ],
   "entries": [
     {
-      "Name": "Biofiber 1 per m",
+      "Name": "Biofiber, per m² [1]",
       "KarmaCost": "0",
       "Availability": "1/1wk",
       "Cost": "100",
       "Street Index": "2",
-      "BookPage": "mits.169"
+      "BookPage": "mits.170"
     },
     {
-      "Name": "Biofiber 2 per m",
+      "Name": "Biofiber, per m² [2]",
       "KarmaCost": "0",
       "Availability": "2/1wk",
       "Cost": "200",
       "Street Index": "2",
-      "BookPage": "mits.169"
+      "BookPage": "mits.170"
     },
     {
-      "Name": "Biofiber 3 per m",
+      "Name": "Biofiber, per m² [3]",
       "KarmaCost": "0",
       "Availability": "3/1wk",
       "Cost": "300",
       "Street Index": "2",
-      "BookPage": "mits.169"
+      "BookPage": "mits.170"
     },
     {
-      "Name": "Biofiber 4 per m",
+      "Name": "Biofiber, per m² [4]",
       "KarmaCost": "0",
       "Availability": "4/1wk",
       "Cost": "400",
       "Street Index": "2",
-      "BookPage": "mits.169"
+      "BookPage": "mits.170"
     },
     {
-      "Name": "Biofiber 5 per m",
+      "Name": "Biofiber, per m² [5]",
       "KarmaCost": "0",
       "Availability": "5/1wk",
       "Cost": "500",
       "Street Index": "2",
-      "BookPage": "mits.169"
+      "BookPage": "mits.170"
     },
     {
-      "Name": "Biofiber 6 per m",
+      "Name": "Biofiber, per m² [6]",
       "KarmaCost": "0",
       "Availability": "6/1wk",
       "Cost": "600",
       "Street Index": "2",
-      "BookPage": "mits.169"
+      "BookPage": "mits.170"
     },
     {
-      "Name": "Biofiber 7 per m",
+      "Name": "Biofiber, per m² [7]",
       "KarmaCost": "0",
       "Availability": "7/1wk",
       "Cost": "700",
       "Street Index": "2",
-      "BookPage": "mits.169"
+      "BookPage": "mits.170"
     },
     {
-      "Name": "Biofiber Nutrient Solution per meter",
+      "Name": "Biofiber Nutrient Solution, per m²",
       "KarmaCost": "0",
       "Availability": "6/1wk",
       "Cost": "5",
@@ -97,7 +97,7 @@
       "BookPage": "mits.170"
     },
     {
-      "Name": "Shaman Lodge Rating 1",
+      "Name": "Shamanic Lodge Materials [1]",
       "KarmaCost": "0",
       "Availability": "1/24hrs",
       "Cost": "500",
@@ -105,7 +105,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Shaman Lodge Rating 2",
+      "Name": "Shamanic Lodge Materials [2]",
       "KarmaCost": "0",
       "Availability": "2/24hrs",
       "Cost": "1000",
@@ -113,7 +113,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Shaman Lodge Rating 3",
+      "Name": "Shamanic Lodge Materials [3]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "1500",
@@ -121,7 +121,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Shaman Lodge Rating 4",
+      "Name": "Shamanic Lodge Materials [4]",
       "KarmaCost": "0",
       "Availability": "4/24hrs",
       "Cost": "2000",
@@ -129,7 +129,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Shaman Lodge Rating 5",
+      "Name": "Shamanic Lodge Materials [5]",
       "KarmaCost": "0",
       "Availability": "5/24hrs",
       "Cost": "2500",
@@ -137,7 +137,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Shaman Lodge Rating 6",
+      "Name": "Shamanic Lodge Materials [6]",
       "KarmaCost": "0",
       "Availability": "6/24hrs",
       "Cost": "3000",
@@ -145,7 +145,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Shaman Lodge Rating 7",
+      "Name": "Shamanic Lodge Materials [7]",
       "KarmaCost": "0",
       "Availability": "7/24hrs",
       "Cost": "3500",
@@ -153,7 +153,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Shaman Lodge Rating 8",
+      "Name": "Shamanic Lodge Materials [8]",
       "KarmaCost": "0",
       "Availability": "8/24hrs",
       "Cost": "4000",
@@ -161,7 +161,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Shaman Lodge Rating 9",
+      "Name": "Shamanic Lodge Materials [9]",
       "KarmaCost": "0",
       "Availability": "9/24hrs",
       "Cost": "4500",
@@ -169,7 +169,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Shaman Lodge Rating 10",
+      "Name": "Shamanic Lodge Materials [10]",
       "KarmaCost": "0",
       "Availability": "10/24hrs",
       "Cost": "5000",
@@ -177,7 +177,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Elemental Conjuring Materials Rating 1",
+      "Name": "Elemental Conjuring Materials [1]",
       "KarmaCost": "0",
       "Availability": "1/24hrs",
       "Cost": "1000",
@@ -185,7 +185,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Elemental Conjuring Materials Rating 2",
+      "Name": "Elemental Conjuring Materials [2]",
       "KarmaCost": "0",
       "Availability": "2/24hrs",
       "Cost": "2000",
@@ -193,7 +193,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Elemental Conjuring Materials Rating 3",
+      "Name": "Elemental Conjuring Materials [3]",
       "KarmaCost": "0",
       "Availability": "3/24hrs",
       "Cost": "3000",
@@ -201,7 +201,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Elemental Conjuring Materials Rating 4",
+      "Name": "Elemental Conjuring Materials [4]",
       "KarmaCost": "0",
       "Availability": "4/24hrs",
       "Cost": "4000",
@@ -209,7 +209,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Elemental Conjuring Materials Rating 5",
+      "Name": "Elemental Conjuring Materials [5]",
       "KarmaCost": "0",
       "Availability": "5/24hrs",
       "Cost": "5000",
@@ -217,7 +217,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Elemental Conjuring Materials Rating 6",
+      "Name": "Elemental Conjuring Materials [6]",
       "KarmaCost": "0",
       "Availability": "6/24hrs",
       "Cost": "6000",
@@ -225,7 +225,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Elemental Conjuring Materials Rating 7",
+      "Name": "Elemental Conjuring Materials [7]",
       "KarmaCost": "0",
       "Availability": "7/24hrs",
       "Cost": "7000",
@@ -233,7 +233,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Elemental Conjuring Materials Rating 8",
+      "Name": "Elemental Conjuring Materials [8]",
       "KarmaCost": "0",
       "Availability": "8/24hrs",
       "Cost": "8000",
@@ -241,7 +241,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Elemental Conjuring Materials Rating 9",
+      "Name": "Elemental Conjuring Materials [9]",
       "KarmaCost": "0",
       "Availability": "9/24hrs",
       "Cost": "9000",
@@ -249,7 +249,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Elemental Conjuring Materials Rating 10",
+      "Name": "Elemental Conjuring Materials [10]",
       "KarmaCost": "0",
       "Availability": "10/24hrs",
       "Cost": "10000",
@@ -257,7 +257,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Sorcery) Rating 1",
+      "Name": "Hermetic Library (Sorcery) [1]",
       "KarmaCost": "0",
       "Availability": "1/7days",
       "Cost": "1000",
@@ -265,7 +265,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Sorcery) Rating 2",
+      "Name": "Hermetic Library (Sorcery) [2]",
       "KarmaCost": "0",
       "Availability": "2/7days",
       "Cost": "4000",
@@ -273,7 +273,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Sorcery) Rating 3",
+      "Name": "Hermetic Library (Sorcery) [3]",
       "KarmaCost": "0",
       "Availability": "3/7days",
       "Cost": "9000",
@@ -281,7 +281,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Sorcery) Rating 4",
+      "Name": "Hermetic Library (Sorcery) [4]",
       "KarmaCost": "0",
       "Availability": "4/7days",
       "Cost": "16000",
@@ -289,7 +289,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Sorcery) Rating 5",
+      "Name": "Hermetic Library (Sorcery) [5]",
       "KarmaCost": "0",
       "Availability": "5/7days",
       "Cost": "25000",
@@ -297,7 +297,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Sorcery) Rating 6",
+      "Name": "Hermetic Library (Sorcery) [6]",
       "KarmaCost": "0",
       "Availability": "6/7days",
       "Cost": "36000",
@@ -305,7 +305,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Sorcery) Rating 7",
+      "Name": "Hermetic Library (Sorcery) [7]",
       "KarmaCost": "0",
       "Availability": "7/7days",
       "Cost": "49000",
@@ -313,7 +313,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Sorcery) Rating 8",
+      "Name": "Hermetic Library (Sorcery) [8]",
       "KarmaCost": "0",
       "Availability": "8/7days",
       "Cost": "64000",
@@ -321,7 +321,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Sorcery) Rating 9",
+      "Name": "Hermetic Library (Sorcery) [9]",
       "KarmaCost": "0",
       "Availability": "9/7days",
       "Cost": "81000",
@@ -329,7 +329,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Sorcery) Rating 10",
+      "Name": "Hermetic Library (Sorcery) [10]",
       "KarmaCost": "0",
       "Availability": "10/7days",
       "Cost": "100000",
@@ -337,7 +337,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Conjuring) Rating 1",
+      "Name": "Hermetic Library (Conjuring) [1]",
       "KarmaCost": "0",
       "Availability": "1/7days",
       "Cost": "1000",
@@ -345,7 +345,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Conjuring) Rating 2",
+      "Name": "Hermetic Library (Conjuring) [2]",
       "KarmaCost": "0",
       "Availability": "2/7days",
       "Cost": "4000",
@@ -353,7 +353,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Conjuring) Rating 3",
+      "Name": "Hermetic Library (Conjuring) [3]",
       "KarmaCost": "0",
       "Availability": "3/7days",
       "Cost": "9000",
@@ -361,7 +361,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Conjuring) Rating 4",
+      "Name": "Hermetic Library (Conjuring) [4]",
       "KarmaCost": "0",
       "Availability": "4/7days",
       "Cost": "16000",
@@ -369,7 +369,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Conjuring) Rating 5",
+      "Name": "Hermetic Library (Conjuring) [5]",
       "KarmaCost": "0",
       "Availability": "5/7days",
       "Cost": "25000",
@@ -377,7 +377,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Conjuring) Rating 6",
+      "Name": "Hermetic Library (Conjuring) [6]",
       "KarmaCost": "0",
       "Availability": "6/7days",
       "Cost": "36000",
@@ -385,7 +385,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Conjuring) Rating 7",
+      "Name": "Hermetic Library (Conjuring) [7]",
       "KarmaCost": "0",
       "Availability": "7/7days",
       "Cost": "49000",
@@ -393,7 +393,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Conjuring) Rating 8",
+      "Name": "Hermetic Library (Conjuring) [8]",
       "KarmaCost": "0",
       "Availability": "8/7days",
       "Cost": "64000",
@@ -401,7 +401,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Conjuring) Rating 9",
+      "Name": "Hermetic Library (Conjuring) [9]",
       "KarmaCost": "0",
       "Availability": "9/7days",
       "Cost": "81000",
@@ -409,7 +409,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Conjuring) Rating 10",
+      "Name": "Hermetic Library (Conjuring) [10]",
       "KarmaCost": "0",
       "Availability": "10/7days",
       "Cost": "100000",
@@ -417,7 +417,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Enchanting) Rating 1",
+      "Name": "Hermetic Library (Enchanting) [1]",
       "KarmaCost": "0",
       "Availability": "1/7days",
       "Cost": "1000",
@@ -425,7 +425,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Enchanting) Rating 2",
+      "Name": "Hermetic Library (Enchanting) [2]",
       "KarmaCost": "0",
       "Availability": "2/7days",
       "Cost": "4000",
@@ -433,7 +433,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Enchanting) Rating 3",
+      "Name": "Hermetic Library (Enchanting) [3]",
       "KarmaCost": "0",
       "Availability": "3/7days",
       "Cost": "9000",
@@ -441,7 +441,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Enchanting) Rating 4",
+      "Name": "Hermetic Library (Enchanting) [4]",
       "KarmaCost": "0",
       "Availability": "4/7days",
       "Cost": "16000",
@@ -449,7 +449,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Enchanting) Rating 5",
+      "Name": "Hermetic Library (Enchanting) [5]",
       "KarmaCost": "0",
       "Availability": "5/7days",
       "Cost": "25000",
@@ -457,7 +457,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Enchanting) Rating 6",
+      "Name": "Hermetic Library (Enchanting) [6]",
       "KarmaCost": "0",
       "Availability": "6/7days",
       "Cost": "36000",
@@ -465,7 +465,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Enchanting) Rating 7",
+      "Name": "Hermetic Library (Enchanting) [7]",
       "KarmaCost": "0",
       "Availability": "7/7days",
       "Cost": "49000",
@@ -473,7 +473,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Enchanting) Rating 8",
+      "Name": "Hermetic Library (Enchanting) [8]",
       "KarmaCost": "0",
       "Availability": "8/7days",
       "Cost": "64000",
@@ -481,7 +481,7 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Enchanting) Rating 9",
+      "Name": "Hermetic Library (Enchanting) [9]",
       "KarmaCost": "0",
       "Availability": "9/7days",
       "Cost": "81000",
@@ -489,12 +489,716 @@
       "BookPage": "sr3.305"
     },
     {
-      "Name": "Hermetic Library (Enchanting) Rating 10",
+      "Name": "Hermetic Library (Enchanting) [10]",
       "KarmaCost": "0",
       "Availability": "10/7days",
       "Cost": "100000",
       "Street Index": "1",
       "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Fetish, Combat",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Fetish, Detection",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Fetish, Healing",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Fetish, Illusion",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Fetish, Manipulation",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Light Drain [1]",
+      "KarmaCost": "0",
+      "Availability": "1/24hrs",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Light Drain [2]",
+      "KarmaCost": "0",
+      "Availability": "2/24hrs",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Light Drain [3]",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "150",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Light Drain [4]",
+      "KarmaCost": "0",
+      "Availability": "4/24hrs",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Light Drain [5]",
+      "KarmaCost": "0",
+      "Availability": "5/24hrs",
+      "Cost": "250",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Light Drain [6]",
+      "KarmaCost": "0",
+      "Availability": "6/24hrs",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Light Drain [7]",
+      "KarmaCost": "0",
+      "Availability": "7/24hrs",
+      "Cost": "350",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Light Drain [8]",
+      "KarmaCost": "0",
+      "Availability": "8/24hrs",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Light Drain [9]",
+      "KarmaCost": "0",
+      "Availability": "9/24hrs",
+      "Cost": "450",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Light Drain [10]",
+      "KarmaCost": "0",
+      "Availability": "10/24hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Moderate Drain [1]",
+      "KarmaCost": "0",
+      "Availability": "1/48hrs",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Moderate Drain [2]",
+      "KarmaCost": "0",
+      "Availability": "2/48hrs",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Moderate Drain [3]",
+      "KarmaCost": "0",
+      "Availability": "3/48hrs",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Moderate Drain [4]",
+      "KarmaCost": "0",
+      "Availability": "4/48hrs",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Moderate Drain [5]",
+      "KarmaCost": "0",
+      "Availability": "5/48hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Moderate Drain [6]",
+      "KarmaCost": "0",
+      "Availability": "6/48hrs",
+      "Cost": "600",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Moderate Drain [7]",
+      "KarmaCost": "0",
+      "Availability": "7/48hrs",
+      "Cost": "700",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Moderate Drain [8]",
+      "KarmaCost": "0",
+      "Availability": "8/48hrs",
+      "Cost": "800",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Moderate Drain [9]",
+      "KarmaCost": "0",
+      "Availability": "9/48hrs",
+      "Cost": "900",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Moderate Drain [10]",
+      "KarmaCost": "0",
+      "Availability": "10/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Serious Drain [1]",
+      "KarmaCost": "0",
+      "Availability": "1/72hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Serious Drain [2]",
+      "KarmaCost": "0",
+      "Availability": "2/72hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Serious Drain [3]",
+      "KarmaCost": "0",
+      "Availability": "3/72hrs",
+      "Cost": "1500",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Serious Drain [4]",
+      "KarmaCost": "0",
+      "Availability": "4/72hrs",
+      "Cost": "2000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Serious Drain [5]",
+      "KarmaCost": "0",
+      "Availability": "5/72hrs",
+      "Cost": "2500",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Serious Drain [6]",
+      "KarmaCost": "0",
+      "Availability": "6/72hrs",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Serious Drain [7]",
+      "KarmaCost": "0",
+      "Availability": "7/72hrs",
+      "Cost": "3500",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Serious Drain [8]",
+      "KarmaCost": "0",
+      "Availability": "8/72hrs",
+      "Cost": "4000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Serious Drain [9]",
+      "KarmaCost": "0",
+      "Availability": "9/72hrs",
+      "Cost": "4500",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Serious Drain [10]",
+      "KarmaCost": "0",
+      "Availability": "10/72hrs",
+      "Cost": "5000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Deadly Drain [1]",
+      "KarmaCost": "0",
+      "Availability": "1/7days",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Deadly Drain [2]",
+      "KarmaCost": "0",
+      "Availability": "2/7days",
+      "Cost": "2000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Deadly Drain [3]",
+      "KarmaCost": "0",
+      "Availability": "3/7days",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Deadly Drain [4]",
+      "KarmaCost": "0",
+      "Availability": "4/7days",
+      "Cost": "4000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Deadly Drain [5]",
+      "KarmaCost": "0",
+      "Availability": "5/7days",
+      "Cost": "5000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Deadly Drain [6]",
+      "KarmaCost": "0",
+      "Availability": "6/7days",
+      "Cost": "6000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Deadly Drain [7]",
+      "KarmaCost": "0",
+      "Availability": "7/7days",
+      "Cost": "7000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Deadly Drain [8]",
+      "KarmaCost": "0",
+      "Availability": "8/7days",
+      "Cost": "8000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Deadly Drain [9]",
+      "KarmaCost": "0",
+      "Availability": "9/7days",
+      "Cost": "9000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Spell Formula, Deadly Drain [10]",
+      "KarmaCost": "0",
+      "Availability": "10/7days",
+      "Cost": "10000",
+      "Street Index": "2",
+      "BookPage": "sr3.305"
+    },
+    {
+      "Name": "Ally Conjuring Materials [1]",
+      "KarmaCost": "0",
+      "Availability": "1/36hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Ally Conjuring Materials [2]",
+      "KarmaCost": "0",
+      "Availability": "2/36hrs",
+      "Cost": "2000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Ally Conjuring Materials [3]",
+      "KarmaCost": "0",
+      "Availability": "3/36hrs",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Ally Conjuring Materials [4]",
+      "KarmaCost": "0",
+      "Availability": "4/36hrs",
+      "Cost": "4000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Ally Conjuring Materials [5]",
+      "KarmaCost": "0",
+      "Availability": "5/36hrs",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Ally Conjuring Materials [6]",
+      "KarmaCost": "0",
+      "Availability": "6/36hrs",
+      "Cost": "6000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Ally Conjuring Materials [7]",
+      "KarmaCost": "0",
+      "Availability": "7/36hrs",
+      "Cost": "7000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Ally Conjuring Materials [8]",
+      "KarmaCost": "0",
+      "Availability": "8/36hrs",
+      "Cost": "8000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Ally Conjuring Materials [9]",
+      "KarmaCost": "0",
+      "Availability": "9/36hrs",
+      "Cost": "9000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Ally Conjuring Materials [10]",
+      "KarmaCost": "0",
+      "Availability": "10/36hrs",
+      "Cost": "10000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Watcher Conjuring Materials [1]",
+      "KarmaCost": "0",
+      "Availability": "1/36hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Watcher Conjuring Materials [2]",
+      "KarmaCost": "0",
+      "Availability": "2/36hrs",
+      "Cost": "2000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Watcher Conjuring Materials [3]",
+      "KarmaCost": "0",
+      "Availability": "3/36hrs",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Watcher Conjuring Materials [4]",
+      "KarmaCost": "0",
+      "Availability": "4/36hrs",
+      "Cost": "4000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Watcher Conjuring Materials [5]",
+      "KarmaCost": "0",
+      "Availability": "5/36hrs",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Watcher Conjuring Materials [6]",
+      "KarmaCost": "0",
+      "Availability": "6/36hrs",
+      "Cost": "6000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Watcher Conjuring Materials [7]",
+      "KarmaCost": "0",
+      "Availability": "7/36hrs",
+      "Cost": "7000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Watcher Conjuring Materials [8]",
+      "KarmaCost": "0",
+      "Availability": "8/36hrs",
+      "Cost": "8000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Watcher Conjuring Materials [9]",
+      "KarmaCost": "0",
+      "Availability": "9/36hrs",
+      "Cost": "9000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Watcher Conjuring Materials [10]",
+      "KarmaCost": "0",
+      "Availability": "10/36hrs",
+      "Cost": "10000",
+      "Street Index": "1",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Enchanting Kit",
+      "KarmaCost": "0",
+      "Availability": "6/72hrs",
+      "Cost": "10000",
+      "Street Index": "2",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "Enchanting Shop",
+      "KarmaCost": "0",
+      "Availability": "8/1wk",
+      "Cost": "100000",
+      "Street Index": "3",
+      "BookPage": "mits.169"
+    },
+    {
+      "Name": "FAB Strain-II, aerosol, per m³ [1]",
+      "KarmaCost": "0",
+      "Availability": "1/2wks",
+      "Cost": "5",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, aerosol, per m³ [2]",
+      "KarmaCost": "0",
+      "Availability": "2/2wks",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, aerosol, per m³ [3]",
+      "KarmaCost": "0",
+      "Availability": "3/2wks",
+      "Cost": "15",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, aerosol, per m³ [4]",
+      "KarmaCost": "0",
+      "Availability": "4/2wks",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, aerosol, per m³ [5]",
+      "KarmaCost": "0",
+      "Availability": "5/2wks",
+      "Cost": "25",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, aerosol, per m³ [6]",
+      "KarmaCost": "0",
+      "Availability": "6/2wks",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, aerosol, per m³ [7]",
+      "KarmaCost": "0",
+      "Availability": "7/2wks",
+      "Cost": "35",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, encased nutrient colony, per m³ [1]",
+      "KarmaCost": "0",
+      "Availability": "2/2wks",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, encased nutrient colony, per m³ [2]",
+      "KarmaCost": "0",
+      "Availability": "4/2wks",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, encased nutrient colony, per m³ [3]",
+      "KarmaCost": "0",
+      "Availability": "6/2wks",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, encased nutrient colony, per m³ [4]",
+      "KarmaCost": "0",
+      "Availability": "8/2wks",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, encased nutrient colony, per m³ [5]",
+      "KarmaCost": "0",
+      "Availability": "10/2wks",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, encased nutrient colony, per m³ [6]",
+      "KarmaCost": "0",
+      "Availability": "12/2wks",
+      "Cost": "60",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "FAB Strain-II, encased nutrient colony, per m³ [7]",
+      "KarmaCost": "0",
+      "Availability": "14/2wks",
+      "Cost": "70",
+      "Street Index": "2",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Guardian Vines, per m² [1]",
+      "KarmaCost": "0",
+      "Availability": "2/1mo",
+      "Cost": "100",
+      "Street Index": "5",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Guardian Vines, per m² [2]",
+      "KarmaCost": "0",
+      "Availability": "4/1mo",
+      "Cost": "200",
+      "Street Index": "5",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Guardian Vines, per m² [3]",
+      "KarmaCost": "0",
+      "Availability": "6/1mo",
+      "Cost": "300",
+      "Street Index": "5",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Guardian Vines, per m² [4]",
+      "KarmaCost": "0",
+      "Availability": "8/1mo",
+      "Cost": "400",
+      "Street Index": "5",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Guardian Vines, per m² [5]",
+      "KarmaCost": "0",
+      "Availability": "10/1mo",
+      "Cost": "500",
+      "Street Index": "5",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Guardian Vines, per m² [6]",
+      "KarmaCost": "0",
+      "Availability": "12/1mo",
+      "Cost": "600",
+      "Street Index": "5",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Guardian Vines, per m² [7]",
+      "KarmaCost": "0",
+      "Availability": "14/1mo",
+      "Cost": "700",
+      "Street Index": "5",
+      "BookPage": "mits.170"
     }
   ]
 }

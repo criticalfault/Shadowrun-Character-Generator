@@ -12,7 +12,7 @@
   ],
   "entries": [
     {
-      "Name": "Chemical Seal Rating [1]",
+      "Name": "Chemical Seal [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "-",
@@ -22,7 +22,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Chemical Seal Rating [2]",
+      "Name": "Chemical Seal [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "-",
@@ -32,7 +32,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Chemical Seal Rating [3]",
+      "Name": "Chemical Seal [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "-",
@@ -42,7 +42,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Chemical Seal Rating [4]",
+      "Name": "Chemical Seal [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "-",
@@ -52,7 +52,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Chemical Seal Rating [5]",
+      "Name": "Chemical Seal [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "-",
@@ -62,7 +62,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Chemical Seal Rating [6]",
+      "Name": "Chemical Seal [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "-",
@@ -72,7 +72,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Chemical Seal Rating [7]",
+      "Name": "Chemical Seal [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "-",
@@ -82,7 +82,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Chemical Seal Rating [8]",
+      "Name": "Chemical Seal [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "-",
@@ -92,7 +92,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Chemical Seal Rating [9]",
+      "Name": "Chemical Seal [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "-",
@@ -102,7 +102,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Chemical Seal Rating [10]",
+      "Name": "Chemical Seal [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "-",
@@ -112,7 +112,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Fire Resistance Rating [1]",
+      "Name": "Fire Resistance [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "-",
@@ -122,7 +122,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Fire Resistance Rating [2]",
+      "Name": "Fire Resistance [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "-",
@@ -132,7 +132,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Fire Resistance Rating [3]",
+      "Name": "Fire Resistance [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "-",
@@ -142,7 +142,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Fire Resistance Rating [4]",
+      "Name": "Fire Resistance [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "-",
@@ -152,7 +152,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Fire Resistance Rating [5]",
+      "Name": "Fire Resistance [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "-",
@@ -162,7 +162,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Fire Resistance Rating [6]",
+      "Name": "Fire Resistance [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "-",
@@ -172,7 +172,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Fire Resistance Rating [7]",
+      "Name": "Fire Resistance [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "-",
@@ -182,7 +182,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Fire Resistance Rating [8]",
+      "Name": "Fire Resistance [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "-",
@@ -192,7 +192,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Fire Resistance Rating [9]",
+      "Name": "Fire Resistance [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "-",
@@ -202,7 +202,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Fire Resistance Rating [10]",
+      "Name": "Fire Resistance [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "-",
@@ -222,7 +222,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Insulation Rating [1]",
+      "Name": "Insulation [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": ".5",
@@ -232,7 +232,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Insulation Rating [2]",
+      "Name": "Insulation [2]",
       "Concealability": "-1",
       "Rating": "2",
       "Weight": "1",
@@ -242,7 +242,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Insulation Rating [3]",
+      "Name": "Insulation [3]",
       "Concealability": "-1",
       "Rating": "3",
       "Weight": "1.5",
@@ -252,7 +252,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Insulation Rating [4]",
+      "Name": "Insulation [4]",
       "Concealability": "-2",
       "Rating": "4",
       "Weight": "2",
@@ -262,7 +262,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Insulation Rating [5]",
+      "Name": "Insulation [5]",
       "Concealability": "-2",
       "Rating": "5",
       "Weight": "2.5",
@@ -272,7 +272,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Insulation Rating [6]",
+      "Name": "Insulation [6]",
       "Concealability": "-3",
       "Rating": "6",
       "Weight": "3",
@@ -282,7 +282,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Insulation Rating [7]",
+      "Name": "Insulation [7]",
       "Concealability": "-3",
       "Rating": "7",
       "Weight": "3.5",
@@ -292,7 +292,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Insulation Rating [8]",
+      "Name": "Insulation [8]",
       "Concealability": "-4",
       "Rating": "8",
       "Weight": "4",
@@ -302,7 +302,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Insulation Rating [9]",
+      "Name": "Insulation [9]",
       "Concealability": "-4",
       "Rating": "9",
       "Weight": "4.5",
@@ -312,7 +312,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Insulation Rating [10]",
+      "Name": "Insulation [10]",
       "Concealability": "-5",
       "Rating": "10",
       "Weight": "5",
@@ -322,7 +322,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Nonconductive Rating [1]",
+      "Name": "Nonconductive [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "-",
@@ -332,7 +332,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Nonconductive Rating [2]",
+      "Name": "Nonconductive [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "-",
@@ -342,7 +342,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Nonconductive Rating [3]",
+      "Name": "Nonconductive [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "-",
@@ -352,7 +352,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Nonconductive Rating [4]",
+      "Name": "Nonconductive [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "-",
@@ -362,7 +362,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Nonconductive Rating [5]",
+      "Name": "Nonconductive [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "-",
@@ -372,7 +372,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Nonconductive Rating [6]",
+      "Name": "Nonconductive [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "-",
@@ -382,7 +382,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Nonconductive Rating [7]",
+      "Name": "Nonconductive [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "-",
@@ -392,7 +392,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Nonconductive Rating [8]",
+      "Name": "Nonconductive [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "-",
@@ -402,7 +402,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Nonconductive Rating [9]",
+      "Name": "Nonconductive [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "-",
@@ -412,7 +412,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Nonconductive Rating [10]",
+      "Name": "Nonconductive [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "-",
@@ -422,7 +422,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Thermal Dampening Rating [1]",
+      "Name": "Thermal Dampening [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "-",
@@ -432,7 +432,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Thermal Dampening Rating [2]",
+      "Name": "Thermal Dampening [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "-",
@@ -442,7 +442,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Thermal Dampening Rating [3]",
+      "Name": "Thermal Dampening [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "-",
@@ -452,7 +452,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Thermal Dampening Rating [4]",
+      "Name": "Thermal Dampening [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "-",
@@ -462,7 +462,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Thermal Dampening Rating [5]",
+      "Name": "Thermal Dampening [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "-",
@@ -472,7 +472,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Thermal Dampening Rating [6]",
+      "Name": "Thermal Dampening [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "-",
@@ -482,7 +482,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Thermal Dampening Rating [7]",
+      "Name": "Thermal Dampening [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "-",
@@ -492,7 +492,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Thermal Dampening Rat[8]MAX",
+      "Name": "Thermal Dampening [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "-",
@@ -502,7 +502,7 @@
       "BookPage": "cc.53"
     },
     {
-      "Name": "Comp.Soft.Encrypt Rating [1]",
+      "Name": "Comp.Soft.Encrypt [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "-",
@@ -512,7 +512,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Encrypt Rating [2]",
+      "Name": "Comp.Soft.Encrypt [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "-",
@@ -522,7 +522,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Encrypt Rating [3]",
+      "Name": "Comp.Soft.Encrypt [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "-",
@@ -532,7 +532,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Encrypt Rating [4]",
+      "Name": "Comp.Soft.Encrypt [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "-",
@@ -542,7 +542,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Encrypt Rating [5]",
+      "Name": "Comp.Soft.Encrypt [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "-",
@@ -552,7 +552,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Encrypt Rating [6]",
+      "Name": "Comp.Soft.Encrypt [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "-",
@@ -562,7 +562,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Encrypt Rating [7]",
+      "Name": "Comp.Soft.Encrypt [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "-",
@@ -572,7 +572,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Encrypt Rating [8]",
+      "Name": "Comp.Soft.Encrypt [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "-",
@@ -582,7 +582,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Encrypt Rating [9]",
+      "Name": "Comp.Soft.Encrypt [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "-",
@@ -592,7 +592,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Encrypt Rating [10]",
+      "Name": "Comp.Soft.Encrypt [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "-",
@@ -602,7 +602,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Decrypt Rating [1]",
+      "Name": "Comp.Soft.Decrypt [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "-",
@@ -612,7 +612,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Decrypt Rating [2]",
+      "Name": "Comp.Soft.Decrypt [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "-",
@@ -622,7 +622,7 @@
       "BookPage": "sr3.298"
     },
     {
-      "Name": "Comp.Soft.Decrypt Rating [3]",
+      "Name": "Comp.Soft.Decrypt [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "-",
@@ -632,7 +632,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Decrypt Rating [4]",
+      "Name": "Comp.Soft.Decrypt [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "-",
@@ -642,7 +642,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Decrypt Rating [5]",
+      "Name": "Comp.Soft.Decrypt [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "-",
@@ -652,7 +652,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Decrypt Rating [6]",
+      "Name": "Comp.Soft.Decrypt [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "-",
@@ -662,7 +662,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Decrypt Rating [7]",
+      "Name": "Comp.Soft.Decrypt [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "-",
@@ -672,7 +672,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Decrypt Rating [8]",
+      "Name": "Comp.Soft.Decrypt [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "-",
@@ -682,7 +682,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Decrypt Rating [9]",
+      "Name": "Comp.Soft.Decrypt [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "-",
@@ -692,7 +692,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Comp.Soft.Decrypt Rating [10]",
+      "Name": "Comp.Soft.Decrypt [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "-",
@@ -1282,7 +1282,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "SIN CredStick Checker Rating 1",
+      "Name": "Credstick Verification Reader, Rating 1",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "1",
@@ -1292,7 +1292,7 @@
       "BookPage": "sr3.287"
     },
     {
-      "Name": "SIN CredStick Checker Rating 2-3",
+      "Name": "Credstick Verification Reader, Rating 2-3",
       "Concealability": "-",
       "Rating": "2-3",
       "Weight": "1",
@@ -1302,7 +1302,17 @@
       "BookPage": "sr3.287"
     },
     {
-      "Name": "SIN CredStick Checker Rating 4-5",
+      "Name": "Credstick Verification Reader, Rating 2-3 (portable)",
+      "Concealability": "-",
+      "Rating": "2-3",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "60000",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Credstick Verification Reader, Rating 4-5",
       "Concealability": "-",
       "Rating": "4-5",
       "Weight": "1",
@@ -1312,7 +1322,7 @@
       "BookPage": "sr3.287"
     },
     {
-      "Name": "SIN CredStick Checker Rating 6-7",
+      "Name": "Credstick Verification Reader, Rating 6-7",
       "Concealability": "-",
       "Rating": "6-7",
       "Weight": "1",
@@ -1322,7 +1332,7 @@
       "BookPage": "sr3.287"
     },
     {
-      "Name": "SIN CredStick Checker Rating 8-9",
+      "Name": "Credstick Verification Reader, Rating 8-9",
       "Concealability": "-",
       "Rating": "8-9",
       "Weight": "1",
@@ -1332,7 +1342,7 @@
       "BookPage": "sr3.287"
     },
     {
-      "Name": "External Simlink Rating [1]",
+      "Name": "External Simlink [1]",
       "Concealability": "8",
       "Rating": "1",
       "Weight": ".5",
@@ -1342,7 +1352,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "External Simlink Rating [2]",
+      "Name": "External Simlink [2]",
       "Concealability": "8",
       "Rating": "2",
       "Weight": ".5",
@@ -1352,7 +1362,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "External Simlink Rating [3]",
+      "Name": "External Simlink [3]",
       "Concealability": "8",
       "Rating": "3",
       "Weight": ".5",
@@ -1362,7 +1372,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "External Simlink Rating [4]",
+      "Name": "External Simlink [4]",
       "Concealability": "8",
       "Rating": "4",
       "Weight": ".5",
@@ -1372,7 +1382,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "External Simlink Rating [5]",
+      "Name": "External Simlink [5]",
       "Concealability": "8",
       "Rating": "5",
       "Weight": ".5",
@@ -1382,7 +1392,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "External Simlink Rating [6]",
+      "Name": "External Simlink [6]",
       "Concealability": "8",
       "Rating": "6",
       "Weight": ".5",
@@ -1392,7 +1402,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "External Simlink Rating [7]",
+      "Name": "External Simlink [7]",
       "Concealability": "8",
       "Rating": "7",
       "Weight": ".5",
@@ -1402,7 +1412,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "External Simlink Rating [8]",
+      "Name": "External Simlink [8]",
       "Concealability": "8",
       "Rating": "8",
       "Weight": ".5",
@@ -1412,7 +1422,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "External Simlink Rating [9]",
+      "Name": "External Simlink [9]",
       "Concealability": "8",
       "Rating": "9",
       "Weight": ".5",
@@ -1422,7 +1432,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "External Simlink Rating [10]",
+      "Name": "External Simlink [10]",
       "Concealability": "8",
       "Rating": "10",
       "Weight": ".5",
@@ -1812,7 +1822,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "Satellite Link Rating [1]",
+      "Name": "Satellite Link [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "2",
@@ -1822,7 +1832,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Satellite Link Rating [2]",
+      "Name": "Satellite Link [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "2",
@@ -1832,7 +1842,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Satellite Link Rating [3]",
+      "Name": "Satellite Link [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "2",
@@ -1842,7 +1852,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Satellite Link Rating [4]",
+      "Name": "Satellite Link [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "2",
@@ -1852,7 +1862,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Satellite Link Rating [5]",
+      "Name": "Satellite Link [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "2",
@@ -1862,7 +1872,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Satellite Link Rating [6]",
+      "Name": "Satellite Link [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "2",
@@ -1872,7 +1882,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Satellite Link Rating [7]",
+      "Name": "Satellite Link [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "2",
@@ -1882,7 +1892,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Satellite Link Rating [8]",
+      "Name": "Satellite Link [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "2",
@@ -1892,7 +1902,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Satellite Link Rating [9]",
+      "Name": "Satellite Link [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "2",
@@ -1902,7 +1912,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Satellite Link Rating [10]",
+      "Name": "Satellite Link [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "2",
@@ -2012,7 +2022,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "Master Unit Rating [1]",
+      "Name": "Master Unit [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "60",
@@ -2022,7 +2032,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Master Unit Rating [2]",
+      "Name": "Master Unit [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "60",
@@ -2032,7 +2042,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Master Unit Rating [3]",
+      "Name": "Master Unit [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "60",
@@ -2042,7 +2052,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Master Unit Rating [4]",
+      "Name": "Master Unit [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "60",
@@ -2052,7 +2062,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Master Unit Rating [5]",
+      "Name": "Master Unit [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "65",
@@ -2062,7 +2072,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Master Unit Rating [6]",
+      "Name": "Master Unit [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "65",
@@ -2072,7 +2082,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Master Unit Rating [7]",
+      "Name": "Master Unit [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "65",
@@ -2082,7 +2092,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Master Unit Rating [8]",
+      "Name": "Master Unit [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "70",
@@ -2092,7 +2102,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Master Unit Rating [9]",
+      "Name": "Master Unit [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "70",
@@ -2102,7 +2112,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Master Unit Rating [10]",
+      "Name": "Master Unit [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "75",
@@ -2212,7 +2222,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Personal Comm Unit Rating [1]",
+      "Name": "Personal Comm Unit [1]",
       "Concealability": "9",
       "Rating": "1",
       "Weight": ".5",
@@ -2222,7 +2232,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Personal Comm Unit Rating [2]",
+      "Name": "Personal Comm Unit [2]",
       "Concealability": "9",
       "Rating": "2",
       "Weight": ".5",
@@ -2232,7 +2242,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Personal Comm Unit Rating [3]",
+      "Name": "Personal Comm Unit [3]",
       "Concealability": "9",
       "Rating": "3",
       "Weight": ".5",
@@ -2242,7 +2252,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Personal Comm Unit Rating [4]",
+      "Name": "Personal Comm Unit [4]",
       "Concealability": "9",
       "Rating": "4",
       "Weight": ".5",
@@ -2252,7 +2262,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Personal Comm Unit Rating [5]",
+      "Name": "Personal Comm Unit [5]",
       "Concealability": "8",
       "Rating": "5",
       "Weight": ".75",
@@ -2262,7 +2272,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Personal Comm Unit Rating [6]",
+      "Name": "Personal Comm Unit [6]",
       "Concealability": "8",
       "Rating": "6",
       "Weight": ".75",
@@ -2272,7 +2282,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Personal Comm Unit Rating [7]",
+      "Name": "Personal Comm Unit [7]",
       "Concealability": "8",
       "Rating": "7",
       "Weight": ".75",
@@ -2282,7 +2292,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Personal Comm Unit Rating [8]",
+      "Name": "Personal Comm Unit [8]",
       "Concealability": "8",
       "Rating": "8",
       "Weight": "1",
@@ -2292,7 +2302,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Personal Comm Unit Rating [9]",
+      "Name": "Personal Comm Unit [9]",
       "Concealability": "8",
       "Rating": "9",
       "Weight": "1",
@@ -2302,7 +2312,7 @@
       "BookPage": "cc.55"
     },
     {
-      "Name": "Personal Comm Unit Rating [10]",
+      "Name": "Personal Comm Unit [10]",
       "Concealability": "8",
       "Rating": "10",
       "Weight": "1",
@@ -2592,7 +2602,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "Tracker [1]21",
+      "Name": "Tracker [1]",
       "Concealability": "8",
       "Rating": "1",
       "Weight": "1",
@@ -2602,7 +2612,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [2]21",
+      "Name": "Tracker [2]",
       "Concealability": "8",
       "Rating": "2",
       "Weight": "1",
@@ -2612,7 +2622,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [3]21",
+      "Name": "Tracker [3]",
       "Concealability": "8",
       "Rating": "3",
       "Weight": "1",
@@ -2622,7 +2632,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [4]21",
+      "Name": "Tracker [4]",
       "Concealability": "8",
       "Rating": "4",
       "Weight": "1",
@@ -2632,7 +2642,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [5]21",
+      "Name": "Tracker [5]",
       "Concealability": "8",
       "Rating": "5",
       "Weight": "1",
@@ -2642,7 +2652,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [6]21",
+      "Name": "Tracker [6]",
       "Concealability": "8",
       "Rating": "6",
       "Weight": "1",
@@ -2652,7 +2662,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [7]21",
+      "Name": "Tracker [7]",
       "Concealability": "8",
       "Rating": "7",
       "Weight": "1",
@@ -2662,7 +2672,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [8]21",
+      "Name": "Tracker [8]",
       "Concealability": "8",
       "Rating": "8",
       "Weight": "1",
@@ -2672,7 +2682,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [9]21",
+      "Name": "Tracker [9]",
       "Concealability": "8",
       "Rating": "9",
       "Weight": "1",
@@ -2682,7 +2692,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker [10]   21",
+      "Name": "Tracker [10]",
       "Concealability": "8",
       "Rating": "10",
       "Weight": "1",
@@ -2692,7 +2702,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [1]21",
+      "Name": "Tracker (2x) [1]",
       "Concealability": "4",
       "Rating": "1",
       "Weight": "5",
@@ -2702,7 +2712,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [2]21",
+      "Name": "Tracker (2x) [2]",
       "Concealability": "4",
       "Rating": "2",
       "Weight": "5",
@@ -2712,7 +2722,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [3]21",
+      "Name": "Tracker (2x) [3]",
       "Concealability": "4",
       "Rating": "3",
       "Weight": "5",
@@ -2722,7 +2732,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [4]21",
+      "Name": "Tracker (2x) [4]",
       "Concealability": "4",
       "Rating": "4",
       "Weight": "5",
@@ -2732,7 +2742,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [5]21",
+      "Name": "Tracker (2x) [5]",
       "Concealability": "4",
       "Rating": "5",
       "Weight": "5",
@@ -2742,7 +2752,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [6]21",
+      "Name": "Tracker (2x) [6]",
       "Concealability": "4",
       "Rating": "6",
       "Weight": "5",
@@ -2752,7 +2762,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [7]21",
+      "Name": "Tracker (2x) [7]",
       "Concealability": "4",
       "Rating": "7",
       "Weight": "5",
@@ -2762,7 +2772,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [8]21",
+      "Name": "Tracker (2x) [8]",
       "Concealability": "4",
       "Rating": "8",
       "Weight": "5",
@@ -2772,7 +2782,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [9]21",
+      "Name": "Tracker (2x) [9]",
       "Concealability": "4",
       "Rating": "9",
       "Weight": "5",
@@ -2782,7 +2792,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (2x) [10] 21",
+      "Name": "Tracker (2x) [10]",
       "Concealability": "4",
       "Rating": "10",
       "Weight": "5",
@@ -2792,7 +2802,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [1]21",
+      "Name": "Tracker (5x) [1]",
       "Concealability": "2",
       "Rating": "1",
       "Weight": "10",
@@ -2802,7 +2812,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [2]21",
+      "Name": "Tracker (5x) [2]",
       "Concealability": "2",
       "Rating": "2",
       "Weight": "10",
@@ -2812,7 +2822,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [3]21",
+      "Name": "Tracker (5x) [3]",
       "Concealability": "2",
       "Rating": "3",
       "Weight": "10",
@@ -2822,7 +2832,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [4]21",
+      "Name": "Tracker (5x) [4]",
       "Concealability": "2",
       "Rating": "4",
       "Weight": "10",
@@ -2832,7 +2842,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [5]21",
+      "Name": "Tracker (5x) [5]",
       "Concealability": "2",
       "Rating": "5",
       "Weight": "10",
@@ -2842,7 +2852,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [6]21",
+      "Name": "Tracker (5x) [6]",
       "Concealability": "2",
       "Rating": "6",
       "Weight": "10",
@@ -2852,7 +2862,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [7]21",
+      "Name": "Tracker (5x) [7]",
       "Concealability": "2",
       "Rating": "7",
       "Weight": "10",
@@ -2862,7 +2872,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [8]21",
+      "Name": "Tracker (5x) [8]",
       "Concealability": "2",
       "Rating": "8",
       "Weight": "10",
@@ -2872,7 +2882,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [9]21",
+      "Name": "Tracker (5x) [9]",
       "Concealability": "2",
       "Rating": "9",
       "Weight": "10",
@@ -2882,7 +2892,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (5x) [10] 21",
+      "Name": "Tracker (5x) [10]",
       "Concealability": "2",
       "Rating": "10",
       "Weight": "10",
@@ -2892,7 +2902,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [1]21",
+      "Name": "Tracker (10x) [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "25",
@@ -2902,7 +2912,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [2]21",
+      "Name": "Tracker (10x) [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "25",
@@ -2912,7 +2922,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [3]21",
+      "Name": "Tracker (10x) [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "25",
@@ -2922,7 +2932,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [4]21",
+      "Name": "Tracker (10x) [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "25",
@@ -2932,7 +2942,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [5]21",
+      "Name": "Tracker (10x) [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "25",
@@ -2942,7 +2952,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [6]21",
+      "Name": "Tracker (10x) [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "25",
@@ -2952,7 +2962,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [7]21",
+      "Name": "Tracker (10x) [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "25",
@@ -2962,7 +2972,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [8]21",
+      "Name": "Tracker (10x) [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "25",
@@ -2972,7 +2982,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [9]21",
+      "Name": "Tracker (10x) [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "25",
@@ -2982,7 +2992,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Tracker (10x) [10] 21",
+      "Name": "Tracker (10x) [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "25",
@@ -3392,7 +3402,7 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "Receiver [1]  21",
+      "Name": "Receiver [1]",
       "Concealability": "10",
       "Rating": "1",
       "Weight": "-",
@@ -3402,7 +3412,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [2]  21",
+      "Name": "Receiver [2]",
       "Concealability": "10",
       "Rating": "2",
       "Weight": "-",
@@ -3412,7 +3422,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [3]  21",
+      "Name": "Receiver [3]",
       "Concealability": "10",
       "Rating": "3",
       "Weight": "-",
@@ -3422,7 +3432,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [4]  21",
+      "Name": "Receiver [4]",
       "Concealability": "10",
       "Rating": "4",
       "Weight": "-",
@@ -3432,7 +3442,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [5]  21",
+      "Name": "Receiver [5]",
       "Concealability": "10",
       "Rating": "5",
       "Weight": "-",
@@ -3442,7 +3452,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [6]  21",
+      "Name": "Receiver [6]",
       "Concealability": "10",
       "Rating": "6",
       "Weight": "-",
@@ -3452,7 +3462,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [7]  21",
+      "Name": "Receiver [7]",
       "Concealability": "10",
       "Rating": "7",
       "Weight": "-",
@@ -3462,7 +3472,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [8]  21",
+      "Name": "Receiver [8]",
       "Concealability": "10",
       "Rating": "8",
       "Weight": "-",
@@ -3472,7 +3482,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [9]  21",
+      "Name": "Receiver [9]",
       "Concealability": "10",
       "Rating": "9",
       "Weight": "-",
@@ -3482,7 +3492,7 @@
       "BookPage": "sota2.37"
     },
     {
-      "Name": "Receiver [10] 21",
+      "Name": "Receiver [10]",
       "Concealability": "10",
       "Rating": "10",
       "Weight": "-",
@@ -3592,7 +3602,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Codebreaker Lv [1]",
+      "Name": "Data Codebreaker [1]",
       "Concealability": "2",
       "Rating": "1",
       "Weight": "5",
@@ -3602,7 +3612,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Codebreaker Lv [2]",
+      "Name": "Data Codebreaker [2]",
       "Concealability": "2",
       "Rating": "2",
       "Weight": "5",
@@ -3612,7 +3622,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Codebreaker Lv [3]",
+      "Name": "Data Codebreaker [3]",
       "Concealability": "2",
       "Rating": "3",
       "Weight": "5",
@@ -3622,7 +3632,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Codebreaker Lv [4]",
+      "Name": "Data Codebreaker [4]",
       "Concealability": "2",
       "Rating": "4",
       "Weight": "5",
@@ -3632,7 +3642,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Codebreaker Lv [5]",
+      "Name": "Data Codebreaker [5]",
       "Concealability": "2",
       "Rating": "5",
       "Weight": "5",
@@ -3642,7 +3652,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Codebreaker Lv [6]",
+      "Name": "Data Codebreaker [6]",
       "Concealability": "2",
       "Rating": "6",
       "Weight": "5",
@@ -3652,7 +3662,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Codebreaker Lv [7]",
+      "Name": "Data Codebreaker [7]",
       "Concealability": "2",
       "Rating": "7",
       "Weight": "5",
@@ -3662,7 +3672,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Codebreaker Lv [8]",
+      "Name": "Data Codebreaker [8]",
       "Concealability": "2",
       "Rating": "8",
       "Weight": "5",
@@ -3672,7 +3682,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Codebreaker Lv [9]",
+      "Name": "Data Codebreaker [9]",
       "Concealability": "2",
       "Rating": "9",
       "Weight": "5",
@@ -3682,7 +3692,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Codebreaker Lv [10]",
+      "Name": "Data Codebreaker [10]",
       "Concealability": "2",
       "Rating": "10",
       "Weight": "5",
@@ -3792,7 +3802,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Dataline Tap Lv [1]",
+      "Name": "Dataline Tap [1]",
       "Concealability": "12",
       "Rating": "1",
       "Weight": "-",
@@ -3802,7 +3812,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Tap Lv [2]",
+      "Name": "Dataline Tap [2]",
       "Concealability": "12",
       "Rating": "2",
       "Weight": "-",
@@ -3812,7 +3822,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Tap Lv [3]",
+      "Name": "Dataline Tap [3]",
       "Concealability": "12",
       "Rating": "3",
       "Weight": "-",
@@ -3822,7 +3832,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Tap Lv [4]",
+      "Name": "Dataline Tap [4]",
       "Concealability": "12",
       "Rating": "4",
       "Weight": "-",
@@ -3832,7 +3842,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Tap Lv [5]",
+      "Name": "Dataline Tap [5]",
       "Concealability": "12",
       "Rating": "5",
       "Weight": "-",
@@ -3842,7 +3852,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Tap Lv [6]",
+      "Name": "Dataline Tap [6]",
       "Concealability": "12",
       "Rating": "6",
       "Weight": "-",
@@ -3852,7 +3862,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Tap Lv [7]",
+      "Name": "Dataline Tap [7]",
       "Concealability": "12",
       "Rating": "7",
       "Weight": "-",
@@ -3862,7 +3872,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Tap Lv [8]",
+      "Name": "Dataline Tap [8]",
       "Concealability": "12",
       "Rating": "8",
       "Weight": "-",
@@ -3872,7 +3882,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Tap Lv [9]",
+      "Name": "Dataline Tap [9]",
       "Concealability": "12",
       "Rating": "9",
       "Weight": "-",
@@ -3882,7 +3892,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Tap Lv [10]",
+      "Name": "Dataline Tap [10]",
       "Concealability": "12",
       "Rating": "10",
       "Weight": "-",
@@ -3892,7 +3902,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline XMT Tap Lv [1]",
+      "Name": "Dataline XMT Tap [1]",
       "Concealability": "12",
       "Rating": "1",
       "Weight": "-",
@@ -3902,7 +3912,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline XMT Tap Lv [2]",
+      "Name": "Dataline XMT Tap [2]",
       "Concealability": "12",
       "Rating": "2",
       "Weight": "-",
@@ -3912,7 +3922,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline XMT Tap Lv [3]",
+      "Name": "Dataline XMT Tap [3]",
       "Concealability": "12",
       "Rating": "3",
       "Weight": "-",
@@ -3922,7 +3932,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline XMT Tap Lv [4]",
+      "Name": "Dataline XMT Tap [4]",
       "Concealability": "12",
       "Rating": "4",
       "Weight": "-",
@@ -3932,7 +3942,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline XMT Tap Lv [5]",
+      "Name": "Dataline XMT Tap [5]",
       "Concealability": "12",
       "Rating": "5",
       "Weight": "-",
@@ -3942,7 +3952,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline XMT Tap Lv [6]",
+      "Name": "Dataline XMT Tap [6]",
       "Concealability": "12",
       "Rating": "6",
       "Weight": "-",
@@ -3952,7 +3962,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline XMT Tap Lv [7]",
+      "Name": "Dataline XMT Tap [7]",
       "Concealability": "12",
       "Rating": "7",
       "Weight": "-",
@@ -3962,7 +3972,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline XMT Tap Lv [8]",
+      "Name": "Dataline XMT Tap [8]",
       "Concealability": "12",
       "Rating": "8",
       "Weight": "-",
@@ -3972,7 +3982,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline XMT Tap Lv [9]",
+      "Name": "Dataline XMT Tap [9]",
       "Concealability": "12",
       "Rating": "9",
       "Weight": "-",
@@ -3982,7 +3992,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline XMT Tap Lv [10]",
+      "Name": "Dataline XMT Tap [10]",
       "Concealability": "12",
       "Rating": "10",
       "Weight": "-",
@@ -4022,7 +4032,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Laser Microphone Lv [1]",
+      "Name": "Laser Microphone [1]",
       "Concealability": "5",
       "Rating": "1",
       "Weight": "1",
@@ -4032,7 +4042,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Laser Microphone Lv [2]",
+      "Name": "Laser Microphone [2]",
       "Concealability": "5",
       "Rating": "2",
       "Weight": "1",
@@ -4042,7 +4052,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Laser Microphone Lv [3]",
+      "Name": "Laser Microphone [3]",
       "Concealability": "5",
       "Rating": "3",
       "Weight": "1",
@@ -4052,7 +4062,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Laser Microphone Lv [4]",
+      "Name": "Laser Microphone [4]",
       "Concealability": "5",
       "Rating": "4",
       "Weight": "1",
@@ -4062,7 +4072,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Laser Microphone Lv [5]",
+      "Name": "Laser Microphone [5]",
       "Concealability": "5",
       "Rating": "5",
       "Weight": "1",
@@ -4072,7 +4082,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Laser Microphone Lv [6]",
+      "Name": "Laser Microphone [6]",
       "Concealability": "5",
       "Rating": "6",
       "Weight": "1",
@@ -4082,7 +4092,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Laser Microphone Lv [7]",
+      "Name": "Laser Microphone [7]",
       "Concealability": "5",
       "Rating": "7",
       "Weight": "1",
@@ -4092,7 +4102,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Laser Microphone Lv [8]",
+      "Name": "Laser Microphone [8]",
       "Concealability": "5",
       "Rating": "8",
       "Weight": "1",
@@ -4102,7 +4112,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Laser Microphone Lv [9]",
+      "Name": "Laser Microphone [9]",
       "Concealability": "5",
       "Rating": "9",
       "Weight": "1",
@@ -4112,7 +4122,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Laser Microphone Lv [10]",
+      "Name": "Laser Microphone [10]",
       "Concealability": "5",
       "Rating": "10",
       "Weight": "1",
@@ -4122,7 +4132,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Shotgun Microphone Lv [1]",
+      "Name": "Shotgun Microphone [1]",
       "Concealability": "5",
       "Rating": "1",
       "Weight": "1",
@@ -4132,7 +4142,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Shotgun Microphone Lv [2]",
+      "Name": "Shotgun Microphone [2]",
       "Concealability": "5",
       "Rating": "2",
       "Weight": "1",
@@ -4142,7 +4152,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Shotgun Microphone Lv [3]",
+      "Name": "Shotgun Microphone [3]",
       "Concealability": "5",
       "Rating": "3",
       "Weight": "1",
@@ -4152,7 +4162,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Shotgun Microphone Lv [4]",
+      "Name": "Shotgun Microphone [4]",
       "Concealability": "5",
       "Rating": "4",
       "Weight": "1",
@@ -4162,7 +4172,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Shotgun Microphone Lv [5]",
+      "Name": "Shotgun Microphone [5]",
       "Concealability": "5",
       "Rating": "5",
       "Weight": "1",
@@ -4172,7 +4182,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Shotgun Microphone Lv [6]",
+      "Name": "Shotgun Microphone [6]",
       "Concealability": "5",
       "Rating": "6",
       "Weight": "1",
@@ -4182,7 +4192,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Shotgun Microphone Lv [7]",
+      "Name": "Shotgun Microphone [7]",
       "Concealability": "5",
       "Rating": "7",
       "Weight": "1",
@@ -4192,7 +4202,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Shotgun Microphone Lv [8]",
+      "Name": "Shotgun Microphone [8]",
       "Concealability": "5",
       "Rating": "8",
       "Weight": "1",
@@ -4202,7 +4212,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Shotgun Microphone Lv [9]",
+      "Name": "Shotgun Microphone [9]",
       "Concealability": "5",
       "Rating": "9",
       "Weight": "1",
@@ -4212,7 +4222,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Shotgun Microphone Lv [10]",
+      "Name": "Shotgun Microphone [10]",
       "Concealability": "5",
       "Rating": "10",
       "Weight": "1",
@@ -4222,7 +4232,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator Lv [1]",
+      "Name": "Signal Locator [1]",
       "Concealability": "3",
       "Rating": "1",
       "Weight": "2",
@@ -4232,7 +4242,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator Lv [2]",
+      "Name": "Signal Locator [2]",
       "Concealability": "3",
       "Rating": "2",
       "Weight": "2",
@@ -4242,7 +4252,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator Lv [3]",
+      "Name": "Signal Locator [3]",
       "Concealability": "3",
       "Rating": "3",
       "Weight": "2",
@@ -4252,7 +4262,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator Lv [4]",
+      "Name": "Signal Locator [4]",
       "Concealability": "3",
       "Rating": "4",
       "Weight": "2",
@@ -4262,7 +4272,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator Lv [5]",
+      "Name": "Signal Locator [5]",
       "Concealability": "3",
       "Rating": "5",
       "Weight": "2",
@@ -4272,7 +4282,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator Lv [6]",
+      "Name": "Signal Locator [6]",
       "Concealability": "3",
       "Rating": "6",
       "Weight": "2",
@@ -4282,7 +4292,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator Lv [7]",
+      "Name": "Signal Locator [7]",
       "Concealability": "3",
       "Rating": "7",
       "Weight": "2",
@@ -4292,7 +4302,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator Lv [8]",
+      "Name": "Signal Locator [8]",
       "Concealability": "3",
       "Rating": "8",
       "Weight": "2",
@@ -4302,7 +4312,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator Lv [9]",
+      "Name": "Signal Locator [9]",
       "Concealability": "3",
       "Rating": "9",
       "Weight": "2",
@@ -4312,7 +4322,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator Lv [10]",
+      "Name": "Signal Locator [10]",
       "Concealability": "3",
       "Rating": "10",
       "Weight": "2",
@@ -4322,7 +4332,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator (AOD) Lv [1]",
+      "Name": "Signal Locator (AOD) [1]",
       "Concealability": "3",
       "Rating": "1",
       "Weight": "2",
@@ -4332,7 +4342,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator (AOD) Lv [2]",
+      "Name": "Signal Locator (AOD) [2]",
       "Concealability": "3",
       "Rating": "2",
       "Weight": "2",
@@ -4342,7 +4352,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator (AOD) Lv [3]",
+      "Name": "Signal Locator (AOD) [3]",
       "Concealability": "3",
       "Rating": "3",
       "Weight": "2",
@@ -4352,7 +4362,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator (AOD) Lv [4]",
+      "Name": "Signal Locator (AOD) [4]",
       "Concealability": "3",
       "Rating": "4",
       "Weight": "2",
@@ -4362,7 +4372,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator (AOD) Lv [5]",
+      "Name": "Signal Locator (AOD) [5]",
       "Concealability": "3",
       "Rating": "5",
       "Weight": "2",
@@ -4372,7 +4382,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator (AOD) Lv [6]",
+      "Name": "Signal Locator (AOD) [6]",
       "Concealability": "3",
       "Rating": "6",
       "Weight": "2",
@@ -4382,7 +4392,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator (AOD) Lv [7]",
+      "Name": "Signal Locator (AOD) [7]",
       "Concealability": "3",
       "Rating": "7",
       "Weight": "2",
@@ -4392,7 +4402,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator (AOD) Lv [8]",
+      "Name": "Signal Locator (AOD) [8]",
       "Concealability": "3",
       "Rating": "8",
       "Weight": "2",
@@ -4402,7 +4412,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator (AOD) Lv [9]",
+      "Name": "Signal Locator (AOD) [9]",
       "Concealability": "3",
       "Rating": "9",
       "Weight": "2",
@@ -4412,7 +4422,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Signal Locator (AOD) Lv [10]",
+      "Name": "Signal Locator (AOD) [10]",
       "Concealability": "3",
       "Rating": "10",
       "Weight": "2",
@@ -4432,7 +4442,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Tracking Signal Lv [1]",
+      "Name": "Tracking Signal [1]",
       "Concealability": "9",
       "Rating": "1",
       "Weight": "-",
@@ -4442,7 +4452,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal Lv [2]",
+      "Name": "Tracking Signal [2]",
       "Concealability": "9",
       "Rating": "2",
       "Weight": "-",
@@ -4452,7 +4462,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal Lv [3]",
+      "Name": "Tracking Signal [3]",
       "Concealability": "9",
       "Rating": "3",
       "Weight": "-",
@@ -4462,7 +4472,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal Lv [4]",
+      "Name": "Tracking Signal [4]",
       "Concealability": "9",
       "Rating": "4",
       "Weight": "-",
@@ -4472,7 +4482,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal Lv [5]",
+      "Name": "Tracking Signal [5]",
       "Concealability": "9",
       "Rating": "5",
       "Weight": "-",
@@ -4482,7 +4492,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal Lv [6]",
+      "Name": "Tracking Signal [6]",
       "Concealability": "9",
       "Rating": "6",
       "Weight": "-",
@@ -4492,7 +4502,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal Lv [7]",
+      "Name": "Tracking Signal [7]",
       "Concealability": "9",
       "Rating": "7",
       "Weight": "-",
@@ -4502,7 +4512,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal Lv [8]",
+      "Name": "Tracking Signal [8]",
       "Concealability": "9",
       "Rating": "8",
       "Weight": "-",
@@ -4512,7 +4522,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal Lv [9]",
+      "Name": "Tracking Signal [9]",
       "Concealability": "9",
       "Rating": "9",
       "Weight": "-",
@@ -4522,7 +4532,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal Lv [10]",
+      "Name": "Tracking Signal [10]",
       "Concealability": "9",
       "Rating": "10",
       "Weight": "-",
@@ -4532,7 +4542,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal (AOD) Lv [1]",
+      "Name": "Tracking Signal (AOD) [1]",
       "Concealability": "9",
       "Rating": "1",
       "Weight": "-",
@@ -4542,7 +4552,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal (AOD) Lv [2]",
+      "Name": "Tracking Signal (AOD) [2]",
       "Concealability": "9",
       "Rating": "2",
       "Weight": "-",
@@ -4552,7 +4562,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal (AOD) Lv [3]",
+      "Name": "Tracking Signal (AOD) [3]",
       "Concealability": "9",
       "Rating": "3",
       "Weight": "-",
@@ -4562,7 +4572,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal (AOD) Lv [4]",
+      "Name": "Tracking Signal (AOD) [4]",
       "Concealability": "9",
       "Rating": "4",
       "Weight": "-",
@@ -4572,7 +4582,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal (AOD) Lv [5]",
+      "Name": "Tracking Signal (AOD) [5]",
       "Concealability": "9",
       "Rating": "5",
       "Weight": "-",
@@ -4582,7 +4592,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal (AOD) Lv [6]",
+      "Name": "Tracking Signal (AOD) [6]",
       "Concealability": "9",
       "Rating": "6",
       "Weight": "-",
@@ -4592,7 +4602,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal (AOD) Lv [7]",
+      "Name": "Tracking Signal (AOD) [7]",
       "Concealability": "9",
       "Rating": "7",
       "Weight": "-",
@@ -4602,7 +4612,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal (AOD) Lv [8]",
+      "Name": "Tracking Signal (AOD) [8]",
       "Concealability": "9",
       "Rating": "8",
       "Weight": "-",
@@ -4612,7 +4622,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal (AOD) Lv [9]",
+      "Name": "Tracking Signal (AOD) [9]",
       "Concealability": "9",
       "Rating": "9",
       "Weight": "-",
@@ -4622,7 +4632,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Tracking Signal (AOD) Lv [10]",
+      "Name": "Tracking Signal (AOD) [10]",
       "Concealability": "9",
       "Rating": "10",
       "Weight": "-",
@@ -4632,7 +4642,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Identifier Lv [1]",
+      "Name": "Voice Identifier [1]",
       "Concealability": "2",
       "Rating": "1",
       "Weight": "5",
@@ -4642,7 +4652,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Identifier Lv [2]",
+      "Name": "Voice Identifier [2]",
       "Concealability": "2",
       "Rating": "2",
       "Weight": "5",
@@ -4652,7 +4662,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Identifier Lv [3]",
+      "Name": "Voice Identifier [3]",
       "Concealability": "2",
       "Rating": "3",
       "Weight": "5",
@@ -4662,7 +4672,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Identifier Lv [4]",
+      "Name": "Voice Identifier [4]",
       "Concealability": "2",
       "Rating": "4",
       "Weight": "5",
@@ -4672,7 +4682,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Identifier Lv [5]",
+      "Name": "Voice Identifier [5]",
       "Concealability": "2",
       "Rating": "5",
       "Weight": "5",
@@ -4682,7 +4692,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Identifier Lv [6]",
+      "Name": "Voice Identifier [6]",
       "Concealability": "2",
       "Rating": "6",
       "Weight": "5",
@@ -4692,7 +4702,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Identifier Lv [7]",
+      "Name": "Voice Identifier [7]",
       "Concealability": "2",
       "Rating": "7",
       "Weight": "5",
@@ -4702,7 +4712,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Identifier Lv [8]",
+      "Name": "Voice Identifier [8]",
       "Concealability": "2",
       "Rating": "8",
       "Weight": "5",
@@ -4712,7 +4722,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Identifier Lv [9]",
+      "Name": "Voice Identifier [9]",
       "Concealability": "2",
       "Rating": "9",
       "Weight": "5",
@@ -4722,7 +4732,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Identifier Lv [10]",
+      "Name": "Voice Identifier [10]",
       "Concealability": "2",
       "Rating": "10",
       "Weight": "5",
@@ -4732,7 +4742,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Bug Scanner Lv [1]",
+      "Name": "Bug Scanner [1]",
       "Concealability": "3",
       "Rating": "1",
       "Weight": "1",
@@ -4742,7 +4752,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Bug Scanner Lv [2]",
+      "Name": "Bug Scanner [2]",
       "Concealability": "3",
       "Rating": "2",
       "Weight": "1",
@@ -4752,7 +4762,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Bug Scanner Lv [3]",
+      "Name": "Bug Scanner [3]",
       "Concealability": "3",
       "Rating": "3",
       "Weight": "1",
@@ -4762,7 +4772,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Bug Scanner Lv [4]",
+      "Name": "Bug Scanner [4]",
       "Concealability": "3",
       "Rating": "4",
       "Weight": "1",
@@ -4772,7 +4782,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Bug Scanner Lv [5]",
+      "Name": "Bug Scanner [5]",
       "Concealability": "3",
       "Rating": "5",
       "Weight": "1",
@@ -4782,7 +4792,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Bug Scanner Lv [6]",
+      "Name": "Bug Scanner [6]",
       "Concealability": "3",
       "Rating": "6",
       "Weight": "1",
@@ -4792,7 +4802,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Bug Scanner Lv [7]",
+      "Name": "Bug Scanner [7]",
       "Concealability": "3",
       "Rating": "7",
       "Weight": "1",
@@ -4802,7 +4812,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Bug Scanner Lv [8]",
+      "Name": "Bug Scanner [8]",
       "Concealability": "3",
       "Rating": "8",
       "Weight": "1",
@@ -4812,7 +4822,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Bug Scanner Lv [9]",
+      "Name": "Bug Scanner [9]",
       "Concealability": "3",
       "Rating": "9",
       "Weight": "1",
@@ -4822,7 +4832,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Bug Scanner Lv [10]",
+      "Name": "Bug Scanner [10]",
       "Concealability": "3",
       "Rating": "10",
       "Weight": "1",
@@ -5062,7 +5072,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Data Encryption System Lv [1]",
+      "Name": "Data Encryption System [1]",
       "Concealability": "2",
       "Rating": "1",
       "Weight": "1",
@@ -5072,7 +5082,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Encryption System Lv [2]",
+      "Name": "Data Encryption System [2]",
       "Concealability": "2",
       "Rating": "2",
       "Weight": "1",
@@ -5082,7 +5092,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Encryption System Lv [3]",
+      "Name": "Data Encryption System [3]",
       "Concealability": "2",
       "Rating": "3",
       "Weight": "1",
@@ -5092,7 +5102,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Encryption System Lv [4]",
+      "Name": "Data Encryption System [4]",
       "Concealability": "2",
       "Rating": "4",
       "Weight": "1",
@@ -5102,7 +5112,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Encryption System Lv [5]",
+      "Name": "Data Encryption System [5]",
       "Concealability": "2",
       "Rating": "5",
       "Weight": "1",
@@ -5112,7 +5122,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Encryption System Lv [6]",
+      "Name": "Data Encryption System [6]",
       "Concealability": "2",
       "Rating": "6",
       "Weight": "1",
@@ -5122,7 +5132,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Encryption System Lv [7]",
+      "Name": "Data Encryption System [7]",
       "Concealability": "2",
       "Rating": "7",
       "Weight": "1",
@@ -5132,7 +5142,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Encryption System Lv [8]",
+      "Name": "Data Encryption System [8]",
       "Concealability": "2",
       "Rating": "8",
       "Weight": "1",
@@ -5142,7 +5152,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Encryption System Lv [9]",
+      "Name": "Data Encryption System [9]",
       "Concealability": "2",
       "Rating": "9",
       "Weight": "1",
@@ -5152,7 +5162,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Data Encryption System Lv [10]",
+      "Name": "Data Encryption System [10]",
       "Concealability": "2",
       "Rating": "10",
       "Weight": "1",
@@ -5262,7 +5272,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Dataline Scanner Lv [1]",
+      "Name": "Dataline Scanner [1]",
       "Concealability": "2",
       "Rating": "1",
       "Weight": "1",
@@ -5272,7 +5282,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Scanner Lv [2]",
+      "Name": "Dataline Scanner [2]",
       "Concealability": "2",
       "Rating": "2",
       "Weight": "1",
@@ -5282,7 +5292,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Scanner Lv [3]",
+      "Name": "Dataline Scanner [3]",
       "Concealability": "2",
       "Rating": "3",
       "Weight": "1",
@@ -5292,7 +5302,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Scanner Lv [4]",
+      "Name": "Dataline Scanner [4]",
       "Concealability": "2",
       "Rating": "4",
       "Weight": "1",
@@ -5302,7 +5312,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Scanner Lv [5]",
+      "Name": "Dataline Scanner [5]",
       "Concealability": "2",
       "Rating": "5",
       "Weight": "1",
@@ -5312,7 +5322,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Scanner Lv [6]",
+      "Name": "Dataline Scanner [6]",
       "Concealability": "2",
       "Rating": "6",
       "Weight": "1",
@@ -5322,7 +5332,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Scanner Lv [7]",
+      "Name": "Dataline Scanner [7]",
       "Concealability": "2",
       "Rating": "7",
       "Weight": "1",
@@ -5332,7 +5342,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Scanner Lv [8]",
+      "Name": "Dataline Scanner [8]",
       "Concealability": "2",
       "Rating": "8",
       "Weight": "1",
@@ -5342,7 +5352,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Scanner Lv [9]",
+      "Name": "Dataline Scanner [9]",
       "Concealability": "2",
       "Rating": "9",
       "Weight": "1",
@@ -5352,7 +5362,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Dataline Scanner Lv [10]",
+      "Name": "Dataline Scanner [10]",
       "Concealability": "2",
       "Rating": "10",
       "Weight": "1",
@@ -5362,7 +5372,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Jammer Lv [1]",
+      "Name": "Jammer [1]",
       "Concealability": "2",
       "Rating": "1",
       "Weight": "5",
@@ -5372,7 +5382,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Jammer Lv [2]",
+      "Name": "Jammer [2]",
       "Concealability": "2",
       "Rating": "2",
       "Weight": "5",
@@ -5382,7 +5392,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Jammer Lv [3]",
+      "Name": "Jammer [3]",
       "Concealability": "2",
       "Rating": "3",
       "Weight": "5",
@@ -5392,7 +5402,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Jammer Lv [4]",
+      "Name": "Jammer [4]",
       "Concealability": "2",
       "Rating": "4",
       "Weight": "5",
@@ -5402,7 +5412,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Jammer Lv [5]",
+      "Name": "Jammer [5]",
       "Concealability": "2",
       "Rating": "5",
       "Weight": "5",
@@ -5412,7 +5422,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Jammer Lv [6]",
+      "Name": "Jammer [6]",
       "Concealability": "2",
       "Rating": "6",
       "Weight": "5",
@@ -5422,7 +5432,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Jammer Lv [7]",
+      "Name": "Jammer [7]",
       "Concealability": "2",
       "Rating": "7",
       "Weight": "5",
@@ -5432,7 +5442,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Jammer Lv [8]",
+      "Name": "Jammer [8]",
       "Concealability": "2",
       "Rating": "8",
       "Weight": "5",
@@ -5442,7 +5452,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Jammer Lv [9]",
+      "Name": "Jammer [9]",
       "Concealability": "2",
       "Rating": "9",
       "Weight": "5",
@@ -5452,7 +5462,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Jammer Lv [10]",
+      "Name": "Jammer [10]",
       "Concealability": "2",
       "Rating": "10",
       "Weight": "5",
@@ -5472,7 +5482,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Voice Mask Lv [1]",
+      "Name": "Voice Mask [1]",
       "Concealability": "6",
       "Rating": "1",
       "Weight": "-",
@@ -5482,7 +5492,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Mask Lv [2]",
+      "Name": "Voice Mask [2]",
       "Concealability": "6",
       "Rating": "2",
       "Weight": "-",
@@ -5492,7 +5502,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Mask Lv [3]",
+      "Name": "Voice Mask [3]",
       "Concealability": "6",
       "Rating": "3",
       "Weight": "-",
@@ -5502,7 +5512,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Mask Lv [4]",
+      "Name": "Voice Mask [4]",
       "Concealability": "6",
       "Rating": "4",
       "Weight": "-",
@@ -5512,7 +5522,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Mask Lv [5]",
+      "Name": "Voice Mask [5]",
       "Concealability": "6",
       "Rating": "5",
       "Weight": "-",
@@ -5522,7 +5532,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Mask Lv [6]",
+      "Name": "Voice Mask [6]",
       "Concealability": "6",
       "Rating": "6",
       "Weight": "-",
@@ -5532,7 +5542,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Mask Lv [7]",
+      "Name": "Voice Mask [7]",
       "Concealability": "6",
       "Rating": "7",
       "Weight": "-",
@@ -5542,7 +5552,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Mask Lv [8]",
+      "Name": "Voice Mask [8]",
       "Concealability": "6",
       "Rating": "8",
       "Weight": "-",
@@ -5552,7 +5562,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Mask Lv [9]",
+      "Name": "Voice Mask [9]",
       "Concealability": "6",
       "Rating": "9",
       "Weight": "-",
@@ -5562,7 +5572,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "Voice Mask Lv [10]",
+      "Name": "Voice Mask [10]",
       "Concealability": "6",
       "Rating": "10",
       "Weight": "-",
@@ -5572,7 +5582,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "White Noise Generator Lv [1]",
+      "Name": "White Noise Generator [1]",
       "Concealability": "3",
       "Rating": "1",
       "Weight": "1",
@@ -5582,7 +5592,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "White Noise Generator Lv [2]",
+      "Name": "White Noise Generator [2]",
       "Concealability": "3",
       "Rating": "2",
       "Weight": "1",
@@ -5592,7 +5602,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "White Noise Generator Lv [3]",
+      "Name": "White Noise Generator [3]",
       "Concealability": "3",
       "Rating": "3",
       "Weight": "1",
@@ -5602,7 +5612,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "White Noise Generator Lv [4]",
+      "Name": "White Noise Generator [4]",
       "Concealability": "3",
       "Rating": "4",
       "Weight": "1",
@@ -5612,7 +5622,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "White Noise Generator Lv [5]",
+      "Name": "White Noise Generator [5]",
       "Concealability": "3",
       "Rating": "5",
       "Weight": "1",
@@ -5622,7 +5632,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "White Noise Generator Lv [6]",
+      "Name": "White Noise Generator [6]",
       "Concealability": "3",
       "Rating": "6",
       "Weight": "1",
@@ -5632,7 +5642,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "White Noise Generator Lv [7]",
+      "Name": "White Noise Generator [7]",
       "Concealability": "3",
       "Rating": "7",
       "Weight": "1",
@@ -5642,7 +5652,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "White Noise Generator Lv [8]",
+      "Name": "White Noise Generator [8]",
       "Concealability": "3",
       "Rating": "8",
       "Weight": "1",
@@ -5652,7 +5662,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "White Noise Generator Lv [9]",
+      "Name": "White Noise Generator [9]",
       "Concealability": "3",
       "Rating": "9",
       "Weight": "1",
@@ -5662,7 +5672,7 @@
       "BookPage": "sr3.292"
     },
     {
-      "Name": "White Noise Generator Lv [10]",
+      "Name": "White Noise Generator [10]",
       "Concealability": "3",
       "Rating": "10",
       "Weight": "1",
@@ -5772,7 +5782,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "ID Scanner -  Thumbprint Lv [1]",
+      "Name": "ID Scanner - Thumbprint [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "-",
@@ -5782,7 +5792,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner -  Thumbprint Lv [2]",
+      "Name": "ID Scanner - Thumbprint [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "-",
@@ -5792,7 +5802,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Thumbprint Lv [3]",
+      "Name": "ID Scanner - Thumbprint [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "-",
@@ -5802,7 +5812,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Thumbprint Lv [4]",
+      "Name": "ID Scanner - Thumbprint [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "-",
@@ -5812,7 +5822,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Thumbprint Lv [5]",
+      "Name": "ID Scanner - Thumbprint [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "-",
@@ -5822,7 +5832,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Thumbprint Lv [6]",
+      "Name": "ID Scanner - Thumbprint [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "-",
@@ -5832,7 +5842,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Thumbprint Lv [7]",
+      "Name": "ID Scanner - Thumbprint [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "-",
@@ -5842,7 +5852,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Thumbprint Lv [8]",
+      "Name": "ID Scanner - Thumbprint [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "-",
@@ -5852,7 +5862,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Thumbprint Lv [9]",
+      "Name": "ID Scanner - Thumbprint [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "-",
@@ -5862,7 +5872,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Thumbprint Lv [10]",
+      "Name": "ID Scanner - Thumbprint [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "-",
@@ -5872,7 +5882,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Palmprint Lv [1]",
+      "Name": "ID Scanner - Palmprint [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "-",
@@ -5882,7 +5892,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Palmprint Lv [2]",
+      "Name": "ID Scanner - Palmprint [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "-",
@@ -5892,7 +5902,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Palmprint Lv [3]",
+      "Name": "ID Scanner - Palmprint [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "-",
@@ -5902,7 +5912,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Palmprint Lv [4]",
+      "Name": "ID Scanner - Palmprint [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "-",
@@ -5912,7 +5922,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Palmprint Lv [5]",
+      "Name": "ID Scanner - Palmprint [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "-",
@@ -5922,7 +5932,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Palmprint Lv [6]",
+      "Name": "ID Scanner - Palmprint [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "-",
@@ -5932,7 +5942,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Palmprint Lv [7]",
+      "Name": "ID Scanner - Palmprint [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "-",
@@ -5942,7 +5952,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Palmprint Lv [8]",
+      "Name": "ID Scanner - Palmprint [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "-",
@@ -5952,7 +5962,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Palmprint Lv [9]",
+      "Name": "ID Scanner - Palmprint [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "-",
@@ -5962,7 +5972,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Palmprint Lv [10]",
+      "Name": "ID Scanner - Palmprint [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "-",
@@ -5972,7 +5982,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Retinal Lv [1]",
+      "Name": "ID Scanner - Retinal [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "-",
@@ -5982,7 +5992,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Retinal Lv [2]",
+      "Name": "ID Scanner - Retinal [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "-",
@@ -5992,7 +6002,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Retinal Lv [3]",
+      "Name": "ID Scanner - Retinal [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "-",
@@ -6002,7 +6012,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Retinal Lv [4]",
+      "Name": "ID Scanner - Retinal [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "-",
@@ -6012,7 +6022,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Retinal Lv [5]",
+      "Name": "ID Scanner - Retinal [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "-",
@@ -6022,7 +6032,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Retinal Lv [6]",
+      "Name": "ID Scanner - Retinal [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "-",
@@ -6032,7 +6042,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Retinal Lv [7]",
+      "Name": "ID Scanner - Retinal [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "-",
@@ -6042,7 +6052,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Retinal Lv [8]",
+      "Name": "ID Scanner - Retinal [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "-",
@@ -6052,7 +6062,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Retinal Lv [9]",
+      "Name": "ID Scanner - Retinal [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "-",
@@ -6062,7 +6072,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "ID Scanner - Retinal Lv [10]",
+      "Name": "ID Scanner - Retinal [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "-",
@@ -6172,7 +6182,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Type I Maglock  [1]",
+      "Name": "Type I Maglock [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "-",
@@ -6182,7 +6192,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Type I Maglock  [2]",
+      "Name": "Type I Maglock [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "-",
@@ -6192,7 +6202,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Type I Maglock  [3]",
+      "Name": "Type I Maglock [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "-",
@@ -6212,7 +6222,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Type II Maglock  [5]",
+      "Name": "Type II Maglock [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "-",
@@ -6222,7 +6232,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Type II Maglock  [6]",
+      "Name": "Type II Maglock [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "-",
@@ -6242,7 +6252,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Type III Maglock  [8]",
+      "Name": "Type III Maglock [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "-",
@@ -6252,7 +6262,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Type III Maglock  [9]",
+      "Name": "Type III Maglock [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "-",
@@ -6462,7 +6472,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Chem Sniffer Hand-held [3]",
+      "Name": "Chem Sniffer - Hand-held [3]",
       "Concealability": "6",
       "Rating": "3",
       "Weight": "1",
@@ -6852,7 +6862,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Keypad Sequencer Rating [1]",
+      "Name": "Keypad Sequencer [1]",
       "Concealability": "8",
       "Rating": "1",
       "Weight": "2",
@@ -6862,7 +6872,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Keypad Sequencer Rating [2]",
+      "Name": "Keypad Sequencer [2]",
       "Concealability": "8",
       "Rating": "2",
       "Weight": "2",
@@ -6872,7 +6882,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Keypad Sequencer Rating [3]",
+      "Name": "Keypad Sequencer [3]",
       "Concealability": "8",
       "Rating": "3",
       "Weight": "2",
@@ -6882,7 +6892,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Keypad Sequencer Rating [4]",
+      "Name": "Keypad Sequencer [4]",
       "Concealability": "8",
       "Rating": "4",
       "Weight": "2",
@@ -6892,7 +6902,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Keypad Sequencer Rating [5]",
+      "Name": "Keypad Sequencer [5]",
       "Concealability": "8",
       "Rating": "5",
       "Weight": "2",
@@ -6902,7 +6912,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Keypad Sequencer Rating [6]",
+      "Name": "Keypad Sequencer [6]",
       "Concealability": "8",
       "Rating": "6",
       "Weight": "2",
@@ -7022,7 +7032,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Headjammer Rating [1]",
+      "Name": "Headjammer [1]",
       "Concealability": "3",
       "Rating": "1",
       "Weight": "1",
@@ -7032,7 +7042,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Headjammer Rating [2]",
+      "Name": "Headjammer [2]",
       "Concealability": "3",
       "Rating": "2",
       "Weight": "1",
@@ -7042,7 +7052,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Headjammer Rating [3]",
+      "Name": "Headjammer [3]",
       "Concealability": "3",
       "Rating": "3",
       "Weight": "1",
@@ -7052,7 +7062,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Headjammer Rating [4]",
+      "Name": "Headjammer [4]",
       "Concealability": "3",
       "Rating": "4",
       "Weight": "1",
@@ -7062,7 +7072,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Headjammer Rating [5]",
+      "Name": "Headjammer [5]",
       "Concealability": "3",
       "Rating": "5",
       "Weight": "1",
@@ -7072,7 +7082,7 @@
       "BookPage": "sr3.294"
     },
     {
-      "Name": "Glasscutter Rating [1]",
+      "Name": "Glasscutter [1]",
       "Concealability": "10",
       "Rating": "1",
       "Weight": "-",
@@ -7082,7 +7092,7 @@
       "BookPage": "sota.97"
     },
     {
-      "Name": "Glasscutter Rating [2]",
+      "Name": "Glasscutter [2]",
       "Concealability": "10",
       "Rating": "2",
       "Weight": "-",
@@ -7092,7 +7102,7 @@
       "BookPage": "sota.97"
     },
     {
-      "Name": "Glasscutter Rating [3]",
+      "Name": "Glasscutter [3]",
       "Concealability": "10",
       "Rating": "3",
       "Weight": "-",
@@ -7102,7 +7112,7 @@
       "BookPage": "sota.97"
     },
     {
-      "Name": "Glasscutter Rating [4]",
+      "Name": "Glasscutter [4]",
       "Concealability": "10",
       "Rating": "4",
       "Weight": "-",
@@ -7112,7 +7122,7 @@
       "BookPage": "sota.97"
     },
     {
-      "Name": "Glasscutter Rating [5]",
+      "Name": "Glasscutter [5]",
       "Concealability": "10",
       "Rating": "5",
       "Weight": "-",
@@ -7122,7 +7132,7 @@
       "BookPage": "sota.97"
     },
     {
-      "Name": "Glasscutter Rating [6]",
+      "Name": "Glasscutter [6]",
       "Concealability": "10",
       "Rating": "6",
       "Weight": "-",
@@ -7782,7 +7792,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Autopicker Rating [1]",
+      "Name": "Autopicker [1]",
       "Concealability": "8",
       "Rating": "1",
       "Weight": "1",
@@ -7792,7 +7802,7 @@
       "BookPage": "sota.100"
     },
     {
-      "Name": "Autopicker Rating [2]",
+      "Name": "Autopicker [2]",
       "Concealability": "8",
       "Rating": "2",
       "Weight": "1",
@@ -7802,7 +7812,7 @@
       "BookPage": "sota.100"
     },
     {
-      "Name": "Autopicker Rating [3]",
+      "Name": "Autopicker [3]",
       "Concealability": "8",
       "Rating": "3",
       "Weight": "1",
@@ -7812,7 +7822,7 @@
       "BookPage": "sota.100"
     },
     {
-      "Name": "Autopicker Rating [4]",
+      "Name": "Autopicker [4]",
       "Concealability": "8",
       "Rating": "4",
       "Weight": "1",
@@ -7822,7 +7832,7 @@
       "BookPage": "sota.100"
     },
     {
-      "Name": "Autopicker Rating [5]",
+      "Name": "Autopicker [5]",
       "Concealability": "8",
       "Rating": "5",
       "Weight": "1",
@@ -7832,7 +7842,7 @@
       "BookPage": "sota.100"
     },
     {
-      "Name": "Autopicker Rating [6]",
+      "Name": "Autopicker [6]",
       "Concealability": "8",
       "Rating": "6",
       "Weight": "1",
@@ -8182,7 +8192,7 @@
       "BookPage": "twl.113"
     },
     {
-      "Name": "Chemsuit Lv [1]",
+      "Name": "Chemsuit [1]",
       "Concealability": "-",
       "Rating": "1",
       "Weight": "1",
@@ -8192,7 +8202,7 @@
       "BookPage": "sr3.295"
     },
     {
-      "Name": "Chemsuit Lv [2]",
+      "Name": "Chemsuit [2]",
       "Concealability": "-",
       "Rating": "2",
       "Weight": "1",
@@ -8202,7 +8212,7 @@
       "BookPage": "sr3.295"
     },
     {
-      "Name": "Chemsuit Lv [3]",
+      "Name": "Chemsuit [3]",
       "Concealability": "-",
       "Rating": "3",
       "Weight": "1",
@@ -8212,7 +8222,7 @@
       "BookPage": "sr3.295"
     },
     {
-      "Name": "Chemsuit Lv [4]",
+      "Name": "Chemsuit [4]",
       "Concealability": "-",
       "Rating": "4",
       "Weight": "1",
@@ -8222,7 +8232,7 @@
       "BookPage": "sr3.295"
     },
     {
-      "Name": "Chemsuit Lv [5]",
+      "Name": "Chemsuit [5]",
       "Concealability": "-",
       "Rating": "5",
       "Weight": "1",
@@ -8232,7 +8242,7 @@
       "BookPage": "sr3.295"
     },
     {
-      "Name": "Chemsuit Lv [6]",
+      "Name": "Chemsuit [6]",
       "Concealability": "-",
       "Rating": "6",
       "Weight": "1",
@@ -8242,7 +8252,7 @@
       "BookPage": "sr3.295"
     },
     {
-      "Name": "Chemsuit Lv [7]",
+      "Name": "Chemsuit [7]",
       "Concealability": "-",
       "Rating": "7",
       "Weight": "1",
@@ -8252,7 +8262,7 @@
       "BookPage": "sr3.295"
     },
     {
-      "Name": "Chemsuit Lv [8]",
+      "Name": "Chemsuit [8]",
       "Concealability": "-",
       "Rating": "8",
       "Weight": "1",
@@ -8262,7 +8272,7 @@
       "BookPage": "sr3.295"
     },
     {
-      "Name": "Chemsuit Lv [9]",
+      "Name": "Chemsuit [9]",
       "Concealability": "-",
       "Rating": "9",
       "Weight": "1",
@@ -8272,7 +8282,7 @@
       "BookPage": "sr3.295"
     },
     {
-      "Name": "Chemsuit Lv [10]",
+      "Name": "Chemsuit [10]",
       "Concealability": "-",
       "Rating": "10",
       "Weight": "1",
@@ -8802,7 +8812,7 @@
       "BookPage": "mm.95"
     },
     {
-      "Name": "Supplies 21",
+      "Name": "Savior Supplies",
       "Concealability": "8",
       "Rating": "6",
       "Weight": "-",

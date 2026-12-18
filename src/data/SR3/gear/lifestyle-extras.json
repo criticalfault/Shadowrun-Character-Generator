@@ -305,7 +305,7 @@
       "Availability": "Always",
       "Cost": "20",
       "Street Index": ".75",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
       "Name": "Music - Playback Unit",
@@ -314,7 +314,7 @@
       "Availability": "Always",
       "Cost": "200",
       "Street Index": ".75",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
       "Name": "Music - Quad Speakers",
@@ -323,7 +323,7 @@
       "Availability": "Always",
       "Cost": "100",
       "Street Index": ".75",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
       "Name": "DPI Black Box Backup Synthamp",
@@ -476,7 +476,16 @@
       "Availability": "Always",
       "Cost": "2500",
       "Street Index": "1",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Truman Paradiso Sim Deck",
+      "Concealability": "-",
+      "Weight": "6",
+      "Availability": "4/36hrs",
+      "Cost": "75000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
     },
     {
       "Name": "Sony Beautiful Dreamer Sim Dec",
@@ -485,7 +494,7 @@
       "Availability": "always",
       "Cost": "200",
       "Street Index": "1",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
       "Name": "Sony Beautiful Dreamer II Sim",
@@ -515,130 +524,40 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Cheap Baseline ACT Recording",
+      "Name": "Simsense Recording, ACT baseline (per minute)",
       "Concealability": "10",
       "Weight": "-",
-      "Availability": "always",
-      "Cost": "1",
+      "Availability": "Always",
+      "Cost": "2",
       "Street Index": ".75",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
-      "Name": "Average Baseline ACT Recording",
+      "Name": "Simsense Recording, ACT Full-X (per minute)",
       "Concealability": "10",
       "Weight": "-",
-      "Availability": "always",
-      "Cost": "3",
-      "Street Index": ".75",
-      "BookPage": "sr3.285"
-    },
-    {
-      "Name": "High-Quality Baseline ACT Rec.",
-      "Concealability": "10",
-      "Weight": "-",
-      "Availability": "always",
-      "Cost": "2.5",
-      "Street Index": ".75",
-      "BookPage": "sr3.285"
-    },
-    {
-      "Name": "Current Hit Baseline ACT Rec.",
-      "Concealability": "10",
-      "Weight": "-",
-      "Availability": "always",
-      "Cost": "3",
-      "Street Index": ".75",
-      "BookPage": "sr3.285"
-    },
-    {
-      "Name": "Average Baseline Dir-X Rec.",
-      "Concealability": "10",
-      "Weight": "-",
-      "Availability": "always",
-      "Cost": "90",
-      "Street Index": ".75",
-      "BookPage": "sr3.285"
-    },
-    {
-      "Name": "HighQuality Baseline Dir-X Rec",
-      "Concealability": "10",
-      "Weight": "-",
-      "Availability": "always",
-      "Cost": "100",
-      "Street Index": ".75",
-      "BookPage": "sr3.285"
-    },
-    {
-      "Name": "Current Hit Baseline Dir-X Rec",
-      "Concealability": "10",
-      "Weight": "-",
-      "Availability": "always",
-      "Cost": "150",
-      "Street Index": ".75",
-      "BookPage": "sr3.285"
-    },
-    {
-      "Name": "Cheap Full-X ACT Recording",
-      "Concealability": "10",
-      "Weight": "-",
-      "Availability": "always",
-      "Cost": "3",
-      "Street Index": ".75",
-      "BookPage": "sr3.285"
-    },
-    {
-      "Name": "Average Full-X ACT Recording",
-      "Concealability": "10",
-      "Weight": "-",
-      "Availability": "always",
+      "Availability": "Always",
       "Cost": "6",
       "Street Index": ".75",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
-      "Name": "High-Quality Full-X ACT Rec.",
+      "Name": "Simsense Recording, Dir-X baseline (per minute)",
       "Concealability": "10",
       "Weight": "-",
-      "Availability": "always",
-      "Cost": "7.5",
+      "Availability": "Always",
+      "Cost": "90",
       "Street Index": ".75",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
-      "Name": "Current Hit Full-X ACT Rec.",
+      "Name": "Simsense Recording, Dir-X Full-X (per minute)",
       "Concealability": "10",
       "Weight": "-",
-      "Availability": "always",
-      "Cost": "9",
-      "Street Index": ".75",
-      "BookPage": "sr3.285"
-    },
-    {
-      "Name": "Average Full-X Dir-X Recording",
-      "Concealability": "10",
-      "Weight": "-",
-      "Availability": "always",
+      "Availability": "Always",
       "Cost": "270",
       "Street Index": ".75",
-      "BookPage": "sr3.285"
-    },
-    {
-      "Name": "HighQuality Full-X Dir-X Rec",
-      "Concealability": "10",
-      "Weight": "-",
-      "Availability": "always",
-      "Cost": "300",
-      "Street Index": ".75",
-      "BookPage": "sr3.285"
-    },
-    {
-      "Name": "Current Hit Full-X Dir-X Rec",
-      "Concealability": "10",
-      "Weight": "-",
-      "Availability": "always",
-      "Cost": "450",
-      "Street Index": ".75",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
       "Name": "Video Disk",
@@ -647,7 +566,7 @@
       "Availability": "always",
       "Cost": "20",
       "Street Index": ".75",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
       "Name": "Video Playback Unit",
@@ -656,7 +575,7 @@
       "Availability": "Always",
       "Cost": "400",
       "Street Index": ".75",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
       "Name": "Video Recorder Package",
@@ -674,7 +593,7 @@
       "Availability": "always",
       "Cost": "150",
       "Street Index": ".75",
-      "BookPage": "sr3.285"
+      "BookPage": "sr3.286"
     },
     {
       "Name": "Video Transmission Unit",
@@ -728,7 +647,7 @@
       "Availability": "Always",
       "Cost": "3000",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Telecom (200Mp)",
@@ -737,7 +656,7 @@
       "Availability": "Always",
       "Cost": "6000",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Telecom (250Mp)",
@@ -746,7 +665,7 @@
       "Availability": "Always",
       "Cost": "7500",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Telecom (300Mp)",
@@ -755,7 +674,7 @@
       "Availability": "Always",
       "Cost": "9000",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Telecom (400Mp)",
@@ -764,7 +683,7 @@
       "Availability": "Always",
       "Cost": "12000",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Telecom (500Mp)",
@@ -773,7 +692,7 @@
       "Availability": "Always",
       "Cost": "15000",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Telecom (600Mp)",
@@ -782,7 +701,7 @@
       "Availability": "Always",
       "Cost": "18000",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Telecom (700Mp)",
@@ -791,7 +710,7 @@
       "Availability": "Always",
       "Cost": "21000",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Telecom (800Mp)",
@@ -800,7 +719,7 @@
       "Availability": "Always",
       "Cost": "24000",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Telecom (900Mp)",
@@ -809,7 +728,7 @@
       "Availability": "Always",
       "Cost": "27000",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Telecom (1000Mp)",
@@ -818,7 +737,7 @@
       "Availability": "Always",
       "Cost": "30000",
       "Street Index": "1",
-      "BookPage": "sr3.286"
+      "BookPage": "sr3.287"
     },
     {
       "Name": "Advanced Comm. Suitcase",
@@ -911,7 +830,7 @@
       "BookPage": "sr3.287"
     },
     {
-      "Name": "Wrist Phone w",
+      "Name": "Wrist Phone with Flip-Up Screen",
       "Concealability": "8",
       "Weight": "-",
       "Availability": "Always",

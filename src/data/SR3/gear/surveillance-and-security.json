@@ -1127,15 +1127,6 @@
       "BookPage": "twl.122"
     },
     {
-      "Name": "Polar Survival Suit",
-      "Concealability": "0",
-      "Weight": "5",
-      "Availability": "8/1wk",
-      "Cost": "3000",
-      "Street Index": "2",
-      "BookPage": "twl.122"
-    },
-    {
       "Name": "Polar Tent",
       "Concealability": "2",
       "Weight": "5",

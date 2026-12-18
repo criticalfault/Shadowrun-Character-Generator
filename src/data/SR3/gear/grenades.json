@@ -22,7 +22,7 @@
       "BookPage": "tss.16"
     },
     {
-      "Name": "Concussion Grenade B",
+      "Name": "Concussion Grenade",
       "Concealability": "6",
       "Damage": "12M Stun",
       "Weight": ".25",
@@ -72,7 +72,7 @@
       "BookPage": "cc.41"
     },
     {
-      "Name": "Def AP Grenade B",
+      "Name": "Defensive AP Grenade",
       "Concealability": "6",
       "Damage": "10S(f)",
       "Weight": ".25",
@@ -82,7 +82,7 @@
       "BookPage": "sr3.283"
     },
     {
-      "Name": "Def HE Grenade B",
+      "Name": "Defensive HE Grenade",
       "Concealability": "6",
       "Damage": "10S",
       "Weight": ".25",
@@ -162,10 +162,10 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Gas Grenade (A)",
+      "Name": "Gas Grenade",
       "Concealability": "5",
-      "Damage": "Neuro-Stun VIII",
-      "Weight": ".5",
+      "Damage": "Neuro-Stun VII",
+      "Weight": ".25",
       "Availability": "8/4days",
       "Cost": "60",
       "Street Index": "2",
@@ -192,28 +192,18 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Incendary Grenade (A)",
-      "Concealability": "8",
+      "Name": "Incendiary Grenade (A)",
+      "Concealability": "5",
       "Damage": "(Special)",
       "Weight": ".5",
       "Availability": "4/4days",
       "Cost": "50",
-      "Street Index": "3",
-      "BookPage": "cc.41"
-    },
-    {
-      "Name": "Ink Grenade (A)",
-      "Concealability": "8",
-      "Damage": "None",
-      "Weight": ".25",
-      "Availability": "4/4days",
-      "Cost": "40",
-      "Street Index": "3",
+      "Street Index": "2",
       "BookPage": "cc.41"
     },
     {
       "Name": "IPE Concussion Grenade (A)",
-      "Concealability": "6",
+      "Concealability": "5",
       "Damage": "16M Stun",
       "Weight": ".5",
       "Availability": "8/1wk",
@@ -223,7 +213,7 @@
     },
     {
       "Name": "IPE Defensive AP Grenade (A)",
-      "Concealability": "6",
+      "Concealability": "5",
       "Damage": "15D(f)",
       "Weight": ".5",
       "Availability": "8/1wk",
@@ -233,7 +223,7 @@
     },
     {
       "Name": "IPE Defensive HE Grenade (A)",
-      "Concealability": "6",
+      "Concealability": "5",
       "Damage": "15S",
       "Weight": ".5",
       "Availability": "8/1wk",
@@ -243,7 +233,7 @@
     },
     {
       "Name": "IPE Offensive AP Grenade (A)",
-      "Concealability": "6",
+      "Concealability": "5",
       "Damage": "15D(f)",
       "Weight": ".5",
       "Availability": "8/1wk",
@@ -253,7 +243,7 @@
     },
     {
       "Name": "IPE Offensive HE Grenade (A)",
-      "Concealability": "6",
+      "Concealability": "5",
       "Damage": "15S",
       "Weight": ".5",
       "Availability": "8/1wk",
@@ -312,7 +302,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Offensive AP Grenade B",
+      "Name": "Offensive AP Grenade",
       "Concealability": "6",
       "Damage": "10S(f)",
       "Weight": ".25",
@@ -322,7 +312,7 @@
       "BookPage": "sr3.283"
     },
     {
-      "Name": "Offensive HE Grenade B",
+      "Name": "Offensive HE Grenade",
       "Concealability": "6",
       "Damage": "10S",
       "Weight": ".25",
@@ -352,24 +342,24 @@
       "BookPage": "cb2.49,SR2-???"
     },
     {
-      "Name": "Smoke Grenade (A)",
+      "Name": "Smoke Grenade",
       "Concealability": "6",
       "Damage": "-",
       "Weight": ".25",
       "Availability": "3/24hrs",
       "Cost": "30",
       "Street Index": "2",
-      "BookPage": "sr3.283,fof.48"
+      "BookPage": "sr3.283"
     },
     {
-      "Name": "Smoke (IR) Grenade (A)",
+      "Name": "Smoke (IR) Grenade",
       "Concealability": "6",
       "Damage": "-",
       "Weight": ".25",
       "Availability": "4/48hrs",
       "Cost": "40",
       "Street Index": "2",
-      "BookPage": "sr3.283,fof.48"
+      "BookPage": "sr3.283"
     },
     {
       "Name": "Spraypaint Grenade (A)",
@@ -383,7 +373,7 @@
     },
     {
       "Name": "Super Flash Grenade (A)",
-      "Concealability": "8",
+      "Concealability": "5",
       "Damage": "(Special)",
       "Weight": ".25",
       "Availability": "10/2wks",
@@ -410,16 +400,6 @@
       "Cost": "30",
       "Street Index": "1.5",
       "BookPage": "tss.16"
-    },
-    {
-      "Name": "Concussion Grenade B",
-      "Concealability": "6",
-      "Damage": "12M Stun",
-      "Weight": ".25",
-      "Availability": "5/4days",
-      "Cost": "30",
-      "Street Index": "2",
-      "BookPage": "sr3.283"
     },
     {
       "Name": "Concussion Grenade (N)",
@@ -460,26 +440,6 @@
       "Cost": "150",
       "Street Index": "3",
       "BookPage": "cc.41"
-    },
-    {
-      "Name": "Def AP Grenade B",
-      "Concealability": "6",
-      "Damage": "10S(f)",
-      "Weight": ".25",
-      "Availability": "4/4days",
-      "Cost": "30",
-      "Street Index": "2",
-      "BookPage": "sr3.283"
-    },
-    {
-      "Name": "Def HE Grenade B",
-      "Concealability": "6",
-      "Damage": "10S",
-      "Weight": ".25",
-      "Availability": "4/4days",
-      "Cost": "30",
-      "Street Index": "2",
-      "BookPage": "sr3.283"
     },
     {
       "Name": "EMP Grenade (N)",
@@ -552,16 +512,6 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Gas Grenade (N)",
-      "Concealability": "5",
-      "Damage": "Neuro-Stun VIII",
-      "Weight": ".5",
-      "Availability": "8/4days",
-      "Cost": "60",
-      "Street Index": "2",
-      "BookPage": "sr3.283"
-    },
-    {
       "Name": "GPz-78 Grenade (N)",
       "Concealability": "8",
       "Damage": "8M",
@@ -582,28 +532,28 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Incendary Grenade (N)",
-      "Concealability": "8",
+      "Name": "Incendiary Grenade (N)",
+      "Concealability": "5",
       "Damage": "(Special)",
       "Weight": ".5",
       "Availability": "4/4days",
       "Cost": "50",
-      "Street Index": "3",
+      "Street Index": "2",
       "BookPage": "cc.41"
     },
     {
       "Name": "Ink Grenade (N)",
-      "Concealability": "8",
+      "Concealability": "6",
       "Damage": "None",
       "Weight": ".25",
       "Availability": "4/4days",
       "Cost": "40",
-      "Street Index": "3",
+      "Street Index": "2",
       "BookPage": "cc.41"
     },
     {
       "Name": "IPE Concussion Grenade (N)",
-      "Concealability": "6",
+      "Concealability": "5",
       "Damage": "16M Stun",
       "Weight": ".5",
       "Availability": "8/1wk",
@@ -613,7 +563,7 @@
     },
     {
       "Name": "IPE Defensive AP Grenade (N)",
-      "Concealability": "6",
+      "Concealability": "5",
       "Damage": "15D(f)",
       "Weight": ".5",
       "Availability": "8/1wk",
@@ -623,7 +573,7 @@
     },
     {
       "Name": "IPE Defensive HE Grenade (N)",
-      "Concealability": "6",
+      "Concealability": "5",
       "Damage": "15S",
       "Weight": ".5",
       "Availability": "8/1wk",
@@ -633,7 +583,7 @@
     },
     {
       "Name": "IPE Offensive AP Grenade (N)",
-      "Concealability": "6",
+      "Concealability": "5",
       "Damage": "15D(f)",
       "Weight": ".5",
       "Availability": "8/1wk",
@@ -643,7 +593,7 @@
     },
     {
       "Name": "IPE Offensive HE Grenade (N)",
-      "Concealability": "6",
+      "Concealability": "5",
       "Damage": "15S",
       "Weight": ".5",
       "Availability": "8/1wk",
@@ -702,26 +652,6 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Offensive AP Grenade B",
-      "Concealability": "6",
-      "Damage": "10S(f)",
-      "Weight": ".25",
-      "Availability": "4/4days",
-      "Cost": "30",
-      "Street Index": "2",
-      "BookPage": "sr3.283"
-    },
-    {
-      "Name": "Offensive HE Grenade B",
-      "Concealability": "6",
-      "Damage": "10S",
-      "Weight": ".25",
-      "Availability": "4/4days",
-      "Cost": "30",
-      "Street Index": "2",
-      "BookPage": "sr3.283"
-    },
-    {
       "Name": "Paint Grenade (N)",
       "Concealability": "6",
       "Damage": "-",
@@ -742,26 +672,6 @@
       "BookPage": "cb2.49,SR2-???"
     },
     {
-      "Name": "Smoke Grenade (N)",
-      "Concealability": "6",
-      "Damage": "-",
-      "Weight": ".25",
-      "Availability": "3/24hrs",
-      "Cost": "30",
-      "Street Index": "2",
-      "BookPage": "sr3.283,fof.48"
-    },
-    {
-      "Name": "Smoke (IR) Grenade (N)",
-      "Concealability": "6",
-      "Damage": "-",
-      "Weight": ".25",
-      "Availability": "4/48hrs",
-      "Cost": "40",
-      "Street Index": "2",
-      "BookPage": "sr3.283,fof.48"
-    },
-    {
       "Name": "Spraypaint Grenade (N)",
       "Concealability": "6",
       "Damage": "-",
@@ -773,7 +683,7 @@
     },
     {
       "Name": "Super Flash Grenade (N)",
-      "Concealability": "8",
+      "Concealability": "5",
       "Damage": "(Special)",
       "Weight": ".25",
       "Availability": "10/2wks",
@@ -813,41 +723,41 @@
       "BookPage": "fof.48"
     },
     {
-      "Name": "Concussion Minigrenade B",
+      "Name": "Concussion Minigrenade",
       "Concealability": "8",
-      "Damage": "10M Stun",
+      "Damage": "12M Stun",
       "Weight": ".1",
       "Availability": "7/4days",
       "Cost": "60",
       "Street Index": "3",
-      "BookPage": "sr3.283,fof.48"
+      "BookPage": "sr3.283"
     },
     {
-      "Name": "Def. AP Minigrenade B",
+      "Name": "Defensive AP Minigrenade",
       "Concealability": "8",
       "Damage": "10S(f)",
       "Weight": ".1",
-      "Availability": "6days",
+      "Availability": "6/4days",
       "Cost": "60",
       "Street Index": "3",
-      "BookPage": "sr3.283,fof.48"
+      "BookPage": "sr3.283"
     },
     {
-      "Name": "Def. HE Minigrenade B",
+      "Name": "Defensive HE Minigrenade",
       "Concealability": "8",
       "Damage": "10S",
       "Weight": ".1",
-      "Availability": "6/6days",
+      "Availability": "6/4days",
       "Cost": "60",
       "Street Index": "3",
-      "BookPage": "sr3.283,fof.48"
+      "BookPage": "sr3.283"
     },
     {
       "Name": "Dual Charge Minigrenade",
       "Concealability": "8",
       "Damage": "(Special)",
       "Weight": ".1",
-      "Availability": "10/9days",
+      "Availability": "10/1wk",
       "Cost": "300",
       "Street Index": "4",
       "BookPage": "cc.41"
@@ -875,12 +785,12 @@
     {
       "Name": "Gas Minigrenade",
       "Concealability": "8",
-      "Damage": "NeuroStun",
+      "Damage": "Neuro-Stun VII",
       "Weight": ".1",
-      "Availability": "10/6days",
+      "Availability": "10/4days",
       "Cost": "120",
       "Street Index": "3",
-      "BookPage": "sr3.283,fof.48"
+      "BookPage": "sr3.283"
     },
     {
       "Name": "Green Ring 4 Minigrenade",
@@ -893,11 +803,11 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Incendary Minigrenade",
+      "Name": "Incendiary Minigrenade",
       "Concealability": "8",
       "Damage": "(Special)",
       "Weight": ".1",
-      "Availability": "6/6days",
+      "Availability": "6/4days",
       "Cost": "100",
       "Street Index": "3",
       "BookPage": "cc.41"
@@ -907,17 +817,17 @@
       "Concealability": "8",
       "Damage": "None",
       "Weight": ".1",
-      "Availability": "6/6days",
+      "Availability": "6/4days",
       "Cost": "80",
       "Street Index": "3",
-      "BookPage": "sr3.283"
+      "BookPage": "cc.41"
     },
     {
       "Name": "IPE Concussion Minigrenade",
       "Concealability": "8",
       "Damage": "16M Stun",
       "Weight": ".1",
-      "Availability": "10/9days",
+      "Availability": "10/1wk",
       "Cost": "140",
       "Street Index": "3",
       "BookPage": "cc.41"
@@ -927,7 +837,7 @@
       "Concealability": "8",
       "Damage": "15D(f)",
       "Weight": ".1",
-      "Availability": "10/9days",
+      "Availability": "10/1wk",
       "Cost": "120",
       "Street Index": "3",
       "BookPage": "cc.41"
@@ -937,7 +847,7 @@
       "Concealability": "8",
       "Damage": "15S",
       "Weight": ".1",
-      "Availability": "10/9days",
+      "Availability": "10/1wk",
       "Cost": "120",
       "Street Index": "3",
       "BookPage": "cc.41"
@@ -947,7 +857,7 @@
       "Concealability": "8",
       "Damage": "15D(f)",
       "Weight": ".1",
-      "Availability": "10/9days",
+      "Availability": "10/1wk",
       "Cost": "120",
       "Street Index": "3",
       "BookPage": "cc.41"
@@ -957,7 +867,7 @@
       "Concealability": "8",
       "Damage": "15S",
       "Weight": ".1",
-      "Availability": "10/9days",
+      "Availability": "10/1wk",
       "Cost": "120",
       "Street Index": "3",
       "BookPage": "cc.41"
@@ -973,24 +883,24 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Off. AP Minigrenade B",
+      "Name": "Offensive AP Minigrenade",
       "Concealability": "8",
       "Damage": "10S(f)",
       "Weight": ".1",
-      "Availability": "6/6days",
+      "Availability": "6/4days",
       "Cost": "60",
       "Street Index": "3",
-      "BookPage": "sr3.283,fof.48"
+      "BookPage": "sr3.283"
     },
     {
-      "Name": "Off. HE Minigrenade B",
+      "Name": "Offensive HE Minigrenade",
       "Concealability": "8",
       "Damage": "10S",
       "Weight": ".1",
-      "Availability": "6/6days",
+      "Availability": "6/4days",
       "Cost": "60",
       "Street Index": "3",
-      "BookPage": "sr3.283,fof.48"
+      "BookPage": "sr3.283"
     },
     {
       "Name": "Smoke Minigrenade",
@@ -1037,7 +947,7 @@
       "Concealability": "8",
       "Damage": "(Special)",
       "Weight": ".1",
-      "Availability": "12/16days",
+      "Availability": "12/2wks",
       "Cost": "160",
       "Street Index": "4",
       "BookPage": "cc.41"
@@ -1047,7 +957,7 @@
       "Concealability": "8",
       "Damage": "14M/10L",
       "Weight": ".1",
-      "Availability": "8/7days",
+      "Availability": "8/5days",
       "Cost": "240",
       "Street Index": "4",
       "BookPage": "cc.41"

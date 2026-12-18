@@ -20,7 +20,7 @@ import Typography from '@mui/material/Typography';
 import Alert from '@mui/material/Alert';
 import AllBooks from '../data/Books.json';
 import {
-  GEAR_GROUPS, categoryLabel, firearmClass, FIREARM_CLASS_ORDER, isVisible, buildRows, rowName,
+  GEAR_GROUPS, categoryLabel, SUBCLASSES, subclassOf, isVisible, buildRows, rowName,
   rowRatings, columnsFor, columnLabel, MIXED_COLUMNS, sortValue, matchesSearch, bookCodeOf,
 } from '../utils/gearCatalog';
 import { parseGearCost, gearUnitCost, gearAddProblems } from '../utils/gear';
@@ -75,8 +75,8 @@ export default function GearCatalog({
       rows = Object.values(rowsByCategory).flat().filter((r) => matchesSearch(r, query));
     } else {
       rows = rowsByCategory[selection.category] ?? [];
-      if (selection.category === 'Firearms' && selection.subclass) {
-        rows = rows.filter((r) => firearmClass(r.items[0]) === selection.subclass);
+      if (selection.subclass) {
+        rows = rows.filter((r) => subclassOf(selection.category, r.items[0]) === selection.subclass);
       }
     }
     return rows.filter(passesAvail);
@@ -118,7 +118,7 @@ export default function GearCatalog({
 
   const countFor = (cat, subclass) => {
     const rows = (rowsByCategory[cat] ?? []).filter(passesAvail);
-    return subclass ? rows.filter((r) => firearmClass(r.items[0]) === subclass).length : rows.length;
+    return subclass ? rows.filter((r) => subclassOf(cat, r.items[0]) === subclass).length : rows.length;
   };
 
   return (
@@ -163,14 +163,14 @@ export default function GearCatalog({
                           <ListItemText primary={categoryLabel(cat)} />
                           <Typography variant="caption" sx={{ color: 'text.secondary', ml: 1 }}>{countFor(cat)}</Typography>
                         </ListItemButton>
-                        {cat === 'Firearms' && selection.category === 'Firearms' && FIREARM_CLASS_ORDER.map((sub) => {
-                          const n = countFor('Firearms', sub);
+                        {SUBCLASSES[cat] && selection.category === cat && SUBCLASSES[cat].order.map((sub) => {
+                          const n = countFor(cat, sub);
                           if (!n) return null;
                           return (
                             <ListItemButton
                               key={sub}
                               selected={!searching && selection.subclass === sub}
-                              onClick={() => choose({ category: 'Firearms', subclass: sub })}
+                              onClick={() => choose({ category: cat, subclass: sub })}
                               sx={{ pl: 4, py: 0.25 }}
                             >
                               <ListItemText primary={sub} />

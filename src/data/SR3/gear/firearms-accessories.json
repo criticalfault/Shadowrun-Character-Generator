@@ -26,30 +26,6 @@
       "BookPage": "cc.80"
     },
     {
-      "Name": "Custom Finish->",
-      "Mount": "-",
-      "Concealability": "-",
-      "Rating": "-",
-      "Weight": "0",
-      "Availability": "1/24hrs",
-      "Cost": "160",
-      "Street Index": "1",
-      "Notes": "Available at GM option",
-      "BookPage": "cc.80"
-    },
-    {
-      "Name": "Embossing",
-      "Mount": "-",
-      "Concealability": "-",
-      "Rating": "-",
-      "Weight": "0",
-      "Availability": "1/12hrs",
-      "Cost": "160",
-      "Street Index": "1",
-      "Notes": "Available at GM option",
-      "BookPage": "cc.80"
-    },
-    {
       "Name": "Embossing",
       "Mount": "-",
       "Concealability": "-",
@@ -86,7 +62,7 @@
       "BookPage": "cc.81"
     },
     {
-      "Name": "Extended Clip (",
+      "Name": "Extended Clip",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -224,22 +200,11 @@
       "BookPage": "cb1.18"
     },
     {
-      "Name": "Standard Holster",
-      "Mount": "-",
-      "Concealability": "-",
-      "Rating": "-",
-      "Weight": ".1",
-      "Availability": "2/12hrs",
-      "Cost": "40",
-      "Street Index": ".75",
-      "BookPage": "cc.33"
-    },
-    {
       "Name": "Biometric Safety",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
-      "Weight": "3.1",
+      "Weight": ".1",
       "Availability": "3/36hrs",
       "Cost": "2250",
       "Street Index": "1.5",
@@ -266,17 +231,6 @@
       "Cost": "800",
       "Street Index": "1.5",
       "BookPage": "cs.71"
-    },
-    {
-      "Name": "Safe Target System (Gun Mod.)",
-      "Mount": "-",
-      "Concealability": "(-1)",
-      "Rating": "(Variable)",
-      "Weight": "1",
-      "Availability": "Rating/48hrs",
-      "Cost": "Rating x 1000",
-      "Street Index": "2",
-      "BookPage": "cc.33"
     },
     {
       "Name": "STS (Gun Mod.) Rating [1]",
@@ -341,17 +295,6 @@
       "Weight": "1",
       "Availability": "6/48hrs",
       "Cost": "6000",
-      "Street Index": "2",
-      "BookPage": "cc.33"
-    },
-    {
-      "Name": "Safe Target System (Beacon)",
-      "Mount": "-",
-      "Concealability": "10",
-      "Rating": "(Variable)",
-      "Weight": ".25",
-      "Availability": "Rating/48hrs",
-      "Cost": "Rating x 200",
       "Street Index": "2",
       "BookPage": "cc.33"
     },
@@ -422,7 +365,7 @@
       "BookPage": "cc.33"
     },
     {
-      "Name": "Grappel Gun",
+      "Name": "Underbarrel Grapple Gun",
       "Mount": "Under",
       "Concealability": "(-1)",
       "Rating": "-",
@@ -486,6 +429,17 @@
       "Cost": "0",
       "Street Index": "2",
       "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Battletac Remote Trigger System",
+      "Mount": "-",
+      "Concealability": "(-2)",
+      "Rating": "-",
+      "Weight": "1",
+      "Availability": "12/1mo",
+      "Cost": "2500",
+      "Street Index": "2",
+      "BookPage": "cc.120"
     },
     {
       "Name": "Grenade Link",
@@ -622,7 +576,7 @@
       "BookPage": "tss.7"
     },
     {
-      "Name": "Fore Grip",
+      "Name": "Foregrip",
       "Mount": "Under",
       "Concealability": "(-1)",
       "Rating": "1",
@@ -631,17 +585,6 @@
       "Cost": "100",
       "Street Index": "1",
       "BookPage": "cc.35"
-    },
-    {
-      "Name": "Gas Vent I",
-      "Mount": "Barrel",
-      "Concealability": "(-1)",
-      "Rating": "1",
-      "Weight": ".5",
-      "Availability": "2/24hrs",
-      "Cost": "250",
-      "Street Index": ".5",
-      "BookPage": "sr3.282"
     },
     {
       "Name": "Gas Vent II",
@@ -677,7 +620,7 @@
       "BookPage": "cc.35"
     },
     {
-      "Name": "Gyro Mount",
+      "Name": "Gyro Mount, Standard",
       "Mount": "Under",
       "Concealability": "(-5)",
       "Rating": "5",
@@ -689,7 +632,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Gyro Mount",
+      "Name": "Gyro Mount, Deluxe",
       "Mount": "Under",
       "Concealability": "(-6)",
       "Rating": "6",
@@ -701,7 +644,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Gyro Mount",
+      "Name": "Max-Gyro",
       "Mount": "Under",
       "Concealability": "(-7)",
       "Rating": "7",
@@ -713,7 +656,7 @@
       "BookPage": "cc.35"
     },
     {
-      "Name": "Gyro Mount",
+      "Name": "Max-Gyro",
       "Mount": "Under",
       "Concealability": "(-7)",
       "Rating": "7",
@@ -724,7 +667,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Gyro Mount",
+      "Name": "Gyro Mount, Standard",
       "Mount": "Under",
       "Concealability": "(-6)",
       "Rating": "5",
@@ -780,7 +723,7 @@
       "BookPage": "sr2.???"
     },
     {
-      "Name": "Stock (Rigid",
+      "Name": "Stock",
       "Mount": "-",
       "Concealability": "(-1)",
       "Rating": "1",
@@ -792,7 +735,7 @@
       "BookPage": "cc.35"
     },
     {
-      "Name": "Shock Pads (RC",
+      "Name": "Shock Pads",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "1",
@@ -826,7 +769,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Under Barrel Weight",
+      "Name": "Underbarrel Weight",
       "Mount": "Under",
       "Concealability": "(-1)",
       "Rating": "1",
@@ -1696,17 +1639,6 @@
       "BookPage": "cc.35"
     },
     {
-      "Name": "Gun Cam Transmitter",
-      "Mount": "-",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "4/48hrs",
-      "Cost": "2500 x Rating",
-      "Street Index": "1.5",
-      "BookPage": "cc.35"
-    },
-    {
       "Name": "Gun Cam Transmitter  [1]",
       "Mount": "-",
       "Concealability": "(-1)",
@@ -1806,18 +1738,7 @@
       "BookPage": "cc.35"
     },
     {
-      "Name": "Laser Sight (Low Power)",
-      "Mount": "Top/Under/Hand",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "6/36hrs",
-      "Cost": "500",
-      "Street Index": ".9",
-      "BookPage": "sr3.282"
-    },
-    {
-      "Name": "Imaging Scope",
+      "Name": "Imaging Scope, Low-Light",
       "Mount": "Top",
       "Concealability": "(-2)",
       "Rating": "-",
@@ -1828,7 +1749,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Imaging Scope",
+      "Name": "Imaging Scope, Magnification [1]",
       "Mount": "Top",
       "Concealability": "(-1)",
       "Rating": "1",
@@ -1839,7 +1760,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Imaging Scope",
+      "Name": "Imaging Scope, Magnification [2]",
       "Mount": "Top",
       "Concealability": "(-1)",
       "Rating": "2",
@@ -1850,7 +1771,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Imaging Scope",
+      "Name": "Imaging Scope, Magnification [3]",
       "Mount": "Top",
       "Concealability": "(-1)",
       "Rating": "3",
@@ -1861,7 +1782,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Imaging Scope",
+      "Name": "Imaging Scope, Thermographic",
       "Mount": "Top",
       "Concealability": "(-2)",
       "Rating": "-",
@@ -1976,50 +1897,6 @@
       "BookPage": "cb1.17"
     },
     {
-      "Name": "Flash Light (Standard)",
-      "Mount": "Top/Under",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "2/24hrs",
-      "Cost": "50",
-      "Street Index": ".75",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Flash Light (Low-Light)",
-      "Mount": "Top/Under",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "2/24hrs",
-      "Cost": "250",
-      "Street Index": "1",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Flash Light (Infrared)",
-      "Mount": "Top/Under",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "2/24hrs",
-      "Cost": "450",
-      "Street Index": "1",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Gun Cam",
-      "Mount": "Top/Under",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "4/48hrs",
-      "Cost": "1000",
-      "Street Index": "1",
-      "BookPage": "cc.35"
-    },
-    {
       "Name": "Guncam",
       "Mount": "T/U/S",
       "Concealability": "(-1)",
@@ -2029,138 +1906,6 @@
       "Cost": "1000",
       "Street Index": "1",
       "BookPage": "ray.000"
-    },
-    {
-      "Name": "Gun Cam Transmitter",
-      "Mount": "-",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "4/48hrs",
-      "Cost": "2500 x Rating",
-      "Street Index": "1.5",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Gun Cam Transmitter  [1]",
-      "Mount": "-",
-      "Concealability": "(-1)",
-      "Rating": "1",
-      "Weight": ".25",
-      "Availability": "4/48hrs",
-      "Cost": "2500",
-      "Street Index": "1.5",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Gun Cam Transmitter  [2]",
-      "Mount": "-",
-      "Concealability": "(-1)",
-      "Rating": "2",
-      "Weight": ".25",
-      "Availability": "4/48hrs",
-      "Cost": "5000",
-      "Street Index": "1.5",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Gun Cam Transmitter  [3]",
-      "Mount": "-",
-      "Concealability": "(-1)",
-      "Rating": "3",
-      "Weight": ".25",
-      "Availability": "4/48hrs",
-      "Cost": "7500",
-      "Street Index": "1.5",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Gun Cam Transmitter  [4]",
-      "Mount": "-",
-      "Concealability": "(-1)",
-      "Rating": "4",
-      "Weight": ".25",
-      "Availability": "4/48hrs",
-      "Cost": "10000",
-      "Street Index": "1.5",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Gun Cam Transmitter  [5]",
-      "Mount": "-",
-      "Concealability": "(-1)",
-      "Rating": "5",
-      "Weight": ".25",
-      "Availability": "4/48hrs",
-      "Cost": "12500",
-      "Street Index": "1.5",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Gun Cam Transmitter  [6]",
-      "Mount": "-",
-      "Concealability": "(-1)",
-      "Rating": "6",
-      "Weight": ".25",
-      "Availability": "4/48hrs",
-      "Cost": "15000",
-      "Street Index": "1.5",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Imaging Scope",
-      "Mount": "Top",
-      "Concealability": "(-2)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "3/36hrs",
-      "Cost": "1500",
-      "Street Index": ".8",
-      "BookPage": "sr3.282"
-    },
-    {
-      "Name": "Imaging Scope",
-      "Mount": "Top",
-      "Concealability": "(-1)",
-      "Rating": "1",
-      "Weight": ".25",
-      "Availability": "3/36hrs",
-      "Cost": "500",
-      "Street Index": ".8",
-      "BookPage": "sr3.282"
-    },
-    {
-      "Name": "Imaging Scope",
-      "Mount": "Top",
-      "Concealability": "(-1)",
-      "Rating": "2",
-      "Weight": ".25",
-      "Availability": "3/36hrs",
-      "Cost": "800",
-      "Street Index": ".9",
-      "BookPage": "sr3.282"
-    },
-    {
-      "Name": "Imaging Scope",
-      "Mount": "Top",
-      "Concealability": "(-1)",
-      "Rating": "3",
-      "Weight": ".25",
-      "Availability": "3/36hrs",
-      "Cost": "1200",
-      "Street Index": "1",
-      "BookPage": "sr3.282"
-    },
-    {
-      "Name": "Imaging Scope",
-      "Mount": "Top",
-      "Concealability": "(-2)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "3/36hrs",
-      "Cost": "1500",
-      "Street Index": ".8",
-      "BookPage": "sr3.282"
     },
     {
       "Name": "High Power Laser Sight",
@@ -2174,39 +1919,6 @@
       "BookPage": "fof.60"
     },
     {
-      "Name": "Laser Sight",
-      "Mount": "Top/Under",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "6/36hrs",
-      "Cost": "500",
-      "Street Index": ".9",
-      "BookPage": "sr3.282"
-    },
-    {
-      "Name": "Laser Sight (Extended)",
-      "Mount": "Top/Under",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "8/48hrs",
-      "Cost": "1500",
-      "Street Index": "1",
-      "BookPage": "cc.35"
-    },
-    {
-      "Name": "Laser Sight (Low Power)",
-      "Mount": "Top/Under/Hand",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "6/36hrs",
-      "Cost": "500",
-      "Street Index": ".9",
-      "BookPage": "sr3.282"
-    },
-    {
       "Name": "Midnight Arms Smartshades",
       "Mount": "-",
       "Concealability": "5",
@@ -2216,39 +1928,6 @@
       "Cost": "4500",
       "Street Index": "1",
       "BookPage": "sr2.???"
-    },
-    {
-      "Name": "Ultrasound Sight",
-      "Mount": "Top/Under",
-      "Concealability": "(-2)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "8/4days",
-      "Cost": "1300",
-      "Street Index": ".8",
-      "BookPage": "sr3.282"
-    },
-    {
-      "Name": "Ultrasound Goggles",
-      "Mount": "NA",
-      "Concealability": "-",
-      "Rating": "-",
-      "Weight": "-",
-      "Availability": "3/36hrs",
-      "Cost": "1100",
-      "Street Index": "1",
-      "BookPage": "sr3.282"
-    },
-    {
-      "Name": "Ultrasound Shades",
-      "Mount": "NA",
-      "Concealability": "-",
-      "Rating": "-",
-      "Weight": "-",
-      "Availability": "3/36hrs",
-      "Cost": "2200",
-      "Street Index": "1",
-      "BookPage": "sr3.282"
     },
     {
       "Name": "Laser Designator (Weapon)",
@@ -2271,17 +1950,6 @@
       "Cost": "3000",
       "Street Index": "2",
       "BookPage": "cc.35"
-    },
-    {
-      "Name": "Low Power Laser Sight",
-      "Mount": "Top/Under/Hand",
-      "Concealability": "(-1)",
-      "Rating": "-",
-      "Weight": ".25",
-      "Availability": "6/36hrs",
-      "Cost": "500",
-      "Street Index": ".9",
-      "BookPage": "sr3.282,fof.60"
     },
     {
       "Name": "Microwave Designator",
@@ -2318,18 +1986,7 @@
       "BookPage": "mm.32"
     },
     {
-      "Name": "Rangefinder",
-      "Mount": "Top/Under",
-      "Concealability": "-",
-      "Rating": "-",
-      "Weight": ".1",
-      "Availability": "2/24hrs",
-      "Cost": "150",
-      "Street Index": ".8",
-      "BookPage": "cc.33"
-    },
-    {
-      "Name": "Smart Goggles level I",
+      "Name": "Smart Goggles",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -2340,7 +1997,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Smart Goggles I",
+      "Name": "Smart Goggles (low-light)",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -2351,7 +2008,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Smart Goggles I",
+      "Name": "Smart Goggles (infrared)",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -2362,7 +2019,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Smart Shades I",
+      "Name": "Smart Shades",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -2373,7 +2030,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Smart Shades I",
+      "Name": "Smart Shades (low-light)",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -2384,7 +2041,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Smart Shades I",
+      "Name": "Smart Shades (infrared)",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -2395,7 +2052,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Smart Goggles II",
+      "Name": "Smart Goggles, Smartlink-2",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -2406,7 +2063,7 @@
       "BookPage": "mm.32"
     },
     {
-      "Name": "Smart Shades II",
+      "Name": "Smart Shades, Smartlink-2",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -2417,7 +2074,7 @@
       "BookPage": "mm.32"
     },
     {
-      "Name": "Smart Shades II",
+      "Name": "Smart Shades, Smartlink-2 (low-light)",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -2428,7 +2085,7 @@
       "BookPage": "mm.32"
     },
     {
-      "Name": "Smart Shades II",
+      "Name": "Smart Shades, Smartlink-2 (infrared)",
       "Mount": "-",
       "Concealability": "-",
       "Rating": "-",
@@ -2439,7 +2096,7 @@
       "BookPage": "mm.32"
     },
     {
-      "Name": "Smartlink level I",
+      "Name": "Smartgun, external",
       "Mount": "Top/Under",
       "Concealability": "-2",
       "Rating": "-",
@@ -2450,7 +2107,7 @@
       "BookPage": "sr3.282"
     },
     {
-      "Name": "Smartlink level II",
+      "Name": "Smartgun-2, external",
       "Mount": "Top/Under",
       "Concealability": "-2",
       "Rating": "-",
