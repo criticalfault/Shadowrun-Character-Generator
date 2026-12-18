@@ -1,0 +1,675 @@
+{
+  "Name": "Drugs",
+  "attributes": [
+    "Addiction",
+    "Tolerance",
+    "Edge",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Alcohol (bottle)",
+      "Addiction": "2M",
+      "Tolerance": "3",
+      "Edge": "50",
+      "Availability": "always",
+      "Cost": "10",
+      "Street Index": ".8",
+      "BookPage": "nagee.101"
+    },
+    {
+      "Name": "Barbiturates",
+      "Addiction": "4M+3P",
+      "Tolerance": "3",
+      "Edge": "5",
+      "Availability": "4/3hrs",
+      "Cost": "1",
+      "Street Index": ".8",
+      "BookPage": "nagee.101"
+    },
+    {
+      "Name": "Benzodiazepines",
+      "Addiction": "2M+2P",
+      "Tolerance": "5",
+      "Edge": "5",
+      "Availability": "4/3hrs",
+      "Cost": "1",
+      "Street Index": ".9",
+      "BookPage": "nagee.101"
+    },
+    {
+      "Name": "Burn",
+      "Addiction": "2M",
+      "Tolerance": "2",
+      "Edge": "20/100",
+      "Availability": "2/30min",
+      "Cost": "5",
+      "Street Index": "1",
+      "BookPage": "mm.122"
+    },
+    {
+      "Name": "Butaqualide",
+      "Addiction": "5M",
+      "Tolerance": "3",
+      "Edge": "10",
+      "Availability": "5/1hr",
+      "Cost": "20",
+      "Street Index": "2.5",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Chloral Hydrate",
+      "Addiction": "4M+3P",
+      "Tolerance": "3",
+      "Edge": "5",
+      "Availability": "5/4hrs",
+      "Cost": "2",
+      "Street Index": "1",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Glutethimide",
+      "Addiction": "3M+4P",
+      "Tolerance": "4",
+      "Edge": "3",
+      "Availability": "5/4hrs",
+      "Cost": "3",
+      "Street Index": "1",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Marijuana (ingested)",
+      "Addiction": "3M",
+      "Tolerance": "3",
+      "Edge": "10",
+      "Availability": "3/1hr",
+      "Cost": "20",
+      "Street Index": ".5",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Marijuana (smoked)",
+      "Addiction": "3M",
+      "Tolerance": "3",
+      "Edge": "10",
+      "Availability": "3/1hr",
+      "Cost": "4",
+      "Street Index": ".5",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Methaqualone",
+      "Addiction": "4M+4P",
+      "Tolerance": "4",
+      "Edge": "2",
+      "Availability": "4/3hrs",
+      "Cost": "3",
+      "Street Index": "1.2",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Nicotine (pack of cigarettes)",
+      "Addiction": "3M",
+      "Tolerance": "1",
+      "Edge": "20",
+      "Availability": "always",
+      "Cost": "2",
+      "Street Index": ".8",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Paxium",
+      "Addiction": "2M",
+      "Tolerance": "4",
+      "Edge": "20",
+      "Availability": "3/1hr",
+      "Cost": "5",
+      "Street Index": "2.5",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Sonniene",
+      "Addiction": "4M",
+      "Tolerance": "3",
+      "Edge": "5",
+      "Availability": "4/1hr",
+      "Cost": "80",
+      "Street Index": "3",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Diamond-Four",
+      "Addiction": "2P",
+      "Tolerance": "2",
+      "Edge": "10",
+      "Availability": "10/48hrs",
+      "Cost": "1500",
+      "Street Index": "3.5",
+      "BookPage": "nagee.104"
+    },
+    {
+      "Name": "FoolKiller",
+      "Addiction": "5P",
+      "Tolerance": "2",
+      "Edge": "10",
+      "Availability": "8/3hrs",
+      "Cost": "35",
+      "Street Index": "2.5",
+      "BookPage": "nagee.104"
+    },
+    {
+      "Name": "Genesios Three",
+      "Addiction": "2M",
+      "Tolerance": "5",
+      "Edge": "20",
+      "Availability": "14/14days",
+      "Cost": "1000",
+      "Street Index": "8.5",
+      "BookPage": "nagee.104"
+    },
+    {
+      "Name": "Musk",
+      "Addiction": "3M",
+      "Tolerance": "3",
+      "Edge": "20",
+      "Availability": "3/1hr",
+      "Cost": "250",
+      "Street Index": "2",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "NuYou",
+      "Addiction": "6M",
+      "Tolerance": "3",
+      "Edge": "10",
+      "Availability": "4/2hrs",
+      "Cost": "350",
+      "Street Index": "3",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Schwarzeneine",
+      "Addiction": "6P",
+      "Tolerance": "4",
+      "Edge": "5",
+      "Availability": "8/3hrs",
+      "Cost": "45",
+      "Street Index": "3.5",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Shades",
+      "Addiction": "5M",
+      "Tolerance": "2",
+      "Edge": "5",
+      "Availability": "4/1hr",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "nagee.102"
+    },
+    {
+      "Name": "Ecstacy",
+      "Addiction": "4M",
+      "Tolerance": "4",
+      "Edge": "20",
+      "Availability": "5/7hrs",
+      "Cost": "150",
+      "Street Index": "4",
+      "BookPage": "nagee.104"
+    },
+    {
+      "Name": "LSD (one tab)",
+      "Addiction": "1M",
+      "Tolerance": "2",
+      "Edge": "4",
+      "Availability": "4/7hrs",
+      "Cost": "5",
+      "Street Index": "1.5",
+      "BookPage": "nagee.104"
+    },
+    {
+      "Name": "LSD (100 tabs)",
+      "Addiction": "1M",
+      "Tolerance": "2",
+      "Edge": "4",
+      "Availability": "4/7hrs",
+      "Cost": "200",
+      "Street Index": "1.5",
+      "BookPage": "nagee.104"
+    },
+    {
+      "Name": "MDA. MDMA. other amphetamines",
+      "Addiction": "2M",
+      "Tolerance": "2",
+      "Edge": "6",
+      "Availability": "4/7hrs",
+      "Cost": "10",
+      "Street Index": "1.7",
+      "BookPage": "nagee.105"
+    },
+    {
+      "Name": "Mescaline",
+      "Addiction": "2M",
+      "Tolerance": "2",
+      "Edge": "4",
+      "Availability": "4/5hrs",
+      "Cost": "80",
+      "Street Index": "2",
+      "BookPage": "nagee.105"
+    },
+    {
+      "Name": "Phencyclidine",
+      "Addiction": "5M",
+      "Tolerance": "4",
+      "Edge": "2",
+      "Availability": "8/14hrs",
+      "Cost": "25",
+      "Street Index": "2.5",
+      "BookPage": "nagee.105"
+    },
+    {
+      "Name": "Ribopropylmethionine",
+      "Addiction": "8P",
+      "Tolerance": "2",
+      "Edge": "2",
+      "Availability": "10/7hrs",
+      "Cost": "100",
+      "Street Index": "3",
+      "BookPage": "nagee.105"
+    },
+    {
+      "Name": "Zen",
+      "Addiction": "5M",
+      "Tolerance": "3",
+      "Edge": "10",
+      "Availability": "5/10hrs",
+      "Cost": "120",
+      "Street Index": "3",
+      "BookPage": "nagee.105"
+    },
+    {
+      "Name": "Zen",
+      "Addiction": "3M",
+      "Tolerance": "2",
+      "Edge": "5/50",
+      "Availability": "3/6hrs",
+      "Cost": "5",
+      "Street Index": "1",
+      "BookPage": "mm.122"
+    },
+    {
+      "Name": "Altyerre",
+      "Addiction": "-",
+      "Tolerance": "-",
+      "Edge": "-",
+      "Availability": "-",
+      "Cost": "-",
+      "Street Index": "-",
+      "BookPage": "tal.109"
+    },
+    {
+      "Name": "Animal Tongue",
+      "Addiction": "-",
+      "Tolerance": "-",
+      "Edge": "-",
+      "Availability": "-",
+      "Cost": "-",
+      "Street Index": "-",
+      "BookPage": "mm.123"
+    },
+    {
+      "Name": "Deepweed",
+      "Addiction": "7P",
+      "Tolerance": "2",
+      "Edge": "5/20",
+      "Availability": "-",
+      "Cost": "0",
+      "Street Index": "-",
+      "BookPage": "mm.122"
+    },
+    {
+      "Name": "Kuman-Nhepa",
+      "Addiction": "-",
+      "Tolerance": "-",
+      "Edge": "-",
+      "Availability": "-",
+      "Cost": "-",
+      "Street Index": "-",
+      "BookPage": "tal.109"
+    },
+    {
+      "Name": "Immortal Flower",
+      "Addiction": "-",
+      "Tolerance": "-",
+      "Edge": "-",
+      "Availability": "-",
+      "Cost": "-",
+      "Street Index": "-",
+      "BookPage": "mm.123"
+    },
+    {
+      "Name": "Little Smoke",
+      "Addiction": "-",
+      "Tolerance": "-",
+      "Edge": "-",
+      "Availability": "-",
+      "Cost": "-",
+      "Street Index": "-",
+      "BookPage": "mm.123"
+    },
+    {
+      "Name": "Rock Lizard Blood",
+      "Addiction": "-",
+      "Tolerance": "-",
+      "Edge": "-",
+      "Availability": "-",
+      "Cost": "-",
+      "Street Index": "-",
+      "BookPage": "mm.123"
+    },
+    {
+      "Name": "Spirit Strength",
+      "Addiction": "-",
+      "Tolerance": "-",
+      "Edge": "-",
+      "Availability": "-",
+      "Cost": "-",
+      "Street Index": "-",
+      "BookPage": "mm.123"
+    },
+    {
+      "Name": "Witchs Moss",
+      "Addiction": "-",
+      "Tolerance": "-",
+      "Edge": "-",
+      "Availability": "-",
+      "Cost": "-",
+      "Street Index": "-",
+      "BookPage": "mm.123"
+    },
+    {
+      "Name": "Wudu Aku",
+      "Addiction": "-",
+      "Tolerance": "-",
+      "Edge": "-",
+      "Availability": "-",
+      "Cost": "-",
+      "Street Index": "-",
+      "BookPage": "tal.109"
+    },
+    {
+      "Name": "Bliss",
+      "Addiction": "5M/5P",
+      "Tolerance": "2",
+      "Edge": "2/30",
+      "Availability": "5/48hrs",
+      "Cost": "15",
+      "Street Index": "2",
+      "BookPage": "mm.122"
+    },
+    {
+      "Name": "Heroin",
+      "Addiction": "5M+5P",
+      "Tolerance": "3",
+      "Edge": "3",
+      "Availability": "5/2hrs",
+      "Cost": "20",
+      "Street Index": "2.5",
+      "BookPage": "nagee.106"
+    },
+    {
+      "Name": "Hydromorphone",
+      "Addiction": "4M+4P",
+      "Tolerance": "5",
+      "Edge": "7",
+      "Availability": "5/6hrs",
+      "Cost": "250",
+      "Street Index": "1.5",
+      "BookPage": "nagee.106"
+    },
+    {
+      "Name": "Meperidine",
+      "Addiction": "4M+4P",
+      "Tolerance": "5",
+      "Edge": "4",
+      "Availability": "6/6hrs",
+      "Cost": "500",
+      "Street Index": "2.5",
+      "BookPage": "nagee.106"
+    },
+    {
+      "Name": "Methadone",
+      "Addiction": "2M+3P",
+      "Tolerance": "3",
+      "Edge": "5",
+      "Availability": "5/6hrs",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "nagee.106"
+    },
+    {
+      "Name": "Morphine",
+      "Addiction": "4M+4P",
+      "Tolerance": "4",
+      "Edge": "10",
+      "Availability": "4/3hrs",
+      "Cost": "150",
+      "Street Index": "1.25",
+      "BookPage": "nagee.106"
+    },
+    {
+      "Name": "Opium",
+      "Addiction": "4M+4P",
+      "Tolerance": "3",
+      "Edge": "15",
+      "Availability": "6/24hrs",
+      "Cost": "50",
+      "Street Index": "1.25",
+      "BookPage": "nagee.106"
+    },
+    {
+      "Name": "Somaware Biotech Sleep Induct.",
+      "Addiction": "4M",
+      "Tolerance": "15",
+      "Edge": "10",
+      "Availability": "2/6hrs",
+      "Cost": "400",
+      "Street Index": "1",
+      "BookPage": "cb3.101-Page"
+    },
+    {
+      "Name": "ACTH",
+      "Addiction": "-",
+      "Tolerance": "3",
+      "Edge": "10/-",
+      "Availability": "5/12hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "mm.118"
+    },
+    {
+      "Name": "Amphetamines (50 tablets)",
+      "Addiction": "5P",
+      "Tolerance": "3",
+      "Edge": "6",
+      "Availability": "4/3hrs",
+      "Cost": "75",
+      "Street Index": "1.5",
+      "BookPage": "nagee.107"
+    },
+    {
+      "Name": "Anabolic Steroids",
+      "Addiction": "3P",
+      "Tolerance": "-",
+      "Edge": "10/10",
+      "Availability": "4/12hrs",
+      "Cost": "40",
+      "Street Index": "1",
+      "BookPage": "mm.117"
+    },
+    {
+      "Name": "Brown Study",
+      "Addiction": "1M",
+      "Tolerance": "4",
+      "Edge": "10",
+      "Availability": "6/6hrs",
+      "Cost": "35",
+      "Street Index": "3",
+      "BookPage": "nagee.107"
+    },
+    {
+      "Name": "Caffeine (100 tablets)",
+      "Addiction": "1M",
+      "Tolerance": "3",
+      "Edge": "50",
+      "Availability": "always",
+      "Cost": "5",
+      "Street Index": "1",
+      "BookPage": "nagee.107"
+    },
+    {
+      "Name": "Cram",
+      "Addiction": "4M",
+      "Tolerance": "2",
+      "Edge": "5/50",
+      "Availability": "4/12hrs",
+      "Cost": "20",
+      "Street Index": "1",
+      "BookPage": "mm.122"
+    },
+    {
+      "Name": "Cocaine",
+      "Addiction": "6P",
+      "Tolerance": "3",
+      "Edge": "5",
+      "Availability": "4/1hr",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "nagee.107"
+    },
+    {
+      "Name": "Endorphins",
+      "Addiction": "4P",
+      "Tolerance": "4",
+      "Edge": "5",
+      "Availability": "6/3hrs",
+      "Cost": "30",
+      "Street Index": "3",
+      "BookPage": "nagee.107"
+    },
+    {
+      "Name": "J",
+      "Addiction": "1M",
+      "Tolerance": "1",
+      "Edge": "50",
+      "Availability": "10/3hrs",
+      "Cost": "600",
+      "Street Index": "4",
+      "BookPage": "nagee.107"
+    },
+    {
+      "Name": "Jazz",
+      "Addiction": "4M/5P",
+      "Tolerance": "2",
+      "Edge": "2/8",
+      "Availability": "8/4days",
+      "Cost": "40",
+      "Street Index": "3",
+      "BookPage": "mm.119"
+    },
+    {
+      "Name": "Kamikaze",
+      "Addiction": "5P",
+      "Tolerance": "2",
+      "Edge": "2/10",
+      "Availability": "5/4days",
+      "Cost": "50",
+      "Street Index": "5",
+      "BookPage": "mm.120"
+    },
+    {
+      "Name": "Long Haul",
+      "Addiction": "2M",
+      "Tolerance": "2",
+      "Edge": "10/10",
+      "Availability": "6/6days",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "mm.120"
+    },
+    {
+      "Name": "Methylphenidate",
+      "Addiction": "3P",
+      "Tolerance": "5",
+      "Edge": "4",
+      "Availability": "4/3hrs",
+      "Cost": "25",
+      "Street Index": "1.8",
+      "BookPage": "nagee.108"
+    },
+    {
+      "Name": "Nitro",
+      "Addiction": "5M/8P",
+      "Tolerance": "3",
+      "Edge": "2/5",
+      "Availability": "6/48hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "mm.122"
+    },
+    {
+      "Name": "Novacoke",
+      "Addiction": "6M/5P",
+      "Tolerance": "2",
+      "Edge": "3/50",
+      "Availability": "3/12hrs",
+      "Cost": "20",
+      "Street Index": "1",
+      "BookPage": "mm.122"
+    },
+    {
+      "Name": "Phenmetrazine (10 tablets)",
+      "Addiction": "5P",
+      "Tolerance": "4",
+      "Edge": "5",
+      "Availability": "5/3hrs",
+      "Cost": "75",
+      "Street Index": "1.5",
+      "BookPage": "nagee.108"
+    },
+    {
+      "Name": "Psyche",
+      "Addiction": "4M",
+      "Tolerance": "2",
+      "Edge": "10/20",
+      "Availability": "8/72hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "mm.121"
+    },
+    {
+      "Name": "Spaz",
+      "Addiction": "5P",
+      "Tolerance": "1",
+      "Edge": "5",
+      "Availability": "8/24hrs",
+      "Cost": "10",
+      "Street Index": "1.5",
+      "BookPage": "nagee.108"
+    },
+    {
+      "Name": "Triphetamines (50 tablets)",
+      "Addiction": "2M",
+      "Tolerance": "4",
+      "Edge": "5",
+      "Availability": "5/3hrs",
+      "Cost": "25",
+      "Street Index": "1.5",
+      "BookPage": "nagee.108"
+    }
+  ]
+}

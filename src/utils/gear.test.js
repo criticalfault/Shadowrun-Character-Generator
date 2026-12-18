@@ -1,5 +1,10 @@
 import { parseGearCost, gearUnitCost, itemRating, gearAddProblems, costNumber, gearLineCost } from './gear';
 
+// SR3 gear is split into one file per category (src/data/SR3/gear/); reassemble it here.
+const loadSR3Gear = () => Object.fromEntries(
+  require('../data/SR3/gear/index.json').map((e) => [e.category, require(`../data/SR3/gear/${e.file}`)])
+);
+
 describe('parseGearCost', () => {
   test('plain, add-on and range prices', () => {
     expect(parseGearCost('1500')).toMatchObject({ kind: 'fixed', value: 1500 });
@@ -63,8 +68,8 @@ describe('character creation limits (SR3 p. 60)', () => {
   });
 });
 
-describe('SR3 Gear.json data checks (gear audit 2026-12-18)', () => {
-  const data = require('../data/SR3/Gear.json');
+describe('SR3 gear data checks (gear audit 2026-12-18)', () => {
+  const data = loadSR3Gear();
   const books = require('../data/Books.json');
   const all = Object.entries(data).flatMap(([cat, v]) => v.entries.map((e) => ({ ...e, _cat: cat })));
   const find = (cat, name) => data[cat].entries.find((e) => e.Name === name && /^(sr3|cc)\./.test(e.BookPage));
@@ -95,7 +100,7 @@ describe('SR3 Gear.json data checks (gear audit 2026-12-18)', () => {
 });
 
 test('two versions of one gun are labeled apart (Dean, 2026-12-18)', () => {
-  const fa = require('../data/SR3/Gear.json').Firearms.entries;
+  const fa = loadSR3Gear().Firearms.entries;
   const named = (n) => fa.filter((e) => e.Name.replace(/\s+/g, ' ').trim() === n);
   expect(named('Mossberg CMDT (ShtG)')).toHaveLength(1);
   expect(named('Mossberg CMDT Sawed-Off (ShtG)')[0]).toMatchObject({ Concealability: '4', Damage: '8S' });
@@ -105,7 +110,7 @@ test('two versions of one gun are labeled apart (Dean, 2026-12-18)', () => {
 });
 
 describe('gear audit pass 2 data checks', () => {
-  const data = require('../data/SR3/Gear.json');
+  const data = loadSR3Gear();
   const all = (cat) => data[cat].entries;
   test('one Smart Goggles II at 3,500¥ and one M&M splash grenade at 50¥ (M&M pp. 32, 117)', () => {
     expect(all('Firearms Accessories').filter((e) => e.Name === 'Smart Goggles II').map((e) => e.Cost)).toEqual(['3500']);
@@ -132,7 +137,7 @@ describe('gear audit pass 2 data checks', () => {
 });
 
 test('errata and rulings applied (2026-12-18)', () => {
-  const g = require('../data/SR3/Gear.json');
+  const g = loadSR3Gear();
   const b = require('../data/SR3/Bioware.json');
   expect(g['Melee weapons'].entries.find((e) => e.Name === 'Shock Glove(UNA)').Damage).toBe('(STR-1)M Stun + 7S Stun');
   expect(g['Bow and crossbow'].entries.find((e) => e.Name.startsWith('Heavy Crossbow') && e.BookPage === 'sr3.276').Damage).toBe('6S');

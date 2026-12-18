@@ -1,0 +1,92 @@
+{
+  "Name": "Ritual Sorcery Materials",
+  "attributes": [
+    "KarmaCost",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage"
+  ],
+  "entries": [
+    {
+      "Name": "Ritual Sorcery Materials - Combat Force 1",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials - Combat Force 2",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "2000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials - Combat Force 3",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials - Combat Force 4",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "4000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials - Combat Force 5",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials - Combat Force 6",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "6000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials - Combat Force 7",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "7000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials - Combat Force 8",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "8000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials - Combat Force 9",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "9000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    },
+    {
+      "Name": "Ritual Sorcery Materials - Combat Force 10",
+      "KarmaCost": "0",
+      "Availability": "3/24hrs",
+      "Cost": "10000",
+      "Street Index": "1",
+      "BookPage": "mits.170"
+    }
+  ]
+}

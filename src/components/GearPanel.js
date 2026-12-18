@@ -25,12 +25,24 @@ import { needsDescription, applyDescription, makeUid } from '../utils/chipware';
 import GearCatalog from './GearCatalog';
 import { gearLineCost, costNumber } from '../utils/gear';
 import { bookCodeOf } from '../utils/gearCatalog';
+import { useGearData } from '../utils/gearData';
 
-// Pre-import all edition data so Vite can bundle them (no runtime require)
-const allGear = import.meta.glob('../data/*/Gear.json', { eager: true });
-
+// Gear data is loaded on demand (see utils/gearData.js): this wrapper waits
+// for it, then renders the panel.
 export default function GearPanel(props) {
-  const GearData = allGear[`../data/${props.Edition}/Gear.json`]?.default;
+  const { data, error } = useGearData(props.Edition);
+  if (error) {
+    return (
+      <Box sx={{ p: 3 }} role="alert">
+        Couldn't load the gear list. Check your connection, then reopen this tab.
+      </Box>
+    );
+  }
+  if (!data) return <Box sx={{ p: 3 }} aria-busy="true">Loading gear…</Box>;
+  return <GearPanelLoaded {...props} GearData={data} />;
+}
+
+function GearPanelLoaded({ GearData, ...props }) {
   const tempCategories = Object.keys(GearData);
   const GearCategories = [...tempCategories].sort();
   const CalcTotalNuyenSpent = () =>{

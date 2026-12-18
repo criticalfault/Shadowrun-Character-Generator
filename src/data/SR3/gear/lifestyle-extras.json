@@ -1,0 +1,3478 @@
+{
+  "Name": "Lifestyle Extras",
+  "attributes": [
+    "Concealability",
+    "Weight",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Armament Briefcase (armor 0",
+      "Concealability": "-",
+      "Weight": "1.5",
+      "Availability": "4/36hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Armament Computer Case",
+      "Concealability": "-",
+      "Weight": "1.5",
+      "Availability": "4/36hrs",
+      "Cost": "450",
+      "Street Index": "2",
+      "BookPage": "cp.28"
+    },
+    {
+      "Name": "Armament Guitar Case",
+      "Concealability": "-",
+      "Weight": "3.5",
+      "Availability": "5/36hrs",
+      "Cost": "700",
+      "Street Index": "2",
+      "BookPage": "cp.28"
+    },
+    {
+      "Name": "Armament Keyboard Case",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "6/36hrs",
+      "Cost": "700",
+      "Street Index": "2",
+      "BookPage": "cp.29"
+    },
+    {
+      "Name": "Armament Large Suitcase",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "6/36hrs",
+      "Cost": "600",
+      "Street Index": "2",
+      "BookPage": "cp.29"
+    },
+    {
+      "Name": "Armament Small Suitcase",
+      "Concealability": "-",
+      "Weight": "2.5",
+      "Availability": "5/36hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "cp.29"
+    },
+    {
+      "Name": "Armament Tool Case",
+      "Concealability": "-",
+      "Weight": "1",
+      "Availability": "4/36hrs",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "cp.29"
+    },
+    {
+      "Name": "Armament Violin Case",
+      "Concealability": "-",
+      "Weight": "2",
+      "Availability": "6/36hrs",
+      "Cost": "650",
+      "Street Index": "2",
+      "BookPage": "cp.29"
+    },
+    {
+      "Name": "Autotanner",
+      "Concealability": "3",
+      "Weight": "1",
+      "Availability": "always",
+      "Cost": "200",
+      "Street Index": ".9",
+      "BookPage": "sr3.240"
+    },
+    {
+      "Name": "Bar-In-A-Briefcase",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "6/36hrs",
+      "Cost": "100",
+      "Street Index": ".75",
+      "BookPage": "cb1.19"
+    },
+    {
+      "Name": "Biotech Nutrisupplement",
+      "Concealability": "-",
+      "Weight": ".5",
+      "Availability": "always",
+      "Cost": "10",
+      "Street Index": ".8",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Biotech Nymph Perfume",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "200",
+      "Street Index": ".9",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Boyo Bodyfree Masks",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "-",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "DDI PrayerWare",
+      "Concealability": "7",
+      "Weight": "-",
+      "Availability": "on payment",
+      "Cost": "120",
+      "Street Index": "-",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Everest Climbing Spikes",
+      "Concealability": "3",
+      "Weight": "-",
+      "Availability": "2/24hrs",
+      "Cost": "75",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Flavored Cigarettes",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "2",
+      "Street Index": ".8",
+      "BookPage": "cb1.19"
+    },
+    {
+      "Name": "Flare Compensation Sunglasses",
+      "Concealability": "12",
+      "Weight": ".1",
+      "Availability": "5/24hrs",
+      "Cost": "2000",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Folding Pocket Binoculars",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Shower-In-A-Can",
+      "Concealability": "8",
+      "Weight": ".5",
+      "Availability": "2/12hrs",
+      "Cost": "3",
+      "Street Index": "1",
+      "BookPage": "cb1.19"
+    },
+    {
+      "Name": "Skunker",
+      "Concealability": "7",
+      "Weight": ".25",
+      "Availability": "5/60hrs",
+      "Cost": "70",
+      "Street Index": "1.3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Slosh Bag",
+      "Concealability": "2",
+      "Weight": "2",
+      "Availability": "4/72hrs",
+      "Cost": "65",
+      "Street Index": "1",
+      "BookPage": "cb1.18"
+    },
+    {
+      "Name": "Smart Sunglasses",
+      "Concealability": "12",
+      "Weight": ".1",
+      "Availability": "4/24hrs",
+      "Cost": "1950",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Swiss Army Knife",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "30",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Thermographic Sunglasses",
+      "Concealability": "12",
+      "Weight": ".1",
+      "Availability": "4/24hrs",
+      "Cost": "2600",
+      "Street Index": "1.25",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Temperfoam Furniture",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "2/24hrs",
+      "Cost": "140",
+      "Street Index": ".5",
+      "BookPage": "cb1.18"
+    },
+    {
+      "Name": "Travel Kit",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "always",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "cb1.19"
+    },
+    {
+      "Name": "Wonders",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/60hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mindscape Cyberholo Art Imager",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "6000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Newsviewer",
+      "Concealability": "4",
+      "Weight": ".1",
+      "Availability": "3/36hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "cb1.16"
+    },
+    {
+      "Name": "Desktop Holotank",
+      "Concealability": "-",
+      "Weight": "15",
+      "Availability": "4/48hrs",
+      "Cost": "1000",
+      "Street Index": "1.2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Holotank",
+      "Concealability": "-",
+      "Weight": "100",
+      "Availability": "5/48hrs",
+      "Cost": "5000",
+      "Street Index": "1.2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Tabletop Holotank",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "4/48hrs",
+      "Cost": "500",
+      "Street Index": "1.2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Music - Disk/Chip",
+      "Concealability": "12",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "20",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Music - Playback Unit",
+      "Concealability": "9",
+      "Weight": ".5",
+      "Availability": "Always",
+      "Cost": "200",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Music - Quad Speakers",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "100",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "DPI Black Box Backup Synthamp",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "6/48hrs",
+      "Cost": "8000",
+      "Street Index": "1.3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "DPI Black Box Datachips",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "100",
+      "Street Index": "1.3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "DPI Body Rythm Dance Bracelets",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "400",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "DPI Drumsticks",
+      "Concealability": "4",
+      "Weight": ".25",
+      "Availability": "3/36hrs",
+      "Cost": "800",
+      "Street Index": "1",
+      "BookPage": "cb1.16"
+    },
+    {
+      "Name": "Washburn Soundmachine Guitar",
+      "Concealability": "-",
+      "Weight": "3.5",
+      "Availability": "5/60hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Yamaha RX4000 Ultrasynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "9380",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Basic Rush System",
+      "Concealability": "3",
+      "Weight": "4.5",
+      "Availability": "always",
+      "Cost": "500",
+      "Street Index": ".8",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Rush Multi-player Adaptor",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "100",
+      "Street Index": ".6",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Rush Total Environment",
+      "Concealability": "-",
+      "Weight": ".75",
+      "Availability": "always",
+      "Cost": "1000",
+      "Street Index": ".8",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Video Wall",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "always",
+      "Cost": "3500",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Rush Virtual Villains",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "150",
+      "Street Index": ".9",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Simsense Player Unit",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "always",
+      "Cost": "350",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Simsense Program Chip",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "50",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Simsense Portable Recorder",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "7/7days",
+      "Cost": "50000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Fuchi Dreamliner Sim Deck",
+      "Concealability": "2",
+      "Weight": "5.5",
+      "Availability": "always",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Fuchi RealSense MasterSim",
+      "Concealability": "-",
+      "Weight": "12",
+      "Availability": "8/1week",
+      "Cost": "125000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Novatech Sandman Sim Deck",
+      "Concealability": "6",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Sony Beautiful Dreamer Sim Dec",
+      "Concealability": "8",
+      "Weight": ".5",
+      "Availability": "always",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Sony Beautiful Dreamer II Sim",
+      "Concealability": "2",
+      "Weight": "5",
+      "Availability": "always",
+      "Cost": "1800",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Truman Dreambox Sim Deck",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "always",
+      "Cost": "350",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Truman Paradiso Sim Deck",
+      "Concealability": "-",
+      "Weight": "6",
+      "Availability": "4/36hrs",
+      "Cost": "75000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cheap Baseline ACT Recording",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "1",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Average Baseline ACT Recording",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "3",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "High-Quality Baseline ACT Rec.",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "2.5",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Current Hit Baseline ACT Rec.",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "3",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Average Baseline Dir-X Rec.",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "90",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "HighQuality Baseline Dir-X Rec",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "100",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Current Hit Baseline Dir-X Rec",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "150",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Cheap Full-X ACT Recording",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "3",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Average Full-X ACT Recording",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "6",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "High-Quality Full-X ACT Rec.",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "7.5",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Current Hit Full-X ACT Rec.",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "9",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Average Full-X Dir-X Recording",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "270",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "HighQuality Full-X Dir-X Rec",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "300",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Current Hit Full-X Dir-X Rec",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "450",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Video Disk",
+      "Concealability": "12",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "20",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Video Playback Unit",
+      "Concealability": "8",
+      "Weight": ".5",
+      "Availability": "Always",
+      "Cost": "400",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Video Recorder Package",
+      "Concealability": "2",
+      "Weight": "2",
+      "Availability": "6/48hrs",
+      "Cost": "1000",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Video Screen",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "always",
+      "Cost": "150",
+      "Street Index": ".75",
+      "BookPage": "sr3.285"
+    },
+    {
+      "Name": "Video Transmission Unit",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "8/7days",
+      "Cost": "4000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Heat-sensitive Color Changers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "3/24hrs",
+      "Cost": "120",
+      "Street Index": "1",
+      "BookPage": "cb1.37"
+    },
+    {
+      "Name": "Stars",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "2/24hrs",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "cb1.37"
+    },
+    {
+      "Name": "Trademarks",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/24hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "cb1.37"
+    },
+    {
+      "Name": "Basic Pocket Secretary",
+      "Concealability": "8",
+      "Weight": ".5",
+      "Availability": "Always",
+      "Cost": "2000",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Telecom (100Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Telecom (200Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "6000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Telecom (250Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "7500",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Telecom (300Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "9000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Telecom (400Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "12000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Telecom (500Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "15000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Telecom (600Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "18000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Telecom (700Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "21000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Telecom (800Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "24000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Telecom (900Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "27000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Telecom (1000Mp)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "Always",
+      "Cost": "30000",
+      "Street Index": "1",
+      "BookPage": "sr3.286"
+    },
+    {
+      "Name": "Advanced Comm. Suitcase",
+      "Concealability": "3",
+      "Weight": "6",
+      "Availability": "8/48hrs",
+      "Cost": "8000",
+      "Street Index": "1.5",
+      "BookPage": "cb1.13"
+    },
+    {
+      "Name": "Earplug Cell Phone",
+      "Concealability": "12",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "100",
+      "Street Index": "1.5",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "EBM Carfaxx 2002",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "-",
+      "Cost": "500",
+      "Street Index": "-",
+      "BookPage": "cb1.15"
+    },
+    {
+      "Name": "Fax Plus 1000 Fax Machine",
+      "Concealability": "6",
+      "Weight": ".5",
+      "Availability": "always",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Handset Cell Phone",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "50",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Pager",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Phone Booster Pack",
+      "Concealability": "3",
+      "Weight": "2",
+      "Availability": "Always",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Office Communications Suite",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "10/10days",
+      "Cost": "10000",
+      "Street Index": "2.5",
+      "BookPage": "cb1.13"
+    },
+    {
+      "Name": "ThunderArc Three-D Holophone",
+      "Concealability": "-",
+      "Weight": "1",
+      "Availability": "3/24hrs",
+      "Cost": "9000",
+      "Street Index": "1.25",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Wrist Phone",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "100",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Wrist Phone w",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "150",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Call Forwarding Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "50",
+      "Street Index": "-",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Call Waiting Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "50",
+      "Street Index": "-",
+      "BookPage": "r2.???"
+    },
+    {
+      "Name": "Conference Calling Phone Upgr.",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Digital Recorder Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "6/36hrs",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "ECM Scrambler Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Emergency Dialer Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "150",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Fax Interface Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "150",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Privacy Plus Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Split Line Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Tight Beam Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "2/12hrs",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Video Option Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "450",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Voicemail Phone Upgrade",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "40",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Ares Techman Wearable Computer",
+      "Weight": "2",
+      "Availability": "5/10hours",
+      "Cost": "3000",
+      "Street Index": "1.5",
+      "BookPage": "tss.12"
+    },
+    {
+      "Name": "ComputerMemory(non-cyber)(1MP)",
+      "Concealability": "NA",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "20",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Computer Printer",
+      "Concealability": "4",
+      "Weight": "2",
+      "Availability": "Always",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "DataTel RotoWrighter (printer)",
+      "Concealability": "8",
+      "Weight": ".25",
+      "Availability": "always",
+      "Cost": "20",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "E-Book Microcomp (12 Mp)",
+      "Concealability": "4",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "4800",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "E-Book Microcomp Cyber (12 Mp)",
+      "Concealability": "4",
+      "Weight": "-",
+      "Availability": "3/36hrs",
+      "Cost": "6720",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "EBM Cyber-PCX Minicomp (25 Mp)",
+      "Concealability": "3",
+      "Weight": "1",
+      "Availability": "3/24hrs",
+      "Cost": "3500",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "EBM PCX Minicomp (25 Mp)",
+      "Concealability": "3",
+      "Weight": "1",
+      "Availability": "always",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Holographic Online Glove 100Mp",
+      "Concealability": "5",
+      "Weight": "2.5",
+      "Availability": "8/48hrs",
+      "Cost": "30000",
+      "Street Index": "1",
+      "BookPage": "tss.4"
+    },
+    {
+      "Name": "Hybrid Wearable Computer 25 Mp",
+      "Concealability": "6",
+      "Weight": "2",
+      "Availability": "10/8 days",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "IIKL-4 Workstation 40 Mp",
+      "Concealability": "-",
+      "Weight": "10",
+      "Availability": "always",
+      "Cost": "800",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "IIKL-4 Workstation Cyber 40 Mp",
+      "Concealability": "-",
+      "Weight": "10",
+      "Availability": "3/36hrs",
+      "Cost": "1120",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mead Electronic Notebook 30 Mp",
+      "Concealability": "4",
+      "Weight": "1",
+      "Availability": "always",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mini-Printer",
+      "Concealability": "4",
+      "Weight": "2",
+      "Availability": "always",
+      "Cost": "125",
+      "Street Index": "1",
+      "BookPage": "cb1.14"
+    },
+    {
+      "Name": "PCZ Super Laptop (30 Mp)",
+      "Concealability": "1",
+      "Weight": "3",
+      "Availability": "always",
+      "Cost": "750",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Pocket Computer (10Mp)",
+      "Concealability": "8",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Pocket Computer (25Mp)",
+      "Concealability": "8",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Pocket Computer (50Mp)",
+      "Concealability": "8",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Pocket Computer (100Mp)",
+      "Concealability": "8",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "10000",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Pocket Computer (250Mp)",
+      "Concealability": "8",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "25000",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Pocket Computer (500Mp)",
+      "Concealability": "8",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "50000",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Pocket Computer (1000Mp)",
+      "Concealability": "8",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "100000",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Techtronics Black Book (12 Mp)",
+      "Concealability": "4",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "5750",
+      "Street Index": "1.6",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Treasurer Datawatch (1 Mp)",
+      "Concealability": "12",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "55",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Table Top PC (50Mp)",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "Always",
+      "Cost": "1000",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Table Top PC (100Mp)",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "Always",
+      "Cost": "2000",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Table Top PC (200Mp)",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "Always",
+      "Cost": "4000",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Table Top PC (250Mp)",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "Always",
+      "Cost": "5000",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Table Top PC (500Mp)",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "Always",
+      "Cost": "10000",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Table Top PC (1000Mp)",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "Always",
+      "Cost": "20000",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Table Top PC (1500Mp)",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "Always",
+      "Cost": "30000",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Table Top PC (2000Mp)",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "Always",
+      "Cost": "40000",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Table Top PC (5000Mp)",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "Always",
+      "Cost": "100000",
+      "Street Index": ".75",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Wrist Computer (5Mp)",
+      "Concealability": "6",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "2000",
+      "Street Index": "1.5",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Wrist Computer (10Mp)",
+      "Concealability": "6",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "4000",
+      "Street Index": "1.5",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Wrist Computer (25Mp)",
+      "Concealability": "6",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "10000",
+      "Street Index": "1.5",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Wrist Computer (50Mp)",
+      "Concealability": "6",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "20000",
+      "Street Index": "1.5",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Wrist Computer (100Mp)",
+      "Concealability": "6",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "40000",
+      "Street Index": "1.5",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Wyzard Handbox Personal Comp.",
+      "Concealability": "3",
+      "Weight": "1",
+      "Availability": "2/6hrs",
+      "Cost": "6700",
+      "Street Index": "1.25",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Zetatech PDA",
+      "Concealability": "-",
+      "Weight": "1.1",
+      "Availability": "always",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Zetatech PS-4040 (30 Mp)",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "always",
+      "Cost": "1600",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Dataport",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "100",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "External Memory",
+      "Concealability": "-",
+      "Weight": ".25",
+      "Availability": "always",
+      "Cost": "200",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Memory Upgrades (",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "200",
+      "Street Index": ".75",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Language Processors",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "+40%",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Tritech Datashielding",
+      "Concealability": "-",
+      "Weight": "+1",
+      "Availability": "5/48hrs",
+      "Cost": "+20%",
+      "Street Index": "1.2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Zetatech Credit Transactor",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "2/24hrs",
+      "Cost": "750",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Data Display Unit (1000Mp)",
+      "Concealability": "6",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "20000",
+      "Street Index": "1",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Data - Headset",
+      "Concealability": "4",
+      "Weight": ".5",
+      "Availability": "Always",
+      "Cost": "20000",
+      "Street Index": "1.5",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Data - Heads-Up Diplay",
+      "Concealability": "-",
+      "Weight": ".5",
+      "Availability": "6/7days",
+      "Cost": "40000",
+      "Street Index": "3",
+      "BookPage": "sr3.287"
+    },
+    {
+      "Name": "Kiroshi Goggles",
+      "Concealability": "-",
+      "Weight": "1",
+      "Availability": "8/7days",
+      "Cost": "150",
+      "Street Index": "3.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Kiroshi Mirrorshades",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/7days",
+      "Cost": "300",
+      "Street Index": "3.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Kiroshi Monocle",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/7days",
+      "Cost": "200",
+      "Street Index": "3.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "SIN and Credstick Checker",
+      "Concealability": "-",
+      "Weight": ".2",
+      "Availability": "6/6days",
+      "Cost": "6250",
+      "Street Index": "1",
+      "BookPage": "tss.10"
+    },
+    {
+      "Name": "AZT Micro20 Microportacam",
+      "Concealability": "8",
+      "Weight": "2.5",
+      "Availability": "5/72hrs",
+      "Cost": "2500",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "AZT Micro25 Microcybercam",
+      "Concealability": "8",
+      "Weight": "2.5",
+      "Availability": "5/72hrs",
+      "Cost": "3200",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Bionome Tridlink Adaptor",
+      "Concealability": "6",
+      "Weight": "1",
+      "Availability": "2/72hrs",
+      "Cost": "700",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Fuchi VX2200 Portacam",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "2/48hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Fuchi VX2200 Cybercam",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "3/48hrs",
+      "Cost": "1300",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Kiroshi Remote Cybercam 20",
+      "Concealability": "-",
+      "Weight": "1",
+      "Availability": "2/48hrs",
+      "Cost": "1350",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Nikkon America Campod",
+      "Concealability": "-",
+      "Weight": "2",
+      "Availability": "4/72hrs",
+      "Cost": "2000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Sony HB500 Portacam",
+      "Concealability": "-",
+      "Weight": "3.5",
+      "Availability": "4/72hrs",
+      "Cost": "2200",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Sony CB5000 Cybercam",
+      "Concealability": "-",
+      "Weight": "5.5",
+      "Availability": "5/72hrs",
+      "Cost": "2700",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "AZT Micro30 StaticBrace Chest",
+      "Concealability": "-",
+      "Weight": "2",
+      "Availability": "3/48hrs",
+      "Cost": "2200",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "AZT Micro30 StaticBrace Wrist",
+      "Concealability": "-",
+      "Weight": "1",
+      "Availability": "3/48hrs",
+      "Cost": "2200",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cinema Pr. Steadycam Chest",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "3/48hrs",
+      "Cost": "1800",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cinema Pr. Steadycam Head",
+      "Concealability": "-",
+      "Weight": "2",
+      "Availability": "3/48hrs",
+      "Cost": "1800",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cinema Pr. Steadycam Shoulder",
+      "Concealability": "-",
+      "Weight": "2",
+      "Availability": "3/48hrs",
+      "Cost": "1800",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Kodak GAC-25 Shoulder Mount",
+      "Concealability": "-",
+      "Weight": "1",
+      "Availability": "3/48hrs",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Fuchi I-C-U Autocam Controller",
+      "Concealability": "5",
+      "Weight": "1.5",
+      "Availability": "5/72hrs",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Sekrit Sistemz No-Sho Camtrol.",
+      "Concealability": "5",
+      "Weight": "1",
+      "Availability": "5/72hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Smartcam Adapter",
+      "Concealability": "-",
+      "Weight": ".5",
+      "Availability": "5/72hrs",
+      "Cost": "1500",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Zeemandt Luzor Monocular",
+      "Concealability": "6",
+      "Weight": ".5",
+      "Availability": "5/72hrs",
+      "Cost": "700",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Fibre-Optic Cable",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "0.10 per meter",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Secured Short-Haul Link",
+      "Concealability": "4",
+      "Weight": "5",
+      "Availability": "5/72hrs",
+      "Cost": "6000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Secured Long-Haul Link",
+      "Concealability": "2",
+      "Weight": "4",
+      "Availability": "5/72hrs",
+      "Cost": "9000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Secured Uplink",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "5/72hrs",
+      "Cost": "1000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Unsecured Short-Haul Link",
+      "Concealability": "6",
+      "Weight": "5",
+      "Availability": "4/72hrs",
+      "Cost": "4000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Unsecured Long-Haul Link",
+      "Concealability": "4",
+      "Weight": "4",
+      "Availability": "4/72hrs",
+      "Cost": "6000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Unsecured Uplink",
+      "Concealability": "2",
+      "Weight": "3",
+      "Availability": "4/72hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Fuchi Holo-Edit 7200",
+      "Concealability": "-",
+      "Weight": "9",
+      "Availability": "4/72hrs",
+      "Cost": "10000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Sony TFX-10000 Imaging Gener.",
+      "Concealability": "-",
+      "Weight": "7",
+      "Availability": "8/1week",
+      "Cost": "13000",
+      "Street Index": "2",
+      "BookPage": "r2.???"
+    },
+    {
+      "Name": "Vertex Netsynth Tridmixer",
+      "Concealability": "-",
+      "Weight": "7",
+      "Availability": "2/48hs",
+      "Cost": "8000",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Non-Mobile Radio",
+      "Concealability": "-",
+      "Weight": "35",
+      "Availability": "8/1week",
+      "Cost": "5500",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Non-Mobile TV",
+      "Concealability": "-",
+      "Weight": "35",
+      "Availability": "9/1week",
+      "Cost": "8000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Non-Mobile TV",
+      "Concealability": "-",
+      "Weight": "35",
+      "Availability": "10/week",
+      "Cost": "10500",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Non-Mobile TV",
+      "Concealability": "-",
+      "Weight": "35",
+      "Availability": "11/1week",
+      "Cost": "13000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Non-Mobile TV",
+      "Concealability": "-",
+      "Weight": "35",
+      "Availability": "12/1week",
+      "Cost": "15500",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Non-Mobile TV",
+      "Concealability": "-",
+      "Weight": "35",
+      "Availability": "13/1week",
+      "Cost": "18000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Non-Mobile TV",
+      "Concealability": "-",
+      "Weight": "35",
+      "Availability": "14/1week",
+      "Cost": "20500",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mobile Radio",
+      "Concealability": "-",
+      "Weight": "25",
+      "Availability": "8/2weeks",
+      "Cost": "7500",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mobile TV",
+      "Concealability": "-",
+      "Weight": "25",
+      "Availability": "9/2weeks",
+      "Cost": "10000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mobile TV",
+      "Concealability": "-",
+      "Weight": "25",
+      "Availability": "10/2weeks",
+      "Cost": "12500",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mobile TV",
+      "Concealability": "-",
+      "Weight": "25",
+      "Availability": "11/2weeks",
+      "Cost": "15000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mobile TV",
+      "Concealability": "-",
+      "Weight": "25",
+      "Availability": "12/2weeks",
+      "Cost": "17500",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mobile TV",
+      "Concealability": "-",
+      "Weight": "25",
+      "Availability": "13/2weeks",
+      "Cost": "20000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mobile TV",
+      "Concealability": "-",
+      "Weight": "25",
+      "Availability": "14/2weeks",
+      "Cost": "22500",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Transmission Sampler",
+      "Concealability": "6",
+      "Weight": "5",
+      "Availability": "8/1week",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Satellite Injecton Uplink",
+      "Concealability": "-",
+      "Weight": "20",
+      "Availability": "8/2weeks",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Satellite Injecton Uplink ECM1",
+      "Concealability": "-",
+      "Weight": "20",
+      "Availability": "9/2weeks",
+      "Cost": "4000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Satellite Injecton Uplink ECM2",
+      "Concealability": "-",
+      "Weight": "20",
+      "Availability": "10/2weeks",
+      "Cost": "7000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Satellite Injecton Uplink ECM3",
+      "Concealability": "-",
+      "Weight": "20",
+      "Availability": "11/2weeks",
+      "Cost": "10000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Satellite Injecton Uplink ECM4",
+      "Concealability": "-",
+      "Weight": "20",
+      "Availability": "12/2weeks",
+      "Cost": "13000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Satellite Injecton Uplink ECM5",
+      "Concealability": "-",
+      "Weight": "20",
+      "Availability": "13/2weeks",
+      "Cost": "16000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Satellite Injecton Uplink ECM6",
+      "Concealability": "-",
+      "Weight": "20",
+      "Availability": "14/2weeks",
+      "Cost": "19000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cable Signal Formatter",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "8/1week",
+      "Cost": "2000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cable Signal Formatter ECM [1]",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "9/1week",
+      "Cost": "3500",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cable Signal Formatter ECM [2]",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "10/1week",
+      "Cost": "5000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cable Signal Formatter ECM [3]",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "11/1week",
+      "Cost": "6500",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cable Signal Formatter ECM [4]",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "12/1week",
+      "Cost": "8000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cable Signal Formatter ECM [5]",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "13/1week",
+      "Cost": "9500",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Cable Signal Formatter ECM [6]",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "14/1week",
+      "Cost": "11000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Ares CyberMed Psychscanner",
+      "Concealability": "-",
+      "Weight": "10",
+      "Availability": "8/2weeks",
+      "Cost": "25000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "EBMM Therapeutic ASIST System",
+      "Concealability": "-",
+      "Weight": "12",
+      "Availability": "8/2weeks",
+      "Cost": "40000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Galil Ruach-Aleph Reprogrammer",
+      "Concealability": "3",
+      "Weight": "2",
+      "Availability": "8/1week",
+      "Cost": "10000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mitsuhama MenTokko-II Manip.",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "8/2weeks",
+      "Cost": "15000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Mitsuhama MenTokko-V Manip.",
+      "Concealability": "-",
+      "Weight": "14",
+      "Availability": "12/3weeks",
+      "Cost": "60000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Fuchi RealSense Kosmos XXV",
+      "Concealability": "-",
+      "Weight": "30",
+      "Availability": "8/2weeks",
+      "Cost": "250000",
+      "Street Index": "3",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Truman Inner-I",
+      "Concealability": "-",
+      "Weight": "28",
+      "Availability": "8/2weeks",
+      "Cost": "200000",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Truman Reality-500",
+      "Concealability": "-",
+      "Weight": "15",
+      "Availability": "8/1week",
+      "Cost": "25000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Sense Patch Injector",
+      "Concealability": "4",
+      "Weight": "5",
+      "Availability": "8/1week",
+      "Cost": "25000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Signal Peak Controller",
+      "Concealability": "4",
+      "Weight": "5.5",
+      "Availability": "8/1week",
+      "Cost": "15000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "MonoPOV ACT Format",
+      "Concealability": "-",
+      "Weight": "13",
+      "Availability": "8/1week",
+      "Cost": "15000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "MonoPOV Dir-X Format",
+      "Concealability": "-",
+      "Weight": "14",
+      "Availability": "8/1week",
+      "Cost": "75000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Music.Instr.[1]Chp",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[2]Chp",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[3]Chp",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "150",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[4]Chp",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[5]Chp",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[1]Chp",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[2]Chp",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[3]Chp",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "750",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[4]Chp",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[5]Chp",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1250",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[1]Avg",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[2]Avg",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[3]Avg",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1500",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[4]Avg",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "2000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[5]Avg",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[1]Avg",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[2]Avg",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[3]Avg",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "7500",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[4]Avg",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "10000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[5]Avg",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "12500",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[1]Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[2]Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "10000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[3]Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "15000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[4]Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "20000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[5]Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "25000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[1]Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "25000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[2]Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "50000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[3]Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "75000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[4]Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "100000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Music.Instr.[5]Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "125000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Cheap",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "175",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Cheap",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "200",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Cheap",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "225",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Cheap",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "250",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Cheap",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "275",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Cheap",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "300",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Cheap",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "325",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Cheap",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "350",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "600",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "700",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "800",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "900",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1100",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1200",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1300",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1400",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1600",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1700",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1800",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "1900",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "2000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "2100",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "5500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "6000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "6500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "7000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "7500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "8000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "8500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "9000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "9500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "10000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "10500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "11000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "11500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "12000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "12500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "13000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "13500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "14000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "14500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "15000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "15500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "16000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "16500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "17000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "17500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "18000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "18500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "19000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "19500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "20000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "20500",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine",
+      "Concealability": "-",
+      "Weight": "varies",
+      "Availability": "always",
+      "Cost": "21000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Autosynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "1000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Autosynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "2000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Autosynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "3000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Autosynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "12000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Autosynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "15000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Autosynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "30000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Autosynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "35000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Autosynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "40000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Autosynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "90000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Autosynth",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "100000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Cheap Synthlink Controller",
+      "Concealability": "6",
+      "Weight": ".5",
+      "Availability": "always",
+      "Cost": "1000",
+      "Street Index": ".75",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Average Synthlink Controller",
+      "Concealability": "5",
+      "Weight": ".5",
+      "Availability": "always",
+      "Cost": "10000",
+      "Street Index": ".75",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Fine Synthlink Controller",
+      "Concealability": "5",
+      "Weight": ".5",
+      "Availability": "3/48hrs",
+      "Cost": "50000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Small Acoustic Modulators",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "8000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Club Acoustic Modulators",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "15000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Hall Acoustic Modulators",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "35000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Small Amplifiers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "100",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Club Amplifiers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "400",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Hall Amplifiers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "1200",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Stadium Amplifiers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "5000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Superstatium Amplifiers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "12000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Small Speakers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "100",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Club Speakers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "1000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Hall Speakers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "5000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Stadium Speakers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "12000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Superstadium Speakers",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "25000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "4-track Sampler",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "1200",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "8-track Sampler",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "3200",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "16-track Sampler",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "8000",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "24-track Sampler",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "14400",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "32-track Sampler",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "22400",
+      "Street Index": "8",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Body Mike",
+      "Concealability": "10",
+      "Weight": ".1",
+      "Availability": "2/36hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Hand Mike",
+      "Concealability": "6",
+      "Weight": ".5",
+      "Availability": "always",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Mike Stand",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "always",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Mike Boom",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "3/36hrs",
+      "Cost": "75",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Basic Mixer Unit",
+      "Concealability": "8",
+      "Weight": "2",
+      "Availability": "always",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Additional Mixer Input Channel",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "3/36hrs",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Additional Mixer Output Channl",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "-",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Built-in Polycorder in Mixer",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "5/36hrs",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Digital Recording Studio",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/14 days",
+      "Cost": "12000",
+      "Street Index": "1.1",
+      "BookPage": "cb1.17"
+    },
+    {
+      "Name": "Hand-held Polycorder",
+      "Concealability": "2",
+      "Weight": "2.5",
+      "Availability": "always",
+      "Cost": "100",
+      "Street Index": ".75",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Microcorder",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Minicorder",
+      "Concealability": "6",
+      "Weight": ".1",
+      "Availability": "4/24hrs",
+      "Cost": "700",
+      "Street Index": "1",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Pocket Sized Polycorder",
+      "Concealability": "5",
+      "Weight": ".2",
+      "Availability": "always",
+      "Cost": "200",
+      "Street Index": ".75",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Rack-Mounted Polycorder",
+      "Concealability": "-",
+      "Weight": "4",
+      "Availability": "3/24hrs",
+      "Cost": "1500",
+      "Street Index": "2",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Sprawl Blaster",
+      "Concealability": "-",
+      "Weight": "3.5",
+      "Availability": "always",
+      "Cost": "200",
+      "Street Index": ".75",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Sprawl Fuserr",
+      "Concealability": "-",
+      "Weight": "5.5",
+      "Availability": "always",
+      "Cost": "1200",
+      "Street Index": ".75",
+      "BookPage": "sb.96"
+    },
+    {
+      "Name": "Cab Hailer",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "upon payment",
+      "Cost": "150",
+      "Street Index": "1",
+      "BookPage": "cb1.13"
+    },
+    {
+      "Name": "Image Wallet",
+      "Concealability": "8",
+      "Weight": ".1",
+      "Availability": "4/36hrs",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Life",
+      "Concealability": "4",
+      "Weight": "1.5",
+      "Availability": "5/36hrs",
+      "Cost": "500",
+      "Street Index": ".9",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "DataTel",
+      "Concealability": "4",
+      "Weight": "1",
+      "Availability": "4/4days",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "cb1.15"
+    },
+    {
+      "Name": "Miniature Copier",
+      "Concealability": "3",
+      "Weight": ".5",
+      "Availability": "2/12hrs",
+      "Cost": "230",
+      "Street Index": ".8",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Orientation Unit",
+      "Concealability": "6",
+      "Weight": ".5",
+      "Availability": "5/4 days",
+      "Cost": "1500",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Paper Shredder",
+      "Concealability": "-",
+      "Weight": "2.5",
+      "Availability": "always",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "cb1.14"
+    },
+    {
+      "Name": "Mastoid Commo",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "2/12hrs",
+      "Cost": "1000",
+      "Street Index": ".6",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Pocket Commo",
+      "Concealability": "7",
+      "Weight": ".1",
+      "Availability": "always",
+      "Cost": "500",
+      "Street Index": ".5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Power Grid SolarElectric Panel",
+      "Concealability": "2",
+      "Weight": "1",
+      "Availability": "4/36hrs",
+      "Cost": "100",
+      "Street Index": "1.1",
+      "BookPage": "cb1.19"
+    },
+    {
+      "Name": "Taser Wallet",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "5/48hrs",
+      "Cost": "165",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "WorldSat Comm Flopscreen",
+      "Concealability": "-",
+      "Weight": "1",
+      "Availability": "always",
+      "Cost": "4500",
+      "Street Index": "1.1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "SecSystems Detention Collar",
+      "Concealability": "4",
+      "Weight": ".5",
+      "Availability": "8/10days",
+      "Cost": "260",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "ColorChange Paint (per liter, ~10 m²)",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/3 days",
+      "Cost": "750",
+      "Street Index": "1.5",
+      "BookPage": "ssg.123"
+    },
+    {
+      "Name": "Paint Controller Unit",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/7 days",
+      "Cost": "2000",
+      "Street Index": "1",
+      "BookPage": "ssg.123"
+    }
+  ]
+}

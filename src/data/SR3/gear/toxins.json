@@ -1,0 +1,236 @@
+{
+  "Name": "Toxins",
+  "attributes": [
+    "Damage",
+    "Vector",
+    "Speed",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Arsenic",
+      "Damage": "10D",
+      "Vector": "Injection",
+      "Speed": "1D6 Hours",
+      "Availability": "4/12hrs",
+      "Cost": "40",
+      "Street Index": "1",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Atropine",
+      "Damage": "6D",
+      "Vector": "Injected/Ingestion",
+      "Speed": "Immediate/15min",
+      "Availability": "5/12hrs",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "mm.118"
+    },
+    {
+      "Name": "CS",
+      "Damage": "Special",
+      "Vector": "Contact/Inhalation",
+      "Speed": "1 Combat Turn",
+      "Availability": "4/36hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "mm.118"
+    },
+    {
+      "Name": "Cyanide",
+      "Damage": "7D",
+      "Vector": "Injection/Ingestion/Inhalation",
+      "Speed": "Immediate",
+      "Availability": "3/48hrs",
+      "Cost": "360",
+      "Street Index": "1",
+      "BookPage": "mm.118"
+    },
+    {
+      "Name": "Fugu 5",
+      "Damage": "3D",
+      "Vector": "Injection/Ingestion",
+      "Speed": "Immediate",
+      "Availability": "4/72hrs",
+      "Cost": "10000",
+      "Street Index": ".5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Fugu 6",
+      "Damage": "6D",
+      "Vector": "Injection/Ingestion",
+      "Speed": "Immediate",
+      "Availability": "5/1week",
+      "Cost": "20000",
+      "Street Index": ".5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Fugu 8",
+      "Damage": "8D",
+      "Vector": "Injection/Ingestion",
+      "Speed": "Immediate",
+      "Availability": "8/2weeks",
+      "Cost": "30000",
+      "Street Index": ".5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Gamma-Scopolamine",
+      "Damage": "10D stun",
+      "Vector": "Injected",
+      "Speed": "Immediate",
+      "Availability": "8/2weeks",
+      "Cost": "300",
+      "Street Index": "3",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Green Ring 3",
+      "Damage": "8D",
+      "Vector": "Contact/Inhalation",
+      "Speed": "Immediate",
+      "Availability": "14/2weeks",
+      "Cost": "500",
+      "Street Index": "5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Green Ring 8",
+      "Damage": "10D",
+      "Vector": "Contact/Inhalation",
+      "Speed": "Immediate",
+      "Availability": "16/2weeks",
+      "Cost": "800",
+      "Street Index": "5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Hyper",
+      "Damage": "6S stun",
+      "Vector": "Inhalation/Injection",
+      "Speed": "Immediate",
+      "Availability": "4/24hrs",
+      "Cost": "180",
+      "Street Index": ".9",
+      "BookPage": "mm.119"
+    },
+    {
+      "Name": "Laes",
+      "Damage": "NA",
+      "Vector": "Injection",
+      "Speed": "Immediate",
+      "Availability": "21/21days",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "mm.120"
+    },
+    {
+      "Name": "Green Ring 8",
+      "Damage": "10D",
+      "Vector": "Contact/Inhalation",
+      "Speed": "Immediate",
+      "Availability": "16/2weeks",
+      "Cost": "800",
+      "Street Index": "5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Gamma-Scopolamine",
+      "Damage": "10D stun",
+      "Vector": "Injected",
+      "Speed": "Immediate",
+      "Availability": "8/2weeks",
+      "Cost": "300",
+      "Street Index": "3",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "MAO",
+      "Damage": "Special",
+      "Vector": "Injection",
+      "Speed": "Immediate",
+      "Availability": "5/36hrs",
+      "Cost": "280",
+      "Street Index": "2",
+      "BookPage": "mm.119"
+    },
+    {
+      "Name": "Narcoject",
+      "Damage": "6D stun",
+      "Vector": "Injection",
+      "Speed": "Immediate",
+      "Availability": "3/48hrs",
+      "Cost": "150",
+      "Street Index": "1",
+      "BookPage": "mm.119"
+    },
+    {
+      "Name": "Nausea Gas",
+      "Damage": "Special",
+      "Vector": "Inhalation",
+      "Speed": "5 Combat Turns",
+      "Availability": "4/48hrs",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "mm.119"
+    },
+    {
+      "Name": "Neurostun IX",
+      "Damage": "6S",
+      "Vector": "Contact/Inhalation",
+      "Speed": "1 Combat Turn",
+      "Availability": "6/36hrs",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "mm.121"
+    },
+    {
+      "Name": "Neurostun X",
+      "Damage": "8S",
+      "Vector": "Contact/Inhalation",
+      "Speed": "1 Combat Turn",
+      "Availability": "8/48hrs",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "mm.121"
+    },
+    {
+      "Name": "Pepper Punch",
+      "Damage": "12L stun",
+      "Vector": "Contact/Inhalation",
+      "Speed": "1 Combat Turn",
+      "Availability": "2/4hrs",
+      "Cost": "5",
+      "Street Index": "1",
+      "BookPage": "mm.121"
+    },
+    {
+      "Name": "Seven-7",
+      "Damage": "10D",
+      "Vector": "Contact/Inhalation",
+      "Speed": "1 Combat Turn",
+      "Availability": "20/2weeks",
+      "Cost": "1000",
+      "Street Index": "5",
+      "BookPage": "mm.121"
+    },
+    {
+      "Name": "Neuro-stun VIII",
+      "Damage": "6S Stun",
+      "Vector": "Contact/Inhalation",
+      "Speed": "1 Combat Turn",
+      "Availability": "4/24hrs",
+      "Cost": "20",
+      "Street Index": "1.5",
+      "BookPage": "sr3.249",
+      "Notes": "Even if resisted, +2 to all target numbers for about an hour (SR3 p. 249). Price from the M&M errata (p. 158)."
+    }
+  ]
+}

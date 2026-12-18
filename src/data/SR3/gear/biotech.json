@@ -1,0 +1,1841 @@
+{
+  "Name": "Biotech",
+  "attributes": [
+    "Rating",
+    "Availability",
+    "Weight",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Dikote TM (100 cm^3)",
+      "Rating": "-",
+      "Availability": "6/14days",
+      "Weight": "-",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "mm.111"
+    },
+    {
+      "Name": "Archaesthetic",
+      "Rating": "-1",
+      "Availability": "6/7days",
+      "Weight": "1",
+      "Cost": "10000",
+      "Street Index": "4",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Bio-Monitor",
+      "Rating": "2",
+      "Availability": "6/72hrs",
+      "Weight": "1",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.302"
+    },
+    {
+      "Name": "Cybercast",
+      "Rating": "+2",
+      "Availability": "3/12hrs",
+      "Weight": "1.5",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Portable Intern Unit",
+      "Rating": "1",
+      "Availability": "3/24hrs",
+      "Weight": "2",
+      "Cost": "120",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "RapiDetox",
+      "Rating": "5",
+      "Availability": "5/4days",
+      "Weight": "-",
+      "Cost": "1500",
+      "Street Index": "3",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Stabilization Unit",
+      "Rating": "2",
+      "Availability": "12/1mth",
+      "Weight": "30",
+      "Cost": "10000",
+      "Street Index": "3",
+      "BookPage": "sr3.302"
+    },
+    {
+      "Name": "Stabilization Unit Deluxe",
+      "Rating": "6",
+      "Availability": "16/1mth",
+      "Weight": "35",
+      "Cost": "20000",
+      "Street Index": "3",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Medkit Rating 1",
+      "Rating": "1",
+      "Availability": "Always/24hrs",
+      "Weight": "1",
+      "Cost": "120",
+      "Street Index": "1.5",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medkit Rating 2",
+      "Rating": "2",
+      "Availability": "1/24hrs",
+      "Weight": "2",
+      "Cost": "160",
+      "Street Index": "1.5",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medkit Rating 3",
+      "Rating": "3",
+      "Availability": "2/24hrs",
+      "Weight": "3",
+      "Cost": "200",
+      "Street Index": "1.5",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medkit Rating 4",
+      "Rating": "4",
+      "Availability": "3/24hrs",
+      "Weight": "4",
+      "Cost": "240",
+      "Street Index": "1.5",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medkit Rating 5",
+      "Rating": "5",
+      "Availability": "4/24hrs",
+      "Weight": "5",
+      "Cost": "280",
+      "Street Index": "1.5",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medkit Rating 6",
+      "Rating": "6",
+      "Availability": "5/24hrs",
+      "Weight": "6",
+      "Cost": "320",
+      "Street Index": "1.5",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medkit Rating 7",
+      "Rating": "7",
+      "Availability": "6/24hrs",
+      "Weight": "7",
+      "Cost": "360",
+      "Street Index": "1.5",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medkit Rating 8",
+      "Rating": "8",
+      "Availability": "7/24hrs",
+      "Weight": "8",
+      "Cost": "400",
+      "Street Index": "1.5",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medkit Rating 9",
+      "Rating": "9",
+      "Availability": "8/24hrs",
+      "Weight": "9",
+      "Cost": "440",
+      "Street Index": "1.5",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medkit Rating 10",
+      "Rating": "10",
+      "Availability": "9/24hrs",
+      "Weight": "10",
+      "Cost": "480",
+      "Street Index": "1.5",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Basic Medkit",
+      "Rating": "3",
+      "Availability": "2/24hrs",
+      "Weight": "3",
+      "Cost": "200",
+      "Street Index": "1.5",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Medkit Supplies",
+      "Rating": "-",
+      "Availability": "2/24hrs",
+      "Weight": "-",
+      "Cost": "50",
+      "Street Index": "1.5",
+      "BookPage": "sr3.302"
+    },
+    {
+      "Name": "Medical Clinic Rating 1",
+      "Rating": "1",
+      "Availability": "3/1wk",
+      "Weight": "-",
+      "Cost": "25000",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medical Clinic Rating 2",
+      "Rating": "2",
+      "Availability": "4/1wk",
+      "Weight": "-",
+      "Cost": "43200",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medical Clinic Rating 3",
+      "Rating": "3",
+      "Availability": "5/1wk",
+      "Weight": "-",
+      "Cost": "68600",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medical Clinic Rating 4",
+      "Rating": "4",
+      "Availability": "6/1wk",
+      "Weight": "-",
+      "Cost": "102400",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medical Clinic Rating 5",
+      "Rating": "5",
+      "Availability": "7/1wk",
+      "Weight": "-",
+      "Cost": "145800",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medical Clinic Rating 6",
+      "Rating": "6",
+      "Availability": "8/1wk",
+      "Weight": "-",
+      "Cost": "200000",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medical Clinic Rating 7",
+      "Rating": "7",
+      "Availability": "9/1wk",
+      "Weight": "-",
+      "Cost": "266200",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medical Clinic Rating 8",
+      "Rating": "8",
+      "Availability": "10/1wk",
+      "Weight": "-",
+      "Cost": "345600",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medical Clinic Rating 9",
+      "Rating": "9",
+      "Availability": "11/1wk",
+      "Weight": "-",
+      "Cost": "439400",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Medical Clinic Rating 10",
+      "Rating": "10",
+      "Availability": "12/1wk",
+      "Weight": "-",
+      "Cost": "548800",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Medical Clinic Rating 1",
+      "Rating": "1",
+      "Availability": "3/1wk",
+      "Weight": "-",
+      "Cost": "50000",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Medical Clinic Rating 2",
+      "Rating": "2",
+      "Availability": "4/1wk",
+      "Weight": "-",
+      "Cost": "86400",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Medical Clinic Rating 3",
+      "Rating": "3",
+      "Availability": "5/1wk",
+      "Weight": "-",
+      "Cost": "137200",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Medical Clinic Rating 4",
+      "Rating": "4",
+      "Availability": "6/1wk",
+      "Weight": "-",
+      "Cost": "204800",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Medical Clinic Rating 5",
+      "Rating": "5",
+      "Availability": "7/1wk",
+      "Weight": "-",
+      "Cost": "291600",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Medical Clinic Rating 6",
+      "Rating": "6",
+      "Availability": "8/1wk",
+      "Weight": "-",
+      "Cost": "400000",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Medical Clinic Rating 7",
+      "Rating": "7",
+      "Availability": "9/1wk",
+      "Weight": "-",
+      "Cost": "532400",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Medical Clinic Rating 8",
+      "Rating": "8",
+      "Availability": "10/1wk",
+      "Weight": "-",
+      "Cost": "691200",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Medical Clinic Rating 9",
+      "Rating": "9",
+      "Availability": "11/1wk",
+      "Weight": "-",
+      "Cost": "878800",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Medical Clinic Rating 10",
+      "Rating": "10",
+      "Availability": "12/1wk",
+      "Weight": "-",
+      "Cost": "1097600",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Medical Clinic Rating 1",
+      "Rating": "1",
+      "Availability": "8/1wk",
+      "Weight": "-",
+      "Cost": "100000",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Medical Clinic Rating 2",
+      "Rating": "2",
+      "Availability": "9/1wk",
+      "Weight": "-",
+      "Cost": "172800",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Medical Clinic Rating 3",
+      "Rating": "3",
+      "Availability": "10/1wk",
+      "Weight": "-",
+      "Cost": "274400",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Medical Clinic Rating 4",
+      "Rating": "4",
+      "Availability": "11/1wk",
+      "Weight": "-",
+      "Cost": "409600",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Medical Clinic Rating 5",
+      "Rating": "5",
+      "Availability": "12/1wk",
+      "Weight": "-",
+      "Cost": "583200",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Medical Clinic Rating 6",
+      "Rating": "6",
+      "Availability": "13/1wk",
+      "Weight": "-",
+      "Cost": "800000",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Medical Clinic Rating 7",
+      "Rating": "7",
+      "Availability": "14/1wk",
+      "Weight": "-",
+      "Cost": "1064800",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Medical Clinic Rating 8",
+      "Rating": "8",
+      "Availability": "15/1wk",
+      "Weight": "-",
+      "Cost": "1382400",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Medical Clinic Rating 9",
+      "Rating": "9",
+      "Availability": "16/1wk",
+      "Weight": "-",
+      "Cost": "1757600",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Medical Clinic Rating 10",
+      "Rating": "10",
+      "Availability": "17/1wk",
+      "Weight": "-",
+      "Cost": "2195200",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Medical Clinic Rating 1",
+      "Rating": "1",
+      "Availability": "12/1wk",
+      "Weight": "-",
+      "Cost": "200000",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Medical Clinic Rating 2",
+      "Rating": "2",
+      "Availability": "13/1wk",
+      "Weight": "-",
+      "Cost": "345600",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Medical Clinic Rating 3",
+      "Rating": "3",
+      "Availability": "14/1wk",
+      "Weight": "-",
+      "Cost": "548800",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Medical Clinic Rating 4",
+      "Rating": "4",
+      "Availability": "15/1wk",
+      "Weight": "-",
+      "Cost": "819200",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Medical Clinic Rating 5",
+      "Rating": "5",
+      "Availability": "16/1wk",
+      "Weight": "-",
+      "Cost": "1166400",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Medical Clinic Rating 6",
+      "Rating": "6",
+      "Availability": "17/1wk",
+      "Weight": "-",
+      "Cost": "1600000",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Medical Clinic Rating 7",
+      "Rating": "7",
+      "Availability": "18/1wk",
+      "Weight": "-",
+      "Cost": "2129600",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Medical Clinic Rating 8",
+      "Rating": "8",
+      "Availability": "19/1wk",
+      "Weight": "-",
+      "Cost": "2764800",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Medical Clinic Rating 9",
+      "Rating": "9",
+      "Availability": "20/1wk",
+      "Weight": "-",
+      "Cost": "3515200",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Medical Clinic Rating 10",
+      "Rating": "10",
+      "Availability": "21/1wk",
+      "Weight": "-",
+      "Cost": "4390400",
+      "Street Index": "2",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Hosptial Rating 1",
+      "Rating": "1",
+      "Availability": "2/1mo",
+      "Weight": "-",
+      "Cost": "9604000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Hosptial Rating 2",
+      "Rating": "2",
+      "Availability": "4/1mo",
+      "Weight": "-",
+      "Cost": "16384000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Hosptial Rating 3",
+      "Rating": "3",
+      "Availability": "6/1mo",
+      "Weight": "-",
+      "Cost": "26244000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Hosptial Rating 4",
+      "Rating": "4",
+      "Availability": "8/1mo",
+      "Weight": "-",
+      "Cost": "40000000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Hosptial Rating 5",
+      "Rating": "5",
+      "Availability": "10/1mo",
+      "Weight": "-",
+      "Cost": "58564000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Hosptial Rating 6",
+      "Rating": "6",
+      "Availability": "12/1mo",
+      "Weight": "-",
+      "Cost": "82944000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Hosptial Rating 7",
+      "Rating": "7",
+      "Availability": "14/1mo",
+      "Weight": "-",
+      "Cost": "114244000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Hosptial Rating 8",
+      "Rating": "8",
+      "Availability": "16/1mo",
+      "Weight": "-",
+      "Cost": "153664000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Hosptial Rating 9",
+      "Rating": "9",
+      "Availability": "18/1mo",
+      "Weight": "-",
+      "Cost": "202500000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Hosptial Rating 10",
+      "Rating": "10",
+      "Availability": "20/1mo",
+      "Weight": "-",
+      "Cost": "262144000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Hosptial Rating 1",
+      "Rating": "1",
+      "Availability": "2/1mo",
+      "Weight": "-",
+      "Cost": "19208000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Hosptial Rating 2",
+      "Rating": "2",
+      "Availability": "4/1mo",
+      "Weight": "-",
+      "Cost": "32768000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Hosptial Rating 3",
+      "Rating": "3",
+      "Availability": "6/1mo",
+      "Weight": "-",
+      "Cost": "52488000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Hosptial Rating 4",
+      "Rating": "4",
+      "Availability": "8/1mo",
+      "Weight": "-",
+      "Cost": "80000000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Hosptial Rating 5",
+      "Rating": "5",
+      "Availability": "10/1mo",
+      "Weight": "-",
+      "Cost": "117128000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Hosptial Rating 6",
+      "Rating": "6",
+      "Availability": "12/1mo",
+      "Weight": "-",
+      "Cost": "165888000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Hosptial Rating 7",
+      "Rating": "7",
+      "Availability": "14/1mo",
+      "Weight": "-",
+      "Cost": "228488000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Hosptial Rating 8",
+      "Rating": "8",
+      "Availability": "16/1mo",
+      "Weight": "-",
+      "Cost": "307328000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Hosptial Rating 9",
+      "Rating": "9",
+      "Availability": "18/1mo",
+      "Weight": "-",
+      "Cost": "405000000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Alpha Hosptial Rating 10",
+      "Rating": "10",
+      "Availability": "20/1mo",
+      "Weight": "-",
+      "Cost": "524288000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Hosptial Rating 1",
+      "Rating": "1",
+      "Availability": "7/1mo",
+      "Weight": "-",
+      "Cost": "38416000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Hosptial Rating 2",
+      "Rating": "2",
+      "Availability": "9/1mo",
+      "Weight": "-",
+      "Cost": "65536000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Hosptial Rating 3",
+      "Rating": "3",
+      "Availability": "11/1mo",
+      "Weight": "-",
+      "Cost": "104976000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Hosptial Rating 4",
+      "Rating": "4",
+      "Availability": "13/1mo",
+      "Weight": "-",
+      "Cost": "160000000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Hosptial Rating 5",
+      "Rating": "5",
+      "Availability": "15/1mo",
+      "Weight": "-",
+      "Cost": "234256000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Hosptial Rating 6",
+      "Rating": "6",
+      "Availability": "17/1mo",
+      "Weight": "-",
+      "Cost": "331776000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Hosptial Rating 7",
+      "Rating": "7",
+      "Availability": "19/1mo",
+      "Weight": "-",
+      "Cost": "456976000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Hosptial Rating 8",
+      "Rating": "8",
+      "Availability": "21/1mo",
+      "Weight": "-",
+      "Cost": "614656000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Hosptial Rating 9",
+      "Rating": "9",
+      "Availability": "23/1mo",
+      "Weight": "-",
+      "Cost": "810000000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Beta Hosptial Rating 10",
+      "Rating": "10",
+      "Availability": "25/1mo",
+      "Weight": "-",
+      "Cost": "1048576000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Hosptial Rating 1",
+      "Rating": "1",
+      "Availability": "11/1mo",
+      "Weight": "-",
+      "Cost": "76832000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Hosptial Rating 2",
+      "Rating": "2",
+      "Availability": "13/1mo",
+      "Weight": "-",
+      "Cost": "131072000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Hosptial Rating 3",
+      "Rating": "3",
+      "Availability": "15/1mo",
+      "Weight": "-",
+      "Cost": "209952000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Hosptial Rating 4",
+      "Rating": "4",
+      "Availability": "17/1mo",
+      "Weight": "-",
+      "Cost": "320000000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Hosptial Rating 5",
+      "Rating": "5",
+      "Availability": "19/1mo",
+      "Weight": "-",
+      "Cost": "468512000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Hosptial Rating 6",
+      "Rating": "6",
+      "Availability": "21/1mo",
+      "Weight": "-",
+      "Cost": "663552000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Hosptial Rating 7",
+      "Rating": "7",
+      "Availability": "23/1mo",
+      "Weight": "-",
+      "Cost": "913952000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Hosptial Rating 8",
+      "Rating": "8",
+      "Availability": "25/1mo",
+      "Weight": "-",
+      "Cost": "1229312000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Hosptial Rating 9",
+      "Rating": "9",
+      "Availability": "27/1mo",
+      "Weight": "-",
+      "Cost": "1620000000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "Delta Hosptial Rating 10",
+      "Rating": "10",
+      "Availability": "29/1mo",
+      "Weight": "-",
+      "Cost": "2097152000",
+      "Street Index": "3",
+      "BookPage": "mm.138"
+    },
+    {
+      "Name": "DocWagon Basic",
+      "Rating": "-",
+      "Availability": "On Payment",
+      "Weight": "-",
+      "Cost": "5000",
+      "Street Index": "1",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "DocWagon Gold",
+      "Rating": "-",
+      "Availability": "On Payment",
+      "Weight": "-",
+      "Cost": "25000",
+      "Street Index": "1",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "DocWagon Platinum",
+      "Rating": "-",
+      "Availability": "On Payment",
+      "Weight": "-",
+      "Cost": "50000",
+      "Street Index": "1",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "DocWagon Super Platinum",
+      "Rating": "-",
+      "Availability": "On Payment",
+      "Weight": "-",
+      "Cost": "100000",
+      "Street Index": "1",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Antidote Patch [1]",
+      "Rating": "1",
+      "Availability": "6/72hrs",
+      "Weight": "-",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Antidote Patch [2]",
+      "Rating": "2",
+      "Availability": "6/72hrs",
+      "Weight": "-",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Antidote Patch [3]",
+      "Rating": "3",
+      "Availability": "6/72hrs",
+      "Weight": "-",
+      "Cost": "150",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Antidote Patch [4]",
+      "Rating": "4",
+      "Availability": "6/72hrs",
+      "Weight": "-",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Antidote Patch [5]",
+      "Rating": "5",
+      "Availability": "6/72hrs",
+      "Weight": "-",
+      "Cost": "250",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Antidote Patch [6]",
+      "Rating": "6",
+      "Availability": "6/72hrs",
+      "Weight": "-",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Antidote Patch [7]",
+      "Rating": "7",
+      "Availability": "6/72hrs",
+      "Weight": "-",
+      "Cost": "350",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Antidote Patch [8]",
+      "Rating": "8",
+      "Availability": "6/72hrs",
+      "Weight": "-",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Stimulant Patch [1]",
+      "Rating": "1",
+      "Availability": "2/24hrs",
+      "Weight": "-",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Stimulant Patch [2]",
+      "Rating": "2",
+      "Availability": "2/24hrs",
+      "Weight": "-",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Stimulant Patch [3]",
+      "Rating": "3",
+      "Availability": "2/24hrs",
+      "Weight": "-",
+      "Cost": "75",
+      "Street Index": "1",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Stimulant Patch [4]",
+      "Rating": "4",
+      "Availability": "2/24hrs",
+      "Weight": "-",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Stimulant Patch [5]",
+      "Rating": "5",
+      "Availability": "2/24hrs",
+      "Weight": "-",
+      "Cost": "125",
+      "Street Index": "1",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Stimulant Patch [6]",
+      "Rating": "6",
+      "Availability": "2/24hrs",
+      "Weight": "-",
+      "Cost": "150",
+      "Street Index": "1",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Tranq Patch [1]",
+      "Rating": "1",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Tranq Patch [2]",
+      "Rating": "2",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "40",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Tranq Patch [3]",
+      "Rating": "3",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "60",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Tranq Patch [4]",
+      "Rating": "4",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "80",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Tranq Patch [5]",
+      "Rating": "5",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Tranq Patch [6]",
+      "Rating": "6",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "120",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Tranq Patch [7]",
+      "Rating": "7",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "140",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Tranq Patch [8]",
+      "Rating": "8",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "160",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Tranq Patch [9]",
+      "Rating": "9",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "180",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Tranq Patch [10]",
+      "Rating": "10",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sr3.304"
+    },
+    {
+      "Name": "Trauma Patch",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "500",
+      "Street Index": "4",
+      "BookPage": "sr3.302"
+    },
+    {
+      "Name": "Antibac Level [1]",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "st.77"
+    },
+    {
+      "Name": "Antibac Level [2]",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "st.77"
+    },
+    {
+      "Name": "Antibac Level [3]",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "st.77"
+    },
+    {
+      "Name": "Antibac Level [4]",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "st.77"
+    },
+    {
+      "Name": "Antibac Level [5]",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "st.77"
+    },
+    {
+      "Name": "Antibac Level [6]",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "st.77"
+    },
+    {
+      "Name": "Antibac Level [7]",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "1500",
+      "Street Index": "1",
+      "BookPage": "st.77"
+    },
+    {
+      "Name": "Antibac Level [8]",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "1500",
+      "Street Index": "1",
+      "BookPage": "st.77"
+    },
+    {
+      "Name": "Antibac Level [9]",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "1500",
+      "Street Index": "1",
+      "BookPage": "st.77"
+    },
+    {
+      "Name": "Antibac Level [10]",
+      "Rating": "-",
+      "Availability": "4/48hrs",
+      "Weight": "-",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "st.77"
+    },
+    {
+      "Name": "Antibac Level [1]",
+      "Rating": "1",
+      "Availability": "2/24 days",
+      "Weight": "-",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Antibac Level [2]",
+      "Rating": "2",
+      "Availability": "2/24 days",
+      "Weight": "-",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Antibac Level [3]",
+      "Rating": "3",
+      "Availability": "2/24 days",
+      "Weight": "-",
+      "Cost": "1500",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Antibac Level [4]",
+      "Rating": "4",
+      "Availability": "2/24 days",
+      "Weight": "-",
+      "Cost": "4000",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Antibac Level [5]",
+      "Rating": "5",
+      "Availability": "2/24 days",
+      "Weight": "-",
+      "Cost": "5000",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Antibac Level [6]",
+      "Rating": "6",
+      "Availability": "2/24 days",
+      "Weight": "-",
+      "Cost": "6000",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Antibac Level [7]",
+      "Rating": "7",
+      "Availability": "4/24 days",
+      "Weight": "-",
+      "Cost": "10500",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Antibac Level [8]",
+      "Rating": "8",
+      "Availability": "4/24 days",
+      "Weight": "-",
+      "Cost": "12000",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Antibac Level [9]",
+      "Rating": "9",
+      "Availability": "4/24 days",
+      "Weight": "-",
+      "Cost": "13500",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Antibac Level [10]",
+      "Rating": "10",
+      "Availability": "6/24 days",
+      "Weight": "-",
+      "Cost": "25000",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Binder 1->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "st.78"
+    },
+    {
+      "Name": "Binder 2->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "st.78"
+    },
+    {
+      "Name": "Binder 3->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "300",
+      "Street Index": "1",
+      "BookPage": "st.78"
+    },
+    {
+      "Name": "Binder 4->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "st.78"
+    },
+    {
+      "Name": "Binder 5->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "st.78"
+    },
+    {
+      "Name": "Binder 6->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "st.78"
+    },
+    {
+      "Name": "Binder 7->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "900",
+      "Street Index": "1",
+      "BookPage": "st.78"
+    },
+    {
+      "Name": "Binder 8->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "900",
+      "Street Index": "1",
+      "BookPage": "st.78"
+    },
+    {
+      "Name": "Binder 9->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "900",
+      "Street Index": "1",
+      "BookPage": "st.78"
+    },
+    {
+      "Name": "Binder 10->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "1500",
+      "Street Index": "1",
+      "BookPage": "st.78"
+    },
+    {
+      "Name": "Binder 1->",
+      "Rating": "1",
+      "Availability": "always",
+      "Weight": "-",
+      "Cost": "300",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Binder 2->",
+      "Rating": "2",
+      "Availability": "always",
+      "Weight": "-",
+      "Cost": "600",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Binder 3->",
+      "Rating": "3",
+      "Availability": "always",
+      "Weight": "-",
+      "Cost": "900",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Binder 4->",
+      "Rating": "4",
+      "Availability": "2/48 days",
+      "Weight": "-",
+      "Cost": "2400",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Binder 5->",
+      "Rating": "5",
+      "Availability": "2/48 days",
+      "Weight": "-",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Binder 6->",
+      "Rating": "6",
+      "Availability": "2/48 days",
+      "Weight": "-",
+      "Cost": "3600",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Binder 7->",
+      "Rating": "7",
+      "Availability": "4/48 days",
+      "Weight": "-",
+      "Cost": "6300",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Binder 8->",
+      "Rating": "8",
+      "Availability": "4/48 days",
+      "Weight": "-",
+      "Cost": "7200",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Binder 9->",
+      "Rating": "9",
+      "Availability": "4/48 days",
+      "Weight": "-",
+      "Cost": "8100",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Binder 10->",
+      "Rating": "10",
+      "Availability": "6/48 days",
+      "Weight": "-",
+      "Cost": "15000",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Gene Cleansing",
+      "Rating": "-",
+      "Availability": "6/30days",
+      "Weight": "-",
+      "Cost": "50000",
+      "Street Index": "2.5",
+      "BookPage": "st.74"
+    },
+    {
+      "Name": "Genetic Correction",
+      "Rating": "-",
+      "Availability": "6/30days",
+      "Weight": "-",
+      "Cost": "60000",
+      "Street Index": "2.5",
+      "BookPage": "st.74"
+    },
+    {
+      "Name": "Gene Reconstruct",
+      "Rating": "-",
+      "Availability": "6/30days",
+      "Weight": "-",
+      "Cost": "100000",
+      "Street Index": "2.5",
+      "BookPage": "st.74"
+    },
+    {
+      "Name": "Other Gene Therapy",
+      "Rating": "-",
+      "Availability": "6/30days",
+      "Weight": "-",
+      "Cost": "50000",
+      "Street Index": "2.5",
+      "BookPage": "st.74"
+    },
+    {
+      "Name": "Leonization",
+      "Rating": "-",
+      "Availability": "6/30days",
+      "Weight": "-",
+      "Cost": "2000000",
+      "Street Index": "2.5",
+      "BookPage": "st.74"
+    },
+    {
+      "Name": "Single Immunization->",
+      "Rating": "-",
+      "Availability": "6/20days",
+      "Weight": "-",
+      "Cost": "40000",
+      "Street Index": "2",
+      "BookPage": "st.75"
+    },
+    {
+      "Name": "Full Spectrum Immunization",
+      "Rating": "-",
+      "Availability": "6/20days",
+      "Weight": "-",
+      "Cost": "300000",
+      "Street Index": "2",
+      "BookPage": "st.75"
+    },
+    {
+      "Name": "Zeta-Interpheron 1->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "st.79"
+    },
+    {
+      "Name": "Zeta-Interpheron 2->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "st.79"
+    },
+    {
+      "Name": "Zeta-Interpheron 3->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "st.79"
+    },
+    {
+      "Name": "Zeta-Interpheron 4->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "800",
+      "Street Index": "2",
+      "BookPage": "st.79"
+    },
+    {
+      "Name": "Zeta-Interpheron 5->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "800",
+      "Street Index": "2",
+      "BookPage": "st.79"
+    },
+    {
+      "Name": "Zeta-Interpheron 6->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "800",
+      "Street Index": "2",
+      "BookPage": "st.79"
+    },
+    {
+      "Name": "Zeta-Interpheron 7->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "1200",
+      "Street Index": "2",
+      "BookPage": "st.79"
+    },
+    {
+      "Name": "Zeta-Interpheron 8->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "1200",
+      "Street Index": "2",
+      "BookPage": "st.79"
+    },
+    {
+      "Name": "Zeta-Interpheron 9->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "1200",
+      "Street Index": "2",
+      "BookPage": "st.79"
+    },
+    {
+      "Name": "Zeta-Interpheron 10->",
+      "Rating": "-",
+      "Availability": "4/32hrs",
+      "Weight": "-",
+      "Cost": "2000",
+      "Street Index": "2",
+      "BookPage": "st.79"
+    },
+    {
+      "Name": "Zeta-Interpheron 1->",
+      "Rating": "1",
+      "Availability": "always",
+      "Weight": "-",
+      "Cost": "400",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Zeta-Interpheron 2->",
+      "Rating": "2",
+      "Availability": "always",
+      "Weight": "-",
+      "Cost": "800",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Zeta-Interpheron 3->",
+      "Rating": "3",
+      "Availability": "always",
+      "Weight": "-",
+      "Cost": "1200",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Zeta-Interpheron 4->",
+      "Rating": "4",
+      "Availability": "2/48 days",
+      "Weight": "-",
+      "Cost": "3200",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Zeta-Interpheron 5->",
+      "Rating": "5",
+      "Availability": "2/48 days",
+      "Weight": "-",
+      "Cost": "4000",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Zeta-Interpheron 6->",
+      "Rating": "6",
+      "Availability": "2/48 days",
+      "Weight": "-",
+      "Cost": "4800",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Zeta-Interpheron 7->",
+      "Rating": "7",
+      "Availability": "4/48 days",
+      "Weight": "-",
+      "Cost": "8400",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Zeta-Interpheron 8->",
+      "Rating": "8",
+      "Availability": "4/48 days",
+      "Weight": "-",
+      "Cost": "9600",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Zeta-Interpheron 9->",
+      "Rating": "9",
+      "Availability": "4/48 days",
+      "Weight": "-",
+      "Cost": "10800",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Zeta-Interpheron 10->",
+      "Rating": "10",
+      "Availability": "6/48 days",
+      "Weight": "-",
+      "Cost": "20000",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "DMSO (1 dose)",
+      "Rating": "-",
+      "Availability": "2/12hrs",
+      "Weight": "-",
+      "Cost": "10",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Ebola Plus (1 dose)",
+      "Rating": "-",
+      "Availability": "20/30days",
+      "Weight": "-",
+      "Cost": "5000",
+      "Street Index": "6",
+      "BookPage": "sota.30"
+    },
+    {
+      "Name": "Gamma-Anthrax (1 dose)",
+      "Rating": "-",
+      "Availability": "14/30days",
+      "Weight": "-",
+      "Cost": "180",
+      "Street Index": "6",
+      "BookPage": "st.81"
+    },
+    {
+      "Name": "Gamma-Anthrax (1 dose)",
+      "Rating": "-",
+      "Availability": "16/30days",
+      "Weight": "-",
+      "Cost": "1250",
+      "Street Index": "5",
+      "BookPage": "sota.30"
+    },
+    {
+      "Name": "Doom (1 dose)",
+      "Rating": "-",
+      "Availability": "14/30days",
+      "Weight": "-",
+      "Cost": "500",
+      "Street Index": "5",
+      "BookPage": "st.80"
+    },
+    {
+      "Name": "Myco-Protein",
+      "Rating": "-",
+      "Availability": "always",
+      "Weight": "-",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "st.82"
+    },
+    {
+      "Name": "Witch",
+      "Rating": "-",
+      "Availability": "-",
+      "Weight": "-",
+      "Cost": "-",
+      "Street Index": "-",
+      "BookPage": "mm.123"
+    }
+  ]
+}

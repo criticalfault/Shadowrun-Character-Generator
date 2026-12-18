@@ -1,0 +1,47 @@
+{
+  "Name": "Simsense",
+  "attributes": [
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "CCSS External Decoder",
+      "Availability": "8/2weeks",
+      "Cost": "10000",
+      "Street Index": "3",
+      "BookPage": "cs.76"
+    },
+    {
+      "Name": "CCSS Internal Decoder",
+      "Availability": "12/3weeks",
+      "Cost": "+7500",
+      "Street Index": "3",
+      "BookPage": "cs.76"
+    },
+    {
+      "Name": "CCSS Device Retrofit",
+      "Availability": "N/A",
+      "Cost": "25 % of original cost",
+      "Street Index": "N/A",
+      "BookPage": "cs.76"
+    },
+    {
+      "Name": "CCSS Device",
+      "Availability": "N/A",
+      "Cost": "+20 % of original cost",
+      "Street Index": "N/A",
+      "BookPage": "cs.76"
+    },
+    {
+      "Name": "CCSS Drone",
+      "Availability": "N/A",
+      "Cost": "1500",
+      "Street Index": "N/A",
+      "BookPage": "cs.76"
+    }
+  ]
+}

@@ -37,6 +37,7 @@ import DiceRollerTray from "./DiceRollerTray";
 import SignInPopup from "./SignInPopup";
 import { Grid } from "@mui/material";
 import { calcEssence, magicFromEssence, isAwakened, calcBioIndex, effectiveMagic } from "../utils/essence";
+import { preloadGear } from "../utils/gearData";
 import { trackEditionChanged, trackTabChanged, trackCharacterFinalized, trackCustomVehicleSaved, trackCustomWeaponSaved, trackCustomDeckSaved } from '../analytics';
 // import TableAttribute from "./CustomTable";
 function CustomTabPanel(props) {
@@ -292,6 +293,14 @@ export default function BasicTabs() {
         plevel: powerLevel,
       }));
   }
+
+  // Fetch the gear list in the background once the page is idle, so the Gear
+  // tab opens without a wait. It isn't part of the first download any more.
+  React.useEffect(() => {
+    const hasIdle = typeof window.requestIdleCallback === 'function';
+    const handle = hasIdle ? window.requestIdleCallback(() => preloadGear(Edition)) : setTimeout(() => preloadGear(Edition), 1500);
+    return () => (hasIdle ? window.cancelIdleCallback(handle) : clearTimeout(handle));
+  }, [Edition]);
 
   // Before finalization, an awakened character's Magic is their Essence rounded down
   // (e.g. 5.98 Essence -> Magic 5). Re-checked whenever cyberware, the magic choice

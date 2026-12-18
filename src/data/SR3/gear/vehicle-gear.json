@@ -1,0 +1,114 @@
+{
+  "Name": "Vehiclegear",
+  "attributes": [
+    "Weight",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "Legal",
+    "BookPage",
+    "Notes"
+  ],
+  "entries": [
+    {
+      "Name": "Sentinel Pod I",
+      "Availability": "5/1week",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "cs.92"
+    },
+    {
+      "Name": "Sentinel Pod II",
+      "Availability": "6/1week",
+      "Cost": "3500",
+      "Street Index": "2",
+      "BookPage": "cs.92"
+    },
+    {
+      "Name": "Sentinel Pod III",
+      "Availability": "6/2weeks",
+      "Cost": "5000",
+      "Street Index": "2",
+      "BookPage": "cs.92"
+    },
+    {
+      "Name": "Sentinel Pod IV",
+      "Availability": "8/2weeks",
+      "Cost": "7500",
+      "Street Index": "2",
+      "BookPage": "cs.92"
+    },
+    {
+      "Name": "Charges for Smokegen. small(6)",
+      "Availability": "4/72hrs",
+      "Cost": "700",
+      "Street Index": "2",
+      "BookPage": "fof.71"
+    },
+    {
+      "Name": "Abl. Vehicle Armor Level [1]",
+      "Availability": "8/14days",
+      "Cost": "700",
+      "Street Index": "2",
+      "BookPage": "fof.72"
+    },
+    {
+      "Name": "Abl. Vehicle Armor Level [2]",
+      "Availability": "12/14days",
+      "Cost": "1600",
+      "Street Index": "2",
+      "BookPage": "fof.72"
+    },
+    {
+      "Name": "Abl. Vehicle Armor Level [3]",
+      "Availability": "14/21days",
+      "Cost": "2500",
+      "Street Index": "2",
+      "BookPage": "fof.72"
+    },
+    {
+      "Name": "Spike Strip",
+      "Weight": "5",
+      "Availability": "8/7 days",
+      "Cost": "500",
+      "Street Index": "2",
+      "Legal": "4-U",
+      "BookPage": "r3.99"
+    },
+    {
+      "Name": "Zapper Strip",
+      "Weight": "3",
+      "Availability": "10/28 days",
+      "Cost": "5000",
+      "Street Index": "3",
+      "Legal": "5-V",
+      "BookPage": "r3.99"
+    },
+    {
+      "Name": "Oil Tank Refill (Oil-Slick Sprayer)",
+      "Weight": "2",
+      "Availability": "5/14 days",
+      "Cost": "50",
+      "Street Index": "2",
+      "Legal": "8-U",
+      "BookPage": "r3.100"
+    },
+    {
+      "Name": "Transponder Library Chip (per Mp)",
+      "Availability": "5/48 hrs",
+      "Cost": "20",
+      "Street Index": "2",
+      "Legal": "6-S",
+      "BookPage": "r3.100",
+      "Notes": "Cost is Mp × 20¥ — set Amount to the chip size in Mp."
+    },
+    {
+      "Name": "Vehicle Termination Chip",
+      "Availability": "5/7 days",
+      "Cost": "500",
+      "Street Index": "2",
+      "Legal": "8P-S",
+      "BookPage": "r3.99"
+    }
+  ]
+}

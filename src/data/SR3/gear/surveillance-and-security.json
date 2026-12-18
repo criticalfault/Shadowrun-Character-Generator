@@ -1,0 +1,1571 @@
+{
+  "Name": "Surveillance and Security",
+  "attributes": [
+    "Concealability",
+    "Weight",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "Credstick Invalidation Switch",
+      "Concealability": "14",
+      "Weight": "-",
+      "Availability": "6/24hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "tss.10"
+    },
+    {
+      "Name": "Master Component",
+      "Concealability": "3",
+      "Weight": "2.5",
+      "Availability": "12/1mth",
+      "Cost": "30000",
+      "Street Index": "3",
+      "BookPage": "cc.54"
+    },
+    {
+      "Name": "Receiver Component",
+      "Concealability": "4",
+      "Weight": "1",
+      "Availability": "12/3wks",
+      "Cost": "10000",
+      "Street Index": "2",
+      "BookPage": "cc.54"
+    },
+    {
+      "Name": "Remote Trigger System (Weapon)",
+      "Concealability": "-2",
+      "Weight": "1",
+      "Availability": "12/1mth",
+      "Cost": "2500",
+      "Street Index": "2",
+      "BookPage": "cc.54"
+    },
+    {
+      "Name": "Ballpoint Pen Micro-tranceiver",
+      "Concealability": "9",
+      "Weight": "-",
+      "Availability": "8/96hrs",
+      "Cost": "4500",
+      "Street Index": "2",
+      "BookPage": "sota2.34"
+    },
+    {
+      "Name": "Cellular Trigger",
+      "Concealability": "12",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "100",
+      "Street Index": "1.5",
+      "BookPage": "sota2.37"
+    },
+    {
+      "Name": "Laser Link",
+      "Concealability": "4",
+      "Weight": "1",
+      "Availability": "10/2wks",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "cc.55"
+    },
+    {
+      "Name": "Microwave Link",
+      "Concealability": "3",
+      "Weight": "1",
+      "Availability": "14/2wks",
+      "Cost": "5000",
+      "Street Index": "2",
+      "BookPage": "cc.55"
+    },
+    {
+      "Name": "Master Unit (TacComm)",
+      "Concealability": "-",
+      "Weight": "75",
+      "Availability": "24/21days",
+      "Cost": "60000",
+      "Street Index": "3",
+      "BookPage": "fof.58"
+    },
+    {
+      "Name": "Personal Comm Unit (TacComm)",
+      "Concealability": "-",
+      "Weight": ".5",
+      "Availability": "12/14days",
+      "Cost": "18500",
+      "Street Index": "2",
+      "BookPage": "fof.58"
+    },
+    {
+      "Name": "Portable Master Unit (TacComm)",
+      "Concealability": "8",
+      "Weight": "20",
+      "Availability": "18/14days",
+      "Cost": "120000",
+      "Street Index": "2",
+      "BookPage": "fof.58"
+    },
+    {
+      "Name": "Simrig",
+      "Concealability": "10",
+      "Weight": ".5",
+      "Availability": "8/2weeks",
+      "Cost": "50000",
+      "Street Index": "2",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Subvocal Microphone",
+      "Concealability": "12",
+      "Weight": "-",
+      "Availability": "3/48hrs",
+      "Cost": "500",
+      "Street Index": "1.25",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Satellite Dish - Std. Portable",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "800",
+      "Street Index": "1",
+      "BookPage": "cc.55"
+    },
+    {
+      "Name": "Satellite Dish - Lge. Portable",
+      "Concealability": "-",
+      "Weight": "8",
+      "Availability": "6/48hrs",
+      "Cost": "1200",
+      "Street Index": "1",
+      "BookPage": "cc.55"
+    },
+    {
+      "Name": "Satellite Dish - Fixed Base",
+      "Concealability": "-",
+      "Weight": "60",
+      "Availability": "5/1wk",
+      "Cost": "900",
+      "Street Index": "1",
+      "BookPage": "cc.55"
+    },
+    {
+      "Name": "Satellite Dish - Temporary",
+      "Concealability": "4",
+      "Weight": "3",
+      "Availability": "4/24hrs",
+      "Cost": "1000",
+      "Street Index": ".5",
+      "BookPage": "cc.55"
+    },
+    {
+      "Name": "ECCM",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "+1per",
+      "Cost": "RatingX1000",
+      "Street Index": "+0.5per",
+      "BookPage": "sr3.290"
+    },
+    {
+      "Name": "Commercial Grade",
+      "Concealability": "6",
+      "Weight": ".5",
+      "Availability": "4/24hrs",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Profesional Grade",
+      "Concealability": "6",
+      "Weight": "1",
+      "Availability": "6/48hrs",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Mana-sensitive",
+      "Concealability": "4",
+      "Weight": "2.5",
+      "Availability": "6/8days",
+      "Cost": "5000",
+      "Street Index": "2",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Color",
+      "Concealability": "9",
+      "Weight": "-",
+      "Availability": "4/24hrs",
+      "Cost": "1",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Infrared (per 25 shots)",
+      "Concealability": "9",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Mana-sensitive Film (1 plate)",
+      "Concealability": "7",
+      "Weight": "0.5",
+      "Availability": "6/8days",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Micro-Camcorder",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "2500",
+      "Street Index": "2",
+      "BookPage": "sr3.292"
+    },
+    {
+      "Name": "Sony HB500 Portacam",
+      "Concealability": "-",
+      "Weight": "3.5",
+      "Availability": "4/72hrs",
+      "Cost": "2200",
+      "Street Index": "2",
+      "BookPage": "sr3.292"
+    },
+    {
+      "Name": "Sony CB500 Cybercam",
+      "Concealability": "-",
+      "Weight": "5.5",
+      "Availability": "5/72hrs",
+      "Cost": "2700",
+      "Street Index": "2",
+      "BookPage": "sr3.292"
+    },
+    {
+      "Name": "Tridlink Adapter",
+      "Concealability": "6",
+      "Weight": "1",
+      "Availability": "2/72hrs",
+      "Cost": "700",
+      "Street Index": "2",
+      "BookPage": "sr3.292"
+    },
+    {
+      "Name": "Low-wattage Flashlight",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "cs.72"
+    },
+    {
+      "Name": "Low-wattage Gun-Flashlight",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "2/24hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "cs.72"
+    },
+    {
+      "Name": "Low-wattage Floodlight",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "150",
+      "Street Index": "1",
+      "BookPage": "cs.72"
+    },
+    {
+      "Name": "Active Infrared Flashlight",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "cs.72"
+    },
+    {
+      "Name": "Active Infrared Gun-Flashlight",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "6/48hrs",
+      "Cost": "250",
+      "Street Index": "2",
+      "BookPage": "cs.72"
+    },
+    {
+      "Name": "Active Infrared Floodlight",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "5/48hrs",
+      "Cost": "350",
+      "Street Index": "2",
+      "BookPage": "cs.72"
+    },
+    {
+      "Name": "Ultraviolet Flashlight",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/4days",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "cs.72"
+    },
+    {
+      "Name": "Ultraviolet Gun-Flashlight",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "6/4days",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "cs.72"
+    },
+    {
+      "Name": "Ultraviolet Floodlight",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/4days",
+      "Cost": "750",
+      "Street Index": "2",
+      "BookPage": "cs.72"
+    },
+    {
+      "Name": "ECHO Cyberlink jammer",
+      "Concealability": "8",
+      "Weight": ".5",
+      "Availability": "NA",
+      "Cost": "NA",
+      "Street Index": "NA",
+      "BookPage": "fra.141"
+    },
+    {
+      "Name": "PanicButton Jammer",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/48hrs",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Portacom Jammer",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/24hrs",
+      "Cost": "20",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Radio Jammer",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "5/36hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "PANICBUTTON Hook-Up",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "Call Lone Star",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "sr3.292"
+    },
+    {
+      "Name": "PANICBUTTON Shortcut",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "6/24hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "tss.10"
+    },
+    {
+      "Name": "Advanced Alarm Removal Kit",
+      "Concealability": "2",
+      "Weight": "3",
+      "Availability": "8/12hrs",
+      "Cost": "2900",
+      "Street Index": "5",
+      "BookPage": "cb1.18"
+    },
+    {
+      "Name": "Containment Manacles",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "8/1week",
+      "Cost": "2500",
+      "Street Index": "2",
+      "BookPage": "sr3.292"
+    },
+    {
+      "Name": "Restraints",
+      "Concealability": "3",
+      "Weight": ".5",
+      "Availability": "4/48hrs",
+      "Cost": "20",
+      "Street Index": "1",
+      "BookPage": "sr3.294"
+    },
+    {
+      "Name": "Restraints",
+      "Concealability": "3",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "sr3.294"
+    },
+    {
+      "Name": "Jackstopper",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "sr3.292"
+    },
+    {
+      "Name": "Skilltwitchers",
+      "Concealability": "9",
+      "Weight": "-",
+      "Availability": "6/72hrs",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sr3.292"
+    },
+    {
+      "Name": "Squealer",
+      "Concealability": "4",
+      "Weight": "-",
+      "Availability": "6/72hrs",
+      "Cost": "100",
+      "Street Index": "2",
+      "BookPage": "sr3.292"
+    },
+    {
+      "Name": "Nav-Dat GPS",
+      "Concealability": "8",
+      "Weight": ".5",
+      "Availability": "6/48hrs",
+      "Cost": "700",
+      "Street Index": "1",
+      "BookPage": "sr3.293"
+    },
+    {
+      "Name": "Suction Cup",
+      "Concealability": "6",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "sota.97"
+    },
+    {
+      "Name": "Chemical Acidizer",
+      "Concealability": "-",
+      "Weight": ".2",
+      "Availability": "10/6days",
+      "Cost": "150",
+      "Street Index": ".5",
+      "BookPage": "tss.12"
+    },
+    {
+      "Name": "Insulated Gloves",
+      "Concealability": "9",
+      "Weight": "0",
+      "Availability": "Always",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sr3.XXX"
+    },
+    {
+      "Name": "LaserTrack Aerosol",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/24hrs",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Linozap",
+      "Concealability": "5",
+      "Weight": ".75",
+      "Availability": "6/4 days",
+      "Cost": "350",
+      "Street Index": "2",
+      "BookPage": "cb1.13"
+    },
+    {
+      "Name": "Personal Body Alarm",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "on payment",
+      "Cost": "varies",
+      "Street Index": "-",
+      "BookPage": "cb1.18"
+    },
+    {
+      "Name": "See Through Paper Spray",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "15",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Surveillance Kit",
+      "Concealability": "-",
+      "Weight": "6.5",
+      "Availability": "6/5days",
+      "Cost": "98000",
+      "Street Index": "2",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Synthetic Print Duplication",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/12hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "ThunderArc Automapper",
+      "Concealability": "7",
+      "Weight": ".5",
+      "Availability": "6/48hrs",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Ultrasound Detector",
+      "Concealability": "8",
+      "Weight": ".2",
+      "Availability": "8/48hrs",
+      "Cost": "1500",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Ultrasound Detector",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "6/72hrs",
+      "Cost": "40",
+      "Street Index": "3",
+      "BookPage": "sr3.292"
+    },
+    {
+      "Name": "Ultrasound Detector",
+      "Concealability": "8",
+      "Weight": ".2",
+      "Availability": "8/48hrs",
+      "Cost": "1500",
+      "Street Index": "1.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Linear Beam Commllink",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "6/72hrs",
+      "Cost": "2000",
+      "Street Index": "2.5",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Wire Cutters",
+      "Concealability": "12",
+      "Weight": "1",
+      "Availability": "Always",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "sr3.294"
+    },
+    {
+      "Name": "Proxy Emitter",
+      "Concealability": "6",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "sota.98"
+    },
+    {
+      "Name": "Lockpick Set",
+      "Concealability": "10",
+      "Weight": "1",
+      "Availability": "6/1wk",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "sota.100"
+    },
+    {
+      "Name": "Sony Scanbuddy",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "sota.28"
+    },
+    {
+      "Name": "Yakashima Gentest Pro",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "1500",
+      "Street Index": "1",
+      "BookPage": "sota.28"
+    },
+    {
+      "Name": "Genexpress Assaymatic 5131",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "6/14days",
+      "Cost": "2500",
+      "Street Index": "1",
+      "BookPage": "sota.28"
+    },
+    {
+      "Name": "Universal Omnitech GSC-15",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "10/21days",
+      "Cost": "3500",
+      "Street Index": "2",
+      "BookPage": "sota.29"
+    },
+    {
+      "Name": "Cross Biomedical Ident Deluxe",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "21/1month",
+      "Cost": "4500",
+      "Street Index": "2",
+      "BookPage": "sota.28"
+    },
+    {
+      "Name": "Kaercher Decon3000 Kit",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "12/14days",
+      "Cost": "2500",
+      "Street Index": "3",
+      "BookPage": "tss.12"
+    },
+    {
+      "Name": "Firemax Jellnite",
+      "Concealability": "-",
+      "Weight": ".1",
+      "Availability": "4/24hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "tss.12"
+    },
+    {
+      "Name": "Ration Bars (10 Days)",
+      "Concealability": "-",
+      "Weight": "1",
+      "Availability": "2/48hrs",
+      "Cost": "30",
+      "Street Index": "1",
+      "BookPage": "sr3.293"
+    },
+    {
+      "Name": "Respirator",
+      "Concealability": "-",
+      "Weight": "1",
+      "Availability": "4/48hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "sr3.293"
+    },
+    {
+      "Name": "Pressure Reg. for Respirator",
+      "Concealability": "-",
+      "Weight": ".5",
+      "Availability": "6/48hrs",
+      "Cost": "250",
+      "Street Index": "2",
+      "BookPage": "sr3.295"
+    },
+    {
+      "Name": "Survival Kit",
+      "Concealability": "-",
+      "Weight": "2",
+      "Availability": "2/48hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "sr3.293"
+    },
+    {
+      "Name": "Camoflauge Netting (per 10m^2)",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "4/48hrs",
+      "Cost": "150",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Tent",
+      "Concealability": "4",
+      "Weight": "1.5",
+      "Availability": "2/12hrs",
+      "Cost": "275",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Canteen and Mess Kit",
+      "Concealability": "8",
+      "Weight": ".1",
+      "Availability": "2/12hrs",
+      "Cost": "15",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Sleeping Bag",
+      "Concealability": "4",
+      "Weight": "1.5",
+      "Availability": "Always",
+      "Cost": "175",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Field Rations (Self Heating)",
+      "Concealability": "8",
+      "Weight": ".1",
+      "Availability": "4/48hrs",
+      "Cost": "5",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Self Inflating Tent",
+      "Concealability": "2",
+      "Weight": "4",
+      "Availability": "4/48hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Bio-Analyzer",
+      "Concealability": "5",
+      "Weight": "2",
+      "Availability": "2/24hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "twl.113"
+    },
+    {
+      "Name": "Film Badge",
+      "Concealability": "10",
+      "Weight": "-",
+      "Availability": "3/24hrs",
+      "Cost": "5",
+      "Street Index": "1.5",
+      "BookPage": "twl.113"
+    },
+    {
+      "Name": "Geiger Counter",
+      "Concealability": "5",
+      "Weight": "2",
+      "Availability": "3/24hrs",
+      "Cost": "50",
+      "Street Index": "1",
+      "BookPage": "twl.113"
+    },
+    {
+      "Name": "Combat Vest",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "2/12hrs",
+      "Cost": "190",
+      "Street Index": "1.5",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Load Bearing Harness",
+      "Concealability": "6",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "35",
+      "Street Index": "1.25",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Pistol Ammo Pouch",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "2/12hrs",
+      "Cost": "8",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Shotgun Ammo Pouch",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "2/12hrs",
+      "Cost": "8",
+      "Street Index": "1.5",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Rifle Ammo Pouch",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "2/12hrs",
+      "Cost": "11",
+      "Street Index": "1.5",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Small Equipment Pouch",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "2/12hrs",
+      "Cost": "12",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Large Equipment Pouch",
+      "Concealability": "6",
+      "Weight": "-",
+      "Availability": "2/12hrs",
+      "Cost": "30",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Large Military Rucksack",
+      "Concealability": "-",
+      "Weight": ".5",
+      "Availability": "2/12hrs",
+      "Cost": "140",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Small Military Rucksack",
+      "Concealability": "-",
+      "Weight": ".5",
+      "Availability": "2/12hrs",
+      "Cost": "110",
+      "Street Index": "1",
+      "BookPage": "sota.75"
+    },
+    {
+      "Name": "Ascent",
+      "Concealability": "3",
+      "Weight": ".25",
+      "Availability": "always",
+      "Cost": "75",
+      "Street Index": "1",
+      "BookPage": "sr3.295,fof.56"
+    },
+    {
+      "Name": "Ascent",
+      "Concealability": "3",
+      "Weight": "2",
+      "Availability": "always",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "sr3.295,fof.56"
+    },
+    {
+      "Name": "Everest Grapple Line",
+      "Concealability": "-",
+      "Weight": "3",
+      "Availability": "always",
+      "Cost": "240",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Grapple Gun",
+      "Concealability": "7",
+      "Weight": "2.25",
+      "Availability": "4/36hrs",
+      "Cost": "450",
+      "Street Index": "2",
+      "BookPage": "sr3.293"
+    },
+    {
+      "Name": "Grapple Line (100 meters)",
+      "Concealability": "-",
+      "Weight": "2",
+      "Availability": "4/36hrs",
+      "Cost": "50",
+      "Street Index": "2",
+      "BookPage": "sr3.295"
+    },
+    {
+      "Name": "Himaltech Ascenders",
+      "Concealability": "-",
+      "Weight": ".2",
+      "Availability": "4/24hrs",
+      "Cost": "250",
+      "Street Index": ".8",
+      "BookPage": "tss.12"
+    },
+    {
+      "Name": "Rappelling Gear",
+      "Concealability": "-",
+      "Weight": "5",
+      "Availability": "always",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "sr2.???"
+    },
+    {
+      "Name": "Rappelling Gloves",
+      "Concealability": "9",
+      "Weight": "-",
+      "Availability": "always",
+      "Cost": "70",
+      "Street Index": "1",
+      "BookPage": "sr3.293"
+    },
+    {
+      "Name": "Rope (50 meters)",
+      "Concealability": "3",
+      "Weight": "1",
+      "Availability": "always",
+      "Cost": "125",
+      "Street Index": "1",
+      "BookPage": "sr3.295,fof.56"
+    },
+    {
+      "Name": "Stealth Grapple Line (100m)",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "6/72hrs",
+      "Cost": "85",
+      "Street Index": "3",
+      "BookPage": "sr3.295"
+    },
+    {
+      "Name": "Stealth Line Catalyst Stick",
+      "Concealability": "9",
+      "Weight": "0",
+      "Availability": "6/72",
+      "Cost": "120",
+      "Street Index": "2",
+      "BookPage": "sr3.295"
+    },
+    {
+      "Name": "Compressed Air Blowers",
+      "Concealability": "8",
+      "Weight": ".5",
+      "Availability": "Always",
+      "Cost": "5",
+      "Street Index": "1",
+      "BookPage": "twl.117"
+    },
+    {
+      "Name": "Deck Refrigeration Unit",
+      "Concealability": "4",
+      "Weight": "5",
+      "Availability": "4/48hrs",
+      "Cost": "250",
+      "Street Index": "1",
+      "BookPage": "twl.117"
+    },
+    {
+      "Name": "Desert Goggles",
+      "Concealability": "3",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "twl.117"
+    },
+    {
+      "Name": "Desert Survival Kit",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "6/72hrs",
+      "Cost": "600",
+      "Street Index": "2",
+      "BookPage": "twl.118"
+    },
+    {
+      "Name": "Desert Tent",
+      "Concealability": "2",
+      "Weight": "3",
+      "Availability": "4/48hrs",
+      "Cost": "400",
+      "Street Index": "1",
+      "BookPage": "twl.118"
+    },
+    {
+      "Name": "Powdered Graphite",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "Always",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "twl.118"
+    },
+    {
+      "Name": "Seismic Mic",
+      "Concealability": "3",
+      "Weight": ".5",
+      "Availability": "8/1wk",
+      "Cost": "3000",
+      "Street Index": "1.5",
+      "BookPage": "twl.118"
+    },
+    {
+      "Name": "Solar Still",
+      "Concealability": "-",
+      "Weight": "2",
+      "Availability": "4/24hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "twl.118"
+    },
+    {
+      "Name": "Static Wrap (1m x 20m)",
+      "Concealability": "2",
+      "Weight": "-",
+      "Availability": "4/24hrs",
+      "Cost": "25",
+      "Street Index": "1",
+      "BookPage": "twl.118"
+    },
+    {
+      "Name": "Thermal Air Bag",
+      "Concealability": "2",
+      "Weight": "2",
+      "Availability": "4/48hrs",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "twl.118"
+    },
+    {
+      "Name": "Standard Parachute",
+      "Concealability": "-",
+      "Weight": "20",
+      "Availability": "6/1wk",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "cc.56"
+    },
+    {
+      "Name": "Low-altitude Parachute",
+      "Concealability": "-",
+      "Weight": "30",
+      "Availability": "8/1wk",
+      "Cost": "750",
+      "Street Index": "1",
+      "BookPage": "cc.56"
+    },
+    {
+      "Name": "HALO Parachute",
+      "Concealability": "-",
+      "Weight": "40",
+      "Availability": "10/2wks",
+      "Cost": "1000",
+      "Street Index": "1",
+      "BookPage": "cc.56"
+    },
+    {
+      "Name": "Crevasse Detector",
+      "Concealability": "8",
+      "Weight": "1",
+      "Availability": "8/1wk",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "twl.122"
+    },
+    {
+      "Name": "Filter Contacts",
+      "Concealability": "16",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "50",
+      "Street Index": ".5",
+      "BookPage": "twl.122"
+    },
+    {
+      "Name": "Polar Survival Kit",
+      "Concealability": "3",
+      "Weight": "3",
+      "Availability": "6/72hrs",
+      "Cost": "600",
+      "Street Index": "2",
+      "BookPage": "twl.122"
+    },
+    {
+      "Name": "Polar Survival Suit",
+      "Concealability": "0",
+      "Weight": "5",
+      "Availability": "8/1wk",
+      "Cost": "3000",
+      "Street Index": "2",
+      "BookPage": "twl.122"
+    },
+    {
+      "Name": "Polar Tent",
+      "Concealability": "2",
+      "Weight": "5",
+      "Availability": "4/48hrs",
+      "Cost": "500",
+      "Street Index": "1",
+      "BookPage": "twl.122"
+    },
+    {
+      "Name": "Skis",
+      "Concealability": "2",
+      "Weight": "2",
+      "Availability": "Always",
+      "Cost": "200",
+      "Street Index": ".5",
+      "BookPage": "twl.123"
+    },
+    {
+      "Name": "Snowshoes",
+      "Concealability": "4",
+      "Weight": "2",
+      "Availability": "4/24hrs",
+      "Cost": "100",
+      "Street Index": ".5",
+      "BookPage": "twl.123"
+    },
+    {
+      "Name": "Maneuvering Unit",
+      "Concealability": "-",
+      "Weight": "25",
+      "Availability": "16/1mo",
+      "Cost": "2500",
+      "Street Index": "3",
+      "BookPage": "twl.128"
+    },
+    {
+      "Name": "Breathing Regulator",
+      "Concealability": "7",
+      "Weight": "2.5",
+      "Availability": "4/12hrs",
+      "Cost": "720",
+      "Street Index": "1",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "Compensator and Belt",
+      "Concealability": "-",
+      "Weight": "12",
+      "Availability": "4/12hrs",
+      "Cost": "475",
+      "Street Index": "1",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "Face Mask and Snorkel",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/12hrs",
+      "Cost": "120",
+      "Street Index": "1",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "Fins",
+      "Concealability": "-",
+      "Weight": ".7",
+      "Availability": "4/12hrs",
+      "Cost": "90",
+      "Street Index": "1",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "Scuba Tank",
+      "Concealability": "-",
+      "Weight": "18",
+      "Availability": "4/12hrs",
+      "Cost": "3000",
+      "Street Index": "1",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "Wet Suit",
+      "Concealability": "-",
+      "Weight": "1.2",
+      "Availability": "4/12hrs",
+      "Cost": "290",
+      "Street Index": "1",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "Dry Suit",
+      "Concealability": "-",
+      "Weight": "3.5",
+      "Availability": "4/36hrs",
+      "Cost": "1500",
+      "Street Index": "1.25",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "Dual Tank Assembly",
+      "Concealability": "-",
+      "Weight": ".1",
+      "Availability": "4/18hrs",
+      "Cost": "200",
+      "Street Index": "1",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "Enclosed Helmet",
+      "Concealability": "-",
+      "Weight": "1",
+      "Availability": "5/96hrs",
+      "Cost": "960",
+      "Street Index": "1.5",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "Full Face Mask",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/24hrs",
+      "Cost": "360",
+      "Street Index": "1.25",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "JIM Suit (STR 7)",
+      "Concealability": "-",
+      "Weight": "300",
+      "Availability": "6/2wks",
+      "Cost": "25000",
+      "Street Index": "2",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "JIM Suit STR Enhancement",
+      "Concealability": "-",
+      "Weight": "25",
+      "Availability": "6/2wks",
+      "Cost": "5000",
+      "Street Index": "2",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "JIM Suit STR Enhancement",
+      "Concealability": "-",
+      "Weight": "50",
+      "Availability": "6/2wks",
+      "Cost": "10000",
+      "Street Index": "2",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "JIM Suit STR Enhancement",
+      "Concealability": "-",
+      "Weight": "75",
+      "Availability": "6/2wks",
+      "Cost": "15000",
+      "Street Index": "2",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "Liquid Breathing Apparartus",
+      "Concealability": "-",
+      "Weight": "25",
+      "Availability": "8/3wks",
+      "Cost": "50000",
+      "Street Index": "2.5",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "OXSYS Artificial Gill",
+      "Concealability": "-",
+      "Weight": ".5",
+      "Availability": "4/12hrs",
+      "Cost": "3250",
+      "Street Index": "1",
+      "BookPage": "cc.57"
+    },
+    {
+      "Name": "General Kit",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Gunsmith Kit (Pistol)",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.288,cc.72"
+    },
+    {
+      "Name": "Gunsmith Kit (SMG)",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.288,cc.72"
+    },
+    {
+      "Name": "Gunsmith Kit (Shotgun)",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.288,cc.72"
+    },
+    {
+      "Name": "Gunsmith Kit (AR)",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.288,cc.72"
+    },
+    {
+      "Name": "Gunsmith Kit (Sniper)",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.288,cc.72"
+    },
+    {
+      "Name": "Gunsmith Kit (LMG)",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.288,cc.72"
+    },
+    {
+      "Name": "Gunsmith Kit (________)",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.288,cc.72"
+    },
+    {
+      "Name": "Gunsmith Kit->",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.288,cc.72"
+    },
+    {
+      "Name": "Vehicle Kit",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Electronic ToolKit",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1500",
+      "Street Index": "2",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Computer ToolKit",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1500",
+      "Street Index": "2",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Cyberware ToolKit",
+      "Concealability": "3",
+      "Weight": "5",
+      "Availability": "5/48hrs",
+      "Cost": "1500",
+      "Street Index": "2",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "General Shop",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/72hrs",
+      "Cost": "5000",
+      "Street Index": "3",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Gunsmith Shop",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/72hrs",
+      "Cost": "10000",
+      "Street Index": "3",
+      "BookPage": "sr3.288,cc.72"
+    },
+    {
+      "Name": "Vehicle Shop",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/72hrs",
+      "Cost": "10000",
+      "Street Index": "3",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Electronic Shop",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/72hrs",
+      "Cost": "15000",
+      "Street Index": "3",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Computer Shop",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/72hrs",
+      "Cost": "15000",
+      "Street Index": "3",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Cyberware Shop",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "8/72hrs",
+      "Cost": "15000",
+      "Street Index": "3",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "General Facility",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "14/7days",
+      "Cost": "100000",
+      "Street Index": "4",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Gunsmith Facility",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "14/7days",
+      "Cost": "200000",
+      "Street Index": "4",
+      "BookPage": "sr3.288,cc.72"
+    },
+    {
+      "Name": "Vehicle Facility",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "14/7days",
+      "Cost": "200000",
+      "Street Index": "4",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Electronic Facility",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "14/7days",
+      "Cost": "300000",
+      "Street Index": "4",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Computer Facility",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "14/7days",
+      "Cost": "300000",
+      "Street Index": "4",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Cyberware Facility",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "14/7days",
+      "Cost": "300000",
+      "Street Index": "4",
+      "BookPage": "sr3.288"
+    },
+    {
+      "Name": "Zap Patch",
+      "Concealability": "12",
+      "Weight": "-",
+      "Availability": "6/4days",
+      "Cost": "25",
+      "Street Index": "3",
+      "BookPage": "tss.16"
+    },
+    {
+      "Name": "Zap Patch Hub",
+      "Concealability": "9",
+      "Weight": ".1",
+      "Availability": "6/1week",
+      "Cost": "200",
+      "Street Index": "2",
+      "BookPage": "tss.16"
+    },
+    {
+      "Name": "Monowire (per meter)",
+      "Concealability": "8",
+      "Weight": "-",
+      "Availability": "24/14days",
+      "Cost": "2000",
+      "Street Index": "3",
+      "BookPage": "mm.96"
+    }
+  ]
+}

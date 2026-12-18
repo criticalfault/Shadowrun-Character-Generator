@@ -1,0 +1,233 @@
+{
+  "Name": "Chemicals",
+  "attributes": [
+    "Origin",
+    "Rating",
+    "Speed",
+    "Vector",
+    "Availability",
+    "Cost",
+    "Street Index",
+    "BookPage",
+    ""
+  ],
+  "entries": [
+    {
+      "Name": "ACTH",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "Instant",
+      "Vector": "Inhalation",
+      "Availability": "5/12hrs",
+      "Cost": "100",
+      "Street Index": "1",
+      "BookPage": "mm.118"
+    },
+    {
+      "Name": "Anabolic Steroids",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "-",
+      "Vector": "Ingestion, Injection",
+      "Availability": "4/12 hrs",
+      "Cost": "40",
+      "Street Index": "1",
+      "BookPage": "mm.118"
+    },
+    {
+      "Name": "Arsenic",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "1D6 hrs",
+      "Vector": "Ingestion",
+      "Availability": "4/12 hrs",
+      "Cost": "40",
+      "Street Index": "1",
+      "BookPage": "mm.118"
+    },
+    {
+      "Name": "Atropine",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "Immediate/15 min",
+      "Vector": "Injection",
+      "Availability": "5/12 hrs",
+      "Cost": "600",
+      "Street Index": "1",
+      "BookPage": "mm.118"
+    },
+    {
+      "Name": "CS",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "Contact or Inhalation",
+      "Vector": "1 Combat Turn",
+      "Availability": "4/36 hrs",
+      "Cost": "10",
+      "Street Index": "1",
+      "BookPage": "mm.118"
+    },
+    {
+      "Name": "Cyanide",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "Immediate or 1 min",
+      "Vector": "Ingestion, Injection, Inhalation",
+      "Availability": "3/48 hrs",
+      "Cost": "360",
+      "Street Index": "1",
+      "BookPage": "mm.119"
+    },
+    {
+      "Name": "Green Ring 3",
+      "Damage": "8D",
+      "Vector": "Contact/Inhalation",
+      "Speed": "Immediate",
+      "Availability": "14/2weeks",
+      "Cost": "500",
+      "Street Index": "5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Green Ring 8",
+      "Damage": "10D",
+      "Vector": "Contact/Inhalation",
+      "Speed": "Immediate",
+      "Availability": "16/2weeks",
+      "Cost": "800",
+      "Street Index": "5",
+      "BookPage": "sr3.250"
+    },
+    {
+      "Name": "Hyper",
+      "Damage": "6S stun",
+      "Vector": "Inhalation/Injection",
+      "Speed": "Immediate",
+      "Availability": "4/24hrs",
+      "Cost": "180",
+      "Street Index": ".9",
+      "BookPage": "mm.119"
+    },
+    {
+      "Name": "Jazz",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "Immediate",
+      "Vector": "Inhalation",
+      "Availability": "8/4 days",
+      "Cost": "40",
+      "Street Index": "3",
+      "BookPage": "mm.119"
+    },
+    {
+      "Name": "Kamikaze",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "Immediate",
+      "Vector": "Inhalation",
+      "Availability": "5/4 days",
+      "Cost": "50",
+      "Street Index": "5",
+      "BookPage": "mm.120"
+    },
+    {
+      "Name": "Laes",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "Immediate",
+      "Vector": "Injection",
+      "Availability": "21/21 days",
+      "Cost": "1000",
+      "Street Index": "2",
+      "BookPage": "mm.120"
+    },
+    {
+      "Name": "Long Haul",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "10 min",
+      "Vector": "Injection",
+      "Availability": "6/6 days",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "mm.120"
+    },
+    {
+      "Name": "MAO",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "Immediate",
+      "Vector": "Injection",
+      "Availability": "5/36 hrs",
+      "Cost": "280",
+      "Street Index": "2",
+      "BookPage": "mm.120"
+    },
+    {
+      "Name": "Nausea Gas",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "5 Combat Turns",
+      "Vector": "Inhalation",
+      "Availability": "4/48 hrs",
+      "Cost": "10",
+      "Street Index": "2",
+      "BookPage": "mm.121"
+    },
+    {
+      "Name": "Neuro-stun IX",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "1 Combat Turn",
+      "Vector": "Contact or Inhalation",
+      "Availability": "6/36 hrs",
+      "Cost": "20",
+      "Street Index": "2",
+      "BookPage": "mm.121"
+    },
+    {
+      "Name": "Neuro-stun X",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "1 Combat Turn",
+      "Vector": "Contact or Inhalation",
+      "Availability": "8/48hrs",
+      "Cost": "30",
+      "Street Index": "2",
+      "BookPage": "mm.121"
+    },
+    {
+      "Name": "Pepper Punch",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "1 Combat Turn",
+      "Vector": "Contact or Inhalation",
+      "Availability": "2/4hrs",
+      "Cost": "5",
+      "Street Index": "1",
+      "BookPage": "mm.121"
+    },
+    {
+      "Name": "Psyche",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "10 min",
+      "Vector": "Ingestion",
+      "Availability": "8/72 hrs",
+      "Cost": "500",
+      "Street Index": "2",
+      "BookPage": "mm.121"
+    },
+    {
+      "Name": "Seven-7",
+      "Origin": "-",
+      "Rating": "-",
+      "Speed": "1 Combat Turn",
+      "Vector": "Contact or Inhalation",
+      "Availability": "20/2 wks",
+      "Cost": "1000",
+      "Street Index": "5",
+      "BookPage": "mm.121"
+    }
+  ]
+}
