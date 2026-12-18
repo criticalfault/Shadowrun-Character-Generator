@@ -7,6 +7,18 @@ import WeaponModifications, { IMAGING_TYPES } from '../data/SR3/WeaponModificati
 
 export const MARK_UP = 5; // CC p. 78, Determine Final Cost
 export const DAMAGE_LEVELS = { 1: 'L', 2: 'M', 3: 'S', 4: 'D', 7: 'S (Stun)' };
+
+// Flechette ammunition raises the Damage Level one step, and a gun with flechette built
+// into its Damage Code is marked (f) (SR3 p. 116). Canon flechette-only hold-outs from the
+// hold-out frame (4L) are listed at 4M (f) and 5M (f) (CC p. 16).
+export const flechetteDamageLevel = (lvl) => (lvl >= 1 && lvl < 4 ? lvl + 1 : lvl);
+
+// Damage text for a design's stats, e.g. "M" or "M (f)". Older saved designs have no
+// flechette flag and show as before.
+export const formatDesignDamage = (stats = {}) => {
+  const base = DAMAGE_LEVELS[stats.damageLevel] ?? stats.damageLevel ?? '';
+  return stats.flechette ? `${base} (f)` : base;
+};
 const ALL_MODES = ['SS', 'SA', 'BF', 'FA'];
 
 export function emptyDesign() {
@@ -238,9 +250,11 @@ export function computeWeaponDesign(frameKey, design = emptyDesign()) {
   if (fcu < -1e-9) errors.push(`Not enough FCU: ${round2(-fcu)} over the frame's space`);
 
   const loadText = clips === 2 ? `(${load})/(${load})` : `(${load})`;
+  const flechette = level(design, 'Flechette Only') > 0;
   return {
     power,
-    damageLevel: frame['Damage Level'],
+    damageLevel: flechette ? flechetteDamageLevel(frame['Damage Level']) : frame['Damage Level'],
+    flechette,
     mode: modes,
     concealability: conceal,
     weight: round2(weight),
@@ -301,7 +315,11 @@ export function modsEffect(frame, design, { ammoCap = 0, clips = 1 } = {}) {
     fx.dp += thisDp;
     if (!mod.imaging && modUsesFcu(mod, entry)) fx.fcu += mod.fcu ?? 0;
     fx.weight += mod.weight ?? 0;
-    if (!mod.imaging) fx.conceal += mod.conceal ?? 0;
+    // A silencer or sound suppressor built into the barrel doesn't cost Concealability:
+    // CC p. 83 lists no Concealability change for either, and the Ares Viper Slivergun's
+    // built-in silencer leaves it at 6, like other heavy pistols (SR3 p. 279). The -2 is
+    // for the attachable accessory (SR3 p. 281).
+    if (!mod.imaging) fx.conceal += entry.builtIn && mod.builtInConceal !== undefined ? mod.builtInConceal : (mod.conceal ?? 0);
     fx.rc += mod.rc ?? 0;
     fx.power += mod.power ?? 0;
     if (mod.modeChange) fx.modeChanges.push(mod.modeChange);

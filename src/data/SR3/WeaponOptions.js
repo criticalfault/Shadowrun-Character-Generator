@@ -55,7 +55,7 @@ const WeaponOptions = {
   },
   "Flechette Only": {
     dp: 10, fcu: 0.5, page: "CC p. 75",
-    note: "Fires flechette ammunition only (slivergun).",
+    note: "Fires flechette ammunition only (slivergun). Damage Level +1, marked (f) (SR3 p. 116).",
   },
   "Heavy Barrel": {
     dp: 25, fcu: -0.25, weight: 0.5, rc: 1, page: "CC p. 75–76",

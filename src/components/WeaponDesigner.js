@@ -12,7 +12,7 @@ import weaponFrames from '../data/SR3/WeaponFrames';
 import WeaponModsEditor from './WeaponModsEditor';
 import WeaponOptions, { AMMO_LOADING, AMMO_LOAD_LABELS, FIRING_MODE_COSTS } from '../data/SR3/WeaponOptions';
 import {
-  computeWeaponDesign, emptyDesign, optionCap, optionBlockReason, DAMAGE_LEVELS,
+  computeWeaponDesign, emptyDesign, optionCap, optionBlockReason, DAMAGE_LEVELS, formatDesignDamage,
 } from '../utils/weaponDesign';
 
 function fmt(n) {
@@ -289,7 +289,7 @@ export default function WeaponDesigner({ edition = 'SR3', onSave }) {
             <Typography variant="subtitle1" gutterBottom><strong>Final Stats</strong></Typography>
             <Divider sx={{ mb: 1 }} />
             <StatDisplay label="Power" value={stats.power} />
-            <StatDisplay label="Damage" value={DAMAGE_LEVELS[stats.damageLevel] ?? stats.damageLevel} />
+            <StatDisplay label="Damage" value={formatDesignDamage(stats)} />
             <StatDisplay label="Mode" value={stats.mode.join('/')} />
             <StatDisplay label="Concealability" value={stats.concealability ?? '—'} />
             <StatDisplay label="Weight" value={stats.weight} unit="kg" />

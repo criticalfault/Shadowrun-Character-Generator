@@ -164,3 +164,40 @@ describe('modifications', () => {
     expect(modBlockReason(weaponFrames['Heavy Pistol'], design({ options: { 'Ceramic Components': 1 } }), 'Custom Finish')).toMatch(/Ceramic/);
   });
 });
+
+describe('PR #222 follow-up: flechette and built-in silencers', () => {
+  const { formatDesignDamage } = require('./weaponDesign');
+
+  test('Flechette Only raises the Damage Level one step and marks it (f) (SR3 p. 116, CC p. 16)', () => {
+    const plain = computeWeaponDesign('Hold-Out Pistol', design());
+    const fl = computeWeaponDesign('Hold-Out Pistol', design({ options: { 'Flechette Only': 1 } }));
+    expect(plain.damageLevel).toBe(1);
+    expect(formatDesignDamage(plain)).toBe('L');
+    expect(fl.damageLevel).toBe(2);
+    expect(fl.flechette).toBe(true);
+    expect(formatDesignDamage(fl)).toBe('M (f)');
+    expect(formatDesignDamage({ power: 9, damageLevel: 2 })).toBe('M'); // older saved designs
+  });
+
+  test('Flechette Only on a heavy pistol gives 9S (f), like the Ares Viper (SR3 p. 279)', () => {
+    const s = computeWeaponDesign('Heavy Pistol', design({ options: { 'Flechette Only': 1 } }));
+    expect(s.power).toBe(9);
+    expect(formatDesignDamage(s)).toBe('S (f)');
+  });
+
+  test('a silencer built into the barrel costs no Concealability; a mounted one costs 2', () => {
+    const base = computeWeaponDesign('Heavy Pistol', design()).concealability;
+    const builtIn = computeWeaponDesign('Heavy Pistol', design({ mods: [{ key: 'Silencer', builtIn: true }] }));
+    const mounted = computeWeaponDesign('Heavy Pistol', design({ mods: [{ key: 'Silencer', mount: 'Barrel' }] }));
+    expect(builtIn.errors).toEqual([]);
+    expect(builtIn.concealability).toBe(base);
+    expect(mounted.concealability).toBe(base - 2);
+  });
+
+  test('a built-in sound suppressor costs no Concealability either', () => {
+    const d = (entry) => design({ firingMode: 'BF/FA', mods: [entry] });
+    const base = computeWeaponDesign('Submachine Gun', design({ firingMode: 'BF/FA' }));
+    const builtIn = computeWeaponDesign('Submachine Gun', d({ key: 'Sound Suppressor', builtIn: true }));
+    expect(builtIn.concealability).toBe(base.concealability);
+  });
+});

@@ -4,7 +4,7 @@ import DownloadIcon from '@mui/icons-material/Download';
 import SRSection from './SRSection';
 import { tablePaperSx } from './sheetTheme';
 
-const DAMAGE_LEVELS = { 1: 'L', 2: 'M', 3: 'S', 4: 'D', 7: 'S (Stun)' };
+import { formatDesignDamage } from '../../utils/weaponDesign';
 
 function exportDesign(design) {
   const blob = new Blob([JSON.stringify({ type: 'sr-custom-weapon', version: 1, design }, null, 2)], { type: 'application/json' });
@@ -48,7 +48,7 @@ const CustomWeaponsTable = ({ customWeapons }) => {
                     <TableCell component="th" scope="row">{w.weaponName}</TableCell>
                     <TableCell align="center">{w.frameKey}</TableCell>
                     <TableCell align="center">{s.power}</TableCell>
-                    <TableCell align="center">{DAMAGE_LEVELS[s.damageLevel] ?? s.damageLevel}</TableCell>
+                    <TableCell align="center">{formatDesignDamage(s)}</TableCell>
                     <TableCell align="center">{Array.isArray(s.mode) ? s.mode.join('/') : s.mode}</TableCell>
                     <TableCell align="center">{s.concealability ?? '—'}</TableCell>
                     <TableCell align="center">{s.rc ?? 0}</TableCell>
