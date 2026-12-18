@@ -47,13 +47,13 @@
       "BookPage": "cc.54"
     },
     {
-      "Name": "Ballpoint Pen Micro-tranceiver",
+      "Name": "Ballpoint Pen Micro-transceiver",
       "Concealability": "9",
       "Weight": "-",
       "Availability": "8/96hrs",
       "Cost": "4500",
-      "Street Index": "2",
-      "BookPage": "sota2.34"
+      "Street Index": "-",
+      "BookPage": "sota2.35"
     },
     {
       "Name": "Cellular Trigger",
@@ -173,7 +173,16 @@
       "BookPage": "sr3.290"
     },
     {
-      "Name": "Commercial Grade",
+      "Name": "Image Manipulation Software",
+      "Concealability": "-",
+      "Weight": "-",
+      "Availability": "4/48hrs",
+      "Cost": "650",
+      "Street Index": "1",
+      "BookPage": "sota2.38"
+    },
+    {
+      "Name": "Film Camera, Commercial Grade",
       "Concealability": "6",
       "Weight": ".5",
       "Availability": "4/24hrs",
@@ -182,7 +191,7 @@
       "BookPage": "sota2.38"
     },
     {
-      "Name": "Profesional Grade",
+      "Name": "Film Camera, Professional Grade",
       "Concealability": "6",
       "Weight": "1",
       "Availability": "6/48hrs",
@@ -191,7 +200,7 @@
       "BookPage": "sota2.38"
     },
     {
-      "Name": "Mana-sensitive",
+      "Name": "Mana-sensitive Film Camera",
       "Concealability": "4",
       "Weight": "2.5",
       "Availability": "6/8days",
@@ -200,7 +209,7 @@
       "BookPage": "sota2.38"
     },
     {
-      "Name": "Color",
+      "Name": "Color/B&W Film (per 25 shots)",
       "Concealability": "9",
       "Weight": "-",
       "Availability": "4/24hrs",
@@ -209,7 +218,7 @@
       "BookPage": "sota2.38"
     },
     {
-      "Name": "Infrared (per 25 shots)",
+      "Name": "Infrared Film (per 25 shots)",
       "Concealability": "9",
       "Weight": "-",
       "Availability": "6/48hrs",
@@ -623,7 +632,7 @@
       "BookPage": "sota.100"
     },
     {
-      "Name": "Sony Scanbuddy",
+      "Name": "DNA Scanner, Sony ScanBuddy 2062 (Rating 2)",
       "Concealability": "-",
       "Weight": "-",
       "Availability": "Always",
@@ -632,7 +641,7 @@
       "BookPage": "sota.28"
     },
     {
-      "Name": "Yakashima Gentest Pro",
+      "Name": "DNA Scanner, Yakashima Gentest Pro (Rating 3)",
       "Concealability": "-",
       "Weight": "-",
       "Availability": "Always",
@@ -641,7 +650,7 @@
       "BookPage": "sota.28"
     },
     {
-      "Name": "Genexpress Assaymatic 5131",
+      "Name": "DNA Scanner, Genexpress Assaymatic 5131 (Rating 5)",
       "Concealability": "-",
       "Weight": "-",
       "Availability": "6/14days",
@@ -650,19 +659,19 @@
       "BookPage": "sota.28"
     },
     {
-      "Name": "Universal Omnitech GSC-15",
+      "Name": "DNA Scanner, Universal Omnitech GSC-15 (Rating 7)",
       "Concealability": "-",
       "Weight": "-",
       "Availability": "10/21days",
       "Cost": "3500",
       "Street Index": "2",
-      "BookPage": "sota.29"
+      "BookPage": "sota.28"
     },
     {
-      "Name": "Cross Biomedical Ident Deluxe",
+      "Name": "DNA Scanner, Cross Biomedical Ident Deluxe (Rating 9)",
       "Concealability": "-",
       "Weight": "-",
-      "Availability": "21/1month",
+      "Availability": "12/1month",
       "Cost": "4500",
       "Street Index": "2",
       "BookPage": "sota.28"
@@ -722,7 +731,7 @@
       "BookPage": "sr3.293"
     },
     {
-      "Name": "Camoflauge Netting (per 10m^2)",
+      "Name": "Camouflage Netting (per 10 m²)",
       "Concealability": "-",
       "Weight": "5",
       "Availability": "4/48hrs",

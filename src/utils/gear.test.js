@@ -212,3 +212,24 @@ test('credstick tiers are forged sticks at SR3 p. 239 forgery prices (Dean, 2026
   expect(sticks.find((e) => e.Name === 'Forged Credstick (Gold) [5]').Cost).toBe('25000');
   expect(sticks.some((e) => /^(Standard|Silver|Gold|Platinum|Ebony) Credstick/.test(e.Name))).toBe(false);
 });
+
+describe('State of the Art pass (2026-12-18)', () => {
+  const data = loadSR3Gear();
+  const find = (cat, name) => data[cat].entries.find((e) => e.Name === name);
+  test('SOTA 2064 p. 37: universal receivers and RF trackers cost Rating x base', () => {
+    expect(find('Stuff With Ratings', 'Universal Receiver [4]').Cost).toBe('1000');
+    expect(find('Stuff With Ratings', 'RF Tracker [10]').Cost).toBe('2000');
+    expect(find('Stuff With Ratings', 'RF Tracker, Extra Sensitive (10x) [3]').Cost).toBe('3000');
+  });
+  test('SOTA 2063 p. 28: Cross Biomedical Ident Deluxe is 12/1 month', () => {
+    expect(find('Surveillance and Security', 'DNA Scanner, Cross Biomedical Ident Deluxe (Rating 9)').Availability).toBe('12/1month');
+  });
+  test('SOTA 2064 p. 98: one Jupiter Taser Club', () => {
+    expect(data.Firearms.entries.filter((e) => e.Name === 'Jupiter Taser Club(Tasr)')).toHaveLength(1);
+  });
+  test('SOTA 2063 genetech in Bioware: genetic correction 60,000¥, DNA masking 4-6 at 10/21 days (pp. 26, 28)', () => {
+    const bw = JSON.stringify(require('../data/SR3/Bioware.json'));
+    expect(bw).not.toMatch(/"Correction \(small\)"[^}]*"Cost":"30000"/);
+    expect(bw).toMatch(/"DNA Masking\[5\]"[^}]*"10\/21 days"/);
+  });
+});
