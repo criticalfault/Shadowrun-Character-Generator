@@ -23,6 +23,7 @@ import FormControl from "@mui/material/FormControl";
 import Checkbox from "@mui/material/Checkbox";
 import Dialog from "@mui/material/Dialog";
 import AllySection from "./AllySection";
+import { limitModifier, spellPointCost, drainForce, canLimitCost, weaponFoci, adeptPowerProblem } from "../utils/magic";
 import DialogActions from "@mui/material/DialogActions";
 import DialogContent from "@mui/material/DialogContent";
 import DialogContentText from "@mui/material/DialogContentText";
@@ -126,7 +127,7 @@ function MagicPanel(props) {
   const CalcTotalSpellRatings = (spellList, fociList) => {
     let totalRatings = 0;
     spellList.forEach(function (spell) {
-      totalRatings += spell.Rating;
+      totalRatings += spellPointCost(spell); // limited spells may cost less (SR3 p. 180)
     });
     fociList.forEach(function (foci) {
       if (foci.Bound === "Yes") {
@@ -1121,6 +1122,10 @@ function MagicPanel(props) {
   const [selectedPowers, setSelectedPowers] = useState(props.powers);
   const [spellFetish, setSpellFetish] = useState(false);
   const [spellExclusive, setSpellExclusive] = useState(false);
+  const [spellLimitOn, setSpellLimitOn] = useState("drain");
+  const [spellError, setSpellError] = useState("");
+  const [powerError, setPowerError] = useState("");
+  const [fociError, setFociError] = useState("");
 
   // ── Initiation state ──────────────────────────────────────────
   const [initiateGrade, setInitiateGrade] = useState(props.initiateGrade ?? 0);
@@ -1178,6 +1183,13 @@ function MagicPanel(props) {
     .filter(p => p.Name && p.Name.includes('Magical Power'))
     .reduce((sum, p) => sum + (parseInt(p.Rating) || 1), 0);
   const magicianSpellBudget = magicalPowerLevel * 6;
+
+  // Weapon foci (SR3 pp. 190, 288): one entry per Reach and Force.
+  const sortedFoci = [
+    ...(MagicalItems[props.Edition] ?? []),
+    ...(props.Edition === "SR3" ? weaponFoci() : []),
+  ].sort((a, b) => (a.Name ?? "").localeCompare(b.Name ?? "", undefined, { numeric: true }));
+  const isPhysicalAdept = ['Physical Adept','Human Physical Adept','Metahuman Physical Adept'].includes(props.magicalChoice);
 
   const isBookAllowed = (item) => {
     if (!props.BooksFilter) return true;
@@ -1292,6 +1304,12 @@ function MagicPanel(props) {
     const isImpAbl = newPower && newPower.Name && newPower.Name.includes("Imp Abl");
     if (isImpAbl && !newPowerLinkedSkill) return;
     if (newPower) {
+      const problem = adeptPowerProblem(newPower, { cyberware: props.cyberware, bioware: props.bioware, edges: props.edges });
+      if (problem) {
+        setPowerError(problem);
+        return;
+      }
+      setPowerError("");
       var powerToAdd;
       if (newPowerHasRating) {
         powerToAdd = { ...newPower, Rating: newPowerRating };
@@ -1586,6 +1604,7 @@ function MagicPanel(props) {
             >
               Add Power
             </Button>
+            {powerError && <div style={{ color: "#a00", marginTop: "8px" }}>{powerError}</div>}
             <div>Notes:{newPowerDesc}</div>
           </>
         )}
@@ -1692,14 +1711,21 @@ function MagicPanel(props) {
 
   const handleAddSpell = () => {
     if (newSpell) {
+      const limited = spellFetish || spellExclusive;
       const spellToAdd = {
         ...newSpell,
         Rating: spellRating,
         Fetish: spellFetish,
         Exclusive: spellExclusive,
+        ...(limited ? { LimitOn: spellLimitOn } : {}),
       };
+      if (limited && spellLimitOn === "cost" && !canLimitCost(spellRating, spellToAdd)) {
+        setSpellError(`A Force ${spellRating} spell can't have its cost cut by ${limitModifier(spellToAdd)}. Apply the limit to Drain instead (SR3 p. 180).`);
+        return;
+      }
+      setSpellError("");
       setSelectedSpells((prevSpells) => [...prevSpells, spellToAdd]);
-      setSpellPointsSpent((prevSpells) => prevSpells + spellRating);
+      setSpellPointsSpent((prevSpells) => prevSpells + spellPointCost(spellToAdd));
       setNewSpell("");
       setNewSpellIndex("");
       setSpellFetish(false);
@@ -1709,7 +1735,7 @@ function MagicPanel(props) {
   };
 
   const handleFociChange = (event) => {
-    const TempFoci = MagicalItems[props.Edition][event.target.value];
+    const TempFoci = sortedFoci[event.target.value];
     setNewFoci(TempFoci);
     setNewFociIndex(event.target.value);
   };
@@ -1737,7 +1763,7 @@ function MagicPanel(props) {
   const handleRemoveSpell = (index) => {
     const editedSpells = [...selectedSpells];
     let SpellRemoved = editedSpells.splice(index, 1);
-    setSpellPointsSpent((prevSpells) => prevSpells - SpellRemoved[0].Rating);
+    setSpellPointsSpent((prevSpells) => prevSpells - spellPointCost(SpellRemoved[0]));
     setSelectedSpells(editedSpells);
     props.onChangeSpells(editedSpells);
   };
@@ -1754,6 +1780,11 @@ function MagicPanel(props) {
 
   const handleBindFoci = (index) => {
     const editedFoci = [...selectedFoci];
+    if (isPhysicalAdept && props.step !== 'finalized') {
+      setFociError("Adepts get no Spell Points, so they can't bond foci at character creation. Bond with Karma once play begins (SR3 p. 60).");
+      return;
+    }
+    setFociError("");
     if (editedFoci[index].Bound === "No") {
       editedFoci[index].Bound = "Yes";
       setSelectedFoci(editedFoci);
@@ -1803,22 +1834,12 @@ function MagicPanel(props) {
     }
   };
 
+  // Limited spells (SR3 p. 180): show what the limit changed.
   const CalcSpellRating = (spell) => {
-    let tempRating = spell.Rating;
-    let limitedSpell = false;
-    if (spell.Fetish) {
-      limitedSpell = true;
-      tempRating += 1;
-    }
-    if (spell.Exclusive) {
-      limitedSpell = true;
-      tempRating += 2;
-    }
-    if (limitedSpell) {
-      return <span>&nbsp;({tempRating})</span>;
-    } else {
-      return;
-    }
+    if (!limitModifier(spell)) return;
+    return spell.LimitOn === "cost"
+      ? <span>&nbsp;(cost {spellPointCost(spell)})</span>
+      : <span>&nbsp;(Drain as Force {drainForce(spell)})</span>;
   };
 
   const RenderSpellPointPurchase = () => {
@@ -1920,14 +1941,29 @@ function MagicPanel(props) {
           label="Exclusive?"
           labelPlacement="end"
         />
-        <br></br>
+        {(spellFetish || spellExclusive) && (
+          <FormControl style={{ marginLeft: "12px" }}>
+            <NativeSelect
+              value={spellLimitOn}
+              onChange={(e) => setSpellLimitOn(e.target.value)}
+              inputProps={{ "aria-label": "Limit applies to" }}
+            >
+              <option value="drain">Limit lowers Drain</option>
+              <option value="cost">Limit lowers Spell Point cost</option>
+            </NativeSelect>
+          </FormControl>
+        )}
+        <div style={{ fontSize: "0.8rem", color: "#666" }}>
+          Fetish -1, Exclusive -2: lowers either the Force used for Drain or the Spell Point cost, chosen when learned (SR3 p. 180).
+        </div>
+        {spellError && <div style={{ color: "#a00" }}>{spellError}</div>}
         <br></br>
         <Button variant="contained" color="primary" onClick={handleAddSpell}>
           Add Spell
         </Button>
         <hr></hr>
         <SearchableSelect
-          items={MagicalItems[props.Edition].slice().sort((a, b) => (a.Name ?? '').localeCompare(b.Name ?? ''))}
+          items={sortedFoci}
           value={newFociIndex}
           onChange={handleFociChange}
           label="Foci"
@@ -2001,6 +2037,7 @@ function MagicPanel(props) {
     return (
       <>
         <h3>Foci</h3>
+        {fociError && <div style={{ color: "#a00", marginBottom: "8px" }}>{fociError}</div>}
         <TableContainer component={Paper}>
           <Table sx={{ minWidth: 650 }} size="small" aria-label="a dense table">
             <TableHead>
@@ -2585,6 +2622,7 @@ function MagicPanel(props) {
     const cost = calcInitiationCost(nextGrade, useGroup && !!magicalGroup, useOrdeal);
     const newEntry = {
       grade: nextGrade,
+      karmaCost: cost,
       benefit: pendingBenefit,
       metamagicName: pendingBenefit === 'metamagic' ? pendingMetamagic : '',
     };
@@ -2600,7 +2638,8 @@ function MagicPanel(props) {
   const handleRemoveLastInitiation = () => {
     if (initiations.length === 0) return;
     const last = initiations[initiations.length - 1];
-    const cost = calcInitiationCost(last.grade, useGroup && !!magicalGroup, false);
+    // Refund what was paid (an ordeal or group lowers it, MitS p. 58); older saves didn't record it.
+    const cost = last.karmaCost ?? calcInitiationCost(last.grade, useGroup && !!magicalGroup, false);
     const newGrade = initiateGrade - 1;
     const newInitiations = initiations.slice(0, -1);
     setInitiateGrade(newGrade);

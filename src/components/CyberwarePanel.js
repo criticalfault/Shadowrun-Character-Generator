@@ -113,6 +113,7 @@ export default function CyberwarePanel(props) {
           enforceAvailability,
           grade: NewCyberwareGrade,
           edition: props.Edition,
+          powers: props.Powers,
         });
         if (problems.length) {
           setCyberwareError(`Can't add ${cyberToAdd.Name}: ${problems.join(' ')}`);
