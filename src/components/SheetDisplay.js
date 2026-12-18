@@ -145,7 +145,7 @@ function SheetDisplay(props) {
       </div>
 
       {/* ── Contacts — full width ─────────────────────────────────────── */}
-      <ContactsTable contacts={char.contacts} />
+      <ContactsTable contacts={char.contacts} edition={props.Edition} />
 
       {/* ── Weapons — full width ──────────────────────────────────────── */}
       <WeaponsTable gear={char.gear} onChangeGear={props.onChangeGear} edition={props.Edition} />
