@@ -1,4 +1,6 @@
 ﻿import React, { useState, useEffect } from "react";
+import MartialArtStyleRules from './MartialArtStyleRules';
+import { requiredFlawProblem } from '../utils/martialArts';
 import FormControl from "@mui/material/FormControl";
 import InputLabel from "@mui/material/InputLabel";
 import NativeSelect from "@mui/material/NativeSelect";
@@ -923,6 +925,7 @@ function SR3SkillsPanel({
               />
               <Button variant="contained" onClick={handleAddStyle}>Add Style</Button>
             </Box>
+            {maStyle && <MartialArtStyleRules styleName={maStyle} />}
             {maError && <div style={{ color: "#a00", marginTop: "8px" }}>{maError}</div>}
 
             {selectedSkills.filter((sk) => isMartialArt(sk.name)).map((style) => {
@@ -944,6 +947,10 @@ function SR3SkillsPanel({
                   </Box>
                   {style.specialization && (
                     <small style={{ color: "#a00" }}>Martial arts can't be specialized (CC p. 88); the old specialization {style.specialization} doesn't count.</small>
+                  )}
+                  <MartialArtStyleRules styleName={style.name} rating={style.rating} />
+                  {requiredFlawProblem(style.name, currentCharacter.flaws) && (
+                    <div style={{ color: "#a00", fontSize: "0.85rem" }}>{requiredFlawProblem(style.name, currentCharacter.flaws)}</div>
                   )}
                   {styleManeuvers.length < min && (
                     <div style={{ color: "#a00", fontSize: "0.85rem" }}>

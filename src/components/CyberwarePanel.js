@@ -6,6 +6,7 @@ import { isWrongEdition as wrongEdition } from '../utils/editions';
 import SearchableSelect from './SearchableSelect';
 import BiowareEffects from './BiowareEffects';
 import { MAX_BIO_INDEX } from '../utils/bioware';
+import { parseMods } from '../utils/attributeMods';
 import { calcBioIndex, calcEssenceSpent } from '../utils/essence';
 import { culturedAllowed, usedBiowareAllowed, biowareAvailability, biowareAvailabilityText, biowareAddProblems, CULTURED_COST_MULTIPLIER, CULTURED_INDEX_MULTIPLIER, USED_BIOWARE_COST_MULTIPLIER, USED_BIOWARE_STRESS } from '../utils/bioware';
 import { CYBERWARE_GRADES, usedAllowed, gradeCost, gradeEssence, gradeAvailability, cyberwareAddProblems, CHARGEN_MAX_AVAILABILITY } from '../utils/cyberware';
@@ -151,42 +152,7 @@ export default function CyberwarePanel(props) {
       setNewBiowareGrade('standard');    setNewBiowareUsed(false);
       setBiowareError('');
   }
-  const convertModsToAttributes = (mods) => {
-    const ModToAttributes ={ 
-        'BOD':'Body',
-        'ROD':'Body',
-        'STR':'Strength',
-        'RTR':'Strength',
-        'QCK':'Quickness', 
-        'RCK':"Quickness",
-        'INT':'Intelligence', 
-        'RNT':'Intelligence',
-        'CHA':'Charisma',
-        'WIL':'Willpower',
-        'RCT':'Reaction',
-        'NCT':'Reaction',
-        'INI':"Initative",
-        'NNI':"Initative",
-        'IMP':'Impact',
-        'BAL':'Ballastic',
-        'TAS':'Task_Pool',
-        'HAC':'Hacking_Pool',
-        'VNI':'Vehicle_Initative',
-        'VCT':'Vehicle_Control_Reaction',
-        'VCR':'Vehicle_Control_Rig_Level'
-    }
-
-    return mods.map(mod => {
-        const matches = mod.match(/([+-])(\d+)([A-Z]\w+)/);
-        if (matches) {
-            const [, sign, amount, modPart] = matches;
-            const attribute = ModToAttributes[modPart] || modPart;
-            const value = sign === '-' ? parseInt(amount)*-1 : parseInt(amount);
-            return { [attribute]: value };
-        }
-        return null;
-    }).filter(mod => mod !== null);
-}
+  const convertModsToAttributes = (mods) => parseMods(mods);
 
 const handleCyberOrBioChange = (event) => {
   try{

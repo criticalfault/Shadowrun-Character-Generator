@@ -9,7 +9,7 @@ const rollableTr = { cursor: 'pointer', transition: 'background 0.15s' };
 const onEnter = (e) => { e.currentTarget.style.background = 'rgba(25,118,210,0.08)'; };
 const onLeave = (e) => { e.currentTarget.style.background = ''; };
 
-const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magicBonuses = {}, edgeBonuses = {}, drugBonuses = {}, bioIndex = 0, Cyberware = [], edition = 'SR3' }) => {
+const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magicBonuses = {}, edgeBonuses = {}, bioBonuses = {}, drugBonuses = {}, bioIndex = 0, Cyberware = [], edition = 'SR3' }) => {
   const dice = useDice();
   // Same Essence rules as the Cyberware tab (cybereyes and cyberears hold .5 Essence of accessories free).
   const CalcEssenceSpent = () => calcEssence(Cyberware).toFixed(2);
@@ -22,7 +22,10 @@ const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magi
   // SR3 only for now; SR2 keeps its old display until the SR2 pass
   const isSR3 = edition === 'SR3';
   const legacyReaction = (n(attributes.Quickness) + n(attributes.Willpower)) / 2;
-  const baseReaction = isSR3 ? Math.floor((n(attributes.Quickness) + n(attributes.Intelligence)) / 2) : legacyReaction;
+  // Bioware Attribute bonuses are natural (M&M p. 77), so SR3 Base includes them. Totals already do,
+  // because cyberBonuses holds cyberware and bioware together.
+  const baseOf = (attr) => n(attributes[attr]) + n(bioBonuses[attr]);
+  const baseReaction = isSR3 ? Math.floor((baseOf('Quickness') + baseOf('Intelligence')) / 2) + n(bioBonuses.Reaction) : legacyReaction;
   const totalReaction = isSR3
     ? Math.floor((totalOf('Quickness') - reactionExcludedQuickness(Cyberware) + totalOf('Intelligence')) / 2) + bonusSum('Reaction') + n(drugBonuses.Reaction)
     : legacyReaction + bonusSum('Reaction');
@@ -45,7 +48,8 @@ const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magi
               if (attr === 'Essence') return null;
               if (attr === 'Magic' && !n(attributes[attr])) return null;
               const isReaction = attr === 'Reaction';
-              const base  = isReaction ? baseReaction : n(attributes[attr]);
+              const base  = isReaction ? baseReaction : baseOf(attr);
+              const bio   = n(bioBonuses[attr]);
               const sum   = isReaction ? totalReaction : totalOf(attr);
               const drug  = isReaction && !isSR3 ? 0 : isReaction ? totalReaction - Math.floor((totalOf('Quickness') - n(drugBonuses.Quickness) - reactionExcludedQuickness(Cyberware) + totalOf('Intelligence') - n(drugBonuses.Intelligence)) / 2) - bonusSum('Reaction') : n(drugBonuses[attr]);
               // Bioware impedes Magic: Magic Rating in play is Magic - Bio Index, rounded down
@@ -57,7 +61,10 @@ const AttributesBlock = ({ attributes, raceBonuses = {}, cyberBonuses = {}, magi
                   title={`Click to roll ${total}d6`}
                 >
                   <td className="shadowrun-label">{attr}</td>
-                  <td style={{ textAlign: 'center' }}>{base}</td>
+                  <td style={{ textAlign: 'center' }} title={bio ? `Includes +${bio} from bioware, which counts as natural (M&M p. 77)` : undefined}>
+                    {base}
+                    {bio !== 0 && <span style={{ fontSize: '0.75em', marginLeft: 4 }}>({bio > 0 ? '+' : ''}{bio} bio)</span>}
+                  </td>
                   <td style={{ textAlign: 'center', fontWeight: 700 }}>
                     {total}
                     {drug !== 0 && <span title="Changed by a drug" style={{ fontSize: '0.75em', fontWeight: 400, marginLeft: 4 }}>({drug > 0 ? '+' : ''}{drug} drug)</span>}

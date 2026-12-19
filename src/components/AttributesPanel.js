@@ -5,6 +5,7 @@ import Modal from '@mui/material/Modal';
 import Box from '@mui/material/Box';
 import { calcEssence, calcBioIndex, effectiveMagic } from '../utils/essence';
 import { reactionExcludedQuickness } from '../utils/cyberware';
+import { biowareAttributeBonuses } from '../utils/attributeMods';
 import { getEdgeAttributeBonuses, exceptionalAttributeBonus } from '../utils/edgeAttributes';
 import { effectiveRaceKey, sr3RacialLimit, sr3AttributeKarmaCost } from '../utils/sr3Chargen';
 
@@ -631,6 +632,11 @@ export default function AttributesPanel(props) {
     const Essence = calcEssence(props.currentCharacter.cyberware);
     // Muscle replacement and move-by-wire Quickness doesn't raise Reaction (SR3 p. 301, M&M p. 30).
     const noReactionQuickness = props.Edition === 'SR3' ? reactionExcludedQuickness(props.currentCharacter.cyberware) : 0;
+    // Bioware Attribute bonuses are natural and unaugmented (M&M p. 77; SR3 only). The stored
+    // cyberAttributeBonuses include them, so totals stay the same; they are shown in their own column.
+    const bioNatural = props.Edition === 'SR3' ? biowareAttributeBonuses(props.currentCharacter.bioware) : null;
+    const bioCell = (attr) => bioNatural ? <td title="Bioware counts as natural, unaugmented Attributes (M&M p. 77)">{attr ? (bioNatural[attr] ?? '') : 'N/A'}</td> : null;
+    const cyberOnly = (attr) => parseInt(props.currentCharacter.cyberAttributeBonuses[attr]) - (bioNatural?.[attr] ?? 0);
     const Magic = parseInt(props.currentCharacter.attributes?.Magic) || 0;
     // Bioware lowers the Magic Rating used in play (not Magic itself)
     const bioIndex = calcBioIndex(props.currentCharacter.bioware);
@@ -782,6 +788,7 @@ export default function AttributesPanel(props) {
                         <th>Value</th>
                         {displayImproveAttribute('header',false)}
                         <th>Racial Modifier</th>
+                        {bioNatural && <th>Bioware (natural)</th>}
                         <th>Cybered Bonus</th>
                         <th>Magical Bonus</th>
                         <th>Edge Bonus</th>
@@ -794,7 +801,7 @@ export default function AttributesPanel(props) {
                         <td><input type='number' name="Body" value={Body} onChange={handleChangeAttribute} disabled={lockAttributes()} /></td>
                         {displayImproveAttribute('body','Body')}
                         <td>{props.currentCharacter.raceBonuses['Body']}</td>
-                        <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Body'])}</td>
+                        {bioCell('Body')}<td>{cyberOnly('Body')}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Body'])}</td>
                         <td>{edgeBonuses['Body'] ?? 0}</td>
                         <td>{parseInt(Body)+parseInt(props.currentCharacter.raceBonuses['Body'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Body'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Body'])+(edgeBonuses['Body'] ?? 0)}</td>
@@ -804,7 +811,7 @@ export default function AttributesPanel(props) {
                         <td><input type='number' name="Quickness" value={Quickness} onChange={handleChangeAttribute} disabled={lockAttributes()}  /></td>
                         {displayImproveAttribute('body','Quickness')}
                         <td>{props.currentCharacter.raceBonuses['Quickness']}</td>
-                        <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Quickness'])}</td>
+                        {bioCell('Quickness')}<td>{cyberOnly('Quickness')}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Quickness'])}</td>
                         <td>{edgeBonuses['Quickness'] ?? 0}</td>
                         <td>{parseInt(Quickness)+parseInt(props.currentCharacter.raceBonuses['Quickness'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Quickness'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Quickness'])+(edgeBonuses['Quickness'] ?? 0)}</td>
@@ -814,7 +821,7 @@ export default function AttributesPanel(props) {
                         <td><input type='number' name="Strength" value={Strength} onChange={handleChangeAttribute} disabled={lockAttributes()}  /></td>
                         {displayImproveAttribute('body','Strength')}
                         <td>{props.currentCharacter.raceBonuses['Strength']}</td>
-                        <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Strength'])}</td>
+                        {bioCell('Strength')}<td>{cyberOnly('Strength')}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Strength'])}</td>
                         <td>{edgeBonuses['Strength'] ?? 0}</td>
                         <td>{parseInt(Strength)+parseInt(props.currentCharacter.raceBonuses['Strength'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Strength'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Strength'])+(edgeBonuses['Strength'] ?? 0)}</td>
@@ -824,7 +831,7 @@ export default function AttributesPanel(props) {
                         <td><input type='number' name="Charisma" value={Charisma} onChange={handleChangeAttribute} disabled={lockAttributes()}  /></td>
                         {displayImproveAttribute('body','Charisma')}
                         <td>{props.currentCharacter.raceBonuses['Charisma']}</td>
-                        <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Charisma'])}</td>
+                        {bioCell('Charisma')}<td>{cyberOnly('Charisma')}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Charisma'])}</td>
                         <td>{edgeBonuses['Charisma'] ?? 0}</td>
                         <td>{parseInt(Charisma)+parseInt(props.currentCharacter.raceBonuses['Charisma'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Charisma'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Charisma'])+(edgeBonuses['Charisma'] ?? 0)}</td>
@@ -834,7 +841,7 @@ export default function AttributesPanel(props) {
                         <td><input type='number' name="Intelligence" value={Intelligence} onChange={handleChangeAttribute} disabled={lockAttributes()}  /></td>
                         {displayImproveAttribute('body','Intelligence')}
                         <td>{props.currentCharacter.raceBonuses['Intelligence']}</td>
-                        <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Intelligence'])}</td>
+                        {bioCell('Intelligence')}<td>{cyberOnly('Intelligence')}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Intelligence'])}</td>
                         <td>{edgeBonuses['Intelligence'] ?? 0}</td>
                         <td>{parseInt(Intelligence)+parseInt(props.currentCharacter.raceBonuses['Intelligence'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Intelligence'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Intelligence'])+(edgeBonuses['Intelligence'] ?? 0)}</td>
@@ -844,7 +851,7 @@ export default function AttributesPanel(props) {
                         <td><input type='number' name="Willpower" value={Willpower} onChange={handleChangeAttribute} disabled={lockAttributes()} /></td>
                         {displayImproveAttribute('body','Willpower')}
                         <td>{props.currentCharacter.raceBonuses['Willpower']}</td>
-                        <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Willpower'])}</td>
+                        {bioCell('Willpower')}<td>{cyberOnly('Willpower')}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Willpower'])}</td>
                         <td>{edgeBonuses['Willpower'] ?? 0}</td>
                         <td>{parseInt(Willpower)+parseInt(props.currentCharacter.raceBonuses['Willpower'])+parseInt(props.currentCharacter.cyberAttributeBonuses['Willpower'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Willpower'])+(edgeBonuses['Willpower'] ?? 0)}</td>
@@ -854,6 +861,7 @@ export default function AttributesPanel(props) {
                         <td>{Essence}</td>
                         {displayImproveAttribute('empty',false)}
                         <td>N/A</td>
+                        {bioCell(null)}
                         <td>N/A</td>
                         <td>N/A</td>
                         <td>N/A</td>
@@ -864,6 +872,7 @@ export default function AttributesPanel(props) {
                         <td>{Magic}</td>
                         {displayImproveAttribute('empty',false)}
                         <td>N/A</td>
+                        {bioCell(null)}
                         <td>N/A</td>
                         <td>N/A</td>
                         <td>N/A</td>
@@ -879,7 +888,7 @@ export default function AttributesPanel(props) {
                         <td>{Math.floor((parseInt(Quickness)+parseInt(props.currentCharacter.raceBonuses['Quickness'])+(edgeBonuses['Quickness'] ?? 0)+parseInt(Intelligence)+parseInt(props.currentCharacter.raceBonuses['Intelligence'])+(edgeBonuses['Intelligence'] ?? 0))/2)}</td>
                         {displayImproveAttribute('empty',false)}
                         <td>{props.currentCharacter.raceBonuses['Reaction']}</td>
-                        <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Reaction'])}</td>
+                        {bioCell('Reaction')}<td>{cyberOnly('Reaction')}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Reaction'])}</td>
                         <td></td>
                         <td>{Math.floor(
@@ -906,7 +915,7 @@ export default function AttributesPanel(props) {
                         <td>{Initative}d6</td>
                         {displayImproveAttribute('empty',false)}
                         <td>{props.currentCharacter.raceBonuses['Initative']}</td>
-                        <td>{parseInt(props.currentCharacter.cyberAttributeBonuses['Initative'])}</td>
+                        {bioCell('Initative')}<td>{cyberOnly('Initative')}</td>
                         <td>{parseInt(props.currentCharacter.magicalAttributeBonuses['Initative'])}</td>
                         <td></td>
                         <td>{parseInt(Initative)+parseInt(props.currentCharacter.cyberAttributeBonuses['Initative'])+parseInt(props.currentCharacter.magicalAttributeBonuses['Initative'])}d6</td>
