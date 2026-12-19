@@ -21,3 +21,13 @@ test('SR2 keeps its old Reaction display until the SR2 pass', () => {
   render(<AttributesBlock attributes={attrs()} edition="SR2" />);
   expect(row('Reaction').textContent).toContain('5.5');
 });
+
+test('bioware counts as natural: Base includes it, Total is not doubled (M&M p. 77)', () => {
+  // Muscle Toner 2: the Cyberware tab stores it in cyberBonuses; bioBonuses marks it natural.
+  render(<AttributesBlock attributes={attrs()} cyberBonuses={{ Quickness: 2 }} bioBonuses={{ Quickness: 2 }} />);
+  const cells = row('Quickness').querySelectorAll('td');
+  expect(cells[1].textContent).toMatch(/7\s*\(\+2 bio\)/);
+  expect(cells[2].textContent).toBe('7');
+  // Reaction Base = (7 + 4) / 2 = 5
+  expect(row('Reaction').querySelectorAll('td')[1].textContent).toBe('5');
+});

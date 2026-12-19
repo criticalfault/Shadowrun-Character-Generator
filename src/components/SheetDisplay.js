@@ -32,6 +32,7 @@ import ContactsTable from './Sheet/ContactsTable';
 import ChipSlotsBlock from './Sheet/ChipSlotsBlock';
 import DrugsBlock from './Sheet/DrugsBlock';
 import { drugBonuses } from '../utils/drugs';
+import { biowareAttributeBonuses } from '../utils/attributeMods';
 
 import rangesData from "../data/ranges.json";
 
@@ -116,6 +117,7 @@ function SheetDisplay(props) {
             magicBonuses={char.magicalAttributeBonuses}
             edgeBonuses={getEdgeAttributeBonuses(char)}
             bioIndex={calcBioIndex(char.bioware)}
+            bioBonuses={props.Edition === 'SR3' ? biowareAttributeBonuses(char.bioware) : {}}
             Cyberware={char.cyberware}
             drugBonuses={drugs.bonuses}
             edition={props.Edition}

@@ -2,7 +2,8 @@
 // Sources: SR3 p. 42 (Reaction and Initiative by situation), p. 43 (pools), p. 44 (Control Pool),
 // pp. 55, 63 (who projects), p. 102 (passes), p. 126 (Damage Modifiers Table), p. 299 (vehicle control rig); Matrix pp. 18-24, 137, 145;
 // Magic in the Shadows p. 58 (initiate Astral Reaction and Astral Pool).
-import { naturalAttribute } from './skills';
+import { naturalAttribute, naturalReaction } from './skills';
+import { biowareNaturalBonus } from './attributeMods';
 import { reactionExcludedQuickness } from './cyberware';
 import { matrixStats } from './decking';
 
@@ -27,21 +28,24 @@ export function woundInitiativeModifier(stun = 0, physical = 0, painResistance =
 }
 
 // ── Helpers ────────────────────────────────────────────────────────────
-const sumBonus = (character, key) => n(character?.cyberAttributeBonuses?.[key]) + n(character?.magicalAttributeBonuses?.[key]);
+// cyberAttributeBonuses also holds bioware; bioware Attribute bonuses are natural (M&M p. 77),
+// so they are taken out here and counted in naturalAttribute instead.
+const sumBonus = (character, key) => n(character?.cyberAttributeBonuses?.[key]) - biowareNaturalBonus(character, key) + n(character?.magicalAttributeBonuses?.[key]);
 
 export const canAstrallyProject = (magicalChoice) => magicalChoice === 'Full Magician'; // SR3 pp. 55, 63
 export const isAwakenedMagician = (magicalChoice) => ['Full Magician', 'Aspected Magician', 'Aspected'].includes(magicalChoice);
 
-// Current rating: natural (base + racial + Bonus Attribute Point) + cyberware/bioware + magic + drugs.
+// Current rating: natural (base + racial + Bonus Attribute Point + bioware) + cyberware + magic + drugs.
 function totalAttr(character, attr, drugBonuses = {}) {
   return naturalAttribute(character, attr) + sumBonus(character, attr) + n(drugBonuses[attr]);
 }
 
-// Reaction from the character's current Quickness and Intelligence, before direct Reaction boosts.
+// Reaction from the character's current Quickness and Intelligence, plus bioware Reaction (natural),
+// before augmented Reaction boosts.
 export function attributeReaction(character, drugBonuses = {}) {
   const q = totalAttr(character, 'Quickness', drugBonuses) - reactionExcludedQuickness(character?.cyberware ?? []);
   const i = totalAttr(character, 'Intelligence', drugBonuses);
-  return Math.floor((q + i) / 2);
+  return Math.floor((q + i) / 2) + biowareNaturalBonus(character, 'Reaction');
 }
 
 export function physicalReaction(character, drugBonuses = {}) {
@@ -96,7 +100,7 @@ export function initiativeRows(character, { drugBonuses = {}, drugInitiativeDice
   if (deck) {
     const m = matrixStats(deck, {
       intelligence: naturalAttribute(character, 'Intelligence'),
-      reaction: Math.floor((naturalAttribute(character, 'Quickness') + naturalAttribute(character, 'Intelligence')) / 2),
+      reaction: naturalReaction(character),
     });
     rows.push({
       key: 'matrix', label: m.hot ? 'Matrix Init (pure DNI)' : 'Matrix Init (cold ASIST)',

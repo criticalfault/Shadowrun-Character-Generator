@@ -3,6 +3,7 @@
 // Magic in the Shadows (MitS).
 import { edgeAttributeBonus } from './edgeAttributes';
 import { isAwakened } from './essence';
+import { biowareNaturalBonus } from './attributeMods';
 
 const CODES = {
   QCK: 'Quickness', STR: 'Strength', BOD: 'Body', WIL: 'Willpower', INT: 'Intelligence', CHA: 'Charisma',
@@ -12,14 +13,17 @@ const CODES = {
 const int = (v) => parseInt(v, 10) || 0;
 
 // Natural attribute rating used for skill costs: points spent + racial modifier + Bonus Attribute
-// Point edge. Cyberware and magic don't count (SR3 p. 57 prices skills against the attribute).
+// Point edge + bioware, which counts as natural and unaugmented (M&M p. 77; SR3 only).
+// Cyberware and magic don't count (SR3 p. 57 prices skills against the attribute).
 export const naturalAttribute = (character, attr) =>
-  int(character?.attributes?.[attr]) + int(character?.raceBonuses?.[attr]) + edgeAttributeBonus(character, attr);
+  int(character?.attributes?.[attr]) + int(character?.raceBonuses?.[attr]) + edgeAttributeBonus(character, attr)
+  + biowareNaturalBonus(character, attr);
 
 // Reaction = (Quickness + Intelligence) / 2, rounded down (SR3 p. 56). The app doesn't store it,
 // so Reaction-linked skills (vehicles) are priced against this.
 export const naturalReaction = (character) =>
-  Math.floor((naturalAttribute(character, 'Quickness') + naturalAttribute(character, 'Intelligence')) / 2);
+  Math.floor((naturalAttribute(character, 'Quickness') + naturalAttribute(character, 'Intelligence')) / 2)
+  + biowareNaturalBonus(character, 'Reaction');
 
 export const linkedAttributeValue = (character, code) =>
   (code === 'RCT' || code === 'Reaction')

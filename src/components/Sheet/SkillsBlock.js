@@ -3,6 +3,8 @@ import { Grid } from '@mui/material';
 import SRSection from './SRSection';
 import { useDice } from '../../dice/DiceContext';
 import { getChippedSkills } from '../../utils/chipware';
+import { isMartialArt } from '../../utils/skills';
+import MartialArtStyleRules from '../MartialArtStyleRules';
 
 const rollableTr = {
   cursor: 'pointer',
@@ -19,11 +21,28 @@ const SkillsBlock = ({ character, edition }) => {
     dice.openRoll({ label: name, pool, tn: 4 });
   };
 
+  // Maneuvers are listed under their martial arts style, with the style's advantages and
+  // disadvantages (CC pp. 88-90), instead of as rows of their own.
+  const maneuversOf = (styleName) => character.skills.filter((s) => s.type === 'Maneuver' && s.style === styleName);
+
+  const renderStyleDetails = (skill, index) => (
+    <tr key={`ma-${index}`}>
+      <td colSpan={2} style={{ paddingLeft: 20, fontSize: '0.8rem', color: '#444' }}>
+        {maneuversOf(skill.name).length > 0 && (
+          <div>↳ Maneuvers: {maneuversOf(skill.name).map((m) => m.name.replace(/^MN:\s*/, '')).join(', ')}</div>
+        )}
+        <MartialArtStyleRules styleName={skill.name} rating={skill.rating} compact />
+      </td>
+    </tr>
+  );
+
   const renderSR3Skills = () =>
     character.skills.map((skill, index) => {
+      if (skill.type === 'Maneuver') return null;
       const effectiveRating = skill.specialization ? skill.rating + 1 : skill.rating;
       return (
-        <tr key={index} style={rollableTr}
+        <React.Fragment key={index}>
+        <tr style={rollableTr}
           onMouseEnter={rollableTrHover} onMouseLeave={rollableTrLeave}
           onClick={() => handleSkillClick(
             skill.specialization ? `${skill.name} (${skill.specialization})` : skill.name,
@@ -40,6 +59,8 @@ const SkillsBlock = ({ character, edition }) => {
             {effectiveRating}
           </td>
         </tr>
+        {isMartialArt(skill.name) && renderStyleDetails(skill, index)}
+        </React.Fragment>
       );
     });
 
