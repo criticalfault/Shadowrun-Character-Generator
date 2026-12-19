@@ -129,7 +129,7 @@ export default function DiceResultOverlay({ result, rolling, karma, onClose }) {
         <>
           <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 1 }}>
             <Typography variant="subtitle2" sx={{ color: '#aaa', fontWeight: 600, letterSpacing: 1 }}>
-              {result.label} — TN {result.tn} ({result.pool}d6)
+              {result.label} — TN {result.tn}{result.woundTN ? ` (incl. +${result.woundTN} wounds)` : ''} ({result.pool}d6)
             </Typography>
             <IconButton size="small" onClick={(e) => { e.stopPropagation(); onClose(); }}
               sx={{ color: '#666', ml: 1 }}>

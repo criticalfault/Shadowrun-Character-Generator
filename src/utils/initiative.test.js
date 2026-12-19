@@ -75,3 +75,40 @@ describe('dice helpers', () => {
     expect(r.dice[1].rerolled).toBe(true);
   });
 });
+
+describe('damage compensators and wound modifiers', () => {
+  const { woundTNModifier, damageCompensatorLevel, woundBoxesIgnored, isRobot, robotInitiative, roboticReflexes } = require('./initiative');
+  const comp = (level, extra = {}) => ({ Name: `Damage Comp.[${level}]`, BioIndex: String(level * 0.2), ...extra });
+  const who = (bioware = [], powers = []) => ({ bioware, powers, cyberware: [] });
+
+  test('injury TN modifier adds both tracks (SR3 p. 126)', () => {
+    expect(woundTNModifier(3, 1)).toBe(3);
+    expect(woundTNModifier(6, 6)).toBe(6);
+  });
+
+  test("M&M p. 72 example: Level 3 ignores Moderate on both; 4 Physical + 3 Stun leaves Light", () => {
+    const ignored = woundBoxesIgnored(who([comp(3)])).boxes;
+    expect(woundTNModifier(3, 3, ignored)).toBe(0);
+    expect(woundTNModifier(3, 4, ignored)).toBe(1);
+  });
+
+  test('Serious Stress halves the level, Deadly turns it off', () => {
+    expect(damageCompensatorLevel(who([comp(5, { StressPoints: 6 })]))).toBe(2);
+    expect(damageCompensatorLevel(who([comp(5, { StressPoints: 10 })]))).toBe(0);
+  });
+
+  test('warns when combined with the Pain Resistance power (M&M p. 79)', () => {
+    const r = woundBoxesIgnored(who([comp(2)], [{ Name: 'Pain Resistance', Rating: 3 }]));
+    expect(r.boxes).toBe(3);
+    expect(r.warning).toMatch(/M&M p. 79/);
+  });
+
+  test('robots roll their own Initiative (R3 p. 44)', () => {
+    const hachiman = { name: 'MCT Hachiman', Notes: 'Robot-Pilot Advanced Programming, Adaptation Pool 3, Robotic Reflexes 3' };
+    expect(isRobot(hachiman)).toBe(true);
+    expect(roboticReflexes(hachiman)).toBe(3);
+    expect(robotInitiative(hachiman, 3)).toEqual({ reaction: 6, dice: 4 });
+    expect(isRobot({ Notes: 'Remote-Control Interface, Rigger Adaptation' })).toBe(false);
+    expect(robotInitiative({ Notes: 'Robotic Pilot, Robotic Reflexes 5' }, 2).dice).toBe(4);
+  });
+});
