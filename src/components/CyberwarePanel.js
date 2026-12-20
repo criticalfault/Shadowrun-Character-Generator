@@ -5,6 +5,8 @@ import FilteredMenuItem from './FilteredMenuItem';
 import { isWrongEdition as wrongEdition } from '../utils/editions';
 import SearchableSelect from './SearchableSelect';
 import BiowareEffects from './BiowareEffects';
+import ImplantCatalog from './ImplantCatalog';
+import { CYBER_GROUPS, BIO_GROUPS, CYBER_COLUMNS, BIO_COLUMNS } from '../utils/implantCatalog';
 import { MAX_BIO_INDEX } from '../utils/bioware';
 import { parseMods } from '../utils/attributeMods';
 import { calcBioIndex, calcEssenceSpent } from '../utils/essence';
@@ -37,8 +39,9 @@ const allBioware = import.meta.glob('../data/*/Bioware.json', { eager: true });
 
 export default function CyberwarePanel(props) {
     
-  const CyberwareData = allCyberware[`../data/${props.Edition}/Cyberware.json`]?.default ?? {};
-  const BiowareData = allBioware[`../data/${props.Edition}/Bioware.json`]?.default ?? {};
+  // Data props are only for tests (Jest can't run import.meta.glob).
+  const CyberwareData = props.CyberwareData ?? allCyberware[`../data/${props.Edition}/Cyberware.json`]?.default ?? {};
+  const BiowareData = props.BiowareData ?? allBioware[`../data/${props.Edition}/Bioware.json`]?.default ?? {};
   // Cybereyes and cyberears: .5 Essence of accessories free (SR3 p. 299).
   const CalcEssenceSpent = () => calcEssenceSpent(props.Cyberware).toFixed(2);
   const CalcTotalNuyenSpent = () =>{
@@ -97,6 +100,19 @@ export default function CyberwarePanel(props) {
       // Hmm, its missing? what should we do?
     }
   }
+
+  // Catalog (SR3): pick an item from any category.
+  const selectCyberware = (item, category) => {
+    setSelectedCyberwareCategory(category);
+    setNewCyberware(item);
+    setNewCyberwareIndex(-1);
+    setNewCyberwareGrade('standard');
+    setNewCyberwareUsed(false);
+    setCyberwareError('');
+    setNewCyberwareCost(item.Cost);
+    setNewCyberwareDesc(item.Notes);
+    setNewCyberwareCustomDesc('');
+  };
 
   const handleAddCyberware = () => {
       if (NewCyberware) {
@@ -194,6 +210,17 @@ const handleCyberOrBioChange = (event) => {
   }
 
 }
+
+  const selectBioware = (item, category) => {
+    setBiowareSelectedCategory(category);
+    setNewBioware(item);
+    setNewBiowareIndex(-1);
+    setNewBiowareCost(item.Cost);
+    setNewBiowareDesc(item.Notes);
+    setNewBiowareGrade('standard');
+    setNewBiowareUsed(false);
+    setBiowareError('');
+  };
 
   const handleBiowareChange = (event) => {
       const TempCyber = BiowareData[BiowareSelectedCategory][event.target.value];
@@ -311,6 +338,82 @@ const handleCyberOrBioChange = (event) => {
         Cyberware Cost: {TotalCyberwareCost}
         </Box>
         <br></br>
+        {isSR3 ? (
+          <ImplantCatalog
+            data={CyberwareData} groups={CYBER_GROUPS} columns={CYBER_COLUMNS} kind="cyberware"
+            Edition={props.Edition} BooksFilter={props.BooksFilter} chargen={inChargen}
+            selectedItem={NewCyberware || null} onSelect={selectCyberware} defaultCategory="BODYWARE"
+          >
+            {NewCyberware && (
+              <>
+        <FormControl>
+          <FormLabel id="grade-radio-buttons-group-label">Grade</FormLabel>
+          <RadioGroup
+            aria-labelledby="grade-radio-buttons-group-label"
+            defaultValue="standard"
+            name="cyberware-grade-radio-buttons" row
+          >
+            {Object.entries(CYBERWARE_GRADES).map(([grade, g]) => (
+              <FormControlLabel key={grade} value={grade} label={g.label}
+                disabled={!gradeAllowed(grade)}
+                control={<Radio onChange={handleChangeGrade} checked={NewCyberwareGrade === grade} />} />
+            ))}
+            <FormControlLabel label="Used (cost x .5)"
+              disabled={!usedAllowed(NewCyberwareGrade)}
+              control={<Checkbox checked={NewCyberwareUsed && usedAllowed(NewCyberwareGrade)} onChange={(e) => setNewCyberwareUsed(e.target.checked)} />} />
+          </RadioGroup>
+          {isSR3 && inChargen && (
+            <div style={{ fontSize: '0.85em', color: '#666' }}>
+              Beta- and deltaware aren't available at character creation (SR3 p. 61, M&M p. 45).
+              {' '}Used cyberware comes with 1D3 permanent Stress Points (M&M p. 45).
+              {enforceAvailability
+                ? ` Availability limit: ${CHARGEN_MAX_AVAILABILITY} (SR3 p. 60; change on the Identity tab).`
+                : ' Availability limit: off (Identity tab).'}
+            </div>
+          )}
+        </FormControl>
+                <Box sx={{ mt: 1 }}>
+            <TextField style={{'width':'120px', 'marginRight':'20px'}}
+            id="power-cost-input"
+            disabled={true}
+            label="Cost"
+            type="number"
+            value={gradeCost(NewCyberwareCost, NewCyberwareGrade, NewCyberwareUsed)}
+            />
+            <TextField style={{'width':'110px', 'marginRight':'20px'}}
+            id="cyber-essence-display"
+            disabled={true}
+            label="Essence"
+            value={gradeEssence(NewCyberware.EssCost, NewCyberwareGrade).toFixed(2)}
+            />
+            <TextField style={{'width':'120px', 'marginRight':'20px'}}
+            id="cyber-availability-display"
+            disabled={true}
+            label="Availability"
+            value={gradeAvailability(NewCyberware.Availability, NewCyberwareGrade) ?? NewCyberware.Availability}
+            />
+            {needsDescription(NewCyberware.Name) && (
+              <TextField style={{'width':'260px', 'marginRight':'20px'}}
+              id="cyber-custom-desc-input"
+              label="Description (required)"
+              helperText="Added after the name"
+              autoFocus
+              value={NewCyberwareCustomDesc}
+              onChange={(event) => setNewCyberwareCustomDesc(event.target.value)}
+              onKeyDown={(event) => { if (event.key === 'Enter') handleAddCyberware(); }}
+              />
+            )}
+            <Button variant="contained" color="primary" onClick={handleAddCyberware}
+              disabled={needsDescription(NewCyberware.Name) && !NewCyberwareCustomDesc.trim()}>
+            Add Cyberware
+            </Button>
+                </Box>
+                {CyberwareError && <Box sx={{ color: '#a00', fontWeight: 700, mt: 1 }}>{CyberwareError}</Box>}
+              </>
+            )}
+          </ImplantCatalog>
+        ) : (
+        <>
         <FormControl style={{'width':'200px', "display":"inline-block"}}>
           <InputLabel  id="cyberware-label" shrink>Cyberware Categories</InputLabel>
           <NativeSelect
@@ -414,7 +517,9 @@ const handleCyberOrBioChange = (event) => {
             <div>Notes:{NewCyberwareDesc}</div>
         </>
         )}
-        {CyberwareError && <Box sx={{ color: '#a00', fontWeight: 700, mt: 1 }}>{CyberwareError}</Box>}
+        </>
+        )}
+        {!isSR3 && CyberwareError && <Box sx={{ color: '#a00', fontWeight: 700, mt: 1 }}>{CyberwareError}</Box>}
         <br></br><br></br>
         <h4>Cyberware</h4>
         <TableContainer component={Paper}>
@@ -455,8 +560,59 @@ const handleCyberOrBioChange = (event) => {
     {props.Edition === 'SR3' && (
       <BiowareEffects showIndex={false} character={{ bioware: SelectedBioware, cyberware: props.Cyberware, powers: props.Powers }} />
     )}
-    {BiowareError && <Box sx={{ color: '#a00', fontWeight: 700 }}>{BiowareError}</Box>}
+    {!isSR3 && BiowareError && <Box sx={{ color: '#a00', fontWeight: 700 }}>{BiowareError}</Box>}
     <br></br>
+    {isSR3 ? (
+      <ImplantCatalog
+        data={BiowareData} groups={BIO_GROUPS} columns={BIO_COLUMNS} kind="bioware"
+        Edition={props.Edition} BooksFilter={props.BooksFilter} chargen={inChargen}
+        selectedItem={NewBioware || null} onSelect={selectBioware} defaultCategory="STANDARD"
+      >
+        {NewBioware && (
+          <>
+        {biowareCulturedEligible && (
+          <div style={{ margin: '8px 0' }}>
+            <FormLabel component="legend" style={{ fontSize: '0.85em', marginBottom: 4 }}>Grade</FormLabel>
+            <RadioGroup row value={NewBiowareGrade} onChange={(e) => { setNewBiowareGrade(e.target.value); if (e.target.value === 'cultured') setNewBiowareUsed(false); setBiowareError(''); }}>
+              <FormControlLabel value="standard" control={<Radio />} label="Basic" />
+              <FormControlLabel value="cultured" control={<Radio />} label={`Cultured (BioIndex ×0.75, Cost ×4, Availability +2/×5)`} />
+            </RadioGroup>
+          </div>
+        )}
+        {biowareUsedEligible && (
+          <FormControlLabel
+            control={<Checkbox checked={NewBiowareUsed} onChange={(e) => setNewBiowareUsed(e.target.checked)} />}
+            label="Used (60% cost, 1 permanent Stress point)"
+          />
+        )}
+        <TextField style={{'width':'120px', 'marginRight':'20px'}}
+          id="bioware-bioindex-display"
+          disabled={true}
+          label="BioIndex"
+          value={biowareDisplayBioIndex()}
+        />
+        <TextField style={{'width':'140px', 'marginRight':'20px'}}
+          id="bioware-availability-display"
+          disabled={true}
+          label="Availability"
+          value={biowareDisplayAvailability()}
+        />
+        <TextField style={{'width':'140px', 'marginRight':'20px'}}
+        id="power-cost-input"
+        disabled={true}
+        label="Cost"
+        type="number"
+        value={biowareDisplayCost()}
+        />
+        <Button variant="contained" color="primary" onClick={handleAddBioware}>
+        Add Bioware
+        </Button>
+            {BiowareError && <Box sx={{ color: '#a00', fontWeight: 700, mt: 1 }}>{BiowareError}</Box>}
+          </>
+        )}
+      </ImplantCatalog>
+    ) : (
+    <>
     <FormControl style={{'width':'200px'}}>
     <InputLabel  id="skill-label" shrink>Bioware Categories</InputLabel>
     <NativeSelect
@@ -532,6 +688,8 @@ const handleCyberOrBioChange = (event) => {
         Add Bioware
         </Button>
         <div>Notes:{NewBiowareDesc}</div>
+    </>
+    )}
     </>
     )}
     <br></br><br></br>
