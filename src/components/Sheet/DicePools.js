@@ -8,7 +8,7 @@ import { calcBioIndex, effectiveMagic, calcEssence } from '../../utils/essence';
 
 
 // SR3: pools from utils/initiative.js, tracked in the dice roller so pool dice count down as you
-// spend them; Refresh for a new Combat Turn, the Karma Pool for a new scene (SR3 pp. 43, 246).
+// spend them; Refresh for a new Combat Turn (SR3 p. 43); the Karma Pool when the gamemaster says (SR3 p. 246).
 const SR3DicePools = ({ character, drugBonuses = {}, onBurnKarma }) => {
   const dice = useDice();
   const magicalChoice = character.magicalChoice;
@@ -48,7 +48,7 @@ const SR3DicePools = ({ character, drugBonuses = {}, onBurnKarma }) => {
         <div className="no-print" style={{ display: 'flex', gap: 8, marginTop: 8, flexWrap: 'wrap' }}>
           <Button size="small" variant="outlined" onClick={() => dice?.refreshPools('turn')}>New Combat Turn</Button>
           {pools.some((p) => p.refresh === 'scene') && (
-            <Button size="small" variant="outlined" onClick={() => dice?.refreshPools('scene')}>New scene (Karma Pool)</Button>
+            <Button size="small" variant="outlined" title="The gamemaster decides when Karma Pool refreshes: roughly every new scene, often at the start of each game session. Burned Karma doesn't come back (SR3 p. 246)." onClick={() => dice?.refreshPools('scene')}>Refresh Karma Pool</Button>
           )}
         </div>
         <div className="no-print" style={{ fontSize: '0.8em', color: '#666', marginTop: 6 }}>

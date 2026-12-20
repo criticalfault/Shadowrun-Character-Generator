@@ -17,10 +17,18 @@ export function DiceProvider({ children }) {
   const [pendingOpts, setPendingOpts] = useState(null);
 
   // Dice pools registered by the Sheet: [{ label, value, refresh: 'turn' | 'scene', note }].
-  // Spent dice are kept here for the session; pools refresh per Combat Turn, the Karma Pool per scene (SR3 pp. 43, 246).
+  // Spent dice are kept here for the session; pools refresh per Combat Turn (SR3 p. 43), the Karma Pool when
+  // the gamemaster says: roughly every scene, often once per game session (SR3 p. 246).
   const [pools, setPools] = useState([]);
   const [spent, setSpent] = useState({});
   const handlersRef = useRef({});
+
+  // Injury modifier from the Sheet's Condition Monitor, after damage compensators etc.: { tn, note }.
+  // Offered in the roll window, since it applies to nearly all Success Tests (SR3 p. 126).
+  const [wound, setWoundState] = useState(null);
+  const setWound = useCallback((w) => {
+    setWoundState((prev) => (JSON.stringify(prev) === JSON.stringify(w ?? null) ? prev : w ?? null));
+  }, []);
 
   const registerPools = useCallback((list, handlers = {}) => {
     handlersRef.current = handlers;
@@ -42,12 +50,12 @@ export function DiceProvider({ children }) {
     });
   }, [pools]);
 
-  const executeRoll = useCallback(async ({ label, pool, tn, baseDice }) => {
+  const executeRoll = useCallback(async ({ label, pool, tn, baseDice, woundTN = 0 }) => {
     const pref = getDicePreference();
     const use3d = pref === '3d' && !isMobile();
     setRolling(true);
     setResult(null);
-    const extra = { label, pool, baseDice: baseDice ?? pool, rerolls: 0, oopsAvoided: false, boughtSuccesses: 0 };
+    const extra = { label, pool, baseDice: baseDice ?? pool, woundTN, rerolls: 0, oopsAvoided: false, boughtSuccesses: 0 };
 
     if (use3d) {
       try {
@@ -93,7 +101,7 @@ export function DiceProvider({ children }) {
     setRollDialog(null);
     Object.entries(opts.poolDice ?? {}).forEach(([label, count]) => spend(label, count));
     if (opts.karmaCost) spend(KARMA, opts.karmaCost);
-    const rollOpts = { label: opts.label, pool: opts.pool, tn: opts.tn, baseDice: opts.baseDice };
+    const rollOpts = { label: opts.label, pool: opts.pool, tn: opts.tn, baseDice: opts.baseDice, woundTN: opts.woundTN ?? 0 };
     const pref = getDicePreference();
     if (pref === null && !isMobile()) {
       setPendingOpts(rollOpts);
@@ -141,7 +149,7 @@ export function DiceProvider({ children }) {
   const poolStatus = pools.map((p) => ({ ...p, remaining: remaining(p.label) }));
 
   return (
-    <DiceContext.Provider value={{ openRoll, rollInitiative, registerPools, refreshPools, pools: poolStatus }}>
+    <DiceContext.Provider value={{ openRoll, rollInitiative, registerPools, refreshPools, pools: poolStatus, setWound }}>
       {children}
 
       {/* 3D canvas overlay — always in DOM when 3d pref active, zero-size until roll */}
@@ -163,6 +171,7 @@ export function DiceProvider({ children }) {
         defaultPool={rollDialog?.pool}
         defaultTN={rollDialog?.tn ?? 4}
         pools={poolStatus}
+        wound={rollDialog?.noWound ? null : wound}
         onRoll={handleRollConfirm}
         onClose={() => setRollDialog(null)}
       />

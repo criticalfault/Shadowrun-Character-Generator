@@ -4,6 +4,7 @@
 // Magic in the Shadows p. 58 (initiate Astral Reaction and Astral Pool).
 import { naturalAttribute, naturalReaction } from './skills';
 import { biowareNaturalBonus } from './attributeMods';
+import { getBiowareDrawbacks, effectiveStressLevel } from './bioware';
 import { reactionExcludedQuickness } from './cyberware';
 import { matrixStats } from './decking';
 
@@ -23,8 +24,51 @@ export const WOUND_LABELS = ['Uninjured', 'Light', 'Moderate', 'Serious'];
 // Initiative modifier from Stun and Physical damage together (e.g. Serious Physical and Light Stun: -4).
 // Pain resistance lets a character ignore that many boxes on each track for wound modifiers.
 export function woundInitiativeModifier(stun = 0, physical = 0, painResistance = 0) {
-  const ignore = n(painResistance);
-  return -(woundLevel(Math.max(0, n(stun) - ignore)) + woundLevel(Math.max(0, n(physical) - ignore)));
+  return -woundTNModifier(stun, physical, painResistance);
+}
+
+// Injury target number modifier: +1/+2/+3 per track, added together, on nearly all Success Tests
+// except tests to resist or avoid damage (SR3 p. 126).
+export function woundTNModifier(stun = 0, physical = 0, ignoredBoxes = 0) {
+  const ignore = n(ignoredBoxes);
+  return woundLevel(Math.max(0, n(stun) - ignore)) + woundLevel(Math.max(0, n(physical) - ignore));
+}
+
+// Damage compensators: subtract the level in boxes from each Condition Monitor before working out
+// injury modifiers (M&M p. 72). Serious Stress: half the level, rounded down. Deadly Stress: none.
+export function damageCompensatorLevel(character) {
+  const { systemOverstress } = getBiowareDrawbacks(character ?? {});
+  let best = 0;
+  (character?.bioware ?? []).forEach((item) => {
+    const m = String(item?.Name ?? '').match(/^Damage Comp\.?\s*\[(\d+)\]/i);
+    if (!m) return;
+    let level = parseInt(m[1], 10);
+    const stress = effectiveStressLevel(item, systemOverstress);
+    if (stress === 'Serious') level = Math.floor(level / 2);
+    if (stress === 'Deadly') level = 0;
+    best = Math.max(best, level);
+  });
+  return best;
+}
+
+// Boxes ignored on each Condition Monitor for injury modifiers, and where they come from:
+// damage compensators (M&M p. 72), the adept Pain Resistance power (SR3 p. 170) and drugs.
+// The book doesn't say how different sources stack, so the largest one applies.
+// Pain Resistance and damage compensators are incompatible (M&M p. 79).
+export function woundBoxesIgnored(character, drugPainResistance = 0) {
+  const sources = [];
+  const comp = damageCompensatorLevel(character);
+  if (comp) sources.push({ label: 'damage compensators', boxes: comp });
+  const power = (character?.powers ?? []).find((p) => /pain resistance/i.test(String(p?.Name ?? '')));
+  const powerBoxes = n(power?.Rating);
+  if (powerBoxes) sources.push({ label: 'Pain Resistance', boxes: powerBoxes });
+  if (n(drugPainResistance)) sources.push({ label: 'drug', boxes: n(drugPainResistance) });
+  const boxes = sources.reduce((m, src) => Math.max(m, src.boxes), 0);
+  const source = sources.find((src) => src.boxes === boxes)?.label ?? null;
+  const warning = comp && powerBoxes
+    ? 'The Pain Resistance power doesn\'t work with damage compensators (M&M p. 79).'
+    : null;
+  return { boxes, source, sources, warning };
 }
 
 // ── Helpers ────────────────────────────────────────────────────────────
@@ -172,7 +216,7 @@ export function dicePools(character, { drugBonuses = {}, magicalChoice, isOtaku,
     pools.push({ label: `Control Pool (VCR ${vcr})`, value: attributeReaction(character, drugBonuses) + vcrReaction, refresh: 'turn', note: 'Only for vehicles you are rigged into (SR3 p. 44).' });
   }
   const karma = n(character?.karmaPool) - n(character?.karmaPoolBurned);
-  if (karma > 0) pools.push({ label: 'Karma Pool', value: karma, refresh: 'scene', note: 'Refreshes each scene or session, not each Combat Turn (SR3 p. 246).' });
+  if (karma > 0) pools.push({ label: 'Karma Pool', value: karma, refresh: 'scene', note: 'Refreshes when the gamemaster says, roughly every scene and often once per game session; not each Combat Turn (SR3 p. 246).' });
   return pools;
 }
 
@@ -180,3 +224,20 @@ export function dicePools(character, { drugBonuses = {}, magicalChoice, isOtaku,
 // Re-rolling failures or buying extra dice: 1 point, then 2 more, then 3 more...
 export const incrementalKarmaCost = (nth) => nth; // cost of the nth re-roll / extra die
 export const totalIncrementalCost = (count) => (count * (count + 1)) / 2;
+
+// ── Robots (Rigger 3 p. 44) ──────────────────────────────────────────────
+// Standard drones act in the rigger's Combat Phase, right after the rigger (SR3 p. 157). Robots
+// (drones with a robotic pilot) roll their own Initiative when acting under their own control:
+// Reaction = Pilot x 2, 1D6 + 1 die per level of Robotic Reflexes (R3 p. 121), at most 4D6.
+export const isRobot = (drone) => /robotic pilot|robot-pilot/i.test(String(drone?.Notes ?? ''));
+
+export function roboticReflexes(drone) {
+  const fromNotes = String(drone?.Notes ?? '').match(/robotic reflexes\s*(\d+)/i);
+  const fromMods = (drone?.vehicleMods ?? []).find((m) => /robotic reflexes/i.test(String(m?.name ?? m?.Name ?? '')));
+  return Math.max(fromNotes ? parseInt(fromNotes[1], 10) : 0, n(fromMods?.rating ?? fromMods?.Rating ?? fromMods?.level));
+}
+
+export function robotInitiative(drone, pilot) {
+  const p = n(pilot);
+  return { reaction: p * 2, dice: Math.min(4, 1 + roboticReflexes(drone)) };
+}

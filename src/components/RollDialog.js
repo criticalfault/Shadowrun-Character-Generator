@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import {
   Dialog, DialogTitle, DialogContent, DialogActions,
-  Button, TextField, Typography, Box, Slider,
+  Button, TextField, Typography, Box, Slider, FormControlLabel, Checkbox,
 } from '@mui/material';
 import CasinoIcon from '@mui/icons-material/Casino';
 import { totalIncrementalCost } from '../utils/initiative';
@@ -9,11 +9,13 @@ import { totalIncrementalCost } from '../utils/initiative';
 const KARMA = 'Karma Pool';
 
 // pools: [{ label, value, remaining, note }] from the Sheet's dice pools (see DiceContext).
-export default function RollDialog({ open, label, defaultPool, defaultTN = 4, pools = [], onRoll, onClose }) {
+// wound: { tn, note } injury modifier from the Sheet (SR3 p. 126), added to the TN unless unticked.
+export default function RollDialog({ open, label, defaultPool, defaultTN = 4, pools = [], wound = null, onRoll, onClose }) {
   const [pool, setPool] = useState(defaultPool ?? 1);
   const [tn, setTN] = useState(defaultTN);
   const [poolDice, setPoolDice] = useState({});
   const [karmaDice, setKarmaDice] = useState(0);
+  const [applyWound, setApplyWound] = useState(true);
 
   useEffect(() => {
     if (open) {
@@ -21,6 +23,7 @@ export default function RollDialog({ open, label, defaultPool, defaultTN = 4, po
       setTN(defaultTN);
       setPoolDice({});
       setKarmaDice(0);
+      setApplyWound(true);
     }
   }, [open, defaultPool, defaultTN]);
 
@@ -36,10 +39,12 @@ export default function RollDialog({ open, label, defaultPool, defaultTN = 4, po
     return k;
   })();
   const total = base + fromPools + karmaDice;
+  const woundTN = wound?.tn > 0 && applyWound ? wound.tn : 0;
+  const finalTN = Math.max(2, (parseInt(tn) || 4) + woundTN);
 
   const handleRoll = () => {
     onRoll({
-      label, pool: total, baseDice: base, tn: Math.max(2, parseInt(tn) || 4),
+      label, pool: total, baseDice: base, tn: finalTN, woundTN,
       poolDice: Object.fromEntries(Object.entries(poolDice).map(([k, v]) => [k, parseInt(v) || 0]).filter(([, v]) => v > 0)),
       karmaCost,
     });
@@ -68,6 +73,17 @@ export default function RollDialog({ open, label, defaultPool, defaultTN = 4, po
             marks={[2,4,6,8,10,12].map(v=>({value:v,label:`${v}`}))}
           />
         </Box>
+        {wound?.tn > 0 && (
+          <Box sx={{ mt: 1 }}>
+            <FormControlLabel
+              control={<Checkbox size="small" checked={applyWound} onChange={(e) => setApplyWound(e.target.checked)} />}
+              label={<span>Wounds: +{wound.tn} TN <span style={{ color: '#777' }}>(rolling against {finalTN})</span></span>}
+            />
+            <Typography variant="caption" display="block" color="text.secondary">
+              {wound.note} Untick for tests to resist or avoid damage (SR3 p. 126).
+            </Typography>
+          </Box>
+        )}
         <Box sx={{ mt: 2, display: 'flex', gap: 2 }}>
           <TextField
             label="Dice" type="number" size="small"
