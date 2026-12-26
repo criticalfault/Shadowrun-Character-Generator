@@ -8,6 +8,7 @@ import PointBuyPanel from "./PointBuyPanel";
 import EdgesFlawsPanel from "./EdgesFlawsPanel";
 import IdentityPanel from "./IdentityPanel";
 import { hasEditionPicks } from "../utils/editions";
+import { sr3SpellPoints, sr3KeepPurchasedSpellPoints } from "../utils/sr3Chargen";
 import AttributesPanel from "./AttributesPanel";
 import SR2SkillsPanel from "./SR2SkillsPanel";
 import SR3SkillsPanel from "./SR3SkillsPanel";
@@ -517,11 +518,15 @@ export default function BasicTabs() {
     }));
   };
 
+  // The Priorities and Point Buy tabs call this every time they mount, so keep the
+  // purchased points (SR3 only) instead of resetting them.
   const handleChangeMaxSpellPoints = (Points) => {
     setCharacter((prevCharacter) => ({
       ...prevCharacter,
       maxSpellPoints: Points,
-      purchasedSpellPoints: 0,
+      purchasedSpellPoints: Edition === "SR3"
+        ? sr3KeepPurchasedSpellPoints(prevCharacter.purchasedSpellPoints, Points)
+        : 0,
     }));
   };
 
@@ -585,6 +590,10 @@ export default function BasicTabs() {
     setCharacter((prevCharacter) => ({
       ...prevCharacter,
       magicalChoice: newMagicChoice,
+      // Adepts and mundanes get no Spell Points, so don't keep charging for purchased ones.
+      purchasedSpellPoints: Edition === "SR3" && sr3SpellPoints(newMagicChoice) > 0
+        ? prevCharacter.purchasedSpellPoints
+        : 0,
     }));
   };
 

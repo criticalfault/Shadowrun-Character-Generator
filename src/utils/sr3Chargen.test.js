@@ -1,6 +1,6 @@
 import {
   SR3_RACE_MODIFIERS, SR3_METAVARIANTS, SR3_ATTRIBUTES, sr3RacialLimit, sr3AttributeKarmaCost,
-  sr3SpellPoints, effectiveRaceKey, normalizeRaceKey, SR3_BP_RESOURCES, SR3_BP_MAGIC, SR3_BP_RACE,
+  sr3SpellPoints, sr3KeepPurchasedSpellPoints, effectiveRaceKey, normalizeRaceKey, SR3_BP_RESOURCES, SR3_BP_MAGIC, SR3_BP_RACE,
 } from './sr3Chargen';
 
 const ORDER = ['Body', 'Quickness', 'Strength', 'Charisma', 'Intelligence', 'Willpower'];
@@ -80,6 +80,11 @@ describe('Spell Points and Building Points', () => {
     expect(sr3SpellPoints('Full Magician')).toBe(25);
     expect(sr3SpellPoints('Aspected')).toBe(35);
     expect(sr3SpellPoints('Physical Adept')).toBe(0);
+  });
+  test('purchased points are kept up to 50 total (SR3 pp. 55, 60)', () => {
+    expect(sr3KeepPurchasedSpellPoints(10, 25)).toBe(10);
+    expect(sr3KeepPurchasedSpellPoints(25, 35)).toBe(15);
+    expect(sr3KeepPurchasedSpellPoints(undefined, 25)).toBe(0);
   });
   test('Building Points Table (SRComp p. 14)', () => {
     expect(SR3_BP_RACE).toEqual({ Human: 0, Dwarf: 5, Ork: 5, Elf: 10, Troll: 10 });

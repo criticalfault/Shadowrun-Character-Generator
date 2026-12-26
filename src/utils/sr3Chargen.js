@@ -84,6 +84,12 @@ export const sr3SpellPoints = (magicChoice) => {
   return 0;
 };
 
+// Purchased Spell Points to keep when the free allotment changes. Free and purchased points
+// together can't pass 50 at character creation (SR3 pp. 55, 60).
+export const SR3_MAX_SPELL_POINTS = 50;
+export const sr3KeepPurchasedSpellPoints = (purchased, freePoints) =>
+  Math.max(0, Math.min(purchased ?? 0, SR3_MAX_SPELL_POINTS - freePoints));
+
 // Building Points (SRComp p. 14 Building Points Table).
 export const SR3_BP_RACE = { Human: 0, Dwarf: 5, Ork: 5, Elf: 10, Troll: 10 };
 export const SR3_BP_MAGIC = { None: 0, 'Full Magician': 30, Aspected: 25, 'Aspected Magician': 25, 'Physical Adept': 25 };
