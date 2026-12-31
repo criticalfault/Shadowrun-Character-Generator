@@ -238,6 +238,7 @@ export default function IdentityPanel(props) {
             </AccordionSummary>
             <AccordionDetails>
                 <ul style={{ marginTop: 0 }}>
+                    <li>SR3 Magician Adept (the Magician's Way, MitS pp. 22, 24) is now a Magic Priority A choice, or 30 Building Points in Point Buy, when Magic in the Shadows is enabled. Standard adepts can no longer pick the Magician's Way</li>
                     <li>SR3 custom Knowledge Skills — pick "Custom skill…" in any Knowledge category on the Skills tab and type your own (e.g. Street: Seattle Bars is saved as ST:Seattle Bars)</li>
                     <li>SR3 bioware rules (Man &amp; Machine) — Bio Index / Essence Index, the Bio Index 9 maximum, Lesser Immunity, Longer Healing and Excessive Bioware drawbacks, and compatibility warnings (bioware vs cyberware, cyberlimbs, adept powers). The Sheet Display's Bioware section now tracks Stress per implant (Stress Points, Stress Level, Stress Test dice) and lists each implant's stress side effects</li>
                     <li>Magic now equals Essence rounded down when an Awakened character buys cyberware before finalizing (5.98 Essence = Magic 5). Bioware lowers the Magic Rating used in play by the Bio Index, including adept power points. The Attributes tab now shows the character's actual Essence and Magic</li>

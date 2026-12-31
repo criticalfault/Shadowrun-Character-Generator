@@ -1105,6 +1105,7 @@ export default function BasicTabs() {
           <KarmaSkillAdvancement
             skills={Character.skills}
             spells={Character.spells}
+            powers={Character.powers}
             karmaPool={Character.karmaPool}
             karmaPoolBurned={Character.karmaPoolBurned ?? 0}
             onChangeKarmaPoolBurned={(burned) => setCharacter({ ...Character, karmaPoolBurned: burned })}

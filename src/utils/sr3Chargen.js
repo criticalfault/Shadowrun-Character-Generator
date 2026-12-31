@@ -76,8 +76,15 @@ export const sr3AttributeKarmaCost = (current, { limit, max }) => {
   return next * (next > limit ? 3 : 2);
 };
 
+// Magician adepts (the Magician's Way, MitS pp. 22, 24) are Magic Priority A characters and
+// adepts in all other ways. They come from Magic in the Shadows, so that book must be enabled.
+export const MAGICIAN_ADEPT = 'Magician Adept';
+export const isMagicianAdept = (magicChoice) => magicChoice === MAGICIAN_ADEPT;
+export const magicianAdeptAllowed = (edition, books) => edition === 'SR3' && (books ?? []).includes('mits');
+
 // Spell Points at character creation (SR3 pp. 54-55, SRComp p. 14):
 // full magicians 25, aspected magicians 35. Adepts get Power Points instead.
+// Magician adepts get 6 per level of Magical Power (utils/magic.js), not a fixed allotment.
 export const sr3SpellPoints = (magicChoice) => {
   if (magicChoice === 'Full Magician') return 25;
   if (magicChoice === 'Aspected' || magicChoice === 'Aspected Magician') return 35;
@@ -90,9 +97,10 @@ export const SR3_MAX_SPELL_POINTS = 50;
 export const sr3KeepPurchasedSpellPoints = (purchased, freePoints) =>
   Math.max(0, Math.min(purchased ?? 0, SR3_MAX_SPELL_POINTS - freePoints));
 
-// Building Points (SRComp p. 14 Building Points Table).
+// Building Points (SRComp p. 14 Building Points Table). The table has no magician adept; they cost
+// the same as a full magician because both are Magic Priority A (MitS p. 22; Dean's ruling).
 export const SR3_BP_RACE = { Human: 0, Dwarf: 5, Ork: 5, Elf: 10, Troll: 10 };
-export const SR3_BP_MAGIC = { None: 0, 'Full Magician': 30, Aspected: 25, 'Aspected Magician': 25, 'Physical Adept': 25 };
+export const SR3_BP_MAGIC = { None: 0, 'Full Magician': 30, Aspected: 25, 'Aspected Magician': 25, 'Physical Adept': 25, [MAGICIAN_ADEPT]: 30 };
 export const SR3_BP_RESOURCES = { 500: -5, 5000: 0, 20000: 5, 90000: 10, 200000: 15, 400000: 20, 650000: 25, 1000000: 30 };
 export const SR3_BP_METAVARIANT = 5;
 export const SR3_BP_OTAKU = 30;

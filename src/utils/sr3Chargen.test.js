@@ -91,6 +91,7 @@ describe('Spell Points and Building Points', () => {
     expect(SR3_BP_MAGIC.Aspected).toBe(25);
     expect(SR3_BP_MAGIC['Full Magician']).toBe(30);
     expect(SR3_BP_MAGIC['Physical Adept']).toBe(25);
+    expect(SR3_BP_MAGIC['Magician Adept']).toBe(30); // Priority A like a full magician (MitS p. 22)
     expect(SR3_BP_RESOURCES[500]).toBe(-5);
     expect(SR3_BP_RESOURCES[1000000]).toBe(30);
   });

@@ -65,3 +65,32 @@ describe('PriorityPanel keeps choices when the tab re-mounts', () => {
     expect(lastArg(props.ChangeRace)).toBe("Troll");
   });
 });
+
+describe('Magician Adept at Magic Priority A (MitS p. 22)', () => {
+  const run = (overrides) => {
+    const props = { ...mockProps, ChangeMagic: jest.fn(), ChangeMagicChoices: jest.fn(), ...overrides };
+    render(<PriorityPanel {...props} />);
+    return {
+      magic: props.ChangeMagic.mock.calls.at(-1)[0],
+      choices: props.ChangeMagicChoices.mock.calls.at(-1)[0],
+    };
+  };
+  // Key order is the priority order (A..E).
+  const magicA = { Magic: "A", Attributes: "B", Skills: "C", Resources: "D", Race: "E" };
+  const magicB = { Attributes: "A", Magic: "B", Skills: "C", Resources: "D", Race: "E" };
+
+  test('offered and kept at A when Magic in the Shadows is enabled', () => {
+    expect(run({ CharacterPriorities: magicA, magicalChoice: 'Magician Adept' }))
+      .toEqual({ magic: 'Magician Adept', choices: ['Full Magician', 'Magician Adept'] });
+  });
+  test('not offered when the book is off', () => {
+    expect(run({ CharacterPriorities: magicA, magicalChoice: 'Magician Adept', BooksFilter: ['sr3'] }))
+      .toEqual({ magic: 'Full Magician', choices: ['Full Magician'] });
+  });
+  test('not offered at B', () => {
+    expect(run({ CharacterPriorities: magicB, magicalChoice: 'Magician Adept' }).choices).toEqual(['Physical Adept', 'Aspected']);
+  });
+  test('not offered in SR2', () => {
+    expect(run({ CharacterPriorities: magicA, Edition: 'SR2', magicalChoice: 'Human Full Magician' }).choices).not.toContain('Magician Adept');
+  });
+});
