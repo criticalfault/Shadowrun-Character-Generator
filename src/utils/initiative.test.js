@@ -52,6 +52,14 @@ describe('dice pools (SR3 p. 43)', () => {
     expect(labels('Aspected Magician')).not.toContain('Astral Combat Pool');
     expect(dicePools(base(), { magicalChoice: 'Full Magician' }).map((p) => p.label)).not.toContain('Spell Pool');
   });
+  it('magician adepts use Magical Power as Magic for the Spell Pool (MitS p. 22), with no astral projection', () => {
+    const c = base({ skills: [{ name: 'Sorcery', rating: 5 }] });
+    const pool = (powers) => dicePools({ ...c, powers }, { magicalChoice: 'Magician Adept', effectiveMagicRating: 6 }).find((p) => p.label === 'Spell Pool')?.value;
+    const full = (m) => dicePools(c, { magicalChoice: 'Full Magician', effectiveMagicRating: m }).find((p) => p.label === 'Spell Pool').value;
+    expect(pool([{ Name: 'Magical Power(Path:Magician)*', Rating: 3 }])).toBe(full(3));
+    expect(pool([])).toBeUndefined();
+    expect(row(initiativeRows(c, { magicalChoice: 'Magician Adept' }), 'astral')).toBeUndefined();
+  });
   it('Karma Pool refreshes per scene and loses burned points', () => {
     const k = dicePools(base({ karmaPool: 3, karmaPoolBurned: 1 })).find((p) => p.label === 'Karma Pool');
     expect(k).toMatchObject({ value: 2, refresh: 'scene' });

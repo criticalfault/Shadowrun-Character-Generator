@@ -5,6 +5,7 @@ import Dashboard from './Dashboard';
 jest.mock('./IdentityPanel', () => (props) => (
   <div>
     <button onClick={() => props.ChangeEdition('SR3')}>use SR3</button>
+    <button onClick={() => props.ChangeAllowedBooks({ sr3: true, mits: true })}>enable MitS</button>
     <button onClick={() => props.ChangeCGMethod('pointbuy')}>use point buy</button>
   </div>
 ));
@@ -68,5 +69,23 @@ describe('SR3 purchased Spell Points', () => {
     openTab('Point Buy');
     pickMagic('Aspected', 'Physical Adept');
     expect(points()).toBe('35+0');
+  });
+});
+
+describe('Magician Adept in Point Buy', () => {
+  test('costs 30 Building Points and gets no purchased Spell Points', () => {
+    render(<Dashboard />);
+    click('use SR3');
+    click('enable MitS');
+    click('use point buy');
+    openTab('Point Buy');
+    pickMagic('None', 'Full Magician');
+    expect(screen.getByText('Magic Cost: 30')).toBeTruthy();
+    expect(points()).toBe('25+0');
+    click('buy 20');
+    openTab('Point Buy');
+    pickMagic('Full Magician', 'Magician Adept');
+    expect(screen.getByText('Magic Cost: 30')).toBeTruthy();
+    expect(points()).toBe('25+0');
   });
 });

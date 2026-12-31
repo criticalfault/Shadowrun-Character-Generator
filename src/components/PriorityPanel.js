@@ -7,7 +7,7 @@ import { Box, Select, Checkbox } from "@mui/material";
 import DraggableList from "./DraggableList";
 import Slider from '@mui/material/Slider';
 import "./PriorityPanel.css";
-import { sr3SpellPoints } from "../utils/sr3Chargen";
+import { sr3SpellPoints, MAGICIAN_ADEPT, magicianAdeptAllowed } from "../utils/sr3Chargen";
 export default function PriorityPanel(props) {
   const Priorities = ["A", "B", "C", "D", "E"];
   const prorityChart = {
@@ -208,6 +208,11 @@ export default function PriorityPanel(props) {
     }
   };
   const label = { inputProps: { 'aria-label': 'More Metahuman Options' } };
+  // Magic choices for a priority. Magician adepts are Priority A (MitS p. 22), if that book is enabled.
+  const magicOptions = (letter, moreMetahumans = props.moreMetahumansOption === true) => {
+    const list = prorityChart[props.Edition][moreMetahumans ? 'MMmagic' : 'magic'][letter];
+    return letter === "A" && magicianAdeptAllowed(props.Edition, props.BooksFilter) ? [...list, MAGICIAN_ADEPT] : list;
+  };
   const propertiesToOrderedList = (priorities) => {
     let templist = [];
     let finalArrayOfObjects = [];
@@ -233,7 +238,7 @@ export default function PriorityPanel(props) {
     ...prorityChart[props.Edition].race[PriorityRace],
   ]);
   const [AvailableMagics, setAvailableMagics] = React.useState([
-    ...prorityChart[props.Edition].magic[PriorityMagic],
+    ...magicOptions(PriorityMagic, false),
   ]);
   const [Race, setRace] = React.useState(props.Race);
   const [Magic, setMagic] = React.useState(props.magicalChoice);
@@ -263,7 +268,7 @@ export default function PriorityPanel(props) {
     const newPriorityMagic = newPriority;
     setPriorityMagic(newPriority);
     //Set MM options here
-    const magics = prorityChart[props.Edition][props.moreMetahumansOption === true ? 'MMmagic' : 'magic'][newPriorityMagic];
+    const magics = magicOptions(newPriorityMagic);
     // Keep the current choice (e.g. Aspected, Otaku) if this priority still allows it;
     // this also runs whenever the tab mounts, so resetting here would lose the user's pick.
     const magicChoice = magics.includes(Magic) ? Magic : magics[0];
@@ -388,7 +393,7 @@ export default function PriorityPanel(props) {
                     }
                   >
                     <label>
-                      {(props.moreMetahumansOption ? prorityChart[props.Edition]["MMmagic"][letter].join(", ") : prorityChart[props.Edition]["magic"][letter].join(", "))}
+                      {magicOptions(letter).join(", ")}
                     </label>
                   </td>
                   <td

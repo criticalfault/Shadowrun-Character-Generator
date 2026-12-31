@@ -23,7 +23,8 @@ import FormControl from "@mui/material/FormControl";
 import Checkbox from "@mui/material/Checkbox";
 import Dialog from "@mui/material/Dialog";
 import AllySection from "./AllySection";
-import { limitModifier, spellPointCost, drainForce, canLimitCost, weaponFoci, adeptPowerProblem } from "../utils/magic";
+import { limitModifier, spellPointCost, drainForce, canLimitCost, weaponFoci, adeptPowerProblem, isMagicalPower, magicalPowerLevel, SPELL_POINTS_PER_MAGICAL_POWER } from "../utils/magic";
+import { isMagicianAdept as isMagicianAdeptChoice } from "../utils/sr3Chargen";
 import DialogActions from "@mui/material/DialogActions";
 import DialogContent from "@mui/material/DialogContent";
 import DialogContentText from "@mui/material/DialogContentText";
@@ -35,6 +36,7 @@ const allAdeptPowers = import.meta.glob('../data/*/AdeptPowers.json', { eager: t
 const allTotems = import.meta.glob('../data/*/Totems.json', { eager: true });
 
 function MagicPanel(props) {
+  const isMagicianAdept = isMagicianAdeptChoice(props.magicalChoice);
   const spellsData = allSpells[`../data/${props.Edition}/Spells.json`]?.default;
   const AdeptPowers = allAdeptPowers[`../data/${props.Edition}/AdeptPowers.json`]?.default;
   const Totems = allTotems[`../data/${props.Edition}/Totems.json`]?.default;
@@ -189,6 +191,27 @@ function MagicPanel(props) {
         "These aspected magicians must follow the path of Wuxing. Can only cast spells and summon spirits related to one wuxing element (wood, fire, earth, metal, or water). Conjurers can only summon spirits and sorcerers may only cast spells.",
       conjures: "Elementals",
       totemList: "none",
+    },
+  };
+  // Magician adepts choose a tradition, either shamanic or hermetic (MitS p. 22).
+  const MagicianAdeptTraditions = {
+    None: {
+      name: "None",
+      description: "Please select a Tradition",
+      conjures: "none",
+      totemList: "none",
+    },
+    Mage: {
+      name: "Mage",
+      description: "Hermetic magician adept. Uses Sorcery and Conjuring at the level of Magical Power, plus adept powers. Can buy Astral Perception but can never use astral projection. (MitS, pp. 22, 24)",
+      conjures: "Elementals",
+      totemList: "none",
+    },
+    Shaman: {
+      name: "Shaman",
+      description: "Shamanic magician adept. Uses Sorcery and Conjuring at the level of Magical Power, plus adept powers. Follows a totem and uses its modifiers. Can buy Astral Perception but can never use astral projection. (MitS, pp. 22, 24)",
+      conjures: "Spirits",
+      totemList: "TOTEMS",
     },
   };
   //Cannot use Sorcery only Conjuring skills.
@@ -1107,9 +1130,14 @@ function MagicPanel(props) {
   const [AdeptPointsSpent, setAdeptPointsSpent] = useState(
     CalcTotalPowerRatings(props.powers)
   );
+  // Adepts gain a Power Point with every initiation. Magician adepts choose between a Power Point
+  // and a metamagic each time (MitS p. 24).
+  const initiationPowerPoints = (grade, list) => isMagicianAdept
+    ? (list ?? []).filter((i) => i.benefit === 'power point').length
+    : (parseInt(grade) || 0);
   const [AdeptPointsMax, setAdeptPointsMax] = useState(
     (parseInt(props.magicRating) || 0) +
-    (parseInt(props.initiateGrade) || 0) +
+    initiationPowerPoints(props.initiateGrade, props.initiations) +
     (parseInt(props.purchasedPowerPoints) || 0)
   );
   const [newPower, setNewPower] = useState("");
@@ -1138,10 +1166,10 @@ function MagicPanel(props) {
   useEffect(() => {
     setAdeptPointsMax(
       (parseInt(props.magicRating) || 0) +
-      (parseInt(initiateGrade) || 0) +
+      initiationPowerPoints(initiateGrade, initiations) +
       (parseInt(props.purchasedPowerPoints) || 0)
     );
-  }, [props.magicRating, initiateGrade, props.purchasedPowerPoints]);
+  }, [props.magicRating, initiateGrade, initiations, props.purchasedPowerPoints]);
 
   // ── Magical Group state ───────────────────────────────────────
   const blankGroup = { name: '', type: 'Initiatory', resources: 'Low', strictures: [], patron: '' };
@@ -1178,11 +1206,13 @@ function MagicPanel(props) {
   const [designSymptoms, setDesignSymptoms] = useState(false);
   const [designHarmful, setDesignHarmful] = useState(false);
 
-  // Magician's Way: total levels of "Magical Power" purchased → spell budget = levels × 6
-  const magicalPowerLevel = selectedPowers
-    .filter(p => p.Name && p.Name.includes('Magical Power'))
-    .reduce((sum, p) => sum + (parseInt(p.Rating) || 1), 0);
-  const magicianSpellBudget = magicalPowerLevel * 6;
+  // Magician's Way: levels of Magical Power → Spell Points at character creation (MitS p. 22)
+  const powerLevel = magicalPowerLevel(selectedPowers);
+  const magicianSpellBudget = powerLevel * SPELL_POINTS_PER_MAGICAL_POWER;
+  const overMagicianBudget = (cost) =>
+    (isMagicianAdept || oldMagiciansWay) && props.step !== 'finalized' && spellPointsSpent + cost > magicianSpellBudget;
+  const overBudgetMessage = (cost) =>
+    `That costs ${cost} Spell Points, but only ${Math.max(0, magicianSpellBudget - spellPointsSpent)} of ${magicianSpellBudget} are left. Each level of Magical Power gives ${SPELL_POINTS_PER_MAGICAL_POWER} (MitS p. 22).`;
 
   // Weapon foci (SR3 pp. 190, 288): one entry per Reach and Force.
   const sortedFoci = [
@@ -1190,6 +1220,13 @@ function MagicPanel(props) {
     ...(props.Edition === "SR3" ? weaponFoci() : []),
   ].sort((a, b) => (a.Name ?? "").localeCompare(b.Name ?? "", undefined, { numeric: true }));
   const isPhysicalAdept = ['Physical Adept','Human Physical Adept','Metahuman Physical Adept'].includes(props.magicalChoice);
+  // SR3 characters saved with the Magician's Way on a standard adept, before Magician Adept was its own choice.
+  const oldMagiciansWay = isPhysicalAdept && magicalTradition === "Magician's Way";
+  const canBuyMagicalPower = props.Edition !== "SR3" || isMagicianAdept || oldMagiciansWay;
+
+  // The Magician's Way needs Magic Priority A, so SR3 standard adepts can't pick it (MitS p. 22).
+  const { "Magician's Way": magiciansWay, ...standardAdeptPaths } = AdeptPaths;
+  const adeptPathOptions = props.Edition !== "SR3" || oldMagiciansWay ? AdeptPaths : standardAdeptPaths;
 
   const isBookAllowed = (item) => {
     if (!props.BooksFilter) return true;
@@ -1199,7 +1236,7 @@ function MagicPanel(props) {
   };
 
   const sortedSpells = (spellsData ?? []).filter(isBookAllowed).slice().sort((a, b) => (a.Name ?? '').localeCompare(b.Name ?? ''));
-  const filteredSortedAdeptPowers = (AdeptPowers ?? []).filter(isBookAllowed).slice().sort((a, b) => a.Name.localeCompare(b.Name));
+  const filteredSortedAdeptPowers = (AdeptPowers ?? []).filter((p) => isBookAllowed(p) && (canBuyMagicalPower || !isMagicalPower(p))).slice().sort((a, b) => a.Name.localeCompare(b.Name));
 
   const label = { inputProps: { "aria-label": "Edition Switch" } };
 
@@ -1440,7 +1477,10 @@ function MagicPanel(props) {
       case "Physical Adept":
       case "Human Physical Adept":
       case "Metahuman Physical Adept":
-        list = AdeptPaths;
+        list = adeptPathOptions;
+        break;
+      case "Magician Adept":
+        list = MagicianAdeptTraditions;
         break;
       case "Metahuman Shamanist":
       case "Human Shamanist":
@@ -1513,7 +1553,7 @@ function MagicPanel(props) {
           Power Points {AdeptPointsSpent}/{AdeptPointsMax}
           <LinearProgress
             variant="determinate"
-            value={(AdeptPointsSpent / 6) * 100}
+            value={Math.min((AdeptPointsSpent / (AdeptPointsMax || 1)) * 100, 100)}
           />
         </Box>
         <br></br>
@@ -1623,73 +1663,36 @@ function MagicPanel(props) {
             </ListItem>
           ))}
         </List>
-        {magicalTradition === "Magician's Way" && magicalPowerLevel > 0 && (
+        {(isMagicianAdept || oldMagiciansWay) && (
           <>
             <hr></hr>
-            <h3>Magician's Way — Spells</h3>
-            <p style={{ fontSize: '0.85em', color: '#888' }}>
-              Magical Power level {magicalPowerLevel} grants {magicianSpellBudget} Spell Points (MitS p.22).
-              Effective Magic Attribute = {magicalPowerLevel} for Sorcery and Conjuring.
+            <h3>Magician's Way — Magical Skills</h3>
+            {oldMagiciansWay && (
+              <p style={{ color: "#a00" }}>
+                Magician adepts are Magic Priority A characters (MitS p. 22). Choose Magician Adept on the Priorities or Point Buy tab.
+              </p>
+            )}
+            {powerLevel === 0 && (
+              <p style={{ color: "#a00" }}>
+                Magician adepts must buy at least one level of Magical Power (MitS p. 22).
+              </p>
+            )}
+            <p style={{ fontSize: '0.85em', color: '#666' }}>
+              Magical Power {powerLevel}: effective Magic Attribute {powerLevel} for Sorcery and Conjuring, and {magicianSpellBudget} Spell
+              Points at character creation (MitS p. 22). No astral projection (MitS p. 24).
             </p>
             <Box sx={{ width: "100%" }}>
               Spell Points {spellPointsSpent}/{magicianSpellBudget}
               <LinearProgress
                 variant="determinate"
-                value={Math.min((spellPointsSpent / magicianSpellBudget) * 100, 100)}
+                value={magicianSpellBudget ? Math.min((spellPointsSpent / magicianSpellBudget) * 100, 100) : 0}
               />
             </Box>
-            <br />
-            <FormControl style={{ width: "200px" }}>
-              <InputLabel id="adept-spell-label" shrink>{selectedCategory || "Select Spell"}</InputLabel>
-              <Select
-                id="adept-spell-dropdown"
-                value={newSpellIndex}
-                onChange={handleSpellChange}
-              >
-                {sortedSpells.map((spell, index) => (
-                    <MenuItem key={index} value={index}>
-                      {spell.Name}
-                    </MenuItem>
-                  ))}
-              </Select>
-            </FormControl>
-            {newSpell && (
-              <>
-                <TextField
-                  style={{ width: "100px", marginRight: "20px" }}
-                  id="adept-spell-rating-input"
-                  label="Rating (1-6)"
-                  type="number"
-                  value={spellRating}
-                  onChange={handleRatingChange}
-                  InputProps={{ inputProps: { min: 1, max: 6 } }}
-                />
-                <Button
-                  variant="contained"
-                  color="primary"
-                  onClick={handleAddSpell}
-                  disabled={spellPointsSpent + spellRating > magicianSpellBudget}
-                >
-                  Add Spell
-                </Button>
-                <div>Notes: {newSpell.Notes ?? newSpell.Description ?? ''}</div>
-              </>
+            {props.step !== 'finalized' && spellPointsSpent > magicianSpellBudget && (
+              <div style={{ color: "#a00" }}>Spells and foci cost more than the Spell Points available.</div>
             )}
-            <hr></hr>
-            <h3>Learned Spells</h3>
-            <List style={{ maxWidth: "600px" }}>
-              {selectedSpells.map((spell, index) => (
-                <ListItem key={index}>
-                  <ListItemText
-                    primary={`${spell.Name} (Rating ${spell.Rating})`}
-                    secondary={`Category: ${spell.Category ?? '—'}  Drain: ${spell.Drain ?? '—'}`}
-                  />
-                  <Button color="secondary" onClick={() => handleRemoveSpell(index)}>
-                    Remove
-                  </Button>
-                </ListItem>
-              ))}
-            </List>
+            <br />
+            {RenderSpellsAndFoci()}
           </>
         )}
       </>
@@ -1721,6 +1724,10 @@ function MagicPanel(props) {
       };
       if (limited && spellLimitOn === "cost" && !canLimitCost(spellRating, spellToAdd)) {
         setSpellError(`A Force ${spellRating} spell can't have its cost cut by ${limitModifier(spellToAdd)}. Apply the limit to Drain instead (SR3 p. 180).`);
+        return;
+      }
+      if (overMagicianBudget(spellPointCost(spellToAdd))) {
+        setSpellError(overBudgetMessage(spellPointCost(spellToAdd)));
         return;
       }
       setSpellError("");
@@ -1782,6 +1789,10 @@ function MagicPanel(props) {
     const editedFoci = [...selectedFoci];
     if (isPhysicalAdept && props.step !== 'finalized') {
       setFociError("Adepts get no Spell Points, so they can't bond foci at character creation. Bond with Karma once play begins (SR3 p. 60).");
+      return;
+    }
+    if (editedFoci[index].Bound === "No" && overMagicianBudget(editedFoci[index].KarmaCost)) {
+      setFociError(overBudgetMessage(editedFoci[index].KarmaCost));
       return;
     }
     setFociError("");
@@ -1887,6 +1898,15 @@ function MagicPanel(props) {
         </Box>
         <br></br>
         {RenderSpellPointPurchase()}
+        {RenderSpellsAndFoci()}
+      </>
+    );
+  };
+
+  // Spell and foci pickers plus the spell list, shared by magicians and magician adepts.
+  const RenderSpellsAndFoci = () => {
+    return (
+      <>
         <SearchableSelect
           items={sortedSpells}
           value={newSpellIndex}
@@ -2105,7 +2125,10 @@ function MagicPanel(props) {
       case "Physical Adept":
       case "Human Physical Adept":
       case "Metahuman Physical Adept":
-        list = AdeptPaths;
+        list = adeptPathOptions;
+        break;
+      case "Magician Adept":
+        list = MagicianAdeptTraditions;
         break;
       case "Metahuman Shamanist":
       case "Human Shamanist":
@@ -2125,7 +2148,7 @@ function MagicPanel(props) {
         <FormControl style={{ width: "200px" }}>
           <Select
             id="TraditionList-dropdown"
-            value={magicalTradition}
+            value={list[magicalTradition] ? magicalTradition : ""}
             onChange={handleTraditionChange}
           >
             {Object.keys(list).map((path, index) => (
@@ -2268,6 +2291,11 @@ function MagicPanel(props) {
       Exclusive: false,
       Custom: true,
     };
+    if (overMagicianBudget(designForce)) {
+      setSpellError(overBudgetMessage(designForce));
+      return;
+    }
+    setSpellError("");
     const newSpells = [...selectedSpells, customSpell];
     setSelectedSpells(newSpells);
     setSpellPointsSpent(prev => prev + designForce);
@@ -2279,7 +2307,7 @@ function MagicPanel(props) {
   const RenderSpellDesigner = () => {
     if (props.Edition !== 'SR3') return null;
     const { drainCode, finalPMod, finalLevel, isVariable } = calcSpellDrain();
-    const magicAttr = parseInt(props.magicRating) || 0;
+    const magicAttr = isMagicianAdept ? powerLevel : parseInt(props.magicRating) || 0;
     const rawTN = 2 * designForce + finalPMod - magicAttr;
     const designTN = Math.max(2, rawTN);
     const baseTime = getDesignBaseTime();
@@ -2576,6 +2604,7 @@ function MagicPanel(props) {
         >
           Add Custom Spell to Character
         </Button>
+        {isMagicianAdept && spellError && <div style={{ color: "#a00", marginTop: "8px" }}>{spellError}</div>}
         <hr />
       </>
     );
@@ -2590,6 +2619,7 @@ function MagicPanel(props) {
       case "Physical Adept":
       case "Human Physical Adept":
       case "Metahuman Physical Adept":
+      case "Magician Adept":
         return RenderPhysicalAdepts();
       case "Aspected":
       case "Human Shamanist":
@@ -2778,8 +2808,8 @@ function MagicPanel(props) {
             <Box sx={{ mb: 2 }}>
               <strong>Grade:</strong> {initiateGrade}&nbsp;&nbsp;
               <strong>Astral Pool:</strong> {initiateGrade} dice&nbsp;&nbsp;
-              {isAdept
-                ? <strong>Bonus Power Points: {initiateGrade}</strong>
+              {isAdept || isMagicianAdept
+                ? <strong>Bonus Power Points: {initiationPowerPoints(initiateGrade, initiations)}</strong>
                 : <strong>Magic bonus from initiation: +{initiateGrade}</strong>
               }
             </Box>
@@ -2830,8 +2860,12 @@ function MagicPanel(props) {
                 <select value={pendingBenefit} onChange={e => setPendingBenefit(e.target.value)}
                   style={{ marginLeft: 8 }}>
                   <option value="metamagic">Learn Metamagic</option>
-                  <option value="geas">Shed a Geas</option>
-                  <option value="signature">Alter Astral Signature</option>
+                  {isMagicianAdept
+                    ? <option value="power point">Extra Power Point</option>
+                    : <>
+                        <option value="geas">Shed a Geas</option>
+                        <option value="signature">Alter Astral Signature</option>
+                      </>}
                 </select>
               </Box>
               {pendingBenefit === 'metamagic' && (

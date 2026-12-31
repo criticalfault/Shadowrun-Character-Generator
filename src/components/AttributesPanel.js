@@ -7,7 +7,7 @@ import { calcEssence, calcBioIndex, effectiveMagic } from '../utils/essence';
 import { reactionExcludedQuickness } from '../utils/cyberware';
 import { biowareAttributeBonuses } from '../utils/attributeMods';
 import { getEdgeAttributeBonuses, exceptionalAttributeBonus } from '../utils/edgeAttributes';
-import { effectiveRaceKey, sr3RacialLimit, sr3AttributeKarmaCost } from '../utils/sr3Chargen';
+import { effectiveRaceKey, sr3RacialLimit, sr3AttributeKarmaCost, minAttributePoints, SR3_ATTRIBUTES } from '../utils/sr3Chargen';
 
 export default function AttributesPanel(props) {
 
@@ -586,10 +586,11 @@ export default function AttributesPanel(props) {
         if(value > attributeCap){
             value = attributeCap;
         }
-        // No Physical or Mental Attribute can be given less than 1 point (SR3 p. 55)
+        // At least 1 point, and at least 1 after racial modifiers (SR3 p. 55)
+        const minimum = minAttributePoints(props.currentCharacter, attribute, props.Edition);
         value = parseInt(value, 10);
-        if(isNaN(value) || value < 1){
-            value = 1;
+        if(isNaN(value) || value < minimum){
+            value = minimum;
         }
 
         // Spend no more than the Attribute points the priority (or Building Points) gives
@@ -649,6 +650,29 @@ export default function AttributesPanel(props) {
                 <div>Attribute Points Left: {parseInt(props.currentCharacter.maxAttributePoints)-Body-Quickness-Strength-Charisma-Intelligence-Willpower}</div>
             )
         }
+    }
+
+    // Minimums above 1 while creating a character; Attributes below 1 on one that is already finalized.
+    const displayMinimums = () => {
+        if(props.Edition !== 'SR3'){
+            return;
+        }
+        const points = {Body, Quickness, Strength, Charisma, Intelligence, Willpower};
+        const minimum = (a) => minAttributePoints(props.currentCharacter, a, props.Edition);
+        if(props.currentCharacter.step === 'chargen'){
+            const raised = SR3_ATTRIBUTES.filter((a) => minimum(a) > 1);
+            return raised.length > 0 && (
+                <div style={{ fontSize: '0.85em', color: '#666' }}>
+                    Minimum points to stay at 1 or more after racial modifiers (SR3 p. 55): {raised.map((a) => `${a} ${minimum(a)}`).join(', ')}
+                </div>
+            );
+        }
+        const tooLow = SR3_ATTRIBUTES.filter((a) => !(parseInt(points[a], 10) >= minimum(a)));
+        return tooLow.length > 0 && (
+            <div style={{ color: '#a00' }}>
+                Below 1 after racial modifiers, which SR3 p. 55 doesn't allow: {tooLow.join(', ')}. This character was finalized before the app checked for it.
+            </div>
+        );
     }
 
     const lockAttributes = () => {
@@ -781,6 +805,7 @@ export default function AttributesPanel(props) {
                 </Box>
             </Modal>
             { displayChargenPointsLeft() }
+            { displayMinimums() }
             <table>
                 <thead>
                     <tr>

@@ -2,6 +2,8 @@
 // Edges & Flaws tabs. Page references: SR3 = Shadowrun Third Edition,
 // SRComp = Shadowrun Companion (SR3 edition), Matrix = Matrix (SR3).
 
+import { edgeAttributeBonus } from './edgeAttributes';
+
 export const SR3_ATTRIBUTES = ['Body', 'Quickness', 'Strength', 'Charisma', 'Intelligence', 'Willpower'];
 
 const mods = (Body = 0, Quickness = 0, Strength = 0, Charisma = 0, Intelligence = 0, Willpower = 0, Notes = '') =>
@@ -34,6 +36,29 @@ export const SR3_RACE_MODIFIERS = {
   Wakyambi: mods(0, 0, 0, 2, 0, 1, 'Low-light Vision'),
   'Night One': mods(0, 2, 0, 2, 0, 0, 'Mild Allergy to sunlight'),
   Dryad: mods(-1, 1, -1, 3, 0, 0, 'Mild allergy to urban areas, Animal Empathy Edge (birds and small tree-living animals only)'),
+};
+
+// Fewest Attribute points that can be assigned to an Attribute. No Attribute can be given less than
+// 1 point, and none can be lower than 1 after racial modifiers (SR3 p. 55; SRComp p. 15 applies the
+// same rules to Building Points). A troll therefore needs 3 points in Charisma and Intelligence.
+// The Bonus Attribute Point Edge counts; implants and magic don't. SR2 keeps the 1-point floor only.
+export const minAttributePoints = (character, attribute, edition = 'SR3') => {
+  if (edition !== 'SR3') return 1;
+  const modifier = (parseInt(character?.raceBonuses?.[attribute], 10) || 0) + edgeAttributeBonus(character, attribute);
+  return Math.max(1, 1 - modifier);
+};
+export const minAttributePointsTotal = (character, edition = 'SR3') =>
+  SR3_ATTRIBUTES.reduce((sum, a) => sum + minAttributePoints(character, a, edition), 0);
+
+// The attributes object with anything under its minimum raised to it; the same object if nothing was.
+export const raiseToMinimums = (character, edition = 'SR3') => {
+  const attributes = character?.attributes ?? {};
+  const raised = {};
+  SR3_ATTRIBUTES.forEach((a) => {
+    const min = minAttributePoints(character, a, edition);
+    if (!(parseInt(attributes[a], 10) >= min)) raised[a] = min;
+  });
+  return Object.keys(raised).length ? { ...attributes, ...raised } : attributes;
 };
 
 // Metavariants of each base race, SRComp pp. 38-43.
@@ -76,8 +101,15 @@ export const sr3AttributeKarmaCost = (current, { limit, max }) => {
   return next * (next > limit ? 3 : 2);
 };
 
+// Magician adepts (the Magician's Way, MitS pp. 22, 24) are Magic Priority A characters and
+// adepts in all other ways. They come from Magic in the Shadows, so that book must be enabled.
+export const MAGICIAN_ADEPT = 'Magician Adept';
+export const isMagicianAdept = (magicChoice) => magicChoice === MAGICIAN_ADEPT;
+export const magicianAdeptAllowed = (edition, books) => edition === 'SR3' && (books ?? []).includes('mits');
+
 // Spell Points at character creation (SR3 pp. 54-55, SRComp p. 14):
 // full magicians 25, aspected magicians 35. Adepts get Power Points instead.
+// Magician adepts get 6 per level of Magical Power (utils/magic.js), not a fixed allotment.
 export const sr3SpellPoints = (magicChoice) => {
   if (magicChoice === 'Full Magician') return 25;
   if (magicChoice === 'Aspected' || magicChoice === 'Aspected Magician') return 35;
@@ -90,9 +122,10 @@ export const SR3_MAX_SPELL_POINTS = 50;
 export const sr3KeepPurchasedSpellPoints = (purchased, freePoints) =>
   Math.max(0, Math.min(purchased ?? 0, SR3_MAX_SPELL_POINTS - freePoints));
 
-// Building Points (SRComp p. 14 Building Points Table).
+// Building Points (SRComp p. 14 Building Points Table). The table has no magician adept; they cost
+// the same as a full magician because both are Magic Priority A (MitS p. 22; Dean's ruling).
 export const SR3_BP_RACE = { Human: 0, Dwarf: 5, Ork: 5, Elf: 10, Troll: 10 };
-export const SR3_BP_MAGIC = { None: 0, 'Full Magician': 30, Aspected: 25, 'Aspected Magician': 25, 'Physical Adept': 25 };
+export const SR3_BP_MAGIC = { None: 0, 'Full Magician': 30, Aspected: 25, 'Aspected Magician': 25, 'Physical Adept': 25, [MAGICIAN_ADEPT]: 30 };
 export const SR3_BP_RESOURCES = { 500: -5, 5000: 0, 20000: 5, 90000: 10, 200000: 15, 400000: 20, 650000: 25, 1000000: 30 };
 export const SR3_BP_METAVARIANT = 5;
 export const SR3_BP_OTAKU = 30;

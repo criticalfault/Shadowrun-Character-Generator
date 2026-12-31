@@ -11,7 +11,8 @@ import {
   sr3SkillCost, sr3SpecializationCost, maxSpecializationRating, SR3_NEW_SKILL_COST,
   skillLinkedAttribute, SR3_RAISEABLE_ATTRIBUTES, sr3AttributeStep, attributeMaximum, POWER_POINT_KARMA,
 } from '../utils/karma';
-import { spellPointCost, canLimitCost } from '../utils/magic';
+import { spellPointCost, canLimitCost, magicalPowerLevel } from '../utils/magic';
+import { isMagicianAdept } from '../utils/sr3Chargen';
 
 // Pre-import skill and spell lists for both editions
 const allSkillsData   = import.meta.glob('../data/*/Skills.json',       { eager: true });
@@ -80,7 +81,8 @@ export default function KarmaSkillAdvancement({
   cyberAttributeBonuses,
   magicalAttributeBonuses,
   magicalChoice,
-  magicRating,
+  magicRating: characterMagic,
+  powers,
   allowedBooks,
   Edition,
   karmaAvailable,
@@ -94,6 +96,8 @@ export default function KarmaSkillAdvancement({
   purchasedPowerPoints,
   onChangePurchasedPowerPoints,
 }) {
+  // Magician adepts cast with a Magic Attribute equal to their Magical Power (MitS p. 22).
+  const magicRating = isMagicianAdept(magicalChoice) ? magicalPowerLevel(powers) : characterMagic;
   const [confirm, setConfirm]         = useState(null);
   const [attrConfirm, setAttrConfirm] = useState(null);
   const [newSkillModal, setNewSkillModal] = useState(false);
@@ -552,7 +556,16 @@ export default function KarmaSkillAdvancement({
       </Modal>
 
       {/* ── SR3 Adept: Buy Power Points ── */}
-      {Edition === 'SR3' && magicalChoice && magicalChoice.toLowerCase().includes('adept') && (
+      {Edition === 'SR3' && isMagicianAdept(magicalChoice) && (
+        <>
+          <Divider sx={{ my: 2 }} />
+          <Typography variant="h6" sx={{ mb: 0.5 }}>Adept Power Points</Typography>
+          <Typography variant="body2" color="text.secondary">
+            Magician adepts can't buy Power Points with Karma. They can take one at each initiation instead of a metamagic (MitS p. 24).
+          </Typography>
+        </>
+      )}
+      {Edition === 'SR3' && magicalChoice && !isMagicianAdept(magicalChoice) && magicalChoice.toLowerCase().includes('adept') && (
         <>
           <Divider sx={{ my: 2 }} />
           <Typography variant="h6" sx={{ mb: 0.5 }}>Adept Power Points</Typography>

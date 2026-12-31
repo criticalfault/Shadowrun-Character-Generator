@@ -42,6 +42,14 @@ export const weaponFoci = () => {
   return list;
 };
 
+// ── Magician adepts (MitS p. 22) ─────────────────────────────────────────
+// Levels of Magical Power are the effective Magic Attribute for Sorcery and Conjuring, and
+// each level gives 6 Spell Points during character creation only.
+export const SPELL_POINTS_PER_MAGICAL_POWER = 6;
+export const isMagicalPower = (power) => /^Magical Power/i.test(String(power?.Name ?? ''));
+export const magicalPowerLevel = (powers = []) =>
+  (powers ?? []).filter(isMagicalPower).reduce((sum, p) => sum + (parseInt(p.Rating, 10) || 1), 0);
+
 // ── Adept power conflicts ───────────────────────────────────────────────
 const REACTION_OR_INITIATIVE = /[+-]\d+(RCT|INI|NCT|NNI)\b/;
 export const augmentsReactionOrInitiative = (implants = []) =>

@@ -2,6 +2,8 @@
 // Sources: SR3 p. 42 (Reaction and Initiative by situation), p. 43 (pools), p. 44 (Control Pool),
 // pp. 55, 63 (who projects), p. 102 (passes), p. 126 (Damage Modifiers Table), p. 299 (vehicle control rig); Matrix pp. 18-24, 137, 145;
 // Magic in the Shadows p. 58 (initiate Astral Reaction and Astral Pool).
+import { isMagicianAdept } from './sr3Chargen';
+import { magicalPowerLevel } from './magic';
 import { naturalAttribute, naturalReaction } from './skills';
 import { biowareNaturalBonus } from './attributeMods';
 import { getBiowareDrawbacks, effectiveStressLevel } from './bioware';
@@ -190,8 +192,11 @@ export function dicePools(character, { drugBonuses = {}, magicalChoice, isOtaku,
   pools.push({ label: 'Combat Pool', value: Math.floor((t('Quickness') + t('Intelligence') + t('Willpower')) / 2) + n(character?.magicalAttributeBonuses?.Combat_Pool), refresh: 'turn' });
 
   const sorcery = (character?.skills ?? []).find((s) => s?.name === 'Sorcery');
-  if (isAwakenedMagician(magicalChoice) && n(sorcery?.rating) > 0) {
-    pools.push({ label: 'Spell Pool', value: Math.floor((n(effectiveMagicRating) + t('Intelligence') + t('Willpower')) / 3), refresh: 'turn', note: 'No more Spell Pool dice than Sorcery dice in the test (SR3 p. 180).' });
+  // Magician adepts use Magical Skills with a Magic Attribute equal to their Magical Power (MitS p. 22).
+  const magicianAdept = isMagicianAdept(magicalChoice);
+  const spellMagic = magicianAdept ? magicalPowerLevel(character?.powers) : n(effectiveMagicRating);
+  if ((isAwakenedMagician(magicalChoice) || (magicianAdept && spellMagic > 0)) && n(sorcery?.rating) > 0) {
+    pools.push({ label: 'Spell Pool', value: Math.floor((spellMagic + t('Intelligence') + t('Willpower')) / 3), refresh: 'turn', note: 'No more Spell Pool dice than Sorcery dice in the test (SR3 p. 180).' });
   }
   if (canAstrallyProject(magicalChoice)) {
     pools.push({ label: 'Astral Combat Pool', value: Math.floor((t('Charisma') + t('Intelligence') + t('Willpower')) / 2), refresh: 'turn' });

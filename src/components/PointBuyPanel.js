@@ -5,7 +5,7 @@ import InputLabel from "@mui/material/InputLabel";
 import MenuItem from "@mui/material/MenuItem";
 import { Box, Select, Typography, Slider, FormControlLabel, Checkbox } from "@mui/material";
 
-import { SR3_RACE_MODIFIERS, normalizeRaceKey, sr3SpellPoints, SR3_BP_RACE, SR3_BP_MAGIC, SR3_BP_RESOURCES, SR3_BP_METAVARIANT, SR3_BP_OTAKU, SR3_MAX_BP_ATTRIBUTES, SR3_MAX_BP_SKILLS, SR3_OTAKU_STARTING_NUYEN } from '../utils/sr3Chargen';
+import { SR3_RACE_MODIFIERS, normalizeRaceKey, sr3SpellPoints, SR3_BP_RACE, SR3_BP_MAGIC, SR3_BP_RESOURCES, SR3_BP_METAVARIANT, SR3_BP_OTAKU, SR3_MAX_BP_ATTRIBUTES, SR3_MAX_BP_SKILLS, SR3_OTAKU_STARTING_NUYEN, MAGICIAN_ADEPT, isMagicianAdept, magicianAdeptAllowed, minAttributePointsTotal } from '../utils/sr3Chargen';
 
 export default function PointBuyPanelSR3(props) {
   const isSR3 = props.Edition === 'SR3';
@@ -208,7 +208,10 @@ export default function PointBuyPanelSR3(props) {
 
   const [Resource, setResource] = React.useState(props.chargenCash);
   const [Race, setRace] = React.useState(props.Race);
-  const [Magic, setMagic] = React.useState(props.magicalChoice)
+  const [Magic, setMagic] = React.useState(
+    // Magician adepts need Magic in the Shadows; drop the choice if the book was turned off.
+    isMagicianAdept(props.magicalChoice) && !magicianAdeptAllowed(props.Edition, props.BooksFilter) ? "None" : props.magicalChoice
+  )
   const AvailableRaces = ["Human", "Troll", "Ork", "Dwarf", "Elf" ] // "Shapeshifter" <-- To be added later
   const MetaVariants = { "Troll":["Minotaur","Cyclops","Fomori", "Giant"],
                           "Dwarf":["Koborokuru","Menehune","Gnome"],
@@ -219,6 +222,7 @@ export default function PointBuyPanelSR3(props) {
                         };
   const AvailableShapeShifterForms = ["Bear","Eagle","Fox","Leopard","Seal","Tiger","Wolf"];
   const AvailableMagics = ["None", "Full Magician", "Physical Adept", "Aspected"]
+  if (magicianAdeptAllowed(props.Edition, props.BooksFilter)) AvailableMagics.push(MAGICIAN_ADEPT); // MitS p. 22
   var AvailableResources = [500, 5000, 20000, 90000, 200000, 400000, 650000, 1000000]
   if(props.Edition === 'SR2'){
     AvailableResources = [0, 500, 5000, 90000, 200000, 400000, 650000, 1000000] 
@@ -270,6 +274,14 @@ export default function PointBuyPanelSR3(props) {
   React.useEffect(() => {
     if (otakuSR3 && Magic !== 'None') setMagic('None');
   }, [otakuSR3]);
+
+  // Every Attribute needs at least 1 after racial modifiers (SR3 p. 55), so that many points must be bought.
+  const minAttributes = minAttributePointsTotal(
+    { raceBonuses: bonusesFor((metavariant && metaVariantType) || Race), edges: props.edges }, props.Edition
+  );
+  React.useEffect(() => {
+    if (isSR3 && attributes < minAttributes) setAttributes(minAttributes);
+  }, [isSR3, attributes, minAttributes]);
 
   // Net Building Points of Edges (cost) and Flaws (gain), SRComp p. 16.
   const edgesFlawsBP = isSR3
@@ -342,7 +354,8 @@ export default function PointBuyPanelSR3(props) {
       <hr></hr>
       <Box mt={2}>
         <Typography gutterBottom>Attributes (2 pts each) [ {attributes} ]</Typography>
-        <Slider value={attributes} onChange={(e, val) => setAttributes(val)} min={1} max={isSR3 ? SR3_MAX_BP_ATTRIBUTES / 2 : 60} step={1} valueLabelDisplay="auto" />
+        {isSR3 && <Typography variant="body2" color="text.secondary">At least {minAttributes}, so that no Attribute is below 1 after racial modifiers (SR3 p. 55)</Typography>}
+        <Slider value={attributes} onChange={(e, val) => setAttributes(val)} min={isSR3 ? minAttributes : 1} max={isSR3 ? SR3_MAX_BP_ATTRIBUTES / 2 : 60} step={1} valueLabelDisplay="auto" />
       </Box>
 
       <Box mt={2}>
