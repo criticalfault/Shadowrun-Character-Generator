@@ -169,3 +169,26 @@ describe('AttributesPanel SR3 creation and Karma rules', () => {
     expect(getByText('It will cost you 24 karma.')).toBeTruthy();
   });
 });
+
+describe('Attribute minimums after racial modifiers (SR3 p. 55)', () => {
+  const troll = (overrides) => ({
+    ...mockCharacter, race: 'Troll', maxAttributePoints: 30, edges: [], step: 'chargen',
+    raceBonuses: { Body: 5, Quickness: -1, Strength: 4, Charisma: -2, Willpower: 0, Intelligence: -2 },
+    attributes: { ...mockCharacter.attributes, Charisma: 4 }, ...overrides,
+  });
+  const show = (character, ChangeAttributes = jest.fn()) => render(
+    <AttributesPanel currentCharacter={character} ChangeAttributes={ChangeAttributes}
+      Edition="SR3" Log={[]} onChangeLog={jest.fn()} onSpendKarma={jest.fn()} />
+  );
+  test('a troll can\'t take Charisma under 3 points', () => {
+    const ChangeAttributes = jest.fn();
+    const { container, getByText } = show(troll(), ChangeAttributes);
+    fireEvent.change(container.querySelector('input[name="Charisma"]'), { target: { name: 'Charisma', value: 1 } });
+    expect(ChangeAttributes).toHaveBeenLastCalledWith('Charisma', 3);
+    expect(getByText(/Quickness 2, Charisma 3, Intelligence 3/)).toBeTruthy();
+  });
+  test('a finalized character that is too low gets a warning', () => {
+    const { getByText } = show(troll({ step: 'finalized' }));
+    expect(getByText(/doesn't allow: Quickness, Intelligence\./)).toBeTruthy();
+  });
+});

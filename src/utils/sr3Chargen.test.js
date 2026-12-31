@@ -1,5 +1,6 @@
 import {
   SR3_RACE_MODIFIERS, SR3_METAVARIANTS, SR3_ATTRIBUTES, sr3RacialLimit, sr3AttributeKarmaCost,
+  minAttributePoints, minAttributePointsTotal, raiseToMinimums,
   sr3SpellPoints, sr3KeepPurchasedSpellPoints, effectiveRaceKey, normalizeRaceKey, SR3_BP_RESOURCES, SR3_BP_MAGIC, SR3_BP_RACE,
 } from './sr3Chargen';
 
@@ -102,5 +103,27 @@ describe('effectiveRaceKey', () => {
     expect(effectiveRaceKey({ race: 'Troll', isMetaVariant: true, metaVariantType: 'Minotaurs' })).toBe('Minotaur');
     expect(effectiveRaceKey({ race: 'Troll', isMetaVariant: false, metaVariantType: 'Cyclops' })).toBe('Troll');
     expect(normalizeRaceKey('Giants')).toBe('Giant');
+  });
+});
+
+describe('Attribute minimums (SR3 p. 55)', () => {
+  const as = (race, extra = {}) => ({ raceBonuses: SR3_RACE_MODIFIERS[race], ...extra });
+  test('1 after racial modifiers', () => {
+    expect(minAttributePoints(as('Human'), 'Charisma')).toBe(1);
+    expect(minAttributePoints(as('Troll'), 'Charisma')).toBe(3);
+    expect(minAttributePoints(as('Troll'), 'Quickness')).toBe(2);
+    expect(minAttributePoints(as('Troll'), 'Body')).toBe(1);
+    expect(minAttributePoints(as('Dryad'), 'Strength')).toBe(2);
+    expect(minAttributePointsTotal(as('Human'))).toBe(6);
+    expect(minAttributePointsTotal(as('Troll'))).toBe(11);
+  });
+  test('a Bonus Attribute Point counts', () => {
+    expect(minAttributePoints(as('Troll', { edges: [{ id: 'bonus-attribute-point', note: 'Charisma' }] }), 'Charisma')).toBe(2);
+  });
+  test('raises only what is too low, including old saves with 0 or nothing', () => {
+    const attributes = { Body: 4, Quickness: 0, Strength: 3, Charisma: 1, Intelligence: 5, Magic: 0 };
+    expect(raiseToMinimums(as('Troll', { attributes }))).toEqual({ ...attributes, Quickness: 2, Charisma: 3, Willpower: 1 });
+    const fine = { Body: 1, Quickness: 1, Strength: 1, Charisma: 1, Intelligence: 1, Willpower: 1 };
+    expect(raiseToMinimums(as('Human', { attributes: fine }))).toBe(fine);
   });
 });

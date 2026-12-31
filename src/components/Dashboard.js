@@ -8,7 +8,7 @@ import PointBuyPanel from "./PointBuyPanel";
 import EdgesFlawsPanel from "./EdgesFlawsPanel";
 import IdentityPanel from "./IdentityPanel";
 import { hasEditionPicks } from "../utils/editions";
-import { sr3SpellPoints, sr3KeepPurchasedSpellPoints } from "../utils/sr3Chargen";
+import { sr3SpellPoints, sr3KeepPurchasedSpellPoints, raiseToMinimums } from "../utils/sr3Chargen";
 import AttributesPanel from "./AttributesPanel";
 import SR2SkillsPanel from "./SR2SkillsPanel";
 import SR3SkillsPanel from "./SR3SkillsPanel";
@@ -318,6 +318,14 @@ export default function BasicTabs() {
       }));
     }
   }, [Character.cyberware, Character.magicalChoice, Character.magical, Character.step, Character.attributes?.Magic]);
+
+  // During creation no Attribute may end up below 1 (SR3 p. 55). Checked again whenever the race,
+  // metavariant or Edges change, and when an older character that was saved with a 0 is loaded.
+  React.useEffect(() => {
+    if (Character.step !== "chargen") return;
+    if (raiseToMinimums(Character, Edition) === Character.attributes) return;
+    setCharacter((prev) => ({ ...prev, attributes: raiseToMinimums(prev, Edition) }));
+  }, [Character.attributes, Character.raceBonuses, Character.edges, Character.step, Edition]);
 
   React.useEffect(() => {
     let tempCashSpent = 0;

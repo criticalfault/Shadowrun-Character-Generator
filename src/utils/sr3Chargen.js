@@ -2,6 +2,8 @@
 // Edges & Flaws tabs. Page references: SR3 = Shadowrun Third Edition,
 // SRComp = Shadowrun Companion (SR3 edition), Matrix = Matrix (SR3).
 
+import { edgeAttributeBonus } from './edgeAttributes';
+
 export const SR3_ATTRIBUTES = ['Body', 'Quickness', 'Strength', 'Charisma', 'Intelligence', 'Willpower'];
 
 const mods = (Body = 0, Quickness = 0, Strength = 0, Charisma = 0, Intelligence = 0, Willpower = 0, Notes = '') =>
@@ -34,6 +36,29 @@ export const SR3_RACE_MODIFIERS = {
   Wakyambi: mods(0, 0, 0, 2, 0, 1, 'Low-light Vision'),
   'Night One': mods(0, 2, 0, 2, 0, 0, 'Mild Allergy to sunlight'),
   Dryad: mods(-1, 1, -1, 3, 0, 0, 'Mild allergy to urban areas, Animal Empathy Edge (birds and small tree-living animals only)'),
+};
+
+// Fewest Attribute points that can be assigned to an Attribute. No Attribute can be given less than
+// 1 point, and none can be lower than 1 after racial modifiers (SR3 p. 55; SRComp p. 15 applies the
+// same rules to Building Points). A troll therefore needs 3 points in Charisma and Intelligence.
+// The Bonus Attribute Point Edge counts; implants and magic don't. SR2 keeps the 1-point floor only.
+export const minAttributePoints = (character, attribute, edition = 'SR3') => {
+  if (edition !== 'SR3') return 1;
+  const modifier = (parseInt(character?.raceBonuses?.[attribute], 10) || 0) + edgeAttributeBonus(character, attribute);
+  return Math.max(1, 1 - modifier);
+};
+export const minAttributePointsTotal = (character, edition = 'SR3') =>
+  SR3_ATTRIBUTES.reduce((sum, a) => sum + minAttributePoints(character, a, edition), 0);
+
+// The attributes object with anything under its minimum raised to it; the same object if nothing was.
+export const raiseToMinimums = (character, edition = 'SR3') => {
+  const attributes = character?.attributes ?? {};
+  const raised = {};
+  SR3_ATTRIBUTES.forEach((a) => {
+    const min = minAttributePoints(character, a, edition);
+    if (!(parseInt(attributes[a], 10) >= min)) raised[a] = min;
+  });
+  return Object.keys(raised).length ? { ...attributes, ...raised } : attributes;
 };
 
 // Metavariants of each base race, SRComp pp. 38-43.
